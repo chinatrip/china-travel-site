@@ -1,29 +1,31 @@
 ---
 title: Qué hacer si falla un pago en China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 lang: es
 source_en: guides/payment-failures
-source_last_verified: 2026-11-20
+source_last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-  - https://www.12306.cn/en/faq.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+  - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
 volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados."
 description: Comprueba la verificación del emisor y las condiciones de pago de tu cartera.
 faqs:
   - q: ¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?
     a: Vincular una tarjeta extranjera requiere la verificación del emisor. Si falla, contacta con tu banco o con el servicio de atención de la cartera. Las tarjetas admitidas, los límites y las comisiones dependen de la cartera. Consulta las condiciones de tu operación.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 6
+    checked_at: 2026-11-23
   - q: ¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?
     a: Según la guía de Shanghái, un pago de hasta 200 CNY con una tarjeta extranjera admitida en Alipay o WeChat Pay normalmente está exento de la comisión de la plataforma. Por encima de 200 CNY se puede cobrar el 3 % del importe total. Comprueba lo que aparece antes de confirmar y las comisiones de tu banco.
     sources:
@@ -33,8 +35,9 @@ faqs:
     a: El Ministerio de Comercio menciona bancos comerciales, entidades de cambio autorizadas y máquinas de cambio. Busca el distintivo de cambio de divisas. Otra opción es un cajero que acepte tu tarjeta internacional.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 8
+    checked_at: 2026-11-23
 category: guide
 sources: []
 reader_question_numbers:

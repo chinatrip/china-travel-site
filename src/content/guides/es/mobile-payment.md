@@ -1,10 +1,10 @@
 ---
 title: Pagos con Alipay y WeChat Pay en China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 lang: es
 source_en: guides/mobile-payment
-source_last_verified: 2026-11-20
+source_last_verified: 2026-11-23
 verified_against:
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
@@ -12,15 +12,17 @@ verified_against:
   - https://tr.china-embassy.gov.cn/tur/sgxw/202508/P020250812770217257636.pdf
   - https://english.shanghai.gov.cn/en-EditorsPick-ShopinShanghai/20260819/05e547ffeabe4e1c8f5c927ba6e8f762.html
   - https://www.hunan.gov.cn/zqt/zcsd/202512/t20251222_33876116.html
+  - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
   - https://wise.com/sg/blog/link-wise-card-alipay-wechat-china
   - https://help.revolut.com/help/card-payments-withdrawals/spending-abroad-or-in-different-currencies/tips-for-spending-in-a-foreign-currency/
 volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados."
 description: Consulta cómo pagar, cuándo puede haber comisión y a quién pedir ayuda.
 faqs:
   - q: ¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?
@@ -54,10 +56,11 @@ faqs:
       - https://english.shanghai.gov.cn/en-EditorsPick-ShopinShanghai/20260819/05e547ffeabe4e1c8f5c927ba6e8f762.html
     fact_number: 9
   - q: ¿Puedo pagar en efectivo cuando un comercio cobra en persona?
-    a: Los negocios que pueden cobrar en persona deben aceptar efectivo en yuanes cuando cobran o atienden presencialmente, también al entregar en persona un pedido hecho en línea. Los servicios sin personal deben explicar cómo pagar en efectivo si el pago móvil no está disponible.
+    a: Desde el 1 de febrero de 2026, los negocios con capacidad para cobrar presencialmente deben aceptar efectivo en yuanes al cobrar o prestar el servicio en persona, también para pedidos en línea atendidos presencialmente; las normas prevén excepciones justificadas cuando realmente no sea posible. Los servicios sin personal deben informar de los medios de pago, la conversión entre efectivo y otros medios y un teléfono de atención, y facilitar ayuda si falla el pago sin efectivo. Un servicio realizado íntegramente en línea puede usar pagos electrónicos si lo informa de antemano.
     sources:
       - https://www.hunan.gov.cn/zqt/zcsd/202512/t20251222_33876116.html
     fact_number: 10
+    checked_at: 2026-11-23
 category: guide
 sources: []
 reader_question_numbers:
@@ -100,7 +103,7 @@ Según el Ayuntamiento de Shanghái, UnionPay lanzó Nihao China para visitantes
 
 ## ¿Puedo pagar en efectivo cuando un comercio cobra en persona?
 
-Los negocios que pueden cobrar en persona deben aceptar efectivo en yuanes cuando cobran o atienden presencialmente, también al entregar en persona un pedido hecho en línea. Los servicios sin personal deben explicar cómo pagar en efectivo si el pago móvil no está disponible.
+Desde el 1 de febrero de 2026, los negocios con capacidad para cobrar presencialmente deben aceptar efectivo en yuanes al cobrar o prestar el servicio en persona, también para pedidos en línea atendidos presencialmente; las normas prevén excepciones justificadas cuando realmente no sea posible. Los servicios sin personal deben informar de los medios de pago, la conversión entre efectivo y otros medios y un teléfono de atención, y facilitar ayuda si falla el pago sin efectivo. Un servicio realizado íntegramente en línea puede usar pagos electrónicos si lo informa de antemano.
 
 [www.hunan.gov.cn](https://www.hunan.gov.cn/zqt/zcsd/202512/t20251222_33876116.html)
 

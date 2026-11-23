@@ -1,16 +1,15 @@
 ---
 title: Alipay for visitors to China
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-  - https://www.12306.cn/en/faq.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
   - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
   - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250228/5af2c2cb1807459a84f5b49e6a1ebb06.html
-  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
-  - https://apps.apple.com/us/app/id333206289
+  - https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289
   - https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone
 sources: []
 related:
@@ -21,17 +20,18 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Find how to pay merchants and check fees and card verification.
 faqs:
   - q: How do I make a payment at a merchant?
     a: The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 5
+    checked_at: 2026-11-23
   - q: What does it cost to use a linked overseas card?
     a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. Check the amount shown at checkout and any separate fees from your issuer.
     sources:
@@ -41,8 +41,9 @@ faqs:
     a: Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 7
+    checked_at: 2026-11-23
   - q: Do I need a mainland bank account, and how much can I spend?
     a: Visitors can link an eligible overseas card to Alipay or Weixin Pay without opening a mainland Chinese bank account. Shanghai’s guide gives upper limits of US$5,000 per transaction and US$50,000 cumulatively per year. Check the limit shown for your own account in the app.
     sources:
@@ -73,11 +74,11 @@ faqs:
     fact_number: 12
     checked_at: 2026-11-20
   - q: Where can I download Alipay (支付宝) on iPhone?
-    a: Look for Alipay (支付宝) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for Alipay (支付宝) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id333206289
+      - https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289
     fact_number: 13
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for Alipay (支付宝)?
     a: The linked Google Play listing is for Alipay. Check the listing and availability on your own device.
     sources:
@@ -97,7 +98,7 @@ reader_question_numbers:
 
 The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
 
-[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
 ## What does it cost to use a linked overseas card?
 
@@ -109,7 +110,7 @@ For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai gover
 
 Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction.
 
-[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
 ## Do I need a mainland bank account, and how much can I spend?
 
@@ -147,9 +148,9 @@ Look at the merchant name, amount and currency before confirming. If the screen 
 
 ## Where can I download Alipay (支付宝) on iPhone?
 
-Look for Alipay (支付宝) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for Alipay (支付宝) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id333206289)
+[apps.apple.com](https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289)
 
 ## Where can I find the Android app for Alipay (支付宝)?
 

@@ -2,8 +2,9 @@
 title: "Canada Passport: Application Preparation"
 description: Check Canada passport application preparation using official sources. Confirm the route for your age and residence before planning travel to China.
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
+  - https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/identity-documents.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html
   - https://travel.gc.ca/destinations/china
 sources: []
@@ -13,9 +14,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 faqs:
   - q: What documents and references do I need?
     a: "The official checklist requires citizenship proof, identity evidence, two identical passport photographs, a guarantor and two references. If a Canadian passport or other travel document is still valid, it must also be submitted. Scope: New adult Canadian passport application inside Canada"
@@ -23,10 +24,12 @@ faqs:
       - https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html
     fact_number: 1
   - q: Can I submit copies of my supporting documents?
-    a: "A paper citizenship certificate must be the original; an electronic citizenship certificate requires a printed copy. For an identity-document photocopy, include both sides and have the guarantor or signing official sign and date it. Renewal, child and overseas applications use different routes. Scope: New adult Canadian passport application inside Canada"
+    a: "A paper citizenship certificate must be the original; an electronic citizenship certificate requires a printed copy. For an identity-document photocopy, include both sides and have the guarantor or signing official sign and date each side of the photocopy. Renewal, child and overseas applications use different routes. Scope: New adult Canadian passport application inside Canada"
     sources:
       - https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html
+      - https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/identity-documents.html
     fact_number: 2
+    checked_at: 2026-11-23
   - q: What should I prepare for the trip to China?
     a: "Canada recommends carrying the name and address of your hotel and your destination written in Chinese characters. Scope: Advice for travellers from Canada."
     sources:
@@ -47,11 +50,13 @@ Scope: New adult Canadian passport application inside Canada
 
 ## Can I submit copies of my supporting documents?
 
-A paper citizenship certificate must be the original; an electronic citizenship certificate requires a printed copy. For an identity-document photocopy, include both sides and have the guarantor or signing official sign and date it. Renewal, child and overseas applications use different routes.
+A paper citizenship certificate must be the original; an electronic citizenship certificate requires a printed copy. For an identity-document photocopy, include both sides and have the guarantor or signing official sign and date each side of the photocopy. Renewal, child and overseas applications use different routes.
 
 Scope: New adult Canadian passport application inside Canada
 
 [www.canada.ca](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/required-documents-photos.html)
+
+[Supporting source](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/identity-documents.html)
 
 ## What should I prepare for the trip to China?
 

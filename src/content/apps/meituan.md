@@ -1,13 +1,13 @@
 ---
 title: Meituan (美团) for food delivery, hotel booking and shared bikes
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
   - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
   - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
   - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
   - https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html
-  - https://apps.apple.com/us/app/id423084029
+  - https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029
   - https://play.google.com/store/apps/details?id=com.sankuai.meituan
   - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
 sources: []
@@ -23,9 +23,9 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Find meals, a room or a shared bike and check how to order food in Shanghai.
 faqs:
   - q: How do I start a Meituan food order?
@@ -70,11 +70,11 @@ faqs:
     fact_number: 11
     checked_at: 2026-11-20
   - q: Where can I download Meituan (美团) on iPhone?
-    a: Look for Meituan (美团) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for Meituan (美团) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id423084029
+      - https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029
     fact_number: 12
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for Meituan (美团)?
     a: The linked Google Play listing is for Meituan. Check the listing and availability on your own device.
     sources:
@@ -157,9 +157,9 @@ Copy the hotel’s Chinese address from your confirmation. Ask reception which e
 
 ## Where can I download Meituan (美团) on iPhone?
 
-Look for Meituan (美团) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for Meituan (美团) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id423084029)
+[apps.apple.com](https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029)
 
 ## Where can I find the Android app for Meituan (美团)?
 

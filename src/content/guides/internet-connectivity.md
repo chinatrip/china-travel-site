@@ -1,7 +1,7 @@
 ---
 title: Internet connectivity and mobile data in China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.gov.uk/foreign-travel-advice/china/safety-and-security
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
@@ -27,9 +27,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Check access to essential services and what your operator supports for your device.
 faqs:
   - q: Will my usual online services be available?
@@ -131,7 +131,7 @@ Ask the property how to sign in to its Wi-Fi, whether reception can help with re
 
 ## Travel tip — Compare a seven-day Ubigi eSIM
 
-Ubigi listed a one-off China unlimited-data eSIM for seven days at US$24 on its US-dollar product page when checked on 20 November 2026. Before buying, check the price in your currency, the activation conditions and the fair-use terms for high-speed data.
+Ubigi listed a one-off China unlimited-data eSIM for seven days at US$24 on its US-dollar product page when checked on 23 November 2026. Before buying, check the price in your currency, the activation conditions and the fair-use terms for high-speed data.
 
 [Ubigi China seven-day plan](https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-7-days/)
 

@@ -1,14 +1,14 @@
 ---
 title: Healthcare and Medical Preparation for China
 date: 2026-11-18
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
+  - https://wjw.beijing.gov.cn/English/News_1/PressReleases/202201/t20220114_2591285.html
   - https://www.gov.uk/foreign-travel-advice/china/health
   - https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
   - https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html
   - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
   - https://www.nccih.nih.gov/health/rhodiola
-  - https://english.beijing.gov.cn/livinginbeijing/Healthservice/202005/t20200513_1895969.html
   - https://english.beijing.gov.cn/quickguideservices/medicalguide/step/202312/t20231220_3505652.html
   - https://english.shanghai.gov.cn/en-FindaHospital/20241014/e3bebde56c344efcbc3ca57e3a50e55a.html
   - https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-Healthcare/20261112/ae5cf8520810497e8c3bcc6f05b770f2.html
@@ -25,6 +25,7 @@ verified_against:
   - https://wwwnc.cdc.gov/travel/page/before-travel/
   - https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html
   - https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html
+  - https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_02e3fdb9755849ac9966f5075e92ca09.html
 sources: []
 related:
   - wiki/concepts/mobile-payment.md
@@ -36,9 +37,9 @@ volatility: medium
 review:
   status: audited
   auditor: Codex
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Full review of the retained body and FAQs on 2026-11-18. Removed unsupported hospital prices/directories, blanket insurance and medicine claims, vaccination-by-hotel advice and dosing; corrected altitude red flags and rabies action. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Full review of the retained body and FAQs on 2026-11-18. Removed unsupported hospital prices/directories, blanket insurance and medicine claims, vaccination-by-hotel advice and dosing; corrected altitude red flags and rabies action. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: "Prepare for healthcare in China: ambulance number, hospital payment, medicines, animal bites and altitude warning signs, with official health sources."
 faqs:
   - q: What number should I call for an ambulance in China?
@@ -76,10 +77,11 @@ faqs:
       - https://www.gov.uk/foreign-travel-advice/china/health
     fact_number: 10
   - q: Which ambulance numbers does Beijing publish?
-    a: For a medical emergency in Beijing, the municipal government lists both 120 and 999. Give your location clearly so the dispatcher can send assistance.
+    a: For a medical emergency in Beijing, call 120. Since 1 January 2022, Beijing has unified pre-hospital emergency dispatch under 120. The 999 service handles non-emergency medical transfers. Give the dispatcher your exact location and describe the emergency.
     sources:
-      - https://english.beijing.gov.cn/livinginbeijing/Healthservice/202005/t20200513_1895969.html
+      - https://wjw.beijing.gov.cn/English/News_1/PressReleases/202201/t20220114_2591285.html
     fact_number: 11
+    checked_at: 2026-11-23
   - q: Where do Beijing and Shanghai list international hospital services?
     a: Beijing lists international emergency services at Peking Union Medical College Hospital (北京协和医院) and United Family Healthcare in Beijing (北京和睦家医院). Shanghai lists international general practice at Huashan Hospital (华山医院), affiliated with Fudan University. For an emergency, use the local emergency number.
     sources:
@@ -101,7 +103,9 @@ faqs:
     a: Limit medicines to a reasonable amount for your own use and present them for Customs supervision when required. For medically necessary narcotic drugs or Category I psychotropic medicines, the published rule requires proof of diagnosis and identity and limits the quantity to that allowed on one prescription. Check the classification of your medicine before travel.
     sources:
       - https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782389.html
+      - https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_02e3fdb9755849ac9966f5075e92ca09.html
     fact_number: 15
+    checked_at: 2026-11-23
   - q: Is it safe to drink tap water in mainland China?
     a: CDC advises against drinking untreated tap water in mainland China, including in major cities. Choose boiled or sealed bottled water, and use safe water when preparing food.
     sources:
@@ -247,9 +251,9 @@ The UK’s China travel advice recommends checking vaccination recommendations a
 
 ## Which ambulance numbers does Beijing publish?
 
-For a medical emergency in Beijing, the municipal government lists both 120 and 999. Give your location clearly so the dispatcher can send assistance.
+For a medical emergency in Beijing, call 120. Since 1 January 2022, Beijing has unified pre-hospital emergency dispatch under 120. The 999 service handles non-emergency medical transfers. Give the dispatcher your exact location and describe the emergency.
 
-[english.beijing.gov.cn](https://english.beijing.gov.cn/livinginbeijing/Healthservice/202005/t20200513_1895969.html)
+[english.beijing.gov.cn](https://wjw.beijing.gov.cn/English/News_1/PressReleases/202201/t20220114_2591285.html)
 
 ## Where do Beijing and Shanghai list international hospital services?
 
@@ -274,6 +278,8 @@ If a hospital asks for an admission deposit, treatment costs are deducted from i
 Limit medicines to a reasonable amount for your own use and present them for Customs supervision when required. For medically necessary narcotic drugs or Category I psychotropic medicines, the published rule requires proof of diagnosis and identity and limits the quantity to that allowed on one prescription. Check the classification of your medicine before travel.
 
 [english.cq.gov.cn](https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782389.html)
+
+[Supporting source](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_02e3fdb9755849ac9966f5075e92ca09.html)
 
 ## Is it safe to drink tap water in mainland China?
 

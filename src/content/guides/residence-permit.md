@@ -1,7 +1,7 @@
 ---
 title: Residence permits and extensions in China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.nia.gov.cn/n741440/n741547/c1013311/content.html
   - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
@@ -20,9 +20,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Check the deadlines for your visa annotation or a residence permit you already hold.
 faqs:
   - q: When must I apply for a residence permit after entry?
@@ -55,21 +55,23 @@ faqs:
       - https://en.nia.gov.cn/n147418/n147458/c155970/content.html
     fact_number: 5
   - q: What can I use while the authority holds my passport?
-    a: Once the residence-permit application is accepted, the authority issues an acceptance receipt valid for up to 15 days and decides within its validity. While it holds the passport or other travel document for this application, the receipt allows the applicant to reside lawfully in China.
+    a: Once the residence-permit application is accepted, the authority issues an acceptance receipt valid for up to 15 working days (excluding statutory holidays) and decides within its validity. While it holds the passport or other travel document for this application, the receipt allows the applicant to reside lawfully in China.
     sources:
       - https://en.nia.gov.cn/n147418/n147458/c155970/content.html
     fact_number: 6
+    checked_at: 2026-11-23
   - q: Which deadlines apply to a visa extension or a change of residence-permit details?
     a: To extend the stay allowed by a visa, apply at least seven days before that stay expires. If a registered detail on a residence permit changes, such as the passport number, apply to change the permit within ten days of the change.
     sources:
       - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
     fact_number: 7
   - q: When does a residence permit application require a health certificate?
-    a: Article 16 sets a six-month validity period for the health certificate, counted from its issue date. For the permit length that triggers this requirement, the Chinese regulation says “1年以上”. If you are applying for exactly one year, check the receiving exit-entry office’s requirements before your appointment. For a longer permit, prepare the certificate in accordance with the applicable rules.
+    a: For a residence permit valid for one year or more, including exactly one year, Article 16 requires a health certificate. The certificate is valid for six months from its issue date. Check the receiving exit-entry office for the accepted examination provider and submission requirements.
     sources:
       - https://en.nia.gov.cn/n147418/n147458/c155970/content.html
       - https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1356497/content.html
     fact_number: 8
+    checked_at: 2026-11-23
   - q: What identity document must I carry while staying in China?
     a: Foreign nationals aged 16 or older who stay or reside in China must carry their passport or another international travel document, or their foreigner’s stay or residence permit, for public-security inspections.
     sources:
@@ -127,7 +129,7 @@ Prepare your passport or other international travel document, compliant photos a
 
 ## What can I use while the authority holds my passport?
 
-Once the residence-permit application is accepted, the authority issues an acceptance receipt valid for up to 15 days and decides within its validity. While it holds the passport or other travel document for this application, the receipt allows the applicant to reside lawfully in China.
+Once the residence-permit application is accepted, the authority issues an acceptance receipt valid for up to 15 working days (excluding statutory holidays) and decides within its validity. While it holds the passport or other travel document for this application, the receipt allows the applicant to reside lawfully in China.
 
 [en.nia.gov.cn](https://en.nia.gov.cn/n147418/n147458/c155970/content.html)
 
@@ -139,7 +141,7 @@ To extend the stay allowed by a visa, apply at least seven days before that stay
 
 ## When does a residence permit application require a health certificate?
 
-Article 16 sets a six-month validity period for the health certificate, counted from its issue date. For the permit length that triggers this requirement, the Chinese regulation says “1年以上”. If you are applying for exactly one year, check the receiving exit-entry office’s requirements before your appointment. For a longer permit, prepare the certificate in accordance with the applicable rules.
+For a residence permit valid for one year or more, including exactly one year, Article 16 requires a health certificate. The certificate is valid for six months from its issue date. Check the receiving exit-entry office for the accepted examination provider and submission requirements.
 
 [en.nia.gov.cn](https://en.nia.gov.cn/n147418/n147458/c155970/content.html) · [www.nia.gov.cn](https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1356497/content.html)
 

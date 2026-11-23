@@ -1,19 +1,20 @@
 ---
 title: Finding venues with Dianping (大众点评)
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
   - https://travel.gc.ca/destinations/china
   - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
   - https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20250709/d2cee37808e448d5b3e5ac0a14f7ed6a.html
-  - https://apps.apple.com/us/app/id351091731
+  - https://apps.apple.com/us/app/dianping-discover-good-places/id351091731
   - https://play.google.com/store/apps/details?id=com.dianping.v1
   - https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
   - https://www.meituan.com/news/NN260625162008376
   - https://rules-center.meituan.com/m/detail/guize/11?activeRule=1
   - https://rules-center.meituan.com/m/detail/guize/486?activeRule=1
-sources: []
+sources:
+  - raw/realchinaguide-food-dining-2026.md
 related:
   - wiki/concepts/food-dining.md
   - wiki/concepts/city-guides.md
@@ -23,9 +24,9 @@ volatility: low
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Use customer reviews to find a venue and confirm the details for your visit.
 faqs:
   - q: What is Dianping useful for?
@@ -49,11 +50,11 @@ faqs:
     fact_number: 7
     checked_at: 2026-11-20
   - q: Where can I download Dianping (大众点评) on iPhone?
-    a: Look for Dianping (大众点评) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for Dianping (大众点评) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id351091731
+      - https://apps.apple.com/us/app/dianping-discover-good-places/id351091731
     fact_number: 8
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for Dianping (大众点评)?
     a: The linked Google Play listing is for Dianping. Check the listing and availability on your own device.
     sources:
@@ -99,9 +100,9 @@ Look at recent dish photos and the address together. Save the Chinese name of th
 
 ## Where can I download Dianping (大众点评) on iPhone?
 
-Look for Dianping (大众点评) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for Dianping (大众点评) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id351091731)
+[apps.apple.com](https://apps.apple.com/us/app/dianping-discover-good-places/id351091731)
 
 ## Travel tip — Reading a restaurant menu
 

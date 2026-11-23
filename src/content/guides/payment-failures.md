@@ -1,13 +1,14 @@
 ---
 title: Foreign card payment failures in Alipay and WeChat Pay
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-  - https://www.12306.cn/en/faq.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
-sources: []
+sources:
+  - raw/shuimu-foreign-card-payment-guide-2026.md
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/foreign-exchange.md
@@ -16,17 +17,18 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Troubleshoot issuer verification and check platform charges before authorizing a payment.
 faqs:
   - q: What if Alipay or WeChat Pay cannot verify my foreign card?
     a: Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 6
+    checked_at: 2026-11-23
   - q: What does it cost to use a linked overseas card?
     a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. Check the amount shown at checkout and any separate fees from your issuer.
     sources:
@@ -36,14 +38,15 @@ faqs:
     a: The Ministry of Commerce lists commercial banks, authorized money changers and self-service exchange machines. Look for currency-exchange signage. An ATM that accepts your international card is another option.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 8
+    checked_at: 2026-11-23
   - q: Why can I pay a shop but not send my friend money from the same card?
-    a: Shanghai’s guide distinguishes merchant payments from transfers and red packets (红包). A linked foreign credit card can be used for eligible merchant payments, but the guide excludes transfers and red packets funded by that card. This does not establish that every small merchant uses a personal code.
+    a: Shanghai’s guide says foreign credit cards linked to WeChat Pay cannot fund personal transfers or red packets (红包). Its Alipay section explicitly excludes transfers. Eligible merchant payments are a separate use, and success at a shop does not establish that the card can fund a personal payment. A small merchant’s code is not necessarily a personal code.
     sources:
       - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
     fact_number: 9
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
 category: guide
 reader_question_numbers:
   Why does my Alipay or WeChat Pay payment keep failing in China?: 1
@@ -59,7 +62,7 @@ reader_question_numbers:
 
 Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction.
 
-[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
 ## What does it cost to use a linked overseas card?
 
@@ -71,7 +74,7 @@ For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai gover
 
 The Ministry of Commerce lists commercial banks, authorized money changers and self-service exchange machines. Look for currency-exchange signage. An ATM that accepts your international card is another option.
 
-[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
 ## Travel tip — When a checkout fails
 
@@ -79,7 +82,7 @@ Read the error message and ask whether the merchant has another payment method. 
 
 ## Why can I pay a shop but not send my friend money from the same card?
 
-Shanghai’s guide distinguishes merchant payments from transfers and red packets (红包). A linked foreign credit card can be used for eligible merchant payments, but the guide excludes transfers and red packets funded by that card. This does not establish that every small merchant uses a personal code.
+Shanghai’s guide says foreign credit cards linked to WeChat Pay cannot fund personal transfers or red packets (红包). Its Alipay section explicitly excludes transfers. Eligible merchant payments are a separate use, and success at a shop does not establish that the card can fund a personal payment. A small merchant’s code is not necessarily a personal code.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 

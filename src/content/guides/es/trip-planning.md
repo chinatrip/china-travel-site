@@ -1,10 +1,10 @@
 ---
 title: Preparar un viaje a China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 lang: es
 source_en: guides/trip-planning
-source_last_verified: 2026-11-20
+source_last_verified: 2026-11-23
 verified_against:
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
@@ -17,22 +17,25 @@ verified_against:
   - https://www.gov.uk/guidance/foreign-travel-insurance?pubDate=20250808
   - https://www.hko.gov.hk/en/gts/time/time_text.htm
   - https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml
+  - https://english.shanghai.gov.cn/en-TravelAcrossChina/20250515/fc5c158cf2b141dc8bbc8e7e2fb63256.html
+  - https://www.ehangzhou.gov.cn/2020-04/22/c_242880.htm
 volatility: low
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados."
 description: Revisa la vigencia del pasaporte, las zonas permitidas y la dirección del alojamiento.
 faqs:
   - q: ¿Qué vigencia necesita mi pasaporte?
-    a: Depende de la vía de entrada. Para la exención unilateral, el pasaporte ordinario debe cubrir la estancia prevista. Para el tránsito sin visado de 240 horas, el documento debe tener al menos tres meses de vigencia restante. Para solicitar un visado, consulta las instrucciones de la oficina consular que tramitará la solicitud.
+    a: Depende de la vía de entrada. Para la exención unilateral, el pasaporte ordinario debe cubrir la estancia prevista. Para el tránsito sin visado de 240 horas, el pasaporte ordinario debe tener al menos tres meses de vigencia restante. Para solicitar un visado, consulta las instrucciones de la oficina consular que tramitará la solicitud.
     sources:
       - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
       - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
       - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
     fact_number: 5
+    checked_at: 2026-11-23
   - q: ¿Puedo ir a Jiuzhaigou durante el tránsito de 240 horas por Sichuan?
     a: La zona publicada para Sichuan comprende once ciudades. La prefectura de Aba, donde se encuentra Jiuzhaigou, queda fuera de esa zona. Verifica las paradas y los puertos de entrada y salida antes de reservar.
     sources:
@@ -83,7 +86,7 @@ reader_question_numbers:
 
 ## ¿Qué vigencia necesita mi pasaporte?
 
-Depende de la vía de entrada. Para la exención unilateral, el pasaporte ordinario debe cubrir la estancia prevista. Para el tránsito sin visado de 240 horas, el documento debe tener al menos tres meses de vigencia restante. Para solicitar un visado, consulta las instrucciones de la oficina consular que tramitará la solicitud.
+Depende de la vía de entrada. Para la exención unilateral, el pasaporte ordinario debe cubrir la estancia prevista. Para el tránsito sin visado de 240 horas, el pasaporte ordinario debe tener al menos tres meses de vigencia restante. Para solicitar un visado, consulta las instrucciones de la oficina consular que tramitará la solicitud.
 
 [ch.china-embassy.gov.cn](https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm) · [www.nia.gov.cn](https://www.nia.gov.cn/n741440/n741542/c1751080/content.html) · [us.china-embassy.gov.cn](https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm)
 
@@ -147,7 +150,7 @@ Si sueles usar toallitas húmedas (湿巾) o gel de manos (免洗洗手液), un 
 
 ## Consejo de viaje — Cómo repartieron el tiempo en cuatro paradas en septiembre
 
-En su diario de septiembre de 2025, los viajeros de RealChinaGuide combinaron los paseos por Qianmen (前门), en Pekín, con otro día para la Gran Muralla. En Xi’an recorrieron la muralla de la ciudad (西安城墙) antes de visitar los Guerreros de Terracota. En Zhangjiajie se alojaron varias noches en Wulingyuan (武陵源) y pudieron cambiar el plan por lluvia o niebla. En Shanghái combinaron la calle Nanjing (南京路) y el Bund (外滩) al anochecer. Si tienes menos noches, elige las paradas que más te interesen y reserva un descanso cerca del traslado más largo.
+En su diario de septiembre de 2025, los viajeros de RealChinaGuide combinaron los paseos por Qianmen (前门), en Pekín, con otro día para la Gran Muralla. En Xi’an recorrieron la muralla de la ciudad (西安城墙) antes de visitar los Guerreros de Terracota. En Zhangjiajie usaron Wulingyuan (武陵源) como base. Relatan una visita a la montaña Tianmen pese a la niebla y un cambio de plan por lluvia en Xi’an. Como consejo de planificación, deja margen para adaptar las visitas al tiempo. En Shanghái combinaron la calle Nanjing (南京路) y el Bund (外滩) al anochecer. Si tienes menos noches, elige las paradas que más te interesen y reserva un descanso cerca del traslado más largo.
 
 ## Preguntas de viajeros
 

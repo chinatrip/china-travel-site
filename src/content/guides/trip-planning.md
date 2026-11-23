@@ -1,7 +1,7 @@
 ---
 title: Planning a trip to China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
@@ -16,7 +16,12 @@ verified_against:
   - https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml
   - https://english.shanghai.gov.cn/en-TravelAcrossChina/20250515/fc5c158cf2b141dc8bbc8e7e2fb63256.html
   - https://www.ehangzhou.gov.cn/2020-04/22/c_242880.htm
-sources: []
+  - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+sources:
+  - raw/realchinaguide-14day-itinerary-2026.md
+  - raw/realchinaguide-money-costs-2026.md
+  - raw/realchinaguide-pretrip-preparation-2026.md
+  - raw/realchinaguide-cultural-differences-2026.md
 related:
   - wiki/concepts/visa-types.md
   - wiki/concepts/transportation.md
@@ -37,18 +42,20 @@ volatility: low
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Choose a route and season, adapt a two-person travel budget and check the documents and bookings you need for your dates.
 faqs:
   - q: How much passport validity do I need?
-    a: Check the specific entry route. For unilateral visa-free visits the ordinary passport must cover the intended stay. For 240-hour visa-free transit the travel document must have at least three months remaining. For a visa application follow the instructions of the mission that will receive it.
+    a: Check the specific entry route. For unilateral visa-free visits the ordinary passport must cover the intended stay. For 240-hour visa-free transit the ordinary passport must have at least three months remaining. For a visa application follow the instructions of the mission that will receive it.
     sources:
       - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
       - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
       - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
+      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
     fact_number: 5
+    checked_at: 2026-11-23
   - q: Can I include Jiuzhaigou on a 240-hour transit trip through Sichuan?
     a: The published Sichuan stay area lists eleven cities. Aba Prefecture, where Jiuzhaigou is located, is outside that area. Check each destination and the ports for the entire route before booking.
     sources:
@@ -105,9 +112,11 @@ reader_question_numbers:
 
 ## How much passport validity do I need?
 
-Check the specific entry route. For unilateral visa-free visits the ordinary passport must cover the intended stay. For 240-hour visa-free transit the travel document must have at least three months remaining. For a visa application follow the instructions of the mission that will receive it.
+Check the specific entry route. For unilateral visa-free visits the ordinary passport must cover the intended stay. For 240-hour visa-free transit the ordinary passport must have at least three months remaining. For a visa application follow the instructions of the mission that will receive it.
 
 [ch.china-embassy.gov.cn](https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm) · [www.nia.gov.cn](https://www.nia.gov.cn/n741440/n741542/c1751080/content.html) · [us.china-embassy.gov.cn](https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm)
+
+[Supporting source](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html)
 
 ## Can I include Jiuzhaigou on a 240-hour transit trip through Sichuan?
 
@@ -205,7 +214,7 @@ If you use wet wipes (湿巾) or hand sanitizer (免洗洗手液), a pocket-size
 
 Read [[wiki/concepts/september-2025-four-city-travel-account.md|Agus and Lu’s full four-city travel story]].
 
-RealChinaGuide’s September 2025 diary shows how the pace felt in practice. In Beijing the travellers paired walks near Qianmen (前门) with a separate day at the Great Wall. In Xi’an they explored the City Wall (西安城墙) before their Terracotta Warriors visit. Wulingyuan (武陵源) served as their base for Zhangjiajie; keeping several nights there let them shift plans around rain and fog. In Shanghai they paired Nanjing Road (南京路) with an evening on the Bund (外滩). If you have fewer nights, pick the stops you want most and keep a rest day around the longest transfer.
+RealChinaGuide’s September 2025 diary shows how the pace felt in practice. In Beijing the travellers paired walks near Qianmen (前门) with a separate day at the Great Wall. In Xi’an they explored the City Wall (西安城墙) before their Terracotta Warriors visit. Wulingyuan (武陵源) served as their base for Zhangjiajie. The travellers report visiting Tianmen Mountain despite fog and changing a plan because of rain in Xi’an. As a planning suggestion, leave flexibility for weather when choosing the number of nights. In Shanghai they paired Nanjing Road (南京路) with an evening on the Bund (外滩). If you have fewer nights, pick the stops you want most and keep a rest day around the longest transfer.
 
 ## Questions from travellers
 

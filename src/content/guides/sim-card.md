@@ -1,7 +1,7 @@
 ---
 title: SIM cards and eSIM service in China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
@@ -23,9 +23,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Apply for local mobile service and check device and carrier compatibility.
 faqs:
   - q: Where can I get a local SIM card?
@@ -46,10 +46,11 @@ faqs:
       - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
     fact_number: 7
   - q: How can I top up a mainland SIM card?
-    a: Beijing’s guide lists the operator’s service hall, official app and customer-service line. For a WeChat or Alipay mobile top-up, choose the mobile recharge option, check the number and pay with a linked bank card.
+    a: Beijing’s guide lists the mobile operator’s service hall, official app and customer-service line. WeChat and Alipay also offer a mobile recharge option. Check the operator, phone number, amount and payment methods offered for that order. A linked overseas card may not be accepted for a particular top-up; use another operator-supported channel if payment fails.
     sources:
       - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
     fact_number: 8
+    checked_at: 2026-11-23
   - q: Can I order a SIM online or will I need to visit a shop?
     a: The method depends on the carrier and city. Shanghai’s guide describes showing your passport at an operator’s store. Its Nihao Mobile example allows online ordering and asks for passport and entry documentation plus a video selfie to activate the SIM. Beijing separately lists online reservation with collection at Capital or Daxing airport. Check the instructions for the offer you choose.
     sources:
@@ -91,7 +92,7 @@ For China Mobile, text YE to 10086. For China Unicom, text 102 to 10010. For Chi
 
 ## How can I top up a mainland SIM card?
 
-Beijing’s guide lists the operator’s service hall, official app and customer-service line. For a WeChat or Alipay mobile top-up, choose the mobile recharge option, check the number and pay with a linked bank card.
+Beijing’s guide lists the mobile operator’s service hall, official app and customer-service line. WeChat and Alipay also offer a mobile recharge option. Check the operator, phone number, amount and payment methods offered for that order. A linked overseas card may not be accepted for a particular top-up; use another operator-supported channel if payment fails.
 
 [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html)
 

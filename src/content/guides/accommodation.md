@@ -1,7 +1,7 @@
 ---
 title: Hotels and Accommodation Registration in China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html
   - https://www.nia.gov.cn/n897453/c1806111/content.html
@@ -9,11 +9,13 @@ verified_against:
   - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
   - https://www.shanghai.gov.cn/xxzfgzwj/20210608/e1ceccf2959645d8b2b85ad0dae3ea95.html
   - https://news.airbnb.com/airbnb-q4-2022-and-full-year-financial-results
-  - https://www.tujia.com/
-  - https://rules-center.meituan.com/m/detail/guize/71
+  - https://www.tujia.com/?code=pchwzt-mdd
+  - https://minsu.dianping.com/APP
   - https://www.hostelworld.com/hostels/asia/china/beijing/
-  - https://www.shanghaidisneyresort.com/en/ticket/
-sources: []
+  - https://www.shanghaidisneyresort.com/en/priority-entrance-to-shanghai-disneyland/
+sources:
+  - raw/realchinaguide-money-costs-2026.md
+  - raw/realchinaguide-accommodation-guide-2026.md
 related:
   - wiki/concepts/residence-registration.md
   - wiki/concepts/mobile-payment.md
@@ -29,9 +31,9 @@ volatility: medium
 review:
   status: audited
   auditor: Codex
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Full review of the retained body and FAQs on 2026-11-18. Replaced foreign-guest licensing claims with primary policy. Removed platform/chain/payment guarantees, unsourced prices, discounts and DiDi Hotel anecdote; converted shopping advice to explicit prebooking checks. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Full review of the retained body and FAQs on 2026-11-18. Replaced foreign-guest licensing claims with primary policy. Removed platform/chain/payment guarantees, unsourced prices, discounts and DiDi Hotel anecdote; converted shopping advice to explicit prebooking checks. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Book accommodation in China with clear passport check-in, payment and registration steps. Learn hotel duties and the 24-hour rule outside hotels.
 faqs:
   - q: Do hotels need a special licence to accept foreign visitors?
@@ -149,7 +151,7 @@ If smoke bothers you, ask before booking: 请问可以预订无烟房吗？ (Can
 
 For a homestay, try Tujia (途家民宿) in its app or scan the WeChat mini program code on its website. Meituan Minsu (美团民宿) also has a dedicated homestay app. Before paying, ask the host how passport check-in and accommodation registration will work for that address. For hostels, Hostelworld has Beijing listings with dorm beds and private rooms. Enter your dates and party size, and compare the total for everyone staying. Recent comments about noise, bathrooms or late check-in can be more informative than a score alone.
 
-[Tujia booking options](https://www.tujia.com/) · [Meituan Minsu service channels](https://rules-center.meituan.com/m/detail/guize/71) · [Hostelworld Beijing listings](https://www.hostelworld.com/hostels/asia/china/beijing/)
+[Tujia booking options](https://www.tujia.com/?code=pchwzt-mdd) · [Meituan Minsu service channels](https://minsu.dianping.com/APP) · [Hostelworld Beijing listings](https://www.hostelworld.com/hostels/asia/china/beijing/)
 
 ## Travel tip — Compare a dorm bed with a private room
 
@@ -163,11 +165,11 @@ For a starting point when drafting a budget, ChinaGuide’s June 2026 guide used
 
 飞猪 (Fliggy) is another booking option. For example, Shanghai Disney Resort lists its official Fliggy store among its hotel booking channels. Compare the same room, dates and cancellation terms with the property. For a 客栈 (guesthouse) or hotel, you can ask 入住需要押金吗？ (is a deposit required at check-in?) and 押金怎么退？ (how will the deposit be returned?). Confirm the amount, payment method and release time for your own booking.
 
-[Shanghai Disney Resort’s hotel and ticket booking channels](https://www.shanghaidisneyresort.com/en/ticket/)
+[Shanghai Disney Resort’s hotel and ticket booking channels](https://www.shanghaidisneyresort.com/en/priority-entrance-to-shanghai-disneyland/)
 
 ## Travel tip — A dated DiDi Hotel observation in the English app
 
-ChinaGuide’s July 2026 in-app note recorded a 滴滴酒店 (DiDi Hotel) option on the English home screen. That version showed Latin-letter guest names, an international phone field and a passport ID reminder. Treat this as an observation from one version. If the tile appears in your app, inspect the booking provider, property, final payment screen and cancellation terms before paying. If it is missing, contact the hotel or use another booking channel.
+ChinaGuide’s July 2026 in-app note recorded a 滴滴酒店 (DiDi Hotel) option on the English home screen. That version showed Latin-letter guest names, an international phone field and a passport ID reminder. This is an attributed historical note; the original dated screenshot and app build are unavailable for independent verification. If the tile appears in your app, inspect the booking provider, property, final payment screen and cancellation terms before paying. If it is missing, contact the hotel or use another booking channel.
 
 ## Questions from travellers
 

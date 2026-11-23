@@ -1,7 +1,7 @@
 ---
 title: Registering accommodation in China
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
   - https://www.nia.gov.cn/n897453/c1806111/content.html
   - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
@@ -17,9 +17,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Find who must register, where to do it and when a repeat registration may be unnecessary.
 faqs:
   - q: Who registers my accommodation?
@@ -33,13 +33,16 @@ faqs:
       - q: Does staying in a hotel count as registration?
         fact_number: 4
   - q: How do I register outside a hotel?
-    a: Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
+    a: Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available. Complete account registration and identity verification, and prepare your passport or travel-document details and the full accommodation address. Ask your host to help with the first registration and follow the requested uploads. For example, Beijing’s cited local guide requests the document information page, a live bareheaded photo and the address page of the property certificate or lease; these are that channel’s requirements, not a universal national checklist.
     sources:
       - https://www.nia.gov.cn/n897453/c1806111/content.html
+      - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
+      - https://english.beijing.gov.cn/livinginbeijing/applicationfordocuments/202107/t20210719_2439278.html
     fact_number: 6
     aliases:
       - q: What do I need to register a private stay?
         fact_number: 3
+    checked_at: 2026-11-23
   - q: Do I need to register again after a short trip?
     a: NIA identifies limited exceptions after registration, including returning to a home in China owned by you or your spouse, and returning to the same habitual residence within the validity of the same residence document or permanent residence card. Check which condition applies before relying on it.
     sources:
@@ -87,7 +90,7 @@ Hotels register their foreign guests. For a stay outside a hotel, the foreign gu
 
 ## How do I register outside a hotel?
 
-Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
+Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available. Complete account registration and identity verification, and prepare your passport or travel-document details and the full accommodation address. Ask your host to help with the first registration and follow the requested uploads. For example, Beijing’s cited local guide requests the document information page, a live bareheaded photo and the address page of the property certificate or lease; these are that channel’s requirements, not a universal national checklist.
 
 [www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 

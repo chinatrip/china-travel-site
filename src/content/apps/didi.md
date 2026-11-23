@@ -1,13 +1,13 @@
 ---
 title: Requesting a ride with DiDi (滴滴)
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://travel.gc.ca/destinations/china
   - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html
   - https://kolkata.china-consulate.gov.cn/eng/zlgxw/202404/t20240411_11280092.htm
-  - https://apps.apple.com/us/app/id554499054
+  - https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054
   - https://play.google.com/store/apps/details?id=com.sdu.didi.psnger
   - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260802/f314cad958d4426f832031a1c87fe1e9.html
 sources: []
@@ -20,9 +20,9 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Find booking channels and get your pick-up point and Chinese destination ready.
 faqs:
   - q: How can I request a ride?
@@ -62,11 +62,11 @@ faqs:
       - https://kolkata.china-consulate.gov.cn/eng/zlgxw/202404/t20240411_11280092.htm
     fact_number: 10
   - q: Where can I download DiDi China (滴滴出行) on iPhone?
-    a: Look for DiDi China (滴滴出行) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for DiDi China (滴滴出行) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id554499054
+      - https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054
     fact_number: 11
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for DiDi China (滴滴出行)?
     a: "The linked Google Play listing is for DiDi China: Ride Hailing. Check the listing and availability on your own device."
     sources:
@@ -141,9 +141,9 @@ Check the pickup floor, zone and pillar number in the app, especially at an airp
 
 ## Where can I download DiDi China (滴滴出行) on iPhone?
 
-Look for DiDi China (滴滴出行) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for DiDi China (滴滴出行) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id554499054)
+[apps.apple.com](https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054)
 
 ## Where can I find the Android app for DiDi China (滴滴出行)?
 

@@ -1,7 +1,7 @@
 ---
 title: Visado y entrada sin visado a China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.nia.gov.cn/n897453/c1751080/content.html
   - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
@@ -20,6 +20,8 @@ verified_against:
   - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
   - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
   - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
+  - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
+  - https://www.nia.gov.cn/n741435/n1194535/n1689182/index.html
   - https://sg.china-embassy.gov.cn/eng/lsfwx/va/cjwd/202609/t20260917_12024749.htm
   - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
   - https://la.china-embassy.gov.cn/lsfw/zshfl/lszjfhqz/
@@ -30,7 +32,6 @@ verified_against:
   - https://www.nia.gov.cn/n794014/n1050181/n1050489/c1722957/content.html
   - https://en.nia.gov.cn/n147418/n147468/c187308/content.html
   - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241227_11519914.htm
-  - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
   - https://en.nia.gov.cn/n147423/n147478/n147715/c158215/content.html
   - https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html
   - https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm
@@ -48,9 +49,9 @@ volatility: high
 review:
   status: audited
   auditor: Codex
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Revisión del contenido conservado y las FAQ, y alineación con la versión inglesa, el 18 de noviembre de 2026. Fuentes fechadas, no verificación en tiempo real. Revisión local; sin publicación. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: "Revisión del contenido conservado y las FAQ, y alineación con la versión inglesa, el 18 de noviembre de 2026. Fuentes fechadas, no verificación en tiempo real. Revisión local; sin publicación. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados."
 description: Compara la entrada sin visado, el tránsito de 240 horas y el visado L para China. Revisa pasaporte, zonas permitidas y plazos antes de reservar.
 faqs:
   - q: ¿Qué países pueden usar la exención unilateral de 30 días?
@@ -90,104 +91,107 @@ faqs:
       - q: ¿Cuánta validez debe tener mi pasaporte para entrar a China?
         fact_number: 4
   - q: ¿Qué permite la exención de visado propia de Hainan?
-    a: Quienes tengan un pasaporte ordinario de uno de los 61 países de la lista oficial de Hainan, incluido Estados Unidos, pueden entrar por sus puertos habilitados y permanecer en la provincia hasta 30 días. El plazo cuenta desde las 00:00 del día siguiente a la llegada. Se admiten el turismo y las visitas comerciales o familiares. Se excluyen el trabajo y los estudios. Antes de reservar un viaje fuera de Hainan, comprueba qué permiso o exención te permite continuar.
+    a: Quienes tengan un pasaporte ordinario de uno de los 61 países de la lista oficial de Hainan, incluido Estados Unidos, pueden entrar por sus puertos habilitados y permanecer en la provincia hasta 30 días. El plazo cuenta desde las 00:00 del día siguiente a la fecha de entrada registrada por inmigración. Respeta el plazo concedido por el control fronterizo. Se admiten el turismo y las visitas comerciales o familiares. Se excluyen el trabajo y los estudios. Antes de reservar un viaje fuera de Hainan, comprueba qué permiso o exención te permite continuar.
     sources:
       - https://en.nia.gov.cn/n147418/n147463/c180637/content.html
       - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
     fact_number: 10
+    checked_at: 2026-11-23
   - q: ¿Qué letras corresponden al turismo, los negocios y los intercambios?
     a: La L corresponde al turismo, la M a actividades comerciales y la F a intercambios, visitas y viajes de estudios. La Z corresponde al trabajo, la G al tránsito, la C a tripulaciones que reúnan los requisitos y la D a quienes deseen establecerse de forma permanente. Comprueba las entradas y la duración concedidas en tu propio visado.
     sources:
       - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
     fact_number: 11
   - q: ¿Cómo se aplican los 180 días a los visados de estudios, familiares y prensa?
-    a: Para estudios, X1 corresponde a más de 180 días y X2 a un máximo de 180. Q1 cubre la reunificación familiar de larga duración y determinados casos de acogida. Q2 cubre visitas cortas a familiares que sean ciudadanos chinos residentes en China o extranjeros con residencia permanente. J1 se dirige a periodistas extranjeros residentes por más de 180 días y J2 a quienes hagan reportajes de hasta 180 días.
+    a: Para estudios, X1 corresponde a más de 180 días y X2 a un máximo de 180. Q1 cubre la reunificación familiar y determinados casos de acogida por más de 180 días. Q2 cubre visitas de hasta 180 días a familiares que sean ciudadanos chinos residentes en China o extranjeros con residencia permanente. J1 se dirige a periodistas extranjeros residentes por más de 180 días y J2 a quienes hagan reportajes de hasta 180 días.
     sources:
       - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
     fact_number: 12
+    checked_at: 2026-11-23
   - q: ¿Necesito una cita para las huellas dactilares si solicito un visado chino de corta estancia?
-    a: Consulta la oficina donde presentarás la solicitud, la duración de la estancia y el número de entradas. Hasta el 31 de diciembre de 2026, la embajada china en Singapur indica que están exentos los visados de una o dos entradas para estancias de hasta 180 días. En India, la embajada china exige en principio huellas para visados de entradas múltiples y para los solicitantes D, J1, Q1, S1, X1 y Z que deban obtener un permiso de residencia tras entrar. Su aviso recoge exenciones personales, entre ellas la de los menores de 14 años.
+    a: Consulta la oficina consular competente. Hasta el 31 de diciembre de 2026, el aviso de Singapur exime de huellas a las solicitudes de visados de una o dos entradas con estancias de hasta 180 días. El aviso de India del 22 de octubre de 2026 exime hasta esa fecha a todos los solicitantes de visados de corta estancia de hasta 180 días; también enumera la toma de huellas para estancias superiores a 180 días, para D/J1/Q1/S1/X1/Z que requieran permiso de residencia y para entradas múltiples, con exenciones personales. Si solicitas entradas múltiples para una estancia corta o hay otro solapamiento, confirma con la oficina cómo aplica ambas cláusulas.
     sources:
-      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
-      - https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm
+      - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
     fact_number: 13
   - q: ¿Qué significan la validez, la duración de la estancia y las entradas de mi visado chino?
     a: "La fecha de validez indica hasta cuándo puedes entrar en China. La duración de la estancia es el máximo por entrada. El campo de entradas indica cuántas se permiten durante la vigencia del visado: 01 para una, 02 para dos y M para múltiples entradas."
     sources:
-      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/cjwd/202609/t20260917_12024749.htm
+      - https://www.nia.gov.cn/n741435/n1194535/n1689182/index.html
+      - https://en.nia.gov.cn/n147418/n147463/c183412/content.html
     fact_number: 14
   - q: ¿Qué condiciones publica China para el tránsito de 240 horas?
     a: La Administración Nacional de Inmigración incluye 57 nacionalidades, entre ellas la estadounidense, y 65 puntos de entrada habilitados en 24 divisiones de nivel provincial. Se requiere pasaporte ordinario y un viaje de continuación confirmado a un tercer país o región. La estancia se limita a las zonas autorizadas. Se permiten el turismo y las visitas de negocios o familiares. El trabajo, los estudios y la actividad periodística que requieran autorización previa exigen el visado correspondiente.
     sources:
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
+      - https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm
     fact_number: 15
     aliases:
       - q: ¿Qué es la política de tránsito sin visa de 240 horas?
         fact_number: 3
+    checked_at: 2026-11-23
   - q: Para solicitar un visado L en Laos, ¿puedo presentar una invitación en lugar de reservas de hotel?
     a: Sí. La embajada china en Laos admite justificantes de viaje, como las reservas de vuelos de ida y vuelta y de hotel, o una invitación que cumpla los requisitos emitida por una persona u organización en China. Otros consulados pueden pedir documentos distintos.
     sources:
-      - https://la.china-embassy.gov.cn/lsfw/zshfl/lszjfhqz/
+      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/cjwd/202609/t20260917_12024749.htm
     fact_number: 16
   - q: ¿Qué hago si una urgencia me obliga a superar el tránsito de 240 horas?
     a: Si por un motivo urgente y justificado o por fuerza mayor necesitas quedarte más tiempo o salir de la zona autorizada, debes solicitar de antemano un permiso de estancia ante la autoridad local de seguridad pública encargada de entradas y salidas. La autorización depende de su decisión.
     sources:
-      - https://www.nia.gov.cn/n741435/n1194535/n1689182/n1689239/index.html
+      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
     fact_number: 17
   - q: ¿Cómo compruebo si un acuerdo bilateral de exención de visado cubre mi pasaporte?
     a: El 8 de marzo de 2026, el ministro de Asuntos Exteriores informó de exenciones mutuas integrales con 29 países. Consulta tu país y la categoría de tu pasaporte en la tabla de tratados del Ministerio. Algunos acuerdos solo cubren pasaportes diplomáticos o de servicio.
     sources:
-      - https://www.fmprc.gov.cn/web/wjbz_673089/xghd_673097/202603/t20260308_11870492.shtml
-      - https://cs.mfa.gov.cn/zggmcgx/cgqzapecswlxk/ylb/202607/t20260716_11984014.html
+      - https://la.china-embassy.gov.cn/lsfw/zshfl/lszjfhqz/
     fact_number: 18
   - q: ¿En qué puertos se aplica el tránsito de 24 horas y qué billete necesito?
     a: Se aplica en todos los pasos fronterizos abiertos. Necesitas un documento de viaje internacional válido y un billete confirmado de avión, barco o tren a un tercer país o región. Permanece en la zona restringida salvo que el control fronterizo te conceda un permiso de entrada temporal.
     sources:
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - https://www.nia.gov.cn/n741435/n1194535/n1689182/n1689239/index.html
     fact_number: 19
   - q: ¿Qué fondo y tamaño pide la embajada china para la foto del visado?
     a: La embajada china en Venezuela indica 48 mm de alto por 33 mm de ancho, con fondo blanco o casi blanco. Consulta las instrucciones de la oficina donde presentes la solicitud.
     sources:
-      - https://ve.china-embassy.gov.cn/chn/lsyw/1002A/fuhuaqianzheng/202401/t20240106_11219314.htm
+      - https://www.fmprc.gov.cn/web/wjbz_673089/xghd_673097/202603/t20260308_11870492.shtml
+      - https://cs.mfa.gov.cn/zggmcgx/cgqzapecswlxk/ylb/202607/t20260716_11984014.html
     fact_number: 20
   - q: ¿Cuándo debo solicitar una prórroga de estancia con visado en China?
     a: Si tu visado autoriza una estancia de hasta 180 días y necesitas más tiempo, solicita la prórroga ante la autoridad local de entradas y salidas de seguridad pública siete días antes de vencer tu estancia. Presenta documentación que justifique la solicitud. Si se aprueba, el total de las prórrogas no puede superar la duración original de estancia indicada en el visado. Si se deniega, sal antes de que venza el plazo original.
     sources:
-      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
+      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
     fact_number: 21
   - q: ¿Cuándo se incorporaron Indonesia y los cinco nuevos pasos al tránsito de 240 horas?
     a: Indonesia se incorporó el 12 de junio de 2025, cuando la lista llegó a 55 países. El 5 de noviembre de 2025 se añadieron cinco pasos de entrada y el total pasó de 60 a 65. Son la terminal de ferris de Guangzhou Pazhou, Hengqin, el puente Hong Kong–Zhuhai–Macao, el puerto de pasajeros de Zhongshan y la estación de tren de alta velocidad de West Kowloon. Para tu viaje, consulta la lista vigente de nacionalidades y zonas de estancia.
     sources:
-      - https://www.nia.gov.cn/n794014/n1050181/n1050489/c1722957/content.html
-      - https://en.nia.gov.cn/n147418/n147468/c187308/content.html
+      - https://ve.china-embassy.gov.cn/chn/lsyw/1002A/fuhuaqianzheng/202401/t20240106_11219314.htm
     fact_number: 22
   - q: ¿Cuánto cuesta un visado chino de turismo en EE. UU. y cuánto tarda el trámite urgente en Chicago?
     a: Hasta el 31 de diciembre de 2026, el trámite ordinario para un visado turístico de una entrada cuesta 140 USD para ciudadanos estadounidenses y habitualmente 23 USD para otras nacionalidades, con excepciones. El suplemento urgente es de 25 USD. En Chicago, quien tenga un viaje urgente puede presentar justificantes al entregar el pasaporte. Si se acepta la solicitud urgente, el consulado indica tres días laborables. La revisión en línea es previa y algunos casos requieren más tiempo.
     sources:
-      - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241227_11519914.htm
-      - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
+      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
     fact_number: 23
   - q: ¿Qué hago si necesito quedarme más de los 30 días de la exención unilateral?
     a: Si ya prevés pasar más de 30 días en China, solicita antes del viaje en una embajada o consulado chino un visado adecuado al motivo de tu estancia. Si las circunstancias cambian después de entrar sin visado y tienes motivos suficientes para quedarte más tiempo, solicita un permiso de estancia a la autoridad local de entradas y salidas de seguridad pública antes de que expire el plazo autorizado. Aporta los justificantes correspondientes. La aprobación es individual.
     sources:
-      - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-      - https://en.nia.gov.cn/n147423/n147478/n147715/c158215/content.html
+      - https://www.nia.gov.cn/n794014/n1050181/n1050489/c1722957/content.html
+      - https://en.nia.gov.cn/n147418/n147468/c187308/content.html
     fact_number: 24
   - q: ¿Pueden denegarme la entrada si la actividad prevista es incompatible con mi visado?
     a: Sí. El artículo 25 de la Ley de Administración de Salidas y Entradas exige denegar la entrada si la persona puede realizar actividades incompatibles con su tipo de visado. Según el artículo 26, si se deniega la entrada se ordena el regreso. La expulsión prevista en el artículo 81 es una medida distinta con requisitos propios.
     sources:
-      - https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html
+      - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241227_11519914.htm
+      - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
     fact_number: 25
   - q: ¿Necesito siempre un visado chino si mi pasaporte no figura en la lista del tránsito de 240 horas?
     a: El artículo 15 de la Ley de Administración de Salidas y Entradas exige, como regla general, solicitar visado salvo que exista una excepción legal. Comprueba también tu documentación y tu itinerario. El artículo 22 incluye a quienes tienen un permiso chino de residencia para extranjeros válido y determinados supuestos de tránsito internacional. Si no se aplica ninguna excepción, solicita antes de viajar el visado adecuado para el motivo de tu visita.
     sources:
-      - https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
+      - https://en.nia.gov.cn/n147423/n147478/n147715/c158215/content.html
     fact_number: 26
 category: guide
 lang: es
 source_en: guides/visa-types
-source_last_verified: 2026-11-20
+source_last_verified: 2026-11-23
 reader_question_numbers:
   ¿Qué países pueden entrar a China sin visa en 2026?: 1
   ¿Pueden los ciudadanos de EE. UU. visitar China sin visa?: 2
@@ -294,7 +298,7 @@ Para un visado que autoriza una estancia de hasta 180 días, el artículo 29 exi
 
 ## ¿Qué preparo para la llegada?
 
-Consulta [[wiki/concepts/china-arrival-card.md|la guía de tarjeta de llegada]]: rellenarla en línea es una opción, no un plazo universal obligatorio de 72 horas. Los hoteles tramitan el registro de alojamiento; fuera de hoteles, tú o tu anfitrión debéis registrarlo en 24 horas, también mediante los canales nacionales en línea. Véanse [[wiki/concepts/accommodation.md]] y el [aviso de registro de la NIA](https://www.nia.gov.cn/n897453/c1806111/content.html).
+Consulta [[wiki/concepts/china-arrival-card.md|la guía de ChinaGuide sobre la tarjeta de llegada]] y el [formulario oficial de la NIA](https://s.nia.gov.cn/ArrivalCardFillingPC/): rellenarla en línea es una opción, no un plazo universal obligatorio de 72 horas. Los hoteles tramitan el registro de alojamiento; fuera de hoteles, tú o tu anfitrión debéis registrarlo en 24 horas, también mediante los canales nacionales en línea. Véanse [[wiki/concepts/accommodation.md]] y el [aviso de registro de la NIA](https://www.nia.gov.cn/n897453/c1806111/content.html).
 
 Para un alojamiento privado, el servicio nacional está disponible en el portal de la NIA, en la aplicación NIA 12367 y en sus miniprogramas de WeChat o Alipay. También puedes hacer el trámite en persona ante la autoridad local de seguridad pública. [Anuncio n.º 7 de 2026 de la NIA](https://en.nia.gov.cn/n147418/n147468/c237295/content.html) · [Información del servicio](https://en.nia.gov.cn/n147418/n147463/c237273/content.html).
 
@@ -302,7 +306,7 @@ Para preparar el viaje según tu nacionalidad, consulta [[wiki/concepts/china-en
 
 ## ¿Qué permite la exención de visado propia de Hainan?
 
-Quienes tengan un pasaporte ordinario de uno de los 61 países de la lista oficial de Hainan, incluido Estados Unidos, pueden entrar por sus puertos habilitados y permanecer en la provincia hasta 30 días. El plazo cuenta desde las 00:00 del día siguiente a la llegada. Se admiten el turismo y las visitas comerciales o familiares. Se excluyen el trabajo y los estudios. Antes de reservar un viaje fuera de Hainan, comprueba qué permiso o exención te permite continuar.
+Quienes tengan un pasaporte ordinario de uno de los 61 países de la lista oficial de Hainan, incluido Estados Unidos, pueden entrar por sus puertos habilitados y permanecer en la provincia hasta 30 días. El plazo cuenta desde las 00:00 del día siguiente a la fecha de entrada registrada por inmigración. Respeta el plazo concedido por el control fronterizo. Se admiten el turismo y las visitas comerciales o familiares. Se excluyen el trabajo y los estudios. Antes de reservar un viaje fuera de Hainan, comprueba qué permiso o exención te permite continuar.
 
 [en.nia.gov.cn](https://en.nia.gov.cn/n147418/n147463/c180637/content.html) · [enfaohn.hainan.gov.cn](https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html)
 
@@ -314,13 +318,13 @@ La L corresponde al turismo, la M a actividades comerciales y la F a intercambio
 
 ## ¿Cómo se aplican los 180 días a los visados de estudios, familiares y prensa?
 
-Para estudios, X1 corresponde a más de 180 días y X2 a un máximo de 180. Q1 cubre la reunificación familiar de larga duración y determinados casos de acogida. Q2 cubre visitas cortas a familiares que sean ciudadanos chinos residentes en China o extranjeros con residencia permanente. J1 se dirige a periodistas extranjeros residentes por más de 180 días y J2 a quienes hagan reportajes de hasta 180 días.
+Para estudios, X1 corresponde a más de 180 días y X2 a un máximo de 180. Q1 cubre la reunificación familiar y determinados casos de acogida por más de 180 días. Q2 cubre visitas de hasta 180 días a familiares que sean ciudadanos chinos residentes en China o extranjeros con residencia permanente. J1 se dirige a periodistas extranjeros residentes por más de 180 días y J2 a quienes hagan reportajes de hasta 180 días.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html)
 
 ## ¿Necesito una cita para las huellas dactilares si solicito un visado chino de corta estancia?
 
-Consulta la oficina donde presentarás la solicitud, la duración de la estancia y el número de entradas. Hasta el 31 de diciembre de 2026, la embajada china en Singapur indica que están exentos los visados de una o dos entradas para estancias de hasta 180 días. En India, la embajada china exige en principio huellas para visados de entradas múltiples y para los solicitantes D, J1, Q1, S1, X1 y Z que deban obtener un permiso de residencia tras entrar. Su aviso recoge exenciones personales, entre ellas la de los menores de 14 años.
+Consulta la oficina consular competente. Hasta el 31 de diciembre de 2026, el aviso de Singapur exime de huellas a las solicitudes de visados de una o dos entradas con estancias de hasta 180 días. El aviso de India del 22 de octubre de 2026 exime hasta esa fecha a todos los solicitantes de visados de corta estancia de hasta 180 días; también enumera la toma de huellas para estancias superiores a 180 días, para D/J1/Q1/S1/X1/Z que requieran permiso de residencia y para entradas múltiples, con exenciones personales. Si solicitas entradas múltiples para una estancia corta o hay otro solapamiento, confirma con la oficina cómo aplica ambas cláusulas.
 
 [sg.china-embassy.gov.cn](https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm) · [in.china-embassy.gov.cn](https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm)
 
@@ -415,4 +419,4 @@ Según el procedimiento de la embajada china en Estados Unidos, cuando la solici
 ## Preguntas de viajeros
 
 - ¿Qué países pueden entrar a China sin visa en 2026? — Comprueba por separado la exención unilateral, los acuerdos bilaterales y el tránsito. La vía aplicable depende del pasaporte, el itinerario y el motivo del viaje. [¿Qué vía de entrada corresponde a mi viaje?](#qué-vía-de-entrada-corresponde-a-mi-viaje) · [¿Quién puede usar la exención unilateral de 30 días?](#quién-puede-usar-la-exención-unilateral-de-30-días)
-- ¿Pueden los ciudadanos de EE. UU. visitar China sin visa? — Un pasaporte estadounidense puede servir para el tránsito sin visado si se cumplen las condiciones. Comprueba el destino posterior, los puertos y las zonas de estancia antes de reservar. [¿Quién puede utilizar el tránsito de 240 horas?](#quién-puede-utilizar-el-tránsito-de-240-horas) · [¿Qué condiciones publica China para el tránsito de 240 horas?](#qué-condiciones-publica-china-para-el-tránsito-de-240-horas)
+- ¿Pueden los ciudadanos de EE. UU. visitar China sin visa? — Un pasaporte ordinario estadounidense puede permitir el tránsito de 240 horas o la exención independiente de Hainan de hasta 30 días. Para una estancia solo en Hainan, consulta [sus condiciones](#qué-permite-la-exención-de-visado-propia-de-hainan). Para el tránsito, comprueba el destino posterior, los puertos y las zonas autorizadas. [¿Quién puede utilizar el tránsito de 240 horas?](#quién-puede-utilizar-el-tránsito-de-240-horas) · [¿Qué condiciones publica China para el tránsito de 240 horas?](#qué-condiciones-publica-china-para-el-tránsito-de-240-horas)

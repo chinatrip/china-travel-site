@@ -1,7 +1,7 @@
 ---
 title: Mobile payments with Alipay and WeChat Pay
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
@@ -13,7 +13,8 @@ verified_against:
   - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
   - https://wise.com/sg/blog/link-wise-card-alipay-wechat-china
   - https://help.revolut.com/help/card-payments-withdrawals/spending-abroad-or-in-different-currencies/tips-for-spending-in-a-foreign-currency/
-sources: []
+sources:
+  - raw/realchinaguide-payment-guide-2026.md
 related:
   - wiki/concepts/payment-failures.md
   - wiki/concepts/foreign-exchange.md
@@ -28,9 +29,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Check the charge on a linked card, who scans the code and where to ask for help.
 faqs:
   - q: What does it cost to use a linked overseas card?
@@ -64,16 +65,17 @@ faqs:
       - https://english.shanghai.gov.cn/en-EditorsPick-ShopinShanghai/20260819/05e547ffeabe4e1c8f5c927ba6e8f762.html
     fact_number: 9
   - q: Can I pay cash when a business takes payments in person?
-    a: China’s cash-payment rules require businesses that can collect payment face to face to accept RMB cash when collecting in person, serving customers face to face, or fulfilling an online order in person. Unattended services must explain how a customer can pay with cash if mobile payment is unavailable.
+    a: China’s cash-payment rules generally prohibit refusing RMB cash, with exceptions where law or statutory duties require non-cash payment. Manual collection, face-to-face services, and online orders fulfilled in person where face-to-face collection is possible must support cash. Unattended services must display payment methods, a cash collection or conversion method and a service phone number, and appropriately accommodate cash needs during mobile-payment, network or equipment failures. Transactions, payment and service completed entirely online must disclose their payment methods in advance.
     sources:
       - https://www.hunan.gov.cn/zqt/zcsd/202512/t20251222_33876116.html
     fact_number: 10
+    checked_at: 2026-11-23
   - q: Can I fund a transfer or red packet with a linked foreign credit card?
-    a: Shanghai’s guide excludes transfers and red packets (红包) for foreign credit cards while describing merchant payments. A successful shop purchase does not establish that you can send money to a friend from the card.
+    a: Shanghai’s guide says foreign credit cards linked to WeChat Pay cannot fund personal transfers or red packets (红包). Its Alipay section explicitly excludes transfers. Eligible merchant payments are a separate use, and success at a shop does not establish that the card can fund a personal payment.
     sources:
       - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
     fact_number: 11
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Can foreigners use Alipay or WeChat Pay in China without a Chinese bank account?
     a: The Ministry of Commerce describes registering with a foreign or Chinese mobile number and linking an eligible overseas bank card. The card issuer must verify it. Check the wallet for supported cards, transaction limits and any fee.
     sources:
@@ -120,7 +122,7 @@ Shanghai reports that UnionPay launched Nihao China in December 2025 for oversea
 
 ## Can I pay cash when a business takes payments in person?
 
-China’s cash-payment rules require businesses that can collect payment face to face to accept RMB cash when collecting in person, serving customers face to face, or fulfilling an online order in person. Unattended services must explain how a customer can pay with cash if mobile payment is unavailable.
+China’s cash-payment rules generally prohibit refusing RMB cash, with exceptions where law or statutory duties require non-cash payment. Manual collection, face-to-face services, and online orders fulfilled in person where face-to-face collection is possible must support cash. Unattended services must display payment methods, a cash collection or conversion method and a service phone number, and appropriately accommodate cash needs during mobile-payment, network or equipment failures. Transactions, payment and service completed entirely online must disclose their payment methods in advance.
 
 [www.hunan.gov.cn](https://www.hunan.gov.cn/zqt/zcsd/202512/t20251222_33876116.html)
 
@@ -132,7 +134,7 @@ Try setting up a wallet while you can receive your bank’s verification message
 
 ## Can I fund a transfer or red packet with a linked foreign credit card?
 
-Shanghai’s guide excludes transfers and red packets (红包) for foreign credit cards while describing merchant payments. A successful shop purchase does not establish that you can send money to a friend from the card.
+Shanghai’s guide says foreign credit cards linked to WeChat Pay cannot fund personal transfers or red packets (红包). Its Alipay section explicitly excludes transfers. Eligible merchant payments are a separate use, and success at a shop does not establish that the card can fund a personal payment.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 

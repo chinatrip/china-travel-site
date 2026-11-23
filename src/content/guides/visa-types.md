@@ -1,7 +1,7 @@
 ---
 title: "China Visa and Visa-Free Entry: Check Your Route"
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://www.nia.gov.cn/n897453/c1751080/content.html
   - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
@@ -49,9 +49,9 @@ volatility: high
 review:
   status: audited
   auditor: Codex
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Full review of the retained body and FAQs on 2026-11-18. Rebuilt decision routes, nationality roster, permitted areas, clock, passport scope and FAQs. Removed unsourced bilateral count, generic visa durations/fees, agent promises, universal rejection claims and travel anecdotes. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Full review of the retained body and FAQs on 2026-11-18. Rebuilt decision routes, nationality roster, permitted areas, clock, passport scope and FAQs. Removed unsourced bilateral count, generic visa durations/fees, agent promises, universal rejection claims and travel anecdotes. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Compare China visa-free entry, 240-hour transit and tourist visas. Check passport rules, permitted areas and stay deadlines before booking.
 faqs:
   - q: Which countries can use the unilateral 30-day waiver?
@@ -91,21 +91,23 @@ faqs:
       - q: How long must my passport be valid to enter China?
         fact_number: 4
   - q: What does Hainan’s own visa exemption cover?
-    a: Ordinary passport holders from the 61 countries on the National Immigration Administration’s Hainan list, including the United States, can enter through Hainan’s open ports and stay within the province for up to 30 days. Count from midnight following arrival. Tourism, business visits and family visits qualify; work and study do not. For a trip beyond Hainan, check whether you qualify separately to enter the rest of mainland China before booking.
+    a: Ordinary passport holders from the 61 countries on the National Immigration Administration’s Hainan list, including the United States, can enter through Hainan’s open ports and stay within the province for up to 30 days. Count from 00:00 on the day after the date of entry recorded by immigration. Follow the stay deadline granted by border inspection. Tourism, business visits and family visits qualify; work and study do not. For a trip beyond Hainan, check whether you qualify separately to enter the rest of mainland China before booking.
     sources:
       - https://en.nia.gov.cn/n147418/n147463/c180637/content.html
       - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
     fact_number: 10
+    checked_at: 2026-11-23
   - q: Which Chinese visa letters refer to tourism, business or exchanges?
     a: L is for tourism, M for commercial or trade activities, and F for exchanges, visits and study tours. Z covers work, G covers transit, C covers eligible transport crew, and D is for people intending to settle permanently. Check the entries and duration actually granted on your visa.
     sources:
       - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
     fact_number: 11
   - q: How does the 180-day boundary work for study, family and journalism visas?
-    a: For study, X1 is for an intended stay over 180 days and X2 for up to 180 days. Q1 covers qualifying long-term family reunion or foster care; Q2 covers short visits to relatives who are Chinese citizens living in China or foreign permanent residents. J1 covers resident foreign journalists staying over 180 days, and J2 covers short-term reporting for up to 180 days.
+    a: For study, X1 is for an intended stay over 180 days and X2 for up to 180 days. Q1 covers qualifying family reunion or foster care for more than 180 days; Q2 covers visits of up to 180 days to relatives who are Chinese citizens living in China or foreign permanent residents. J1 covers resident foreign journalists staying over 180 days, and J2 covers short-term reporting for up to 180 days.
     sources:
       - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
     fact_number: 12
+    checked_at: 2026-11-23
   - q: When should I take my passport to the Chinese visa office in Chicago?
     a: After online preliminary review, wait for the status “Passport to be submitted” before bringing the required documents to the Chicago consulate’s visa office. The pickup slip gives the earliest estimated date. Wait for “Passport to be collected” before collecting your passport.
     sources:
@@ -118,11 +120,12 @@ faqs:
       - https://en.nia.gov.cn/n147418/n147463/c183412/content.html
     fact_number: 14
   - q: Do I need a fingerprint appointment for a short-stay Chinese visa?
-    a: Check the office where you will apply, your intended stay and the number of entries. Through 31 December 2026, Singapore’s Chinese embassy lists a fingerprint waiver for single- or double-entry short-stay visas of up to 180 days. The Chinese embassy in India generally requires fingerprints for multiple-entry visas and for D, J1, Q1, S1, X1 and Z applicants who need a residence permit after entry. Its notice lists separate personal exemptions, including for children under 14.
+    a: Check the Chinese embassy or visa centre serving your place of residence. Singapore’s cited notice waives fingerprints for single- or double-entry short-stay visas of up to 180 days through 31 December 2026. India’s notice dated 22 October 2026 waives fingerprints for all short-term visa applicants with stays of no more than 180 days through 31 December 2026. It also lists collection for stays over 180 days, D/J1/Q1/S1/X1/Z applicants needing a residence permit, and multiple-entry applicants, with personal exemptions. For a short-stay multiple-entry application or another overlap, confirm how the receiving office applies these clauses before attending.
     sources:
       - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
       - https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm
     fact_number: 15
+    checked_at: 2026-11-23
   - q: How do I read “Valid Until”, “Duration of Stay” and “Entries” on my Chinese visa?
     a: "The validity date is the deadline to enter China. Duration of stay is the maximum for each entry. The entries field shows how many entries the visa allows during its validity: 01 for one, 02 for two, and M for multiple entries."
     sources:
@@ -299,11 +302,11 @@ For tourism requiring a visa, apply for an **L visa** through the Chinese embass
 
 For example, the [US application instructions](https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm) require more than six months of passport validity and at least two blank visa pages. Routine L applicants within the United States no longer submit flight/hotel bookings, itineraries or invitation letters under the cited simplification; individual cases can require further documents. Those are application-location rules, not universal rules for all US citizens abroad.
 
-For a visa authorizing a stay of up to 180 days, Article 29 requires an applicant who needs an extension to apply to the local exit-entry administration seven days before the authorized stay expires. An extension is not guaranteed. Visa validity, number of entries and permitted stay length are different fields. Source: [Exit and Entry Administration Law, Articles 29 and 37](https://en.nia.gov.cn/n147418/n147458/c155978/content.html).
+For a visa authorizing a stay of up to 180 days, Article 29 requires an applicant who needs an extension to apply to the local exit-entry administration seven days before the authorized stay expires. An extension is not guaranteed. Visa validity, number of entries and permitted stay length are different fields; see [the embassy’s visa FAQ, question 5](https://sg.china-embassy.gov.cn/eng/lsfwx/va/cjwd/202609/t20260917_12024749.htm). Source: [Exit and Entry Administration Law, Articles 29 and 37](https://en.nia.gov.cn/n147418/n147458/c155978/content.html).
 
 ## What should I prepare before arrival?
 
-Use the official [[wiki/concepts/china-arrival-card.md|arrival-card guide]]; online completion is an option, not a universal 72-hour deadline. For accommodation, hotels handle registration; outside hotels, you or your host must register within 24 hours, including through the national online channels. See [[wiki/concepts/accommodation.md]] and [NIA accommodation registration notice](https://www.nia.gov.cn/n897453/c1806111/content.html).
+Use the [[wiki/concepts/china-arrival-card.md|ChinaGuide arrival-card guide]] and the [NIA official arrival-card form](https://s.nia.gov.cn/ArrivalCardFillingPC/); online completion is an option, not a universal 72-hour deadline. For accommodation, hotels handle registration; outside hotels, you or your host must register within 24 hours, including through the national online channels. See [[wiki/concepts/accommodation.md]] and [NIA accommodation registration notice](https://www.nia.gov.cn/n897453/c1806111/content.html).
 
 For a private stay, the nationwide options include the NIA service website, the NIA 12367 app and its WeChat or Alipay mini programs. You can also register in person with local public security. [NIA Announcement No. 7 of 2026](https://en.nia.gov.cn/n147418/n147468/c237295/content.html) · [NIA service guidance](https://en.nia.gov.cn/n147418/n147463/c237273/content.html).
 
@@ -311,7 +314,7 @@ For nationality-specific preparation, see [[wiki/concepts/china-entry-country-ru
 
 ## What does Hainan’s own visa exemption cover?
 
-Ordinary passport holders from the 61 countries on the National Immigration Administration’s Hainan list, including the United States, can enter through Hainan’s open ports and stay within the province for up to 30 days. Count from midnight following arrival. Tourism, business visits and family visits qualify; work and study do not. For a trip beyond Hainan, check whether you qualify separately to enter the rest of mainland China before booking.
+Ordinary passport holders from the 61 countries on the National Immigration Administration’s Hainan list, including the United States, can enter through Hainan’s open ports and stay within the province for up to 30 days. Count from 00:00 on the day after the date of entry recorded by immigration. Follow the stay deadline granted by border inspection. Tourism, business visits and family visits qualify; work and study do not. For a trip beyond Hainan, check whether you qualify separately to enter the rest of mainland China before booking.
 
 [en.nia.gov.cn](https://en.nia.gov.cn/n147418/n147463/c180637/content.html) · [enfaohn.hainan.gov.cn](https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html)
 
@@ -323,7 +326,7 @@ L is for tourism, M for commercial or trade activities, and F for exchanges, vis
 
 ## How does the 180-day boundary work for study, family and journalism visas?
 
-For study, X1 is for an intended stay over 180 days and X2 for up to 180 days. Q1 covers qualifying long-term family reunion or foster care; Q2 covers short visits to relatives who are Chinese citizens living in China or foreign permanent residents. J1 covers resident foreign journalists staying over 180 days, and J2 covers short-term reporting for up to 180 days.
+For study, X1 is for an intended stay over 180 days and X2 for up to 180 days. Q1 covers qualifying family reunion or foster care for more than 180 days; Q2 covers visits of up to 180 days to relatives who are Chinese citizens living in China or foreign permanent residents. J1 covers resident foreign journalists staying over 180 days, and J2 covers short-term reporting for up to 180 days.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html)
 
@@ -341,7 +344,7 @@ The National Immigration Administration announced the change on 17 December 2024
 
 ## Do I need a fingerprint appointment for a short-stay Chinese visa?
 
-Check the office where you will apply, your intended stay and the number of entries. Through 31 December 2026, Singapore’s Chinese embassy lists a fingerprint waiver for single- or double-entry short-stay visas of up to 180 days. The Chinese embassy in India generally requires fingerprints for multiple-entry visas and for D, J1, Q1, S1, X1 and Z applicants who need a residence permit after entry. Its notice lists separate personal exemptions, including for children under 14.
+Check the Chinese embassy or visa centre serving your place of residence. Singapore’s cited notice waives fingerprints for single- or double-entry short-stay visas of up to 180 days through 31 December 2026. India’s notice dated 22 October 2026 waives fingerprints for all short-term visa applicants with stays of no more than 180 days through 31 December 2026. It also lists collection for stays over 180 days, D/J1/Q1/S1/X1/Z applicants needing a residence permit, and multiple-entry applicants, with personal exemptions. For a short-stay multiple-entry application or another overlap, confirm how the receiving office applies these clauses before attending.
 
 [sg.china-embassy.gov.cn](https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm) · [in.china-embassy.gov.cn](https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm)
 
@@ -440,4 +443,4 @@ In the Chinese embassy’s US procedure, once the online application shows “Pa
 ## Questions from travellers
 
 - Which countries can enter China visa-free in 2026? — Check unilateral exemptions, bilateral agreements and visa-free transit separately. Your passport type, purpose, dates and route determine which list applies. [Which entry route applies to my trip?](#which-entry-route-applies-to-my-trip) · [Who can use the unilateral 30-day waiver?](#who-can-use-the-unilateral-30-day-waiver) · [How can I tell whether a mutual visa waiver covers my passport?](#how-can-i-tell-whether-a-mutual-visa-waiver-covers-my-passport)
-- Can US citizens visit China without a visa? — A US passport holder may qualify for visa-free transit. Check the onward destination, designated ports and permitted stay area for your actual route. [Which 240-hour transit terms does the National Immigration Administration publish?](#which-240-hour-transit-terms-does-the-national-immigration-administration-publish) · [Can I travel anywhere within those 24 regions?](#can-i-travel-anywhere-within-those-24-regions)
+- Can US citizens visit China without a visa? — A US ordinary-passport holder may qualify for 240-hour transit or the separate 30-day Hainan waiver. For Hainan-only travel, see [Hainan eligibility](#does-hainans-30-day-waiver-cover-mainland-travel-beyond-hainan). For transit, check the onward destination, designated ports and permitted stay area for your actual route. [Which 240-hour transit terms does the National Immigration Administration publish?](#which-240-hour-transit-terms-does-the-national-immigration-administration-publish) · [Can I travel anywhere within those 24 regions?](#can-i-travel-anywhere-within-those-24-regions)

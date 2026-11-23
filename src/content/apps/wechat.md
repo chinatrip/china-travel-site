@@ -1,19 +1,19 @@
 ---
 title: WeChat Pay and WeChat mini programs
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
+  - https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-  - https://www.12306.cn/en/faq.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
   - https://www.nia.gov.cn/n897453/c1806111/content.html
   - https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm
   - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
   - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
-  - https://apps.apple.com/us/app/id414478124
+  - https://apps.apple.com/us/app/wechat/id414478124
   - https://play.google.com/store/apps/details?id=com.tencent.mm
   - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
-  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
 sources: []
 related:
   - wiki/concepts/mobile-payment.md
@@ -24,9 +24,9 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Check linked-card charges and find the accommodation registration service.
 faqs:
   - q: What does it cost to use a linked overseas card?
@@ -38,21 +38,25 @@ faqs:
     a: The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
     sources:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 6
+    checked_at: 2026-11-23
   - q: How do I register outside a hotel?
-    a: Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
+    a: For a stay outside a hotel, the guest or host must register within 24 hours of moving in. Since 21 September 2026, registration is available nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
     sources:
       - https://www.nia.gov.cn/n897453/c1806111/content.html
     fact_number: 7
+    checked_at: 2026-11-23
   - q: Can visitors from the United States use a PayPal wallet at participating WeChat Pay merchants?
-    a: Guangdong’s foreign affairs office reports that TenPay Global and PayPal World linked their services for visitors from the United States. At participating merchants, eligible US travellers can use their PayPal wallet to scan a WeChat Pay merchant code. Check availability in your wallet before relying on it.
+    a: PayPal’s August 2026 announcement says eligible US PayPal account holders can use PayPal World to scan participating Weixin Pay merchant codes in China. Eligibility depends on the PayPal account and participating merchant, rather than US citizenship or the country your flight departs from. Check availability in your wallet before relying on it.
     sources:
       - https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm
+      - https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China
     fact_number: 8
     aliases:
       - q: What is the WeChat Pay PayPal integration?
         fact_number: 3
+    checked_at: 2026-11-23
   - q: Where do I add an international card in WeChat?
     a: After registering or signing in with your mobile number, open Me → Services → Wallet → Bank Cards. Follow the prompts for an eligible card. Shanghai lists Visa, Mastercard, American Express, JCB, Discover and Diners Club International for Weixin Pay.
     sources:
@@ -68,11 +72,11 @@ faqs:
     fact_number: 10
     checked_at: 2026-11-20
   - q: Where can I download WeChat (微信) on iPhone?
-    a: Look for WeChat (微信) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for WeChat (微信) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id414478124
+      - https://apps.apple.com/us/app/wechat/id414478124
     fact_number: 11
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for WeChat (微信)?
     a: The linked Google Play listing is for WeChat. Check the listing and availability on your own device.
     sources:
@@ -110,19 +114,21 @@ For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai gover
 
 The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
 
-[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
 ## How do I register outside a hotel?
 
-Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
+For a stay outside a hotel, the guest or host must register within 24 hours of moving in. Since 21 September 2026, registration is available nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
 
 [www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 
 ## Can visitors from the United States use a PayPal wallet at participating WeChat Pay merchants?
 
-Guangdong’s foreign affairs office reports that TenPay Global and PayPal World linked their services for visitors from the United States. At participating merchants, eligible US travellers can use their PayPal wallet to scan a WeChat Pay merchant code. Check availability in your wallet before relying on it.
+PayPal’s August 2026 announcement says eligible US PayPal account holders can use PayPal World to scan participating Weixin Pay merchant codes in China. Eligibility depends on the PayPal account and participating merchant, rather than US citizenship or the country your flight departs from. Check availability in your wallet before relying on it.
 
 [en.gdfao.gov.cn](https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm)
+
+[Supporting source](https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China)
 
 ## Where do I add an international card in WeChat?
 
@@ -142,9 +148,9 @@ Ask which account your host uses and send a short test message before arrival. K
 
 ## Where can I download WeChat (微信) on iPhone?
 
-Look for WeChat (微信) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for WeChat (微信) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id414478124)
+[apps.apple.com](https://apps.apple.com/us/app/wechat/id414478124)
 
 ## Where can I find the Android app for WeChat (微信)?
 

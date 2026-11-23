@@ -1,7 +1,7 @@
 ---
 title: Foreign work permits in China
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
   - https://fuwu.most.gov.cn/r/cms/zwpt/web/pdf/wgrlhzq/20180731103648_983.pdf
   - https://www.nia.gov.cn/n741440/n741547/c1013311/content.html
@@ -21,9 +21,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Identify the classification route and check entry and residence requirements for your position.
 faqs:
   - q: Are points the only way to qualify for a foreign work permit?
@@ -105,11 +105,12 @@ faqs:
       - https://english.shanghai.gov.cn/en-Individuals-Employment-EligibilityandWorkpermit/20260813/3b14d60fe3484535958e580a24720412.html
     fact_number: 15
   - q: Which science awards and international roles appear in the Category A trial standard?
-    a: The listed awards include the Turing Award, Fields Medal, Wolf Prize, Abel Prize, Lasker Award, Kyoto Prize and Shaw Prize. The standard also lists specified membership or council roles in internationally recognised institutions such as ISO. It separately lists senior management or key research and development roles at Global 500 headquarters and certain senior roles in their subsidiaries or regional headquarters.
+    a: The listed awards include the Turing Award, Fields Medal, Wolf Prize in Mathematics, Abel Prize, Lasker Award, Kyoto Prize and Shaw Prize. The standard also lists specified membership or council roles in internationally recognised institutions such as ISO. It separately lists senior management or key research and development roles at Global 500 headquarters and certain senior roles in their subsidiaries or regional headquarters.
     sources:
       - https://english.shanghai.gov.cn/en-Individuals-Employment-EligibilityandWorkpermit/20260813/3b14d60fe3484535958e580a24720412.html
       - https://english.beijing.gov.cn/government/policytoolkittwo/INV_Policy_Text/202411/t20241118_3944100.html
     fact_number: 16
+    checked_at: 2026-11-23
   - q: What travel, photo and background documents does Shanghai list for a work-permit notification?
     a: Shanghai’s notification-letter guide lists a passport or international travel document, a front-facing bareheaded photograph taken within six months, a certificate of no criminal record with its certification documents, and a physical-examination certificate. The full checklist also covers employment and qualifications. Use the checklist for your application route.
     sources:
@@ -212,7 +213,7 @@ This route covers people under 40 doing postdoctoral research at a high-level un
 
 ## Which science awards and international roles appear in the Category A trial standard?
 
-The listed awards include the Turing Award, Fields Medal, Wolf Prize, Abel Prize, Lasker Award, Kyoto Prize and Shaw Prize. The standard also lists specified membership or council roles in internationally recognised institutions such as ISO. It separately lists senior management or key research and development roles at Global 500 headquarters and certain senior roles in their subsidiaries or regional headquarters.
+The listed awards include the Turing Award, Fields Medal, Wolf Prize in Mathematics, Abel Prize, Lasker Award, Kyoto Prize and Shaw Prize. The standard also lists specified membership or council roles in internationally recognised institutions such as ISO. It separately lists senior management or key research and development roles at Global 500 headquarters and certain senior roles in their subsidiaries or regional headquarters.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Employment-EligibilityandWorkpermit/20260813/3b14d60fe3484535958e580a24720412.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/government/policytoolkittwo/INV_Policy_Text/202411/t20241118_3944100.html)
 

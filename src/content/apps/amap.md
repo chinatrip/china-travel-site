@@ -1,14 +1,14 @@
 ---
 title: English navigation with Amap (高德地图)
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
   - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
   - https://travel.gc.ca/destinations/china
   - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250123/78d115a256af4c29a607b3d326ac2d8a.html
   - https://english.shanghai.gov.cn/en-UsefulApps/20240223/06d761174b294dad869d395cc3e38382.html
   - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
-  - https://apps.apple.com/us/app/id461703208
+  - https://apps.apple.com/us/app/amap-global/id461703208
   - https://play.google.com/store/apps/details?id=com.autonavi.minimap
   - https://wap.amap.com/offline/index.html
   - https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202408/t20240826_13556747.html
@@ -24,9 +24,9 @@ volatility: low
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Explore supported route types and prepare a Chinese destination address.
 faqs:
   - q: What can I use for English navigation?
@@ -59,11 +59,11 @@ faqs:
     fact_number: 9
     checked_at: 2026-11-20
   - q: Where can I download AMap Global (高德地图) on iPhone?
-    a: Look for AMap Global (高德地图) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for AMap Global (高德地图) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id461703208
+      - https://apps.apple.com/us/app/amap-global/id461703208
     fact_number: 10
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for AMap Global (高德地图)?
     a: The linked Google Play listing is for AMap Global. Check the listing and availability on your own device.
     sources:
@@ -120,9 +120,9 @@ Search with the Chinese name if an English search returns several results. Compa
 
 ## Where can I download AMap Global (高德地图) on iPhone?
 
-Look for AMap Global (高德地图) in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for AMap Global (高德地图) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id461703208)
+[apps.apple.com](https://apps.apple.com/us/app/amap-global/id461703208)
 
 ## Where can I find the Android app for AMap Global (高德地图)?
 

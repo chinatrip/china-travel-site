@@ -1,7 +1,7 @@
 ---
 title: Emergency contacts and a lost passport in China
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://www.gov.uk/foreign-travel-advice/china/getting-help
@@ -30,9 +30,9 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Save the numbers for urgent help and find guidance on replacement travel documents.
 faqs:
   - q: Which numbers should I save for mainland China?
@@ -45,10 +45,11 @@ faqs:
       - q: What are the emergency numbers in China?
         fact_number: 1
   - q: What if I lose my passport after entering under a mutual visa exemption?
-    a: Report the loss to the police and contact your consulate. Under NIA’s guidance for mutual visa exemption, border inspection checks identity and entry records or supporting documentation when you present a replacement travel document to depart. Ask what documentation your circumstances require.
+    a: Report the loss to the police and contact your consulate. Under NIA guidance for mutual visa exemption, departure with a replacement passport or travel document requires border inspection to verify your identity, your entry record or loss report, and supporting documents from your home-country embassy or consulate. Departure may be allowed after verification if you have not overstayed, left the permitted areas or committed another illegal act. Confirm the documents required for your circumstances with the consulate and exit-entry authorities.
     sources:
       - https://en.nia.gov.cn/n147418/n147463/c183401/content.html
     fact_number: 6
+    checked_at: 2026-11-23
   - q: What should I watch for when a stranger invites me out?
     a: Canada’s travel advisory warns about unsolicited invitations to practise English or visit a teahouse, gallery or unfamiliar venue. Its taxi advice is to use a licensed taxi or reputable ride service and request the meter, or agree on the fare before departure if there is no meter.
     sources:
@@ -148,7 +149,7 @@ Call 110 for police, 119 for fire and 120 for emergency medical assistance. For 
 
 ## What if I lose my passport after entering under a mutual visa exemption?
 
-Report the loss to the police and contact your consulate. Under NIA’s guidance for mutual visa exemption, border inspection checks identity and entry records or supporting documentation when you present a replacement travel document to depart. Ask what documentation your circumstances require.
+Report the loss to the police and contact your consulate. Under NIA guidance for mutual visa exemption, departure with a replacement passport or travel document requires border inspection to verify your identity, your entry record or loss report, and supporting documents from your home-country embassy or consulate. Departure may be allowed after verification if you have not overstayed, left the permitted areas or committed another illegal act. Confirm the documents required for your circumstances with the consulate and exit-entry authorities.
 
 [en.nia.gov.cn](https://en.nia.gov.cn/n147418/n147463/c183401/content.html)
 

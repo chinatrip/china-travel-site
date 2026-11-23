@@ -1,11 +1,13 @@
 ---
 title: Individual tax residence in China
 date: 2026-11-19
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
+  - https://shanghai.chinatax.gov.cn/zcfw/tjss/202604/t479959.html
+  - https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3963364/content.html
   - https://12366.chinatax.gov.cn/bzds/082/082-5-1.html
-  - https://www.gov.cn/zhengce/zhengceku/202308/content_6900701.htm
-  - https://www.gov.cn/zhengce/zhengceku/202308/content_6900594.htm
+  - https://www.mof.gov.cn/jrttts/202308/t20230828_3904462.htm
+  - https://www.mof.gov.cn/jrttts/202308/t20230828_3904464.htm
   - https://www.chinatax.gov.cn/eng/c102962/c102967/c102997/c103004/c5248304/content.html
   - https://12366.chinatax.gov.cn/bzds/079/079.html
   - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
@@ -21,9 +23,9 @@ volatility: high
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Start with the statutory distinction between domicile and days present.
 faqs:
   - q: How does Chinese law define an individual tax resident?
@@ -49,28 +51,35 @@ faqs:
   - q: Can a foreign tax resident combine housing allowances and special additional deductions?
     a: Through 31 December 2027, a qualifying foreign tax resident can choose the special additional deductions or the exemptions for eligible allowances such as housing, language training and children’s education under the rules cited in Notice 29. The two treatments cannot be combined or switched within the same tax year.
     sources:
-      - https://www.gov.cn/zhengce/zhengceku/202308/content_6900701.htm
+      - https://www.mof.gov.cn/jrttts/202308/t20230828_3904462.htm
     fact_number: 5
+    checked_at: 2026-11-23
   - q: When may a resident skip annual comprehensive-income reconciliation?
     a: For income received in 2024–2027, a resident may skip reconciliation if annual comprehensive income is at most CNY 120,000 and extra tax is due, or if the additional tax due is at most CNY 400. This exemption does not apply if the withholding agent failed to withhold and prepay as legally required.
     sources:
-      - https://www.gov.cn/zhengce/zhengceku/202308/content_6900594.htm
+      - https://www.mof.gov.cn/jrttts/202308/t20230828_3904464.htm
     fact_number: 6
+    checked_at: 2026-11-23
   - q: How does the six-year rule work for someone without a domicile in China?
-    a: For a non-domiciled individual resident in China for at least 183 days this tax year, look back at the six preceding years, counting from 2019 at the earliest. If any of those years had fewer than 183 days of residence, or any single departure in those years exceeded 30 days, the exemption covers income both sourced outside China and paid by an overseas entity or individual.
+    a: For a non-domiciled individual resident in China for at least 183 days this tax year, look back at the six preceding years, counting from 2019 at the earliest. If any of those years had fewer than 183 days of residence, or any single departure in those years exceeded 30 days, the exemption for income both sourced outside China and paid by an overseas entity or individual requires filing with the competent tax authority under Article 4 of the implementing regulations.
     sources:
       - https://www.chinatax.gov.cn/eng/c102962/c102967/c102997/c103004/c5248304/content.html
+      - https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3963364/content.html
     fact_number: 7
+    checked_at: 2026-11-23
   - q: What are the annual marginal tax bands for a resident’s comprehensive income?
     a: Apply the rates to annual taxable comprehensive income after applicable deductions. The first CNY 36,000 is taxed at 3%. Successive portions up to CNY 144,000, 300,000, 420,000, 660,000 and 960,000 are taxed at 10%, 20%, 25%, 30% and 35% respectively. The portion above CNY 960,000 is taxed at 45%.
     sources:
       - https://12366.chinatax.gov.cn/bzds/079/079.html
     fact_number: 8
   - q: Where can I file annual individual income tax reconciliation?
-    a: The Ministry of Commerce guide lists local tax service halls, the Individual Income Tax app and the Natural Person E-Tax portal. Its instructions for foreign nationals using the app or portal for the first time direct them to a local tax service hall for a registration code. Nonresident individuals do not file the resident annual comprehensive-income reconciliation.
+    a: Tax service halls, the Individual Income Tax app and the Natural Person E-Tax portal are available. For first-time app registration with a foreign passport, obtain a registration code from a tax service hall. Holders of a Foreign Permanent Resident ID Card can use face-recognition registration. Nonresidents do not file the resident annual comprehensive-income reconciliation, but may still have separate self-filing obligations, for example when tax has not been withheld. Confirm the applicable filing route with the tax authority.
     sources:
       - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+      - https://shanghai.chinatax.gov.cn/zcfw/tjss/202604/t479959.html
+      - https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c3970366/content.html
     fact_number: 9
+    checked_at: 2026-11-23
   - q: How do I claim an income-tax treaty benefit?
     a: Check that the treaty and benefit apply to your circumstances. Eligible individuals may claim when filing themselves or through the withholding agent and should retain supporting documents for later inspection. Consult the State Taxation Administration’s treaty text for your jurisdiction.
     sources:
@@ -126,19 +135,21 @@ Under Article 11, a resident who is required to complete the annual reconciliati
 
 Through 31 December 2027, a qualifying foreign tax resident can choose the special additional deductions or the exemptions for eligible allowances such as housing, language training and children’s education under the rules cited in Notice 29. The two treatments cannot be combined or switched within the same tax year.
 
-[www.gov.cn](https://www.gov.cn/zhengce/zhengceku/202308/content_6900701.htm)
+[www.gov.cn](https://www.mof.gov.cn/jrttts/202308/t20230828_3904462.htm)
 
 ## When may a resident skip annual comprehensive-income reconciliation?
 
 For income received in 2024–2027, a resident may skip reconciliation if annual comprehensive income is at most CNY 120,000 and extra tax is due, or if the additional tax due is at most CNY 400. This exemption does not apply if the withholding agent failed to withhold and prepay as legally required.
 
-[www.gov.cn](https://www.gov.cn/zhengce/zhengceku/202308/content_6900594.htm)
+[www.gov.cn](https://www.mof.gov.cn/jrttts/202308/t20230828_3904464.htm)
 
 ## How does the six-year rule work for someone without a domicile in China?
 
-For a non-domiciled individual resident in China for at least 183 days this tax year, look back at the six preceding years, counting from 2019 at the earliest. If any of those years had fewer than 183 days of residence, or any single departure in those years exceeded 30 days, the exemption covers income both sourced outside China and paid by an overseas entity or individual.
+For a non-domiciled individual resident in China for at least 183 days this tax year, look back at the six preceding years, counting from 2019 at the earliest. If any of those years had fewer than 183 days of residence, or any single departure in those years exceeded 30 days, the exemption for income both sourced outside China and paid by an overseas entity or individual requires filing with the competent tax authority under Article 4 of the implementing regulations.
 
 [www.chinatax.gov.cn](https://www.chinatax.gov.cn/eng/c102962/c102967/c102997/c103004/c5248304/content.html)
+
+[Supporting source](https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3963364/content.html)
 
 ## What are the annual marginal tax bands for a resident’s comprehensive income?
 
@@ -148,9 +159,11 @@ Apply the rates to annual taxable comprehensive income after applicable deductio
 
 ## Where can I file annual individual income tax reconciliation?
 
-The Ministry of Commerce guide lists local tax service halls, the Individual Income Tax app and the Natural Person E-Tax portal. Its instructions for foreign nationals using the app or portal for the first time direct them to a local tax service hall for a registration code. Nonresident individuals do not file the resident annual comprehensive-income reconciliation.
+Tax service halls, the Individual Income Tax app and the Natural Person E-Tax portal are available. For first-time app registration with a foreign passport, obtain a registration code from a tax service hall. Holders of a Foreign Permanent Resident ID Card can use face-recognition registration. Nonresidents do not file the resident annual comprehensive-income reconciliation, but may still have separate self-filing obligations, for example when tax has not been withheld. Confirm the applicable filing route with the tax authority.
 
 [english.www.gov.cn](https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf)
+
+[Supporting source](https://shanghai.chinatax.gov.cn/zcfw/tjss/202604/t479959.html) · [Supporting source](https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c3970366/content.html)
 
 ## How do I claim an income-tax treaty benefit?
 

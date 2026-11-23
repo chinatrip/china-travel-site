@@ -1,5 +1,5 @@
 ---
-title: Reserving a hotel with Trip.com (携程)
+title: Reserving a hotel with Trip.com
 date: 2026-11-19
 sources: []
 related:
@@ -8,6 +8,7 @@ related:
   - wiki/concepts/transportation.md
   - wiki/entities/12306.md
 verified_against:
+  - https://group.trip.com/
   - https://english.shanghai.gov.cn/cmsres/11/11a3dd13306c44d6a744ce1575ad8ed4/016e480d2524ff7a6b905577d6557c77.pdf
   - https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html
   - https://www.nia.gov.cn/n897453/c1806111/content.html
@@ -16,18 +17,18 @@ verified_against:
   - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
   - https://www.trip.com/pages/support/?locale=en-xx
   - https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US
-  - https://apps.apple.com/us/app/id681752345
+  - https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345
   - https://play.google.com/store/apps/details?id=ctrip.english
   - https://www.trip.com/ask/questions/trip.com-call-center.html/
   - https://au.trip.com/guide/train/12306-vs-trip.com.html
-last_verified: 2026-11-19
+last_verified: 2026-11-23
 volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Confirm the reservation, reception documents and your accepted payment method.
 faqs:
   - q: Can visitors reserve accommodation using Trip.com?
@@ -69,11 +70,11 @@ faqs:
     fact_number: 10
     checked_at: 2026-11-20
   - q: Where can I download Trip.com on iPhone?
-    a: Look for Trip.com in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: Look for Trip.com in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
     sources:
-      - https://apps.apple.com/us/app/id681752345
+      - https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345
     fact_number: 11
-    checked_at: 2026-11-20
+    checked_at: 2026-11-23
   - q: Where can I find the Android app for Trip.com?
     a: "The linked Google Play listing is for Trip.com: Book Flights, Hotels. Check the listing and availability on your own device."
     sources:
@@ -103,7 +104,7 @@ reader_question_numbers:
   Is Trip.com cheaper than booking directly in China?: 4
 ---
 
-# Reserving a hotel with Trip.com (携程)
+# Reserving a hotel with Trip.com
 
 ## Can visitors reserve accommodation using Trip.com?
 
@@ -147,9 +148,9 @@ Use Trip.com customer support for the booking. Check the cancellation terms for 
 
 ## Where can I download Trip.com on iPhone?
 
-Look for Trip.com in the App Store. The US storefront listed the download at no charge on 20 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+Look for Trip.com in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-[apps.apple.com](https://apps.apple.com/us/app/id681752345)
+[apps.apple.com](https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345)
 
 ## Where can I find the Android app for Trip.com?
 
@@ -182,3 +183,5 @@ Trip.com’s Australian booking guide says a platform service fee can appear in 
 ## Questions from travellers
 
 - Is Trip.com cheaper than booking directly in China? — Compare the final prices for the same dates and cancellation terms. [Travel tip — Before paying for a reservation](#travel-tip--before-paying-for-a-reservation)
+
+Trip.com and 携程 (Ctrip) are distinct brands within Trip.com Group. Use the Trip.com website or app for the international service described here. [Trip.com Group](https://group.trip.com/)

@@ -1,8 +1,10 @@
 ---
 title: Trains, rides and transit passes in China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
+  - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
+  - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://www.12306.cn/en/faq.html
   - https://japanese.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202206/t20220627_2752881.html
@@ -45,7 +47,8 @@ verified_against:
   - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
   - https://jtj.gz.gov.cn/gkmlpt/content/10/10337/post_10337069.html
   - https://apps.apple.com/us/app/id1303414976
-sources: []
+sources:
+  - raw/realchinaguide-transport-guide-2026.md
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/entities/12306.md
@@ -59,9 +62,9 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Check passport booking, Beijing pass prices and battery rules for rail and domestic flights.
 faqs:
   - q: Can I book a train with my passport?
@@ -88,12 +91,18 @@ faqs:
     a: The railway list allows clearly labelled power banks with rated energy of no more than 100 Wh per unit. Check the Wh marking on the device.
     sources:
       - https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202205/t20220527_326566.shtml
+      - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+      - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
     fact_number: 9
+    checked_at: 2026-11-23
   - q: What power banks are prohibited on domestic flights in China?
-    a: CAAC prohibits power banks without a clear 3C mark and those in recalled models or batches on domestic flights. Check the marking and recall status as well as the airline’s other battery rules.
+    a: CAAC prohibits power banks without a clear 3C mark and those in recalled models or batches on domestic flights. Check the marking and recall status as well as the airline’s other battery rules. ICAO’s update effective 27 March 2026 limits each passenger to two power banks and prohibits recharging them during the flight. Air China requires carry-on carriage, allows units up to 100 Wh without approval, requires approval for units over 100 Wh and up to 160 Wh, and does not allow units over 160 Wh. Air China also prohibits using a power bank to power devices and storing it in an overhead locker during the flight.
     sources:
       - https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html
+      - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+      - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
     fact_number: 10
+    checked_at: 2026-11-23
   - q: Where do I buy a single metro ticket?
     a: The Ministry of Commerce lists station ticket windows and self-service machines for single-journey metro tickets. Check station signs or ask staff which payment methods your station accepts.
     sources:
@@ -228,11 +237,14 @@ faqs:
       - https://english.shanghai.gov.cn/en-CIIE2025Service-Transport/20251017/c6c5ca124ee74e92a37244280c0983b9.html
     fact_number: 35
   - q: Should my power bank go in checked baggage or cabin baggage?
-    a: China’s civil aviation authority requires a personal power bank to travel in the cabin. It may not go in checked baggage. On domestic flights, also check the 3C marking and whether the model or batch has been recalled.
+    a: China’s civil aviation authority requires a personal power bank to travel in the cabin. It may not go in checked baggage. On domestic flights, also check the 3C marking and whether the model or batch has been recalled. ICAO’s update effective 27 March 2026 limits each passenger to two power banks and prohibits recharging them during the flight. Air China requires carry-on carriage, allows units up to 100 Wh without approval, requires approval for units over 100 Wh and up to 160 Wh, and does not allow units over 160 Wh. Air China also prohibits using a power bank to power devices and storing it in an overhead locker during the flight.
     sources:
       - https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/
       - https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html
+      - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+      - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
     fact_number: 36
+    checked_at: 2026-11-23
   - q: Which app unlocks which shared bicycle in Shanghai?
     a: For a blue Hellobike (哈啰单车), use Hellobike or its Alipay mini program. For a yellow Meituan bike (美团单车), use Meituan. For a green Qingju bike (青桔单车), use Didi Qingju or Didi. These are Shanghai’s usual colour markings.
     sources:
@@ -288,11 +300,15 @@ The railway list allows clearly labelled power banks with rated energy of no mor
 
 [source.nra.gov.cn](https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202205/t20220527_326566.shtml)
 
+[Supporting source](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [Supporting source](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)
+
 ## What power banks are prohibited on domestic flights in China?
 
-CAAC prohibits power banks without a clear 3C mark and those in recalled models or batches on domestic flights. Check the marking and recall status as well as the airline’s other battery rules.
+CAAC prohibits power banks without a clear 3C mark and those in recalled models or batches on domestic flights. Check the marking and recall status as well as the airline’s other battery rules. ICAO’s update effective 27 March 2026 limits each passenger to two power banks and prohibits recharging them during the flight. Air China requires carry-on carriage, allows units up to 100 Wh without approval, requires approval for units over 100 Wh and up to 160 Wh, and does not allow units over 160 Wh. Air China also prohibits using a power bank to power devices and storing it in an overhead locker during the flight.
 
 [www.caac.gov.cn](https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html)
+
+[Supporting source](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [Supporting source](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)
 
 ## Where do I buy a single metro ticket?
 
@@ -450,9 +466,11 @@ Yes. Shanghai’s metro guide lists Alipay, WeChat Pay and international bank ca
 
 ## Should my power bank go in checked baggage or cabin baggage?
 
-China’s civil aviation authority requires a personal power bank to travel in the cabin. It may not go in checked baggage. On domestic flights, also check the 3C marking and whether the model or batch has been recalled.
+China’s civil aviation authority requires a personal power bank to travel in the cabin. It may not go in checked baggage. On domestic flights, also check the 3C marking and whether the model or batch has been recalled. ICAO’s update effective 27 March 2026 limits each passenger to two power banks and prohibits recharging them during the flight. Air China requires carry-on carriage, allows units up to 100 Wh without approval, requires approval for units over 100 Wh and up to 160 Wh, and does not allow units over 160 Wh. Air China also prohibits using a power bank to power devices and storing it in an overhead locker during the flight.
 
 [www.caac.gov.cn](https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/) · [www.caac.gov.cn](https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html)
+
+[Supporting source](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [Supporting source](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)
 
 ## Which app unlocks which shared bicycle in Shanghai?
 
@@ -508,3 +526,5 @@ In 广州 (Guangzhou), search WeChat for 广州地铁乘车码 (Guangzhou Metro 
 
 - What is the best ride-hailing app in China for foreigners? — Try DiDi or a supported ride option inside a wallet you already use. Compare the pickup point, car type and displayed fare. [How can I request a ride?](#how-can-i-request-a-ride) · [Travel tip — Choosing between the metro, taxi and ride-hailing](#travel-tip--choosing-between-the-metro-taxi-and-ride-hailing)
 - Are there metro multi-day passes for tourists in China? — Some cities offer multi-day passes. Beijing’s published passes are one example; compare the local price with the journeys you plan to make. [How much are Beijing’s rail transit passes?](#how-much-are-beijings-rail-transit-passes)
+
+[ICAO power-bank update, effective 27 March 2026](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [Air China onboard battery rules](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)

@@ -1,8 +1,9 @@
 ---
 title: Food, dining and delivery in China
 date: 2026-11-19
-last_verified: 2026-11-20
+last_verified: 2026-11-23
 verified_against:
+  - https://www.food.gov.uk/business-guidance/labelling-guidance-for-prepacked-for-direct-sale-ppds-food-products
   - https://www.cdc.gov/yellow-book/hcp/asia/china.html
   - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
   - https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
@@ -17,7 +18,7 @@ verified_against:
   - https://english.shanghai.gov.cn/en-LearnChinese/20240516/3410e17a9855459eaaca8abc89ab9f8f.html
   - https://one.sipac.gov.cn/szgyyqwsdt/szyqzwdt/html/pages/foreign/files/%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB%E7%94%9F%E6%B4%BB%E6%89%8B%E5%86%8C.pdf
   - https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html
-  - https://swj.xm.gov.cn/tzzx/tzzn/202211/P020221102314710615015.pdf
+  - https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm
   - https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html
   - https://www.shanghai.gov.cn/hpfy/index.html
   - https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
@@ -38,7 +39,9 @@ verified_against:
   - https://std.samr.gov.cn/db/search/stdDBDetailed?id=C8905EA77517414CE05397BE0A0A0842
   - https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260430/c012ba9f05414f3184be86244a03e950.html
   - https://english.shanghai.gov.cn/en-TrendyStores/20260323/ff1d7ff12575416aa040d888cd879c46.html
-sources: []
+  - https://govt.chinadaily.com.cn/s/201803/23/WS5b78790d498e855160e8ee58/oyster-omelet-hai-li-jian-hailijian.html
+sources:
+  - raw/realchinaguide-food-dining-2026.md
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/internet-connectivity.md
@@ -50,9 +53,9 @@ volatility: low
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Plan for food allergies, read restaurant reviews and check delivery options in Shanghai.
 faqs:
   - q: Which food precautions does CDC recommend for China?
@@ -117,12 +120,14 @@ faqs:
       - https://one.sipac.gov.cn/szgyyqwsdt/szyqzwdt/html/pages/foreign/files/%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB%E7%94%9F%E6%B4%BB%E6%89%8B%E5%86%8C.pdf
     fact_number: 15
   - q: What are some regional foods I can look for in Xi’an, Xiamen and Yunnan?
-    a: Xi’an lists roujiamo (肉夹馍), a meat-filled flatbread, among its food-making traditions. Xiamen lists shacha noodles (沙茶面) and oyster omelettes (海蛎煎) among its Minnan snacks. In Yunnan, look for crossing-the-bridge rice noodles (过桥米线).
+    a: Xi’an lists roujiamo (肉夹馍), a meat-filled flatbread, among its food-making traditions. A food guide republished by Fujian’s foreign affairs office describes shacha noodles (沙茶面); China Daily’s Xiamen dining guide describes oyster omelettes (海蛎煎). In Yunnan, look for crossing-the-bridge rice noodles (过桥米线).
     sources:
       - https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html
-      - https://swj.xm.gov.cn/tzzx/tzzn/202211/P020221102314710615015.pdf
+      - https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm
       - https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html
+      - https://govt.chinadaily.com.cn/s/201803/23/WS5b78790d498e855160e8ee58/oyster-omelet-hai-li-jian-hailijian.html
     fact_number: 16
+    checked_at: 2026-11-23
   - q: What flavour does Shanghai associate with its local Benbang cooking?
     a: Shanghai describes Benbang cuisine (本帮菜) as rich and often salty-sweet, with red-braising among its characteristic methods. This describes a regional tradition; the seasoning varies by dish.
     sources:
@@ -264,9 +269,9 @@ Use 不辣 (bù là) for “not spicy”, 少辣 (shǎo là) for “less spicy�
 
 ## What are some regional foods I can look for in Xi’an, Xiamen and Yunnan?
 
-Xi’an lists roujiamo (肉夹馍), a meat-filled flatbread, among its food-making traditions. Xiamen lists shacha noodles (沙茶面) and oyster omelettes (海蛎煎) among its Minnan snacks. In Yunnan, look for crossing-the-bridge rice noodles (过桥米线).
+Xi’an lists roujiamo (肉夹馍), a meat-filled flatbread, among its food-making traditions. A food guide republished by Fujian’s foreign affairs office describes shacha noodles (沙茶面); China Daily’s Xiamen dining guide describes oyster omelettes (海蛎煎). In Yunnan, look for crossing-the-bridge rice noodles (过桥米线).
 
-[wlj.xa.gov.cn](https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html) · [swj.xm.gov.cn](https://swj.xm.gov.cn/tzzx/tzzn/202211/P020221102314710615015.pdf) · [swt.yn.gov.cn](https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html)
+[wlj.xa.gov.cn](https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html) · [swj.xm.gov.cn](https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm) · [swt.yn.gov.cn](https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html)
 
 ## What flavour does Shanghai associate with its local Benbang cooking?
 
@@ -360,11 +365,11 @@ When ordering vegetarian food, you can show the server this question: 我吃素�
 
 In Beijing, try asking a breakfast vendor for jianbing (煎饼), a savoury crêpe. One name you may see is 煎饼果子 (jianbing guozi). In Shanghai, look for 生煎包 (pan-fried buns), 蟹壳黄 (a flaky pastry named for its crab-shell shape) or 桂花糕 (sweet osmanthus cake). A Shanghai menu may call the buns 生煎馒头 (shengjian mantou); a traditional version has a pork filling and a crisp base. The pastries come in sweet and savoury varieties. Ask about the filling at the shop. In Xiamen, 花生汤 (peanut soup) is another option alongside 沙茶面 (shacha noodles) and 海蛎煎 (oyster omelette). Save the Chinese name and show it when ordering.
 
-[Beijing breakfast stalls](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202502/t20250219_4014520.html) · [Shanghai snacks and their names](https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=bd872a85-2c00-4114-9561-bdf0e03ab3ef) · [Shanghai’s guide to shengjian mantou](https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260430/c012ba9f05414f3184be86244a03e950.html) · [Crab-shell pastries near Jialing wet market](https://english.shanghai.gov.cn/en-TrendyStores/20260323/ff1d7ff12575416aa040d888cd879c46.html) · [Shanghai’s osmanthus sweets](https://lhsr.sh.gov.cn/ywdt/20221104/c64e93dd-0b40-4bca-bfa3-667c83b6391c.html) · [Xiamen peanut soup](https://std.samr.gov.cn/db/search/stdDBDetailed?id=C8905EA77517414CE05397BE0A0A0842)
+[Beijing breakfast stalls](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202502/t20250219_4014520.html) · [Shanghai snacks and their names](https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=bd872a85-2c00-4114-9561-bdf0e03ab3ef) · [Shanghai’s guide to shengjian mantou](https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260430/c012ba9f05414f3184be86244a03e950.html) · [Crab-shell pastries near Jialing wet market](https://english.shanghai.gov.cn/en-TrendyStores/20260323/ff1d7ff12575416aa040d888cd879c46.html) · [Shanghai’s osmanthus sweets](https://lhsr.sh.gov.cn/ywdt/20221104/c64e93dd-0b40-4bca-bfa3-667c83b6391c.html) · [Xiamen peanut soup](https://std.samr.gov.cn/db/search/stdDBDetailed?id=C8905EA77517414CE05397BE0A0A0842) · [Fujian food guide — shacha noodles](https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm) · [China Daily — oyster omelette](https://govt.chinadaily.com.cn/s/201803/23/WS5b78790d498e855160e8ee58/oyster-omelet-hai-li-jian-hailijian.html)
 
 ## Travel tip — A food card to show when ordering
 
-Save the specific words you need: 我对花生过敏 (I am allergic to peanuts), 请不要放花生或花生油 (please leave out peanuts and peanut oil), 我对贝类过敏 (I am allergic to shellfish), 我对坚果过敏 (I am allergic to nuts), 我不能吃奶制品 (I cannot have dairy), 我不能吃鸡蛋 (I cannot have eggs), or 我不能吃小麦 (I cannot have wheat). For other preferences: 我是纯素食者 (I am vegan), 不要猪肉 (no pork), 不要味精 (no MSG), 这个菜有肉汤或猪油吗？ (does this dish contain meat stock or lard?). Describe your particular restriction; wheat and gluten are different terms. If cross-contact matters, ask about shared oil and utensils. A translated card cannot establish how a dish was prepared.
+Save the specific words you need: 我对花生过敏 (I am allergic to peanuts), 请不要放花生或花生油 (please leave out peanuts and peanut oil), 我对虾和蟹过敏 (I am allergic to shrimp and crab), 我对牡蛎、蛤蜊和贻贝过敏 (I am allergic to oysters, clams and mussels), 我对坚果过敏 (I am allergic to nuts), 我不能吃奶制品 (I cannot have dairy), 我不能吃鸡蛋 (I cannot have eggs), or 我不能吃小麦 (I cannot have wheat). For other preferences: 我是纯素食者 (I am vegan), 不要猪肉 (no pork), 不要味精 (no MSG), 这个菜有肉汤或猪油吗？ (does this dish contain meat stock or lard?). Choose only the foods that match your own allergy. Shellfish includes crustaceans such as shrimp and crab and molluscs such as oysters, clams and mussels; name your specific allergens. Wheat and gluten are different terms. If cross-contact matters, ask about shared oil and utensils. A translated card cannot establish how a dish was prepared.
 
 ## Travel tip — Menu and drinking-water search words
 
@@ -375,3 +380,7 @@ Try showing these words at a counter: 开水 (boiled water), 矿泉水 (mineral 
 - How do I order food in China if I don't speak Chinese? — Try pointing to a dish or translating a picture menu. [Travel tip — Ordering without a shared language](#travel-tip--ordering-without-a-shared-language) · [Travel tip — When a digital menu is difficult to use](#travel-tip--when-a-digital-menu-is-difficult-to-use)
 - How do I handle food allergies or dietary restrictions in China? — Carry the ingredient name and dietary restriction in Chinese. Show it to staff and ask about ingredients and preparation; a translated menu alone cannot confirm a dish is safe. [How do I tell a restaurant I have a peanut allergy?](#how-do-i-tell-a-restaurant-i-have-a-peanut-allergy) · [Which Chinese ingredient names can help me explain a food allergy?](#which-chinese-ingredient-names-can-help-me-explain-a-food-allergy)
 - Is Chinese food very spicy everywhere? — Ask about the specific dish and say how spicy you like it. [Which local dishes can I look for in Chengdu, Guangzhou and Beijing?](#which-local-dishes-can-i-look-for-in-chengdu-guangzhou-and-beijing) · [How can I tell a restaurant how spicy I want my food?](#how-can-i-tell-a-restaurant-how-spicy-i-want-my-food)
+
+[Food Standards Agency allergen groups](https://www.food.gov.uk/business-guidance/labelling-guidance-for-prepacked-for-direct-sale-ppds-food-products)
+
+[Source for What are some regional foods I can look for in Xi’an, Xiamen and Yunnan?](https://govt.chinadaily.com.cn/s/201803/23/WS5b78790d498e855160e8ee58/oyster-omelet-hai-li-jian-hailijian.html)

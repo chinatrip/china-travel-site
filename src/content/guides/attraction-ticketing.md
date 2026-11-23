@@ -32,14 +32,14 @@ verified_against:
   - https://english.beijing.gov.cn/whatson/events/travelling/202406/t20240627_3730064.html
   - https://whhlyt.hunan.gov.cn/whhlyt/wldh2022jt/202208/t20220823_27716245.html
   - https://english.beijing.gov.cn/latest/news/202408/t20240822_3780055.html
-  - https://www.shanghaidisneyresort.com/en/ticket/
-last_verified: 2026-11-20
+  - https://www.shanghaidisneyresort.com/en/priority-entrance-to-shanghai-disneyland/
+last_verified: 2026-11-23
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-20
-  citation_check: 2026-11-20
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Check admission seasons, ticket supplements and closure notices before your visit.
 faqs:
   - q: When can I visit Beijing’s Palace Museum?
@@ -86,21 +86,24 @@ faqs:
       - https://www.panda.org.cn/en/service/ticket/
     fact_number: 11
   - q: How do I book a visit to Tian’anmen Square itself?
-    a: Tian’anmen Square (天安门广场) in Beijing is free to visit and uses real-name advance reservations. For a visit to the square itself, the management committee lists a booking window of one to seven days before the visit. Book through its official platform and follow the entry time and checkpoint on the reservation. A square reservation does not book entry to the Palace Museum or the National Museum.
+    a: Tian’anmen Square (天安门广场) in Beijing is free to visit and requires a real-name reservation. The management committee’s September 2026 National Day notice specifies booking one to seven days ahead, while its general trial rules describe a window of up to ten days. Check the official reservation platform for the dates currently offered and follow the time and checkpoint on your booking. Reserve the Palace Museum and National Museum separately.
     sources:
       - https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202609/t20260924_4880476.html
       - https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html
     fact_number: 12
+    checked_at: 2026-11-23
   - q: Is Prince Kung’s Palace open on Mondays?
     a: Beijing’s visitor guide lists Monday as the weekly closure for Prince Kung’s Palace and Garden (恭王府), with an exception for statutory holidays. Check the museum’s notice for your planned date.
     sources:
       - https://english.beijing.gov.cn/specials/strollthroughbeijing/lifeintheoldcity/202611/t20261110_4939976.html
     fact_number: 13
   - q: Does Baqi Cave in Beijing offer a senior rate?
-    a: Beijing’s attraction directory lists a discounted ticket for visitors aged 60 to 65 with valid identification at Baqi Cave (八奇洞). Check the attraction’s own booking terms for your visit.
+    a: Beijing’s attraction directory lists a senior discount at Baqi Cave (八奇洞) for ages 60 to under 65, and free admission from age 65 inclusive, with valid identification. Confirm the attraction’s current booking terms and accepted ID before your visit.
     sources:
       - https://english.beijing.gov.cn/specials/ticketing/
+      - https://english.beijing.gov.cn/specials/ticketing/index.html
     fact_number: 14
+    checked_at: 2026-11-23
   - q: When does the Palace Museum open reservations for an ordinary visit?
     a: Ordinary tickets go on sale at 20:00 Beijing time seven days before the visit. The Palace Museum normally closes on Mondays except statutory holidays and publishes an advance-booking rule. Beijing reported in August 2024 that staff could help individual overseas visitors who had difficulty booking or paying online with same-day replacement tickets. This was a dated report about assistance. For a sold-out date, the current visitor rules give no assurance that presenting a passport at the counter will secure admission.
     sources:
@@ -169,7 +172,7 @@ The Chengdu Research Base of Giant Panda Breeding (成都大熊猫繁育研究�
 
 ## How do I book a visit to Tian’anmen Square itself?
 
-Tian’anmen Square (天安门广场) in Beijing is free to visit and uses real-name advance reservations. For a visit to the square itself, the management committee lists a booking window of one to seven days before the visit. Book through its official platform and follow the entry time and checkpoint on the reservation. A square reservation does not book entry to the Palace Museum or the National Museum.
+Tian’anmen Square (天安门广场) in Beijing is free to visit and requires a real-name reservation. The management committee’s September 2026 National Day notice specifies booking one to seven days ahead, while its general trial rules describe a window of up to ten days. Check the official reservation platform for the dates currently offered and follow the time and checkpoint on your booking. Reserve the Palace Museum and National Museum separately.
 
 [tamgw.beijing.gov.cn](https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202609/t20260924_4880476.html) · [tamgw.beijing.gov.cn](https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html)
 
@@ -181,7 +184,7 @@ Beijing’s visitor guide lists Monday as the weekly closure for Prince Kung’s
 
 ## Does Baqi Cave in Beijing offer a senior rate?
 
-Beijing’s attraction directory lists a discounted ticket for visitors aged 60 to 65 with valid identification at Baqi Cave (八奇洞). Check the attraction’s own booking terms for your visit.
+Beijing’s attraction directory lists a senior discount at Baqi Cave (八奇洞) for ages 60 to under 65, and free admission from age 65 inclusive, with valid identification. Confirm the attraction’s current booking terms and accepted ID before your visit.
 
 [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/ticketing/)
 
@@ -209,7 +212,7 @@ When your dates are fixed, start with the attraction you would most regret missi
 
 For 上海迪士尼乐园 (Shanghai Disneyland), start with the resort’s own website or app. The resort also lists its official WeChat account and Fliggy flagship store. Before buying, compare the date, guest ID details, refund terms and whether a reservation is required for the ticket you chose.
 
-[Shanghai Disney Resort’s hotel and ticket booking channels](https://www.shanghaidisneyresort.com/en/ticket/)
+[Shanghai Disney Resort’s hotel and ticket booking channels](https://www.shanghaidisneyresort.com/en/priority-entrance-to-shanghai-disneyland/)
 
 ## Questions from travellers
 
