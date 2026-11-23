@@ -1,11 +1,14 @@
 ---
 title: "Pago móvil en China: Alipay y WeChat Pay"
 date: 2026-06-15
-last_verified: 2026-09-18
+last_verified: 2026-11-23
 lang: es
 source_en: guides/mobile-payment
-source_last_verified: 2026-09-18
+source_last_verified: 2026-11-23
 verified_against:
+  - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+  - https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html
+  - https://www.tencent.com/en-us/articles/2202372.html
   - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
   - https://english.beijing.gov.cn/specials/paymentservices/news/202505/t20250528_4100629.html
   - https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html
@@ -26,11 +29,8 @@ review:
   status: audited
   page_audit: 2026-06-15
   citation_check: 2026-07-02
-  notes: "2026-09-18: added the 60-day new-user fee waiver and moved the WeChat fee rows onto a newer official source. Recommendation 3 of the 2026-09-17 lint report, which found this page — the one that owns the fee tables — lagging behind its own troubleshooting sibling after PR #83. That PR fixed payment-failures.md and overshot: it cited the 2026-03-26 Beijing notice and carried the 60-day waiver, while this page still cited only the May-2025 circular and did not mention the waiver at all. A reader who lands on the fee page rather than the troubleshooting page learned neither. Fixing one copy of an asymmetric pair created the asymmetry in the other direction, and no numeric check sees it because both pages agree on every number. ADDED: a third row for the promotional window — 0% on daily sub-¥1,000 transactions for 60 consecutive days from first use, capped at ¥30 saved per transaction, quoted from the 2026-03-26 notice, and flagged explicitly as a promotion rather than the standing threshold because ¥1,000 circulates in secondary sources as if it were. UPDATED: the under-¥200 row now quotes the 2026-03-26 wording verbatim and states that the threshold is PER TRANSACTION, which the May-2025 citation did not establish. The May-2025 circular is kept as the earlier record. SCOPE: WeChat rows only. The Alipay fee table is untouched — it already carried the correct hedge that Alipay publishes no fee schedule of its own, which is the distinction payment-failures.md was missing before #83. Limit tables, Tour Pass fees and refund windows were NOT re-verified; last_verified BUMPED to 2026-09-18 for the WeChat fee anchor only, page_audit and citation_check unchanged. --- 2026-07-17: Added two reader-facing sections per traveler feedback — (1) a 'Which payment method works where?' scenario matrix grounded in the existing Quick Decision / 'Where Mobile Pay Doesn't Work' / PBOC-mandate content (no new claims), and (2) an 'Is it safe to link a foreign card?' section framing card-linking as pay-as-you-go authorization rather than a stored balance, with device-bound security described as a layer not a guarantee (consistent with the Lost Phone section) and binding a foreign card recommended over opening a domestic account. No new external source added; other sections not re-verified this round; page_audit unchanged. --- 2026-07-02: focused re-verify with the TenPayGo addition — re-confirmed anchor Tier-1 facts (gov.cn April 2024 $5,000/$50,000 caps + foreign-card POS mandate; ¥200/3% threshold via the Beijing May 2025 circular); no policy reversal since the 2026-06-15 audit. Limit tables, refund windows, and failure modes retain their 2026-06-15 page_audit."
-description: >-
-  Extranjeros pueden vincular una Visa/Mastercard a Alipay o WeChat Pay desde la
-  política del PBOC de abril de 2024. 0% bajo ¥200, 3% por encima. Cómo resolver
-  pagos fallidos.
+  notes: "2026-11-23: revisadas las transferencias, las comisiones y la promoción de Weixin Pay con las fuentes oficiales. Historial: 2026-09-18: added the 60-day new-user fee waiver and moved the WeChat fee rows onto a newer official source. Recommendation 3 of the 2026-09-17 lint report, which found this page — the one that owns the fee tables — lagging behind its own troubleshooting sibling after PR #83. That PR fixed payment-failures.md and overshot: it cited the 2026-03-26 Beijing notice and carried the 60-day waiver, while this page still cited only the May-2025 circular and did not mention the waiver at all. A reader who lands on the fee page rather than the troubleshooting page learned neither. Fixing one copy of an asymmetric pair created the asymmetry in the other direction, and no numeric check sees it because both pages agree on every number. ADDED: a third row for the promotional window — 0% on daily sub-¥1,000 transactions for 60 consecutive days from first use, capped at ¥30 saved per transaction, quoted from the 2026-03-26 notice, and flagged explicitly as a promotion rather than the standing threshold because ¥1,000 circulates in secondary sources as if it were. UPDATED: the under-¥200 row now quotes the 2026-03-26 wording verbatim and states that the threshold is PER TRANSACTION, which the May-2025 citation did not establish. The May-2025 circular is kept as the earlier record. SCOPE: WeChat rows only. The Alipay fee table is untouched — it already carried the correct hedge that Alipay publishes no fee schedule of its own, which is the distinction payment-failures.md was missing before #83. Limit tables, Tour Pass fees and refund windows were NOT re-verified; last_verified BUMPED to 2026-09-18 for the WeChat fee anchor only, page_audit and citation_check unchanged. --- 2026-07-17: Added two reader-facing sections per traveler feedback — (1) a 'Which payment method works where?' scenario matrix grounded in the existing Quick Decision / 'Where Mobile Pay Doesn't Work' / PBOC-mandate content (no new claims), and (2) an 'Is it safe to link a foreign card?' section framing card-linking as pay-as-you-go authorization rather than a stored balance, with device-bound security described as a layer not a guarantee (consistent with the Lost Phone section) and binding a foreign card recommended over opening a domestic account. No new external source added; other sections not re-verified this round; page_audit unchanged. --- 2026-07-02: focused re-verify with the TenPayGo addition — re-confirmed anchor Tier-1 facts (gov.cn April 2024 $5,000/$50,000 caps + foreign-card POS mandate; ¥200/3% threshold via the Beijing May 2025 circular); no policy reversal since the 2026-06-15 audit. Limit tables, refund windows, and failure modes retain their 2026-06-15 page_audit."
+description: "Configura Alipay y WeChat Pay con una tarjeta extranjera. Consulta qué códigos sirven para comprar y qué comisión corresponde a un pago de 200 yuanes."
 faqs:
   - q: >-
       ¿Pueden los extranjeros usar Alipay o WeChat Pay en China sin una cuenta
@@ -40,17 +40,10 @@ faqs:
       extranjera Visa, Mastercard, JCB, Diners Club o Discover directamente a
       Alipay o WeChat Pay: sin cuenta bancaria china ni SIM china. Te registras
       con tu propio número de móvil extranjero.
-  - q: ¿Por qué mi pago con Alipay o WeChat Pay sigue fallando en China?
-    a: >-
-      Una causa común es pagar al código QR personal de un vendedor, al que las
-      billeteras con tarjeta extranjera no pueden enviar dinero: solo funcionan
-      los códigos de comercio. Una VPN encendida también puede bloquear pagos,
-      así que desactívala al pagar.
-  - q: ¿Cuánto cuesta pagar con una tarjeta extranjera en Alipay o WeChat Pay?
-    a: >-
-      Las transacciones inferiores a ¥200 no tienen recargo; las de ¥200 o más
-      llevan un recargo de alrededor del 3%. Para evitarlo, pide al comercio que
-      divida la cuenta en importes inferiores a ¥200.
+  - q: "¿Por qué falla el pago con una tarjeta extranjera vinculada?"
+    a: "Si al escanear aparece una transferencia a una persona, pide el código de cobro del comercio. Si aparece una compra, selecciona la tarjeta vinculada y sigue las indicaciones del banco. También puedes mostrar tu código de pago al cajero si tiene lector."
+  - q: "¿Cuánto cuesta pagar con una tarjeta extranjera?"
+    a: "En un pago de exactamente 200 yuanes, la comisión estándar de la plataforma es cero. Por encima de 200 yuanes, suele ser el 3 % del importe total. Consulta la comisión que aparece antes de confirmar y las condiciones de tu tarjeta."
   - q: ¿Debo llevar efectivo a China de todas formas?
     a: >-
       El pago móvil se acepta casi en todas partes, pero lleva ¥200-500 en
@@ -68,7 +61,7 @@ China funciona con el pago móvil mediante código QR. Desde un importante cambi
 
 | Opción | Ideal para | Tiempo de configuración | Tarjetas extranjeras aceptadas | Comisiones principales |
 |---|---|---|---|---|
-| **Alipay** + tarjeta extranjera | Primera opción; la mayor aceptación entre comercios | 5–10 min en la app | Visa, Mastercard, JCB, Diners Club, Discover; AMEX vinculable pero con aceptación limitada entre comercios | 0% en pagos < ¥200; **recargo del 3% sobre el importe total** en pagos ≥ ¥200 (más la comisión de cambio de tu tarjeta) |
+| **Alipay** + tarjeta extranjera | Primera opción; la mayor aceptación entre comercios | 5–10 min en la app | Visa, Mastercard, JCB, Diners Club, Discover; AMEX vinculable pero con aceptación limitada entre comercios | Sin comisión de la plataforma hasta 200 yuanes inclusive. Por encima se aplica el 3 % estándar sobre el total. |
 | **WeChat Pay** + tarjeta extranjera | Combínalo con el chat, los Mini Programs; recibe transferencias de contactos | 5–10 min en la app | Visa, Mastercard, JCB, Diners Club, Discover; AMEX vinculable pero con aceptación limitada entre comercios | El mismo umbral de 0% / 3% que Alipay |
 | **Pago con tarjeta extranjera en terminal de pago** | Hoteles de 3 estrellas o más, atracciones 4A/5A, complejos turísticos (obligatorio por el PBOC en 2024) | Ninguno | Visa, Mastercard (obligatorio); JCB ampliamente aceptada en el terminal de pago pero no cubierta por la obligación | Sin recargo de la app; se aplica la comisión de cambio de tu tarjeta |
 | **Efectivo en RMB** | Respaldo para vendedores pequeños; algunos taxis, puestos callejeros | Retirar en cajero automático | n/a | Comisión de retiro en cajero + diferencial de cambio |
@@ -151,8 +144,8 @@ Dos cifras distintas rigen lo que puedes gastar, y es fácil confundirlas:
 
 | Comisión | Nota |
 |---|---|
-| Pago único **inferior a ¥200** (es decir, hasta ¥199.99) | Comisión de Alipay del **0%** en pagos a comercios. El umbral de exención de comisión de ¥200 está confirmado para el recargo del 3% por tarjeta extranjera por la circular municipal de Beijing (mayo de 2025); se reporta ampliamente que Alipay aplica el mismo umbral de ¥200, aunque Alipay no publica una tabla de comisiones específica de Alipay que lo confirme (reportado por viajeros/guías específicamente para Alipay, no verificado de forma independiente a partir de una fuente de Alipay) |
-| Pago único de **¥200 o más** | Recargo del **3%** de Alipay por tarjeta extranjera **sobre el importe total** — Wise documenta que Alipay cobra "a flat rate of 3% of the transaction amount as a service fee", y que la comisión "only charged on the amount paid by credit card" (es decir, sobre el importe total de la tarjeta, no solo la parte por encima de ¥200) |
+| Pago único de hasta **200 yuanes inclusive** | Sin comisión de Alipay por una compra con tarjeta extranjera. [Guía oficial](https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html) |
+| Pago único de **más de 200 yuanes** | La tarifa estándar es del 3 % sobre el importe total. Comprueba el coste final antes de pagar. |
 | Comisión por transacción en el extranjero del emisor de la tarjeta | Normalmente **1–3%**, fijada por tu banco, no por Alipay (guía de Alipay de trip.com) |
 | Tipo de cambio | Se muestra dentro de la app antes de que confirmes cada pago; revisa el importe mostrado en compras grandes. |
 
@@ -194,9 +187,9 @@ La misma distinción de dos cifras que en Alipay (techo regulatorio frente a tu 
 
 | Comisión | Nota |
 |---|---|
-| Pago único **inferior a ¥200** (es decir, hasta ¥199.99) | Comisión de WeChat del **0%**. Gobierno municipal de Beijing, 26 de marzo de 2026: "All international bank card users are eligible for a waiver of the 3 percent transaction fee on every single transaction under 200 yuan." El umbral es **por transacción**, así que varios pagos separados inferiores a ¥200 en un mismo día quedan todos exentos |
-| Pago único de **¥200 o más** | Recargo del **3%** de WeChat por tarjeta extranjera sobre el importe total de la transacción; un pago de exactamente ¥200 está sujeto al recargo del 3% (mismo aviso; confirmado también por la circular municipal de Beijing de mayo de 2025) |
-| **Nuevos usuarios de WeChat Pay — primeros 60 días** | **0%** en transacciones diarias inferiores a **¥1,000**, con un tope de ¥30 de ahorro por transacción, "for 60 consecutive days starting from their first transactions" (mismo aviso). Es una ventana promocional, **no** el umbral permanente — ¥1,000 circula en fuentes secundarias como si lo fuera, y no lo es. También explica el caso habitual en que a tu acompañante le cobran y a ti no |
+| Pago único de hasta **200 yuanes inclusive** | Sin comisión de WeChat por una compra con tarjeta extranjera. [Guía oficial](https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html) |
+| Pago único de **más de 200 yuanes** | La tarifa estándar es del 3 % sobre el importe total. Comprueba el coste final antes de pagar. |
+| Primera vinculación de tarjeta internacional en Weixin Pay | Tencent anunció una exención de 90 días, hasta 1.000 yuanes de gasto diario. Consulta las condiciones en tu cuenta. [Tencent](https://www.tencent.com/en-us/articles/2202372.html) |
 | Comisión por transacción en el extranjero del emisor de la tarjeta | Normalmente **1–3%**, fijada por tu banco |
 | Tipo de cambio | Se muestra dentro de la app antes de que confirmes; revisa el importe en RMB mostrado en compras grandes. |
 
@@ -293,7 +286,7 @@ Las pocas causas detrás de casi todos los pagos fallidos con tarjeta extranjera
 
 - **Código QR personal frente a código QR de comercio** — las billeteras con tarjeta extranjera solo pueden pagar a códigos de **comercio**; el código de cobro personal de un vendedor pequeño rechazará tu pago (chinavigators marca "Split bills with friends" y "P2P transfers to contacts" como no disponibles para las cuentas con tarjeta extranjera: "receiving only possible"). Prueba con la otra app (puede que el vendedor tenga allí un código de comercio), pide un código de comercio (商家码) o paga en efectivo.
 - **VPN encendida** — el tráfico de la VPN eleva la puntuación de riesgo de la detección de fraude y puede rechazar un pago sin avisar ("an active VPN causes geographic IP mismatches that trigger fraud detection", chinavigators). Desactiva la VPN para el pago y vuelve a activarla después.
-- **Pago ≥ ¥200 rechazado** — algunos emisores de tarjetas rechazan el recargo del 3%. Divide la cuenta en importes inferiores a ¥200 o cambia a la otra app.
+- **El emisor rechaza la compra**. Comprueba el importe y cualquier solicitud de autorización en la app de tu banco. Consulta al emisor si el problema persiste.
 - **El control de riesgo bloquea sin avisar una tarjeta que antes funcionaba** (reportado por viajeros, no verificado de forma independiente — Shuimu BBS 2026-05-11) — desvincula y vuelve a vincular la tarjeta, prueba la otra plataforma o recurre al efectivo / pago con tarjeta en el terminal.
 - **Fallos en la etapa de configuración** — vinculación de la tarjeta rechazada (llama a tu emisor y avísale primero de tu viaje) o registro de WeChat atascado en el aval por un contacto (consulta la sección de configuración de WeChat Pay más arriba).
 
