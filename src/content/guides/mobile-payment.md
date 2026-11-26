@@ -32,8 +32,8 @@ review:
   auditor: ChinaGuide source review
   page_audit: 2026-11-26
   citation_check: 2026-11-26
-  notes: "Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates."
-description: Check the charge on a linked card, who scans the code and where to ask for help.
+  notes: "Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates. Retained Xing Chen’s 26 November description and Chinese merchant-code prompt when reconciling the concurrent PR update."
+description: Set up Alipay or WeChat Pay with an overseas card. Check the fee at exactly ¥200, see when the 3% fee applies and ask for the right merchant QR code.
 faqs:
   - q: What does it cost to use a linked overseas card?
     a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
@@ -111,6 +111,8 @@ For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai gover
 The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
 
 [www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+
+If scanning opens a personal transfer, ask the cashier for the shop’s merchant payment code: 请问有商家收款码吗？ If the cashier has a scanner, open the payment code in your wallet for them to scan. If the issuer declines a purchase, check your banking app or contact the issuer. If the status is unclear, check your transaction history and confirm with the cashier before trying again. Once a payment has failed, ask whether the merchant accepts your other wallet or cash. [Shanghai’s payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
 ## What if Alipay or WeChat Pay cannot verify my foreign card?
 

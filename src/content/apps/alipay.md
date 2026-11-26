@@ -23,8 +23,8 @@ review:
   auditor: ChinaGuide source review
   page_audit: 2026-11-26
   citation_check: 2026-11-26
-  notes: "Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates."
-description: Find how to pay merchants and check fees and card verification.
+  notes: "Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates. Retained Xing Chen’s 26 November description and Chinese merchant-code prompt when reconciling the concurrent PR update."
+description: Set up Alipay with an overseas card in China. Check the merchant QR code, passport verification and fees for payments up to and above ¥200.
 faqs:
   - q: How do I make a payment at a merchant?
     a: The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
@@ -108,6 +108,8 @@ The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan 
 For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
+
+If scanning opens a personal transfer, ask the cashier for the shop’s merchant payment code: 请问有商家收款码吗？ If the cashier has a scanner, open the payment code in your wallet for them to scan. If the issuer declines a purchase, check your banking app or contact the issuer. If the status is unclear, check your transaction history and confirm with the cashier before trying again. Once a payment has failed, ask whether the merchant accepts your other wallet or cash. [Shanghai’s payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
 ## What if Alipay or WeChat Pay cannot verify my foreign card?
 

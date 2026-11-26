@@ -18,7 +18,7 @@ review:
   page_audit: 2026-11-23
   citation_check: 2026-11-23
   notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados. 26 de noviembre de 2026: sincronización de las condiciones de pago y de la promoción con la fuente inglesa revisada."
-description: Comprueba la verificación del emisor y las condiciones de pago de tu cartera.
+description: ¿Falla un pago en China con Alipay o WeChat Pay? Distingue una compra de una transferencia, pide el código del comercio y comprueba si se ha cobrado.
 faqs:
   - q: ¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?
     a: Vincular una tarjeta extranjera requiere la verificación del emisor. Si falla, contacta con tu banco o con el servicio de atención de la cartera. Las tarjetas admitidas, los límites y las comisiones dependen de la cartera. Consulta las condiciones de tu operación. Si al escanear se abre una transferencia personal, pide el código de pago del comercio o pregunta si el cajero puede escanear tu código de pago. Ante un rechazo, consulta el mensaje del banco. Si el estado no está claro, revisa el historial y confirma con el comercio antes de repetir.
@@ -90,7 +90,7 @@ Si falla el terminal de un comercio, pregunta qué otras formas de pago acepta e
 - ¿Por qué mi pago con Alipay o WeChat Pay sigue fallando en China? — Revisa el historial y el mensaje de la cartera o del banco. Si el cargo está pendiente, pregunta al comercio antes de repetir el pago. [¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?](#qué-hago-si-alipay-o-wechat-pay-no-verifica-mi-tarjeta) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 - ¿Por qué no puedo pagar a un vendedor pequeño o devolverle el dinero a un amigo? — Pregunta al comercio o al proveedor de la cartera por ese cobro concreto. [¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?](#qué-hago-si-alipay-o-wechat-pay-no-verifica-mi-tarjeta) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 - ¿Por qué falla mi pago cuando mi VPN está encendida? — Un fallo por sí solo no identifica su causa. [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
-- ¿Por qué se rechazan los pagos de ¥200 o más? — La comisión publicada y el motivo de un rechazo bancario son cuestiones distintas. [¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?](#cuánto-cuesta-pagar-con-una-tarjeta-extranjera-vinculada) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
+- ¿Por qué se rechazan los pagos de ¥200 o más? — La comisión estándar por una compra de 200 yuanes es cero. Por 201 yuanes es de 6,03 antes de descuentos o comisiones bancarias. El importe por sí solo no explica un rechazo. [¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?](#cuánto-cuesta-pagar-con-una-tarjeta-extranjera-vinculada) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 - Mi tarjeta funcionaba bien y de repente dejó de hacerlo, ¿qué pasó? — Revisa el historial y el mensaje de la cartera o del banco. Si el cargo está pendiente, pregunta al comercio antes de repetir el pago. [¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?](#qué-hago-si-alipay-o-wechat-pay-no-verifica-mi-tarjeta) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 
 ## ¿Qué promoción ofrece Weixin Pay al vincular la primera tarjeta internacional?
@@ -104,3 +104,5 @@ Tencent anunció una exención para quienes vinculen por primera vez una tarjeta
 Tras confirmar que el pago ha fallado, pregunta si aceptan tu otra cartera, efectivo o una tarjeta física. Tener dos carteras ofrece otra opción, pero no garantiza que alguna funcione en todos los comercios.
 
 [Pagos a comercios y transferencias personales](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+
+Si al escanear aparece una transferencia personal, pide el código de cobro del comercio: 请问有商家收款码吗？ Si el cajero tiene lector, puedes mostrarle el código de pago de tu aplicación. Si el banco rechaza la compra, consulta su aviso o contacta con el emisor. Si no sabes si se ha cobrado, revisa el historial y confírmalo con el cajero antes de repetir. Si el pago ha fallado, pregunta si aceptan la otra aplicación o efectivo. [Guía de pagos de Shanghái](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)

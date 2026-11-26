@@ -24,7 +24,7 @@ review:
   page_audit: 2026-11-23
   citation_check: 2026-11-23
   notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados. 26 de noviembre de 2026: sincronización de las condiciones de pago y de la promoción con la fuente inglesa revisada."
-description: Consulta cómo pagar, cuándo puede haber comisión y a quién pedir ayuda.
+description: Configura Alipay o WeChat Pay con una tarjeta extranjera. Comprueba la comisión al pagar 200 yuanes y pide el código de cobro del comercio.
 faqs:
   - q: ¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?
     a: "Según la guía de Shanghái, un pago de hasta 200 CNY con una tarjeta extranjera admitida en Alipay o WeChat Pay normalmente está exento de la comisión de la plataforma. Por encima de 200 CNY se puede cobrar el 3 % del importe total: para 201 CNY serían 6,03 CNY, antes de promociones o cargos del banco. Comprueba el importe antes de confirmar. El umbral de comisión no explica por sí solo un rechazo bancario."
@@ -148,3 +148,5 @@ Tencent anunció una exención para quienes vinculen por primera vez una tarjeta
 Tras confirmar que el pago ha fallado, pregunta si aceptan tu otra cartera, efectivo o una tarjeta física. Tener dos carteras ofrece otra opción, pero no garantiza que alguna funcione en todos los comercios.
 
 [Pagos a comercios y transferencias personales](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+
+Si al escanear aparece una transferencia personal, pide el código de cobro del comercio: 请问有商家收款码吗？ Si el cajero tiene lector, puedes mostrarle el código de pago de tu aplicación. Si el banco rechaza la compra, consulta su aviso o contacta con el emisor. Si no sabes si se ha cobrado, revisa el historial y confírmalo con el cajero antes de repetir. Si el pago ha fallado, pregunta si aceptan la otra aplicación o efectivo. [Guía de pagos de Shanghái](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)

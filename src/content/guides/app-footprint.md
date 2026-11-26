@@ -12,7 +12,7 @@ related:
   - wiki/entities/amap.md
   - wiki/entities/didi.md
   - wiki/entities/trip-com.md
-last_verified: 2026-11-19
+last_verified: 2026-11-26
 verified_against:
   - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
@@ -27,9 +27,9 @@ volatility: medium
 review:
   status: audited
   auditor: ChinaGuide source review
-  page_audit: 2026-11-19
-  citation_check: 2026-11-19
-  notes: Retained statements checked within the scope of the linked publications.
+  page_audit: 2026-11-26
+  citation_check: 2026-11-26
+  notes: Retained statements checked within the scope of the linked publications. The overseas-card fee answer was rechecked on 26 November 2026. Integration review reuses earlier evidence for unchanged app recommendations; fee source is the directly supporting Shanghai page.
 description: Choose tools for the journeys and payments on your itinerary.
 faqs:
   - q: What can I use for English navigation?
@@ -49,10 +49,11 @@ faqs:
       - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
     fact_number: 6
   - q: What does it cost to use a linked overseas card?
-    a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. Check the amount shown at checkout and any separate fees from your issuer.
+    a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
     sources:
       - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
     fact_number: 7
+    checked_at: 2026-11-26
   - q: Which apps should I install for a first trip to China?
     a: Pick the apps that fit your plans. For meals, Meituan (美团) offers delivery and Dianping (大众点评) helps you find restaurants and read reviews. Use Amap (高德地图) for directions, DiDi (滴滴出行) for a ride and Railway 12306 (铁路12306) for trains. WeChat (微信) is useful for messaging. Alipay (支付宝) and WeChat Pay (微信支付) are options for paying merchants.
     sources:
@@ -104,7 +105,7 @@ The Ministry of Commerce lists Alipay, WeChat and DiDi as channels for ordering 
 
 ## What does it cost to use a linked overseas card?
 
-For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. Check the amount shown at checkout and any separate fees from your issuer.
+For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
 
 [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
 

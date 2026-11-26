@@ -20,8 +20,8 @@ review:
   auditor: ChinaGuide source review
   page_audit: 2026-11-26
   citation_check: 2026-11-26
-  notes: "Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates."
-description: Troubleshoot issuer verification and check platform charges before authorizing a payment.
+  notes: "Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates. Retained Xing Chen’s 26 November description and Chinese merchant-code prompt when reconciling the concurrent PR update."
+description: Foreign card linked but a QR payment failed in China? Check the transaction status, ask for a merchant code in Chinese and follow up on a bank decline.
 faqs:
   - q: What if Alipay or WeChat Pay cannot verify my foreign card?
     a: Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction. If scanning opens a personal transfer, ask for the shop’s merchant payment code or ask whether the cashier can scan your wallet’s payment code. For a bank decline, follow the issuer’s message. If the status is unclear, check your transaction history and confirm with the cashier before trying again.
@@ -99,6 +99,8 @@ Shanghai’s guide says foreign credit cards linked to WeChat Pay cannot fund pe
 
 Ask the cashier which merchant code to use or whether another payment method is available. Check the limit shown in your own wallet before a large purchase, and ask your bank about card and foreign transaction fees.
 
+If scanning opens a personal transfer, ask the cashier for the shop’s merchant payment code: 请问有商家收款码吗？ If the cashier has a scanner, open the payment code in your wallet for them to scan. If the issuer declines a purchase, check your banking app or contact the issuer. If the status is unclear, check your transaction history and confirm with the cashier before trying again. Once a payment has failed, ask whether the merchant accepts your other wallet or cash. [Shanghai’s payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+
 ## Travel tip — What to tell the bank or wallet support
 
 Keep the error wording and the time, amount and merchant name from the failed attempt. Check whether the transaction is pending before trying another card. Ask the provider about that transaction while you can still identify the purchase.
@@ -112,7 +114,7 @@ If a shop’s card terminal fails, ask the cashier which payment methods that ch
 - Why does my Alipay or WeChat Pay payment keep failing in China? — Check the transaction record, the merchant code and the message from the wallet or card issuer. If the payment is pending, confirm its status before trying again. [What if Alipay or WeChat Pay cannot verify my foreign card?](#what-if-alipay-or-wechat-pay-cannot-verify-my-foreign-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 - Why can't I pay a small vendor or pay a friend back? — Ask whether the code is for a merchant purchase or a personal transfer. A linked overseas credit card may cover the purchase while the transfer needs a different funding method. [Why can I pay a shop but not send my friend money from the same card?](#why-can-i-pay-a-shop-but-not-send-my-friend-money-from-the-same-card)
 - Why does my payment fail when my VPN is on? — A failed transaction alone does not identify a VPN as the cause. [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
-- Why do payments of ¥200 or more get declined? — A published card fee does not establish why a particular bank declined a payment. [What does it cost to use a linked overseas card?](#what-does-it-cost-to-use-a-linked-overseas-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
+- Why do payments of ¥200 or more get declined? — An eligible merchant payment of ¥200 has no standard wallet fee. The standard fee on ¥201 is ¥6.03 before promotions or bank charges. The amount alone cannot explain a decline. [What does it cost to use a linked overseas card?](#what-does-it-cost-to-use-a-linked-overseas-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 - My card worked fine, then suddenly stopped — what happened? — Check the payment record before retrying and ask the provider about the transaction. [What if Alipay or WeChat Pay cannot verify my foreign card?](#what-if-alipay-or-wechat-pay-cannot-verify-my-foreign-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 
 ## What is the Weixin Pay first-card fee waiver?
