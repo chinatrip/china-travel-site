@@ -1,7 +1,7 @@
 ---
 title: "How to Set Up Alipay in China as a Foreigner (2026)"
 date: 2026-04-30
-last_verified: 2026-11-25
+last_verified: 2026-11-26
 verified_against:
   - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
   - https://global.alipay.com
@@ -23,11 +23,10 @@ review:
   status: audited
   page_audit: 2026-06-12
   citation_check: 2026-07-03
-  notes: "2026-11-25: Scoped verification of the standard merchant fee and the checkout FAQ. Other review dates and scope are unchanged. Earlier review history: 2026-07-03: added a TenPayGo cross-link (related + See Also) and re-verified the anchor payment facts to satisfy pr-lint. The foreign-card binding rule, AMEX-since-Feb-2025, the 0%-under-¥200 / 3%-over fee threshold, and the PBOC per-transaction/annual caps were re-confirmed against the gov.cn April 2024 circular + Beijing May 2025 circular I re-checked on 2026-07-02 for mobile-payment — still current, no reversal. Tour Pass / TourCard legacy detail is unchanged and already sourced to the Bank of Shanghai / render.alipay.com agreements. Did NOT re-audit every practical-tip line this round (those retain the 2026-06-12 page_audit)."
+  notes: "2026-11-26: Verified the foreign-card merchant fee schedule and its source. Earlier review history: 2026-07-03: added a TenPayGo cross-link (related + See Also) and re-verified the anchor payment facts to satisfy pr-lint. The foreign-card binding rule, AMEX-since-Feb-2025, the 0%-under-¥200 / 3%-over fee threshold, and the PBOC per-transaction/annual caps were re-confirmed against the gov.cn April 2024 circular + Beijing May 2025 circular I re-checked on 2026-07-02 for mobile-payment — still current, no reversal. Tour Pass / TourCard legacy detail is unchanged and already sourced to the Bank of Shanghai / render.alipay.com agreements. Did NOT re-audit every practical-tip line this round (those retain the 2026-06-12 page_audit)."
 description: >-
-  Set up Alipay as a foreigner: bind a foreign Visa or Mastercard with no
-  Chinese bank account, passport verification, fees and limits, and Tour Pass.
-  Updated July 2026.
+  Set up Alipay with an overseas card, verify your passport and check payment limits.
+  See how the ¥200 fee threshold works. Fees checked November 2026.
 faqs:
   - q: Can I use Alipay without a Chinese bank account?
     a: >-

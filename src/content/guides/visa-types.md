@@ -1,8 +1,11 @@
 ---
 title: China Visa & Entry Options for Tourists and Visitors
 date: 2026-07-01
-last_verified: 2026-11-20
+last_verified: 2026-11-26
 verified_against:
+  - https://www.nia.gov.cn/n741440/n741577/c1755806/content.html
+  - https://www.nia.gov.cn/n897453/c1806111/content.html
+  - https://english.beijing.gov.cn/contactus/faqs/list/202502/t20250226_4019778.html
   - https://english.www.gov.cn/news/202412/17/content_WS6760ead6c6d0868f4e8ee0c1.html
   - https://english.www.gov.cn/news/202511/04/content_WS69094ae0c6d00ca5f9a07472.html
   - https://english.www.gov.cn/news/202602/15/content_WS6991bc11c6d00ca5f9a092d6.html
@@ -29,7 +32,7 @@ review:
   status: audited
   page_audit: 2026-06-09
   citation_check: 2026-07-16
-  notes: "2026-09-18: Hainan 30-day visa-free count 59 -> 61, acting on recommendation 1 of the 2026-09-17 lint report and the medium finding in /drift-scan 2026-W38. NIA's own Hainan policy page c180637 — already in verified_against and already linked from Section D — now reads verbatim 'Foreign nationals holding ordinary passports from 61 countries may enter and stay within the administrative region of Hainan Province for a maximum of 30 days without a visa', and its content date moved 2025-02-14 -> 2026-08-20 with Kyrgyzstan and Vietnam in the list. Three live locations on this page updated (decision table, Section D body twice including the trailing 'broader than' figure, Section D country note), plus the stale source date 14 February 2025 -> 20 August 2026 in the same sentence — a date that would otherwise have kept pointing readers at an 18-month-old snapshot of a page that has changed. This is the SAME 2026-08-20 notice that moved the 240-hour transit count 55 -> 57 on 2026-09-08: one notice changed two figures and that pass processed only the one its headline emphasised. ALSO SUPERSEDED HERE: the note below asserting 'Two official pages disagree' about whether Kyrgyzstan and Vietnam joined the nationwide unilateral scheme. W38 resolved that in favour of keeping 50 — the Chinese original says 240小时过境免签 and 海南30天入境免签, so they joined transit + Hainan, not the unilateral list, and the English headline had dropped 'Hainan'. The sentence is annotated rather than deleted, since the caution it records was correct at the time and is what kept the 50 from being wrongly changed. SCOPE: the unilateral 30-day figure stays at 50 and the 240-hour transit figure stays at 57 — neither was re-checked today and neither needed to be. last_verified BUMPED to 2026-09-18 for the Hainan anchor only; page_audit and citation_check unchanged. --- 2026-09-08: the 240-hour transit count moved 55 -> 57. NIA's transit page (c183412) was updated 2026-08-20 and now reads verbatim \"China is implementing this policy for nationals of 57 countries\"; Kyrgyzstan and Vietnam are the additions, both in its Asian group (now 9: Brunei, Indonesia, Japan, Kyrgyzstan, Qatar, Singapore, South Korea, UAE, Vietnam). Re-fetched 2026-09-08 and the full list diffed against ours programmatically, not by eye: exactly two additions, zero removals, 40 EU / 2 NA / 4 SA / 2 OC / 9 AS = 57. All five live occurrences on this page updated (FAQ, decision table, section heading, country list, comparison table) plus the source note, which had credited Indonesia with bringing the total to 55 and is now cited to c183412 directly. last_verified BUMPED to 2026-09-08 because the transit anchor genuinely was re-verified today; NOTHING ELSE on this page was re-checked this round and page_audit is unchanged. NOT CHANGED: the unilateral 30-day figure stays at 50. NIA's homepage headlines Kyrgyzstan and Vietnam as joining \"the 240-hour visa-free transit and 30-day visa-free entry program\", but the authoritative unilateral list (c183390) is still dated 2026-02-17, still says 50, and contains neither country. Two official pages appeared to disagree and a headline is not a basis for moving that number. RESOLVED 2026-09-17 by /drift-scan 2026-W38, in favour of keeping 50: NIA's Chinese wording is precise — '新增吉尔吉斯斯坦、越南为240小时过境免签和海南30天入境免签政策适用国家' — so the two countries joined the 240-hour transit scheme and the HAINAN 30-day scheme, not the nationwide unilateral list. The English headline had dropped 'Hainan'. Confirmed independently the same day by Shanghai FAO ('240小时过境免签政策，适用国家+2！（附57国名单）') and Hainan's provincial tourism department ('8月20日起，海南30天入境免签政策适用国家增至61国'). There was never a contradiction. Also added summaries/visa-transit-guide-2026.md to sources: — it described itself in prose as feeding this page while appearing in no machine-readable provenance field, which is why the two drifted apart undetected before 2026-08-18. Found by /drift-scan 2026-W37. --- 2026-07-16 re-verified high-volatility anchors against official sources: unilateral 30-day visa-free = 50 countries (NIA c183390, content 2026-02-17; UK & Canada added 2026-02-17; most valid to 2026-12-31); 240-hour transit = 55 countries / 65 ports / 24 regions (NIA c183412, 2025-07-04; embassy 2024-12-17); Hainan = 59 countries / 30 days (NIA c180637, 2025-02-14). CHANGED: Russia's unilateral visa-free, previously ending 2026-09-14, was extended to 2027-12-31 (MFA spokesperson 2026-05-20) — the 3 body references were corrected. Fixed the transit-policy source URL c156086 (old 72/144-hour page) → c183412 (current 240-hour page) in verified_against and body links. Removed reader-facing internal wiki/summaries citations from the body. Aligned the 240-hour transit FAQ (dropped 'exit through the 65 ports' — NIA only mandates entry through them) with Section C. Did NOT re-audit every line this round (page_audit retains 2026-06-09). Also corrected an internal contradiction: the 240-hour onward-ticket requirement is 'third country or region' (NIA c183412) and Hong Kong/Macau/Taiwan count as valid onward regions — fixed the FAQ and two body lines that wrongly restricted it to foreign countries, aligning with the existing correct TWOV example."
+  notes: "2026-11-26: Rechecked transit eligibility, permitted areas, timing, and registration against the cited official sources. Earlier review: 2026-09-18: Hainan 30-day visa-free count 59 -> 61, acting on recommendation 1 of the 2026-09-17 lint report and the medium finding in /drift-scan 2026-W38. NIA's own Hainan policy page c180637 — already in verified_against and already linked from Section D — now reads verbatim 'Foreign nationals holding ordinary passports from 61 countries may enter and stay within the administrative region of Hainan Province for a maximum of 30 days without a visa', and its content date moved 2025-02-14 -> 2026-08-20 with Kyrgyzstan and Vietnam in the list. Three live locations on this page updated (decision table, Section D body twice including the trailing 'broader than' figure, Section D country note), plus the stale source date 14 February 2025 -> 20 August 2026 in the same sentence — a date that would otherwise have kept pointing readers at an 18-month-old snapshot of a page that has changed. This is the SAME 2026-08-20 notice that moved the 240-hour transit count 55 -> 57 on 2026-09-08: one notice changed two figures and that pass processed only the one its headline emphasised. ALSO SUPERSEDED HERE: the note below asserting 'Two official pages disagree' about whether Kyrgyzstan and Vietnam joined the nationwide unilateral scheme. W38 resolved that in favour of keeping 50 — the Chinese original says 240小时过境免签 and 海南30天入境免签, so they joined transit + Hainan, not the unilateral list, and the English headline had dropped 'Hainan'. The sentence is annotated rather than deleted, since the caution it records was correct at the time and is what kept the 50 from being wrongly changed. SCOPE: the unilateral 30-day figure stays at 50 and the 240-hour transit figure stays at 57 — neither was re-checked today and neither needed to be. last_verified BUMPED to 2026-09-18 for the Hainan anchor only; page_audit and citation_check unchanged. --- 2026-09-08: the 240-hour transit count moved 55 -> 57. NIA's transit page (c183412) was updated 2026-08-20 and now reads verbatim \"China is implementing this policy for nationals of 57 countries\"; Kyrgyzstan and Vietnam are the additions, both in its Asian group (now 9: Brunei, Indonesia, Japan, Kyrgyzstan, Qatar, Singapore, South Korea, UAE, Vietnam). Re-fetched 2026-09-08 and the full list diffed against ours programmatically, not by eye: exactly two additions, zero removals, 40 EU / 2 NA / 4 SA / 2 OC / 9 AS = 57. All five live occurrences on this page updated (FAQ, decision table, section heading, country list, comparison table) plus the source note, which had credited Indonesia with bringing the total to 55 and is now cited to c183412 directly. last_verified BUMPED to 2026-09-08 because the transit anchor genuinely was re-verified today; NOTHING ELSE on this page was re-checked this round and page_audit is unchanged. NOT CHANGED: the unilateral 30-day figure stays at 50. NIA's homepage headlines Kyrgyzstan and Vietnam as joining \"the 240-hour visa-free transit and 30-day visa-free entry program\", but the authoritative unilateral list (c183390) is still dated 2026-02-17, still says 50, and contains neither country. Two official pages appeared to disagree and a headline is not a basis for moving that number. RESOLVED 2026-09-17 by /drift-scan 2026-W38, in favour of keeping 50: NIA's Chinese wording is precise — '新增吉尔吉斯斯坦、越南为240小时过境免签和海南30天入境免签政策适用国家' — so the two countries joined the 240-hour transit scheme and the HAINAN 30-day scheme, not the nationwide unilateral list. The English headline had dropped 'Hainan'. Confirmed independently the same day by Shanghai FAO ('240小时过境免签政策，适用国家+2！（附57国名单）') and Hainan's provincial tourism department ('8月20日起，海南30天入境免签政策适用国家增至61国'). There was never a contradiction. Also added summaries/visa-transit-guide-2026.md to sources: — it described itself in prose as feeding this page while appearing in no machine-readable provenance field, which is why the two drifted apart undetected before 2026-08-18. Found by /drift-scan 2026-W37. --- 2026-07-16 re-verified high-volatility anchors against official sources: unilateral 30-day visa-free = 50 countries (NIA c183390, content 2026-02-17; UK & Canada added 2026-02-17; most valid to 2026-12-31); 240-hour transit = 55 countries / 65 ports / 24 regions (NIA c183412, 2025-07-04; embassy 2024-12-17); Hainan = 59 countries / 30 days (NIA c180637, 2025-02-14). CHANGED: Russia's unilateral visa-free, previously ending 2026-09-14, was extended to 2027-12-31 (MFA spokesperson 2026-05-20) — the 3 body references were corrected. Fixed the transit-policy source URL c156086 (old 72/144-hour page) → c183412 (current 240-hour page) in verified_against and body links. Removed reader-facing internal wiki/summaries citations from the body. Aligned the 240-hour transit FAQ (dropped 'exit through the 65 ports' — NIA only mandates entry through them) with Section C. Did NOT re-audit every line this round (page_audit retains 2026-06-09). Also corrected an internal contradiction: the 240-hour onward-ticket requirement is 'third country or region' (NIA c183412) and Hong Kong/Macau/Taiwan count as valid onward regions — fixed the FAQ and two body lines that wrongly restricted it to foreign countries, aligning with the existing correct TWOV example."
 description: >-
   China visa and entry options in 2026: 30-day visa-free for 50 countries,
   240-hour transit-free at 65 ports for US citizens, and the tourist L visa.
@@ -51,23 +54,16 @@ faqs:
       required.
   - q: What is the 240-hour transit-free policy?
     a: >-
-      It lets eligible travelers from 57 countries transit China for up to 240
-      hours (10 days) without a visa, provided they enter through one of the 65
-      qualifying ports, stay within the 24 permitted provincial-level regions,
-      and hold an onward ticket to a third country or region.
+      Travelers with ordinary passports from the 57 eligible countries and a confirmed onward ticket to a third country or region can apply for up to 240 hours of visa-free transit. Enter through a designated port and stay within the permitted areas of the 24 participating regions.
   - q: How long must my passport be valid to enter China?
     a: >-
-      For a visa application your passport should be valid for at least six
-      months and have at least one blank visa page. For the 240-hour transit
-      scheme, embassies generally advise at least three months of remaining
-      validity — confirm the exact requirement with your nearest Chinese embassy
-      or consulate.
+      For a tourist visa, check the document list at the consulate where you apply. For 240-hour transit, your ordinary passport must be valid for at least three months on entry. You must also meet the entry requirements of your onward destination.
 category: guide
 ---
 
 # China Visa & Entry Options for Tourists and Visitors
 
-> **Policy changes frequently.** The transit rules below were rechecked on 2026-11-20. **Before booking, confirm your eligibility, ports, and permitted stay areas with the [National Immigration Administration (NIA)](https://en.nia.gov.cn) or your nearest Chinese embassy or consulate.**
+> Before booking, check your nationality, entry port and each stop against the [National Immigration Administration’s transit policy](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html). Transit conditions checked on 26 November 2026.
 
 ---
 
@@ -151,8 +147,8 @@ Albania, Argentina, Australia, Austria, Belarus, Belgium, Bosnia-Herzegovina, Br
 
 ### Requirements — all must be met
 1. **Onward ticket:** Confirmed ticket with assigned seat and departure date to a **third country or region** (not China, not your origin country if returning via same route). Departing within 240 hours.
-2. **Passport validity:** Your ordinary passport must have at least three months of validity remaining at entry, and you must meet the entry requirements of your onward destination. See the [NIA notice](https://www.nia.gov.cn/n897453/c1751080/content.html).
-3. **Digital arrival card:** As of November 2025, complete the arrival card at [s.nia.gov.cn](https://s.nia.gov.cn) within 72 hours before boarding. Paper cards still accepted on arrival if you cannot complete online.
+2. **Passport validity.** Your ordinary passport must have at least three months of validity remaining at entry, and you must meet the entry requirements of your onward destination. [Official requirements](https://english.beijing.gov.cn/contactus/faqs/list/202502/t20250226_4019778.html)
+3. **Arrival card.** If your trip requires one, use the free official service before arrival or complete it on arrival using port equipment or a paper form. [NIA instructions](https://www.nia.gov.cn/n741440/n741577/c1755806/content.html)
 4. **Entry through eligible port:** Must enter through one of the 65 designated ports (see below).
 5. **Stay within permitted zones:** Limit your itinerary to the designated areas below, including city or prefecture limits where applicable.
 
@@ -192,7 +188,7 @@ There is no pre-approval; you activate the transit status at immigration:
 4. You must depart China before your 240-hour window closes — track the expiry time carefully.
 
 ### 240-hour clock calculation
-The 240-hour window starts at **00:00 China time on the day after entry**. If you enter on Monday at 18:00, the clock starts on Tuesday at 00:00 and the full 240 hours end at **00:00 on Friday of the following week** (the midnight that ends Thursday). Check the expiry on your permit and book your departure before it.
+The 240-hour window starts at **00:00 China time on the day after entry**. If you enter on Monday at 18:00, the clock starts on Tuesday at 00:00 and the full 240 hours end at **00:00 on Friday of the following week** (the midnight that ends Thursday). Check the expiry on your permit and book your departure before it. [Official timing rule](https://english.beijing.gov.cn/contactus/faqs/list/202502/t20250226_4019778.html)
 
 ### Critical restrictions
 - You **cannot** extend the 240-hour period
@@ -330,7 +326,7 @@ Processing takes 7–10 working days; your passport is held during review — yo
 
 2. **Misidentifying your nationality's eligibility:** Do not assume your country is on the unilateral visa-free list because a neighboring country is. The list is specific. Check NIA or your embassy, not travel blogs.
 
-3. **Passport validity:** Chinese consulates generally require at least 6 months validity for a visa application, and advise at least 3 months remaining for the transit scheme. Check both your passport and any dependent/family member passports before booking.
+3. **Passport validity.** For 240-hour transit, check that each traveler’s ordinary passport has at least three months of validity remaining on entry.
 
 4. **Leaving the permitted stay area:** Some participating provinces have city or prefecture limits. Check every stop in your 240-hour itinerary against the [official stay-area table](https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm).
 
@@ -386,9 +382,8 @@ Visa policy for China changes frequently. Verify before booking travel.
 ## What happens at immigration when entering China?
 
 ### Digital arrival card (pre-arrival)
-- Complete the arrival card online at [s.nia.gov.cn](https://s.nia.gov.cn) within **72 hours before boarding**
-- Paper cards are still accepted on arrival if you cannot complete online
-- Applies to all entry types (visa, visa-free, TWOV)
+- If your trip requires an arrival card, you can fill it in before you arrive using the [free official service](https://s.nia.gov.cn/ArrivalCardFillingPC/).
+- You can also use port equipment or complete a paper form on arrival. [NIA instructions](https://www.nia.gov.cn/n741440/n741577/c1755806/content.html)
 
 ### At the airport on arrival
 1. Pass immigration (present passport, onward ticket if TWOV, completed arrival card)
@@ -400,7 +395,7 @@ Visa policy for China changes frequently. Verify before booking travel.
 - **All foreigners must register their address with local police within 24 hours of arrival** at each new location
 - Hotels and hostels handle this automatically — they scan your passport at check-in (takes 5-10 minutes)
 - You receive a registration form/receipt — **keep it** (police may ask for it; needed for visa extensions)
-- If staying in private accommodation (Airbnb, with friends/family): you must go to the local police station to register in person
+- For a private stay, you or your host can register online through the NIA 12367 channels nationwide or in person at the local police station within 24 hours of moving in. [NIA notice](https://www.nia.gov.cn/n897453/c1806111/content.html)
 - Documents needed for private registration: passport, visa, host's ID card (身份证), and proof of residence (lease or property certificate)
 - Required information: name, passport number, visa type, entry date, address, host information
 - If your passport is replaced (lost/stolen/expired) while in China, you must re-register with your new passport
