@@ -24,7 +24,7 @@ review:
   auditor: ChinaGuide source review
   page_audit: 2026-11-23
   citation_check: 2026-11-23
-  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados." Payment conditions and checkout steps rechecked on 26 November 2026.
+  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados. El 26 de noviembre de 2026 se revisaron las condiciones de pago y los pasos para comprobar el cobro."
 description: Configura Alipay o WeChat Pay con una tarjeta extranjera. Comprueba la comisión al pagar 200 yuanes y pide el código de cobro del comercio.
 faqs:
   - q: ¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?
