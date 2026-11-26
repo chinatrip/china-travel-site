@@ -1,8 +1,10 @@
 ---
 title: "How to Use WeChat Pay in China as a Foreigner (2026)"
 date: 2026-04-30
-last_verified: 2026-07-03
+last_verified: 2026-11-26
 verified_against:
+  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
+  - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
   - https://www.wechat.com
   - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
   - https://www.dragontrail.com/resources/blog/how-to-get-a-wechat-account-from-overseas
@@ -21,7 +23,7 @@ review:
   status: audited
   page_audit: 2026-06-09
   citation_check: 2026-07-03
-  notes: "2026-07-03: added a TenPayGo cross-link (related + a payments-only alternative note) and re-verified the anchor payment facts to satisfy pr-lint. The foreign-card binding rule, the 0%-under-¥200 / 3%-over fee threshold, and the PBOC per-transaction/annual caps were re-confirmed against the gov.cn April 2024 circular + Beijing May 2025 circular that I re-checked on 2026-07-02 for mobile-payment — still current, no reversal. The contact-vouching thresholds remain community/guide-reported (Dragon Trail) and are already hedged in-body as indicative. The PayPal × TenPay Global integration (2026-05-27) is unchanged. Did NOT re-audit every mini-program listing this round (those retain the 2026-06-09 page_audit)."
+  notes: "2026-11-26: Verified the foreign-card merchant fee schedule and its source. Earlier review history: 2026-07-03: added a TenPayGo cross-link (related + a payments-only alternative note) and re-verified the anchor payment facts to satisfy pr-lint. The foreign-card binding rule, the 0%-under-¥200 / 3%-over fee threshold, and the PBOC per-transaction/annual caps were re-confirmed against the gov.cn April 2024 circular + Beijing May 2025 circular that I re-checked on 2026-07-02 for mobile-payment — still current, no reversal. The contact-vouching thresholds remain community/guide-reported (Dragon Trail) and are already hedged in-body as indicative. The PayPal × TenPay Global integration (2026-05-27) is unchanged. Did NOT re-audit every mini-program listing this round (those retain the 2026-06-09 page_audit)."
 description: >-
   WeChat is essential in China for messaging, payments, and mini-programs: how
   foreigners set up WeChat Pay, bind a foreign card, and use 2026 PayPal
@@ -72,9 +74,11 @@ WeChat (Tencent) is a super-app combining messaging, social networking, payments
 
 | Situation | Fee |
 |---|---|
-| Single payment under ¥200 | 0% WeChat surcharge |
-| Single payment ¥200 or over | **3%** surcharge on the full amount |
-| Card FX fee | 1–3% (set by your bank) |
+| Eligible foreign-card merchant payment of ¥200 or less | No standard WeChat Pay platform fee |
+| Eligible foreign-card merchant payment above ¥200 | Standard fee of **3%** on the full payment |
+| Card issuer fees | Separate fees may apply, depending on your card |
+
+See the [Ministry of Commerce payment guide](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) for the standard fee. If you link an international card to Weixin Pay for the first time, the fee waiver runs for 90 consecutive calendar days from your first transaction. It covers up to ¥1,000 of eligible spending per day. Check the offer in your wallet. [Tencent’s announcement](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
 
 PBOC regulatory cap: ~¥36,000 per transaction for verified accounts; ~¥360,000 annual. Check your actual limit in-app: Wallet → Pay → Settings → Daily Limit.
 
