@@ -1,0 +1,292 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { itemsForChecklist } from '../lib/checklist-items.mjs';
+const { zh = false } = Astro.props;
+const allItems = itemsForChecklist(zh);
+import { buildItemList } from '../lib/item-list.mjs';
+
+// ItemList of the published guide/app pages this checklist's static overview
+// links to, in the order they appear in the prose. Every URL here is a real,
+// audited page that the visitor can reach from this page — so the schema
+// describes what's actually rendered, not an aspirational set. A HowTo would
+// be the wrong type: the page is a curated reference list, not literal
+// sequential steps, and Google retired HowTo rich results.
+const checklistItemList = buildItemList(zh ? '来华行前清单' : 'China Trip Preparation Checklist', [
+  '/guides/visa-types/',
+  '/guides/tibet-permits/',
+  '/apps/alipay/',
+  '/apps/wechat/',
+  '/guides/mobile-payment/',
+  '/guides/sim-card/',
+  '/apps/amap/',
+  '/guides/accommodation/',
+].map((path) => zh ? '/zh' + path : path));
+---
+
+<BaseLayout title={zh ? "来华行前清单" : "China Readiness Checklist"} description={zh ? "按入境方式、目的地和出发日期生成行前清单，准备签证、支付、网络和交通。" : "Personalized pre-trip checklist for China: visa, payments, apps, connectivity, and more \u2014 based on your nationality, dates, and destinations."}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+    <script type="application/ld+json" set:html={JSON.stringify(checklistItemList)} />
+
+    <h1 class="text-3xl sm:text-4xl font-bold text-secondary mb-2">{zh ? "来华行前清单" : "China Readiness Checklist"}</h1>
+    <p class="text-muted text-lg mb-8">{zh ? "选择入境方式、目的地和关注事项，生成适合本次行程的清单。" : "Tell us about your trip and we'll generate a personalized preparation checklist."}</p>
+
+    <!-- Form -->
+    <div id="form-section" class="bg-white rounded-xl border border-gray-200 p-6 mb-8 shadow-sm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Nationality -->
+        <div>
+          <label for="nationality" class="block text-sm font-medium text-gray-700 mb-1">{zh ? "根据护照选择入境方式" : "Your nationality"}</label>
+          <select id="nationality" class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+            <option value="">{zh ? "请选择入境方式…" : "Select country..."}</option>
+            <option value="visa-free-30">{zh ? "符合 30 天单方面免签条件（如英国、法国、德国、澳大利亚护照）" : "UK, France, Germany, Australia, etc. (30-day visa-free)"}</option>
+            <option value="transit-240">{zh ? "符合 240 小时过境免签条件（含符合行程要求的美国护照持有人）" : "USA (240-hour transit only, no visa-free)"}</option>
+            <option value="visa-required">{zh ? "其他，需要提前办理签证" : "Other (visa required)"}</option>
+          </select>
+        </div>
+
+        <!-- Departure date -->
+        <div>
+          <label for="departure" class="block text-sm font-medium text-gray-700 mb-1">{zh ? "出发日期" : "Departure date"}</label>
+          <input type="date" id="departure" class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" />
+        </div>
+
+        <!-- Cities -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">{zh ? "目的地（可多选）" : "Destinations (select all)"}</label>
+          <div class="flex flex-wrap gap-2">
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="beijing" class="city-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "北京" : "Beijing"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="shanghai" class="city-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "上海" : "Shanghai"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="chengdu" class="city-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "成都" : "Chengdu"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="guangzhou" class="city-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "广州" : "Guangzhou"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="xian" class="city-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "西安" : "Xi'an"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="tibet" class="city-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "西藏" : "Tibet"}</label>
+          </div>
+        </div>
+
+        <!-- Concerns -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">{zh ? "关注事项（可多选）" : "Main concerns"}</label>
+          <div class="flex flex-wrap gap-2">
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="connectivity" class="concern-check rounded border-gray-300 text-primary focus:ring-primary/50" checked /> {zh ? "上网" : "Internet"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="payment" class="concern-check rounded border-gray-300 text-primary focus:ring-primary/50" checked /> {zh ? "支付" : "Payment"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="transport" class="concern-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "交通" : "Transport"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="accommodation" class="concern-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "住宿" : "Hotels"}</label>
+            <label class="inline-flex items-center gap-1.5 text-sm"><input type="checkbox" value="health" class="concern-check rounded border-gray-300 text-primary focus:ring-primary/50" /> {zh ? "健康" : "Health"}</label>
+          </div>
+        </div>
+      </div>
+
+      <button id="generate-btn" class="mt-6 w-full sm:w-auto px-6 py-2.5 bg-primary text-white font-medium rounded-lg hover:bg-red-700 transition-colors">
+        {zh ? "生成我的清单" : "Generate My Checklist"}
+      </button>
+    </div>
+
+    <!-- Static overview (always-visible HTML so the page is indexable without JS) -->
+    <section aria-labelledby="checklist-overview-heading" class="mb-8">
+      <h2 id="checklist-overview-heading" class="text-xl font-semibold text-secondary mb-3">{zh ? "这份清单包含哪些准备事项？" : "What this China travel checklist covers"}</h2>
+      {zh ? (
+        <div class="text-sm text-muted space-y-3">
+          <p>先核对<a href="/zh/guides/visa-types/">赴华签证或免签条件</a>和旅行证件。如果要去西藏，请提前咨询<a href="/zh/guides/tibet-permits/">进藏旅游许可</a>。</p>
+          <p>出发前可以开通<a href="/zh/apps/alipay/">支付宝</a>或<a href="/zh/apps/wechat/">微信支付</a>，了解<a href="/zh/guides/mobile-payment/">外卡费用和备用付款方式</a>。再选好<a href="/zh/guides/sim-card/">手机上网方案</a>，用<a href="/zh/apps/amap/">高德地图</a>保存目的地，并确认<a href="/zh/guides/accommodation/">住宿及登记安排</a>。</p>
+        </div>
+      ) : (<>
+      <p class="text-sm text-muted mb-3">
+        Preparing for a trip to China takes more setup than most destinations, and the order matters. This China
+        travel checklist walks you through every pre-departure step: confirming whether you qualify for visa-free
+        entry — 50 countries currently qualify for 30-day unilateral visa-free entry to mainland China, see our
+        <a href="/guides/visa-types/" class="text-primary hover:underline">visa types guide</a> for the current NIA
+        list — checking that your passport is valid for at least six months, and arranging a
+        <a href="/guides/tibet-permits/" class="text-primary hover:underline">Tibet Travel Permit</a> if Lhasa is on
+        your itinerary.
+      </p>
+      <p class="text-sm text-muted">
+        Payments come next: download <a href="/apps/alipay/" class="text-primary hover:underline">Alipay</a> or
+        <a href="/apps/wechat/" class="text-primary hover:underline">WeChat Pay</a> and link a Visa or Mastercard
+        before you fly, and carry a little cash for vendors that don't take mobile payments — our
+        <a href="/guides/mobile-payment/" class="text-primary hover:underline">mobile payment guide</a> shows which
+        method works where. For connectivity, a
+        foreign <a href="/guides/sim-card/" class="text-primary hover:underline">eSIM</a> bypasses the Great Firewall
+        without a VPN, while a local SIM needs a VPN installed before arrival — and since Google Maps doesn't work in
+        China, install <a href="/apps/amap/" class="text-primary hover:underline">Amap</a> for navigation. Round
+        things out with essential apps (DiDi for ride-hailing, 12306 for train tickets),
+        <a href="/guides/accommodation/" class="text-primary hover:underline">accommodation</a> checks — not every
+        hotel can host foreign guests — and health basics like travel insurance and emergency numbers. Use the form
+        above to generate a personalized version based on your nationality, dates, and destinations.
+      </p>
+      </>)}
+    </section>
+
+    <!-- Results -->
+    <div id="results-section" class="hidden">
+      <!-- Progress bar -->
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-48 h-2 bg-gray-200 rounded-full overflow-hidden">
+            <div id="progress-bar" class="h-full bg-primary rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <span id="progress-text" class="text-sm text-muted">{zh ? "已完成 0 / 0 项" : "0 / 0 completed"}</span>
+        </div>
+        <button id="reset-btn" class="text-sm text-muted hover:text-primary transition-colors">{zh ? "重置" : "Reset"}</button>
+      </div>
+
+      <!-- Checklist items rendered here -->
+      <div id="checklist-container"></div>
+    </div>
+  </div>
+
+  <script define:vars={{ allItems, zh }}>
+  (function() {
+    const STORAGE_KEY = 'chinaguide_checklist';
+
+    // Keep internal links on the canonical trailing-slash form (avoids a 307 on click).
+    const withSlash = (u) => {
+      if (!u || !u.startsWith('/')) return u;
+      const i = u.search(/[#?]/);
+      const path = i === -1 ? u : u.slice(0, i);
+      const rest = i === -1 ? '' : u.slice(i);
+      if (path.endsWith('/') || path.split('/').pop().includes('.')) return u;
+      return path + '/' + rest;
+    };
+
+    const categoryLabels = zh ? {
+      visa: '🛂 签证与入境', connectivity: '📶 上网与通信', payment: '💳 支付准备', apps: '📱 实用应用',
+      transport: '🚄 交通', accommodation: '🏨 住宿', health: '🏥 健康与安全',
+    } : {
+      visa: '🛂 Visa & Entry',
+      connectivity: '📶 Internet & Connectivity',
+      payment: '💳 Payment Setup',
+      apps: '📱 Essential Apps',
+      transport: '🚄 Transportation',
+      accommodation: '🏨 Accommodation',
+      health: '🏥 Health & Safety'
+    };
+
+    const categoryOrder = ['visa', 'connectivity', 'payment', 'apps', 'transport', 'accommodation', 'health'];
+
+    function getFormData() {
+      const nationality = document.getElementById('nationality').value;
+      const departure = document.getElementById('departure').value;
+      const cities = Array.from(document.querySelectorAll('.city-check:checked')).map(el => el.value);
+      const concerns = Array.from(document.querySelectorAll('.concern-check:checked')).map(el => el.value);
+      return { nationality, departure, cities, concerns };
+    }
+
+    function filterItems(data) {
+      return allItems.filter(item => {
+        const cond = item.conditions;
+        if (!cond) return true;
+        if (cond.nationalities && !cond.nationalities.includes(data.nationality)) return false;
+        if (cond.concerns && !cond.concerns.some(c => data.concerns.includes(c))) return false;
+        if (cond.cities && !cond.cities.some(c => data.cities.includes(c))) return false;
+        return true;
+      });
+    }
+
+    function getDaysUntil(dateStr) {
+      if (!dateStr) return null;
+      const diff = (new Date(dateStr) - new Date()) / (1000 * 60 * 60 * 24);
+      return Math.ceil(diff);
+    }
+
+    function loadChecked() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; } catch { return {}; }
+    }
+
+    function saveChecked(checked) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(checked));
+    }
+
+    function updateProgress(items, checked) {
+      const total = items.length;
+      const done = items.filter(i => checked[i.id]).length;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+      document.getElementById('progress-bar').style.width = pct + '%';
+      document.getElementById('progress-text').textContent = zh ? '已完成 ' + done + ' / ' + total + ' 项' : done + ' / ' + total + ' completed';
+    }
+
+    function renderChecklist(items, data) {
+      const container = document.getElementById('checklist-container');
+      const checked = loadChecked();
+      const daysUntil = getDaysUntil(data.departure);
+      container.innerHTML = '';
+
+      const grouped = {};
+      items.forEach(item => {
+        if (!grouped[item.category]) grouped[item.category] = [];
+        grouped[item.category].push(item);
+      });
+
+      categoryOrder.forEach(cat => {
+        const catItems = grouped[cat];
+        if (!catItems || catItems.length === 0) return;
+
+        const section = document.createElement('div');
+        section.className = 'mb-6';
+        section.innerHTML = '<h3 class="text-lg font-semibold text-secondary mb-3">' + categoryLabels[cat] + '</h3>';
+
+        const list = document.createElement('div');
+        list.className = 'space-y-2';
+
+        catItems.forEach(item => {
+          const isChecked = checked[item.id] || false;
+          const isUrgent = item.priority === 'high' && daysUntil !== null && daysUntil < 14;
+
+          const div = document.createElement('div');
+          div.className = 'flex items-start gap-3 p-3 rounded-lg border transition-colors ' +
+            (isChecked ? 'bg-gray-50 border-gray-100' : 'bg-white border-gray-200');
+
+          div.innerHTML =
+            '<input type="checkbox" class="mt-1 rounded border-gray-300 text-primary focus:ring-primary/50 checklist-item" data-id="' + item.id + '"' + (isChecked ? ' checked' : '') + ' />' +
+            '<div class="flex-1 min-w-0">' +
+              '<div class="flex items-center gap-2">' +
+                '<span class="text-sm font-medium ' + (isChecked ? 'line-through text-gray-400' : 'text-gray-900') + '">' + item.title + '</span>' +
+                (isUrgent && !isChecked ? '<span class="text-xs px-1.5 py-0.5 bg-red-100 text-red-700 rounded font-medium">' + (zh ? '优先办理' : 'Urgent') + '</span>' : '') +
+              '</div>' +
+              '<p class="text-xs text-muted mt-0.5">' + item.description + '</p>' +
+            '</div>' +
+            (item.link ? '<a href="' + withSlash(item.link) + '" class="shrink-0 text-xs text-primary hover:underline font-medium mt-1">' + (zh ? '指南' : 'Guide') + ' &rarr;</a>' : '');
+
+          list.appendChild(div);
+        });
+
+        section.appendChild(list);
+        container.appendChild(section);
+      });
+
+      // Attach checkbox listeners
+      container.querySelectorAll('.checklist-item').forEach(cb => {
+        cb.addEventListener('change', function() {
+          const id = this.dataset.id;
+          const checked = loadChecked();
+          checked[id] = this.checked;
+          saveChecked(checked);
+          renderChecklist(items, data);
+        });
+      });
+
+      updateProgress(items, checked);
+      document.getElementById('results-section').classList.remove('hidden');
+    }
+
+    // Generate button
+    document.getElementById('generate-btn').addEventListener('click', function() {
+      const data = getFormData();
+      if (!data.nationality) {
+        alert(zh ? '请先选择入境方式。' : 'Please select your nationality.');
+        return;
+      }
+      const items = filterItems(data);
+      renderChecklist(items, data);
+      document.getElementById('results-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    // Reset button
+    document.getElementById('reset-btn').addEventListener('click', function() {
+      localStorage.removeItem(STORAGE_KEY);
+      const data = getFormData();
+      const items = filterItems(data);
+      renderChecklist(items, data);
+    });
+  })();
+  </script>
+</BaseLayout>

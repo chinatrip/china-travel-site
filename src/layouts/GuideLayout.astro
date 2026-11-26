@@ -7,7 +7,7 @@ import ShareButtons from '../components/ShareButtons.astro';
 import { parseRelated } from '../lib/related.mjs';
 import { filterExternalSources, formatSourceLabel } from '../lib/trust-signals.mjs';
 import { SUPPORT_CONTACT_POINT } from '../lib/home-schema.mjs';
-import { t } from '../lib/i18n.mjs';
+import { t, localeHome } from '../lib/i18n.mjs';
 import { outboundRel } from '../lib/partner-links.mjs';
 
 interface Props {
@@ -32,7 +32,7 @@ const { title, description, date, lastVerified, verifiedBy, verifiedAgainst, vol
 
 // Visible verifier byline — falls back to the team byline so every page
 // carries an accountable name even before per-page verified_by lands (#38).
-const displayVerifiedBy = verifiedBy || 'ChinaGuide Editorial Team';
+const displayVerifiedBy = verifiedBy || (lang === 'zh-CN' ? 'ChinaGuide 编辑团队' : 'ChinaGuide Editorial Team');
 
 // Public sources for the "Sources & verification" section. Internal provenance
 // entries (raw/…, wiki/…) are filtered out; pages without external sources
@@ -43,9 +43,11 @@ const externalSources = filterExternalSources(verifiedAgainst);
 // entries pointing at unpublished wiki pages are skipped (with a build-time warning),
 // self-links are dropped, and duplicate routes are rendered once.
 const isPublished = ({ data }: { data: { status: string } }) => data.status === 'audited';
-const [publishedGuides, publishedApps] = await Promise.all([
+const [publishedGuides, publishedApps, zhGuides, zhApps] = await Promise.all([
   getCollection('guides', isPublished),
   getCollection('apps', isPublished),
+  lang === 'zh-CN' ? getCollection('guidesZh', isPublished) : [],
+  lang === 'zh-CN' ? getCollection('appsZh', isPublished) : [],
 ]);
 const entriesByCollection = { guides: publishedGuides, apps: publishedApps };
 
@@ -64,7 +66,7 @@ const relatedLinks: RelatedLink[] = [];
 for (const wikiPath of related ?? []) {
   const parsed = parseRelated(wikiPath);
   if (!parsed) continue; // summaries/raw/malformed — intentionally no route
-  if (parsed.route === currentRoute || seenRoutes.has(parsed.route)) continue;
+  if (parsed.route === currentRoute.replace(/^\/zh(?=\/)/, '') || seenRoutes.has(parsed.route)) continue;
   const entry = entriesByCollection[parsed.collection].find((e) => e.id === parsed.id);
   if (!entry) {
     // Slug typo or unpublished wiki page — surface it at build time instead of losing the link silently.
@@ -72,15 +74,17 @@ for (const wikiPath of related ?? []) {
     continue;
   }
   seenRoutes.add(parsed.route);
+  const translation = (parsed.collection === 'guides' ? zhGuides : zhApps).find((e) => e.id === parsed.id);
+  const data = translation?.data ?? entry.data;
   relatedLinks.push({
-    href: parsed.route,
-    title: entry.data.title,
-    description: entry.data.description,
-    lastVerified: entry.data.last_verified,
+    href: translation ? '/zh' + parsed.route : parsed.route,
+    title: data.title + (lang === 'zh-CN' && !translation ? '（英文）' : ''),
+    description: data.description,
+    lastVerified: data.last_verified,
   });
 }
 
-const dateLocale = lang === 'es' ? 'es-ES' : 'en-US';
+const dateLocale = lang === 'es' ? 'es-ES' : lang;
 function formatDate(dateStr: string): string {
   const d = new Date(dateStr);
   if (isNaN(d.getTime())) return dateStr;
@@ -91,8 +95,8 @@ const formattedDate = lastVerified ? formatDate(lastVerified) : undefined;
 const categoryLabel = t(lang, category === 'app' ? 'essentialApps' : 'travelGuides');
 // Translated pages have no localized listing page yet, so their breadcrumb
 // category + home links point at the /es/ hub instead of the English listings.
-const homeHref = lang === 'es' ? '/es/' : '/';
-const categoryHref = lang === 'es' ? '/es/' : (category === 'app' ? '/apps/' : '/guides/');
+const homeHref = localeHome(lang);
+const categoryHref = lang === 'es' ? '/es/' : homeHref + (category === 'app' ? 'apps/' : 'guides/');
 
 function toISODate(dateStr: string): string {
   const d = new Date(dateStr);
@@ -230,7 +234,7 @@ const faqSchema = hasFaqs
     )}
 
     {externalSources.length > 0 && (
-      <section class="mt-12 pt-8 border-t border-gray-200" aria-label="Sources and verification">
+      <section class="mt-12 pt-8 border-t border-gray-200" aria-label={t(lang, 'sourcesHeading')}>
         <details class="group">
           <summary class="cursor-pointer text-lg font-semibold text-secondary list-none flex items-center gap-2 [&::-webkit-details-marker]:hidden">
             <svg class="w-4 h-4 text-muted transition-transform group-open:rotate-90" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
@@ -258,7 +262,7 @@ const faqSchema = hasFaqs
               ))}
             </ul>
             <p class="text-muted">
-              {t(lang, 'editorialPre')}<a href="/editorial-policy/" class="text-primary hover:underline">{t(lang, 'editorialLink')}</a>{t(lang, 'editorialPost')}
+              {t(lang, 'editorialPre')}<a href={lang === 'zh-CN' ? '/zh/editorial-policy/' : '/editorial-policy/'} class="text-primary hover:underline">{t(lang, 'editorialLink')}</a>{t(lang, 'editorialPost')}
             </p>
           </div>
         </details>

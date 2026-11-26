@@ -1,43 +1,44 @@
 ---
+const zh = Astro.url.pathname.startsWith('/zh/');
 const year = new Date().getFullYear();
 ---
 
 <footer class="bg-secondary text-white mt-16">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-    <h2 class="sr-only">Site footer</h2>
+    <h2 class="sr-only">{zh ? '页脚' : "Site footer"}</h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       <div>
         <h3 class="font-bold text-lg mb-3">ChinaGuide.ai</h3>
         <p class="text-gray-300 text-sm leading-relaxed">
-          Practical, source-verified travel guides for foreigners visiting China, maintained by the ChinaGuide Editorial Team.
+          {zh ? 'ChinaGuide 编辑团队为入境旅客撰写和核验实用旅行指南。' : "Practical, source-verified travel guides for foreigners visiting China, maintained by the ChinaGuide Editorial Team."}
         </p>
       </div>
 
-      <nav aria-label="Quick links">
-        <h3 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-3">Quick Links</h3>
+      <nav aria-label={zh ? '常用链接' : "Quick links"}>
+        <h3 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-3">{zh ? '常用链接' : "Quick Links"}</h3>
         <ul class="space-y-2 text-sm">
-          <li><a href="/guides/" class="text-gray-300 hover:text-white transition-colors">Travel Guides</a></li>
-          <li><a href="/apps/" class="text-gray-300 hover:text-white transition-colors">Essential Apps</a></li>
-          <li><a href="/checklist/" class="text-gray-300 hover:text-white transition-colors">Pre-Trip Checklist</a></li>
-          <li><a href="/guides/visa-types/" class="text-gray-300 hover:text-white transition-colors">Visa Information</a></li>
-          <li><a href="/guides/mobile-payment/" class="text-gray-300 hover:text-white transition-colors">Mobile Payment</a></li>
+          <li><a href={zh ? '/zh/guides/' : '/guides/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '旅行指南' : "Travel Guides"}</a></li>
+          <li><a href={zh ? '/zh/apps/' : '/apps/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '实用应用' : "Essential Apps"}</a></li>
+          <li><a href={zh ? '/zh/checklist/' : '/checklist/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '行前清单' : "Pre-Trip Checklist"}</a></li>
+          <li><a href={zh ? '/zh/guides/visa-types/' : '/guides/visa-types/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '签证与入境' : "Visa Information"}</a></li>
+          <li><a href={zh ? '/zh/guides/mobile-payment/' : '/guides/mobile-payment/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '移动支付' : "Mobile Payment"}</a></li>
         </ul>
       </nav>
 
-      <nav aria-label="About ChinaGuide.ai">
-        <h3 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-3">About</h3>
+      <nav aria-label={zh ? '关于 ChinaGuide.ai' : "About ChinaGuide.ai"}>
+        <h3 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-3">{zh ? '关于我们' : "About"}</h3>
         <p class="text-gray-300 text-sm leading-relaxed mb-3">
-          Every guide is source-checked — against official documentation wherever it exists — and shows its verification date. Read how we work:
+          {zh ? '每篇指南均列明核验日期，并优先采用官方资料。了解我们的编辑方法。' : "Every guide is source-checked — against official documentation wherever it exists — and shows its verification date. Read how we work:"}
         </p>
         <ul class="space-y-2 text-sm">
-          <li><a href="/about/" class="text-gray-300 hover:text-white transition-colors">About ChinaGuide.ai</a></li>
-          <li><a href="/editorial-policy/" class="text-gray-300 hover:text-white transition-colors">Editorial Policy</a></li>
+          <li><a href={zh ? '/zh/about/' : '/about/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '关于 ChinaGuide.ai' : "About ChinaGuide.ai"}</a></li>
+          <li><a href={zh ? '/zh/editorial-policy/' : '/editorial-policy/'} class="text-gray-300 hover:text-white transition-colors">{zh ? '编辑政策' : "Editorial Policy"}</a></li>
         </ul>
       </nav>
     </div>
 
     <div class="border-t border-gray-600 mt-8 pt-6 text-center text-gray-400 text-sm">
-      &copy; {year} ChinaGuide.ai. Maintained by the ChinaGuide Editorial Team.
+      &copy; {year} ChinaGuide.ai. {zh ? '由 ChinaGuide 编辑团队维护。' : 'Maintained by the ChinaGuide Editorial Team.'}
     </div>
   </div>
 </footer>

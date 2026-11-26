@@ -75,3 +75,8 @@
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
 }
+
+/* Allow a wide fare table to scroll independently on small screens. */
+html[lang="zh-CN"] .prose { overflow-wrap: anywhere; }
+html[lang="zh-CN"] .prose table { display: block; overflow-x: auto; }
+html[lang="zh-CN"] .prose :is(th, td) { min-width: 6em; }

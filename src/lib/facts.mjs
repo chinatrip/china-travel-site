@@ -44,12 +44,7 @@ export function staleAfter(verifiedAt, volatility) {
   return date.toISOString().slice(0, 10);
 }
 
-/** Collection -> public route base. */
-function routeBase(collection) {
-  if (collection === 'apps') return 'apps';
-  if (collection === 'guidesEs') return 'es/guides';
-  return 'guides';
-}
+import { contentLocales, routeBase } from './content-locales.mjs';
 
 export function pageUrl(collection, slug) {
   return `${SITE}/${routeBase(collection)}/${slug}/`;
@@ -125,10 +120,12 @@ export function buildFacts(entry, collection) {
   const confidence = confidenceOf(data);
   const sources = Array.isArray(data.verified_against) ? data.verified_against : [];
   const faqs = Array.isArray(data.faqs) ? data.faqs : [];
+  const { lang, section } = contentLocales[collection];
+  const idPrefix = lang === 'zh-CN' ? `${lang}.${section}.` : '';
   return faqs
     .filter((faq) => faq && typeof faq.q === 'string' && typeof faq.a === 'string')
     .map((faq, index) => ({
-      id: `${entry.id}.faq.${index + 1}`,
+      id: `${idPrefix}${entry.id}.faq.${index + 1}`,
       type: 'faq',
       question: faq.q,
       claim: faq.a,
@@ -154,7 +151,7 @@ export function buildPageModel(entry, collection) {
     site: SITE,
     collection,
     slug: entry.id,
-    lang: collection === 'guidesEs' ? 'es' : 'en',
+    lang: contentLocales[collection].lang,
     title: data.title ?? null,
     tldr: buildTldr(data, body),
     description: data.description ?? null,
@@ -223,6 +220,7 @@ export function buildFactDetail(model, factId) {
     page: {
       slug: model.slug,
       collection: model.collection,
+      lang: model.lang,
       title: model.title,
       url: model.url,
       json_url: model.json_url,

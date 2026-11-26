@@ -44,8 +44,8 @@ test('alternatesFor returns null for untranslated English-only pages', () => {
   // The whole no-regression guarantee: pages with no translation get no
   // hreflang mechanism at all, so their head is untouched. (accommodation is
   // not part of the Spanish pilot set.)
-  assert.equal(alternatesFor('/guides/accommodation/'), null);
-  assert.equal(alternatesFor('/apps/alipay/'), null);
+  assert.equal(alternatesFor('/404/'), null);
+  assert.equal(alternatesFor('/apps/unpublished/'), null);
 });
 
 test('alternatesFor emits a reciprocal set for a translated page', () => {
@@ -61,7 +61,7 @@ test('alternatesFor emits a reciprocal set for a translated page', () => {
 test('alternatesFor maps a translated guide to its /es/ counterpart both ways', () => {
   const en = alternatesFor('/guides/visa-types/');
   const es = alternatesFor('/es/guides/visa-types/');
-  const expected = { en: '/guides/visa-types/', es: '/es/guides/visa-types/', 'x-default': '/guides/visa-types/' };
+  const expected = { en: '/guides/visa-types/', es: '/es/guides/visa-types/', 'zh-CN': '/zh/guides/visa-types/', 'x-default': '/guides/visa-types/' };
   assert.deepEqual(Object.fromEntries(en.map((a) => [a.hreflang, a.path])), expected);
   assert.deepEqual(Object.fromEntries(es.map((a) => [a.hreflang, a.path])), expected);
 });
@@ -116,4 +116,15 @@ test('every published ES guide is registered in TRANSLATIONS (reciprocal hreflan
     [],
     `ES pages without a TRANSLATIONS entry (no reciprocal hreflang): ${missing.join(', ')}`,
   );
+});
+
+test('Chinese links resolve by publication state and preserve their fragments', async () => {
+  const { default: plugin } = await import('../src/plugins/remark-chinese-links.mjs');
+  const link = (url) => ({ type: 'link', url, children: [{ type: 'text', value: '说明' }] });
+  const nodes = [link('/guides/visa-types/#签证'), link('/zh/guides/future/'), link('https://www.nia.gov.cn/')];
+  plugin()({ type: 'root', children: nodes }, { data: { astro: { frontmatter: { lang: 'zh-CN' } } } });
+  assert.equal(decodeURI(nodes[0].url), '/zh/guides/visa-types/#签证');
+  assert.equal(nodes[1].url, '/guides/future/');
+  assert.equal(nodes[1].children.at(-1).value, '（英文）');
+  assert.equal(nodes[2].url, 'https://www.nia.gov.cn/');
 });

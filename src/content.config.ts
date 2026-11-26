@@ -24,6 +24,7 @@ const contentSchema = z.object({
   // is re-verified. See src/lib/i18n.mjs + scripts/check-translation-freshness.mjs.
   lang: z.string().optional(),
   source_en: z.string().optional(),
+  source_hash: z.string().optional(),
   source_last_verified: dateOrString.optional(),
   review: z.object({
     status: z.string().optional(),
@@ -52,4 +53,10 @@ const guidesEs = defineCollection({
   schema: contentSchema,
 });
 
-export const collections = { guides, apps, guidesEs };
+const guidesZh = defineCollection({
+  loader: glob({ base: './src/content/guides/zh', pattern: '*.md' }), schema: contentSchema,
+});
+const appsZh = defineCollection({
+  loader: glob({ base: './src/content/apps/zh', pattern: '*.md' }), schema: contentSchema,
+});
+export const collections = { guides, apps, guidesEs, guidesZh, appsZh };

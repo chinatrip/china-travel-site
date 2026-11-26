@@ -9,6 +9,7 @@
 // returns view-ready rows. Date formatting matches GuideLayout's `formatDate`
 // (en-US "Jun 9, 2026") so /updates/ and every guide header read identically.
 
+import { contentLocales, routeBase } from './content-locales.mjs';
 import { filterExternalSources, formatSourceLabel } from './trust-signals.mjs';
 
 /**
@@ -34,8 +35,8 @@ function toISODate(value) {
  * @param {string} isoDate YYYY-MM-DD
  * @returns {string} e.g. 'Jun 9, 2026'
  */
-function toDisplayDate(isoDate) {
-  return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString('en-US', {
+function toDisplayDate(isoDate, locale) {
+  return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString(locale, {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
@@ -75,7 +76,7 @@ function toDisplayDate(isoDate) {
  * @param {{ limit?: number }} [options]
  * @returns {VerifiedEntry[]}
  */
-export function resolveRecentlyVerified(entries, { limit } = {}) {
+export function resolveRecentlyVerified(entries, { limit, locale = 'en-US' } = {}) {
   if (!Array.isArray(entries)) return [];
 
   const rows = [];
@@ -92,9 +93,9 @@ export function resolveRecentlyVerified(entries, { limit } = {}) {
 
     rows.push({
       title: typeof data.title === 'string' ? data.title : '',
-      url: `/${collection}/${routeKey}/`,
+      url: `/${contentLocales[collection] ? routeBase(collection) : collection}/${routeKey}/`,
       isoDate,
-      displayDate: toDisplayDate(isoDate),
+      displayDate: toDisplayDate(isoDate, locale),
       sources: filterExternalSources(data.verified_against).map((url) => ({
         url,
         label: formatSourceLabel(url),

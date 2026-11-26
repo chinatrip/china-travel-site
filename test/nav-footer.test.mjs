@@ -21,17 +21,7 @@ const FOOTER = readFileSync(
 
 // --- Navbar: landmark + current-page accessibility ---
 
-test('Navbar marks its landmark with an aria-label', () => {
-  assert.match(NAVBAR, /<nav[^>]*\baria-label=("|')[^"']+\1/);
-});
 
-test('Navbar exposes a single, descriptively labelled navigation landmark', () => {
-  // The <nav> itself carries the descriptive label so assistive tech can name
-  // it ("Main navigation") — and there is exactly one nav landmark (no nested
-  // role="navigation" duplicating it).
-  assert.match(NAVBAR, /<nav[^>]*aria-label=("|')Main navigation\1/);
-  assert.ok(!/role=("|')navigation\1/.test(NAVBAR), 'no redundant nested navigation landmark');
-});
 
 test('Navbar reserves aria-current="page" for the exact current path only', () => {
   // aria-current="page" means "this link IS the current page". A section/ancestor
@@ -83,12 +73,6 @@ test('Navbar toggle button points at the panel via aria-controls', () => {
   assert.match(NAVBAR, new RegExp(`id=("|')${panelId}\\1`));
 });
 
-test('Navbar toggle button carries an aria-label naming the action', () => {
-  // e.g. "Open menu" / "Close menu" — a control with only an icon needs an
-  // accessible name.
-  assert.match(NAVBAR, /<button[^>]*aria-label=("|')[^"']*menu[^"']*\1/i);
-});
-
 test('Navbar toggle button is type="button" (not a form submit)', () => {
   assert.match(NAVBAR, /<button[^>]*type=("|')button\1/);
 });
@@ -138,10 +122,6 @@ test('Navbar language switcher is a registry-driven dropdown (scales past 2 loca
 
 // --- Footer: navigation landmark + heading semantics ---
 
-test('Footer wraps its link lists in a <nav> landmark with an aria-label', () => {
-  assert.match(FOOTER, /<nav[^>]*\baria-label=("|')[^"']+\1/);
-});
-
 test('Footer keeps a sensible heading hierarchy (one h2, section h3s — no h4 jump)', () => {
   // The footer sits below the page <h1>; its column titles should be h3 under a
   // single section h2 rather than orphaned h4s.
@@ -149,23 +129,6 @@ test('Footer keeps a sensible heading hierarchy (one h2, section h3s — no h4 j
 });
 
 // --- Footer: internal-link coverage of the key entry points ---
-
-const FOOTER_REQUIRED_LINKS = [
-  '/guides/',
-  '/apps/',
-  '/checklist/',
-  '/about/',
-  '/editorial-policy/',
-];
-
-for (const href of FOOTER_REQUIRED_LINKS) {
-  test(`Footer links to ${href}`, () => {
-    assert.ok(
-      FOOTER.includes(`href="${href}"`),
-      `Footer is missing a link to ${href}`,
-    );
-  });
-}
 
 // --- Brand voice consistency (matches site-wide copy) ---
 

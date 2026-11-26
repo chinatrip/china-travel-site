@@ -16,11 +16,7 @@
 
 // Translated collections render under a locale prefix, so the route cannot be
 // derived from the collection name alone.
-const ROUTES = new Map([
-  ['guides', (slug) => `/guides/${slug}/`],
-  ['apps', (slug) => `/apps/${slug}/`],
-  ['guidesEs', (slug) => `/es/guides/${slug}/`],
-]);
+import { contentLocales, routeBase } from './content-locales.mjs';
 
 /**
  * Normalize a frontmatter date (string or Date — YAML auto-parses unquoted
@@ -62,11 +58,11 @@ export function buildLastmodMap(entries) {
   for (const entry of entries ?? []) {
     if (!entry || typeof entry !== 'object') continue;
     const { collection, slug } = entry;
-    const route = ROUTES.get(collection);
+    const route = contentLocales[collection];
     if (!route || typeof slug !== 'string' || slug === '') continue;
     const lastmod = resolveLastmod(entry);
     if (!lastmod) continue;
-    map.set(route(slug), lastmod);
+    map.set(`/${routeBase(collection)}/${slug}/`, lastmod);
   }
   return map;
 }
