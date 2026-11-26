@@ -1,8 +1,10 @@
 ---
 title: Mobile payments with Alipay and WeChat Pay
 date: 2026-11-19
-last_verified: 2026-11-23
+last_verified: 2026-11-26
 verified_against:
+  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
+  - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://www.12306.cn/en/faq.html
@@ -31,14 +33,15 @@ review:
   auditor: ChinaGuide source review
   page_audit: 2026-11-23
   citation_check: 2026-11-23
-  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
-description: Check the charge on a linked card, who scans the code and where to ask for help.
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. Payment conditions and checkout steps rechecked on 26 November 2026.
+description: Set up Alipay or WeChat Pay with an overseas card. Check the fee at exactly ¥200, see when the 3% fee applies and ask for the right merchant QR code.
 faqs:
   - q: What does it cost to use a linked overseas card?
-    a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. Check the amount shown at checkout and any separate fees from your issuer.
+    a: "On an eligible Alipay or WeChat Pay merchant purchase with a linked overseas card, the standard platform fee is zero up to and including ¥200. Above ¥200 it is 3% of the full purchase, so the standard fee on ¥201 is ¥6.03. Promotions can reduce it. Check the total in the wallet and any separate fee your card issuer charges."
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+      - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
     fact_number: 5
+    checked_at: 2026-11-26
     aliases:
       - q: How much does it cost to pay with a foreign card on Alipay or WeChat Pay?
         fact_number: 3
@@ -92,15 +95,17 @@ reader_question_numbers:
 
 ## What does it cost to use a linked overseas card?
 
-For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. Check the amount shown at checkout and any separate fees from your issuer.
+On an eligible Alipay or WeChat Pay merchant purchase with a linked overseas card, the standard platform fee is zero up to and including ¥200. Above ¥200 it is 3% of the full purchase, so the standard fee on ¥201 is ¥6.03. Promotions can reduce it. Check the total in the wallet and any separate fee your card issuer charges. [Ministry of Commerce payment guide](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html)
 
-[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
+If you link an international card to Weixin Pay for the first time, Tencent offers a fee waiver for 90 consecutive calendar days starting with your first transaction, on up to ¥1,000 of eligible spending per day. Check the offer shown in your wallet. [Tencent’s offer](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
 
 ## How do I make a payment at a merchant?
 
 The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
 
 [www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+
+If scanning opens a personal transfer, ask the cashier for the shop’s merchant payment code: 请问有商家收款码吗？ If the cashier has a scanner, open the payment code in your wallet for them to scan. If the issuer declines a purchase, check your banking app or contact the issuer. If the status is unclear, check your transaction history and confirm with the cashier before trying again. Once a payment has failed, ask whether the merchant accepts your other wallet or cash. [Shanghai’s payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
 ## What if Alipay or WeChat Pay cannot verify my foreign card?
 

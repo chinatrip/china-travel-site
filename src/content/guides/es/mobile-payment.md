@@ -1,11 +1,13 @@
 ---
 title: Pagos con Alipay y WeChat Pay en China
 date: 2026-11-19
-last_verified: 2026-11-23
+last_verified: 2026-11-26
 lang: es
 source_en: guides/mobile-payment
-source_last_verified: 2026-11-23
+source_last_verified: 2026-11-26
 verified_against:
+  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
+  - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
   - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://www.12306.cn/en/faq.html
@@ -22,14 +24,15 @@ review:
   auditor: ChinaGuide source review
   page_audit: 2026-11-23
   citation_check: 2026-11-23
-  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados."
-description: Consulta cómo pagar, cuándo puede haber comisión y a quién pedir ayuda.
+  notes: "Retained statements checked within the scope of the linked publications. El 20 de noviembre de 2026 se revisó el consejo de viaje añadido. Revisión del 23 de noviembre de 2026: correcciones del informe PR-131, con alcance limitado a los cambios documentados." Payment conditions and checkout steps rechecked on 26 November 2026.
+description: Configura Alipay o WeChat Pay con una tarjeta extranjera. Comprueba la comisión al pagar 200 yuanes y pide el código de cobro del comercio.
 faqs:
   - q: ¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?
-    a: Según la guía de Shanghái, un pago de hasta 200 CNY con una tarjeta extranjera admitida en Alipay o WeChat Pay normalmente está exento de la comisión de la plataforma. Por encima de 200 CNY se puede cobrar el 3 % del importe total. Comprueba lo que aparece antes de confirmar y las comisiones de tu banco.
+    a: "En una compra en un comercio que acepte tu tarjeta extranjera vinculada a Alipay o WeChat Pay, la comisión estándar de la plataforma es cero hasta 200 yuanes inclusive. Por encima de 200 yuanes es el 3 % del importe total. Por ejemplo, la comisión sobre 201 yuanes es de 6,03 yuanes antes de descuentos. Comprueba el total en la aplicación y las comisiones de tu banco."
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+      - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
     fact_number: 5
+    checked_at: 2026-11-26
     aliases:
       - q: ¿Cuánto cuesta pagar con una tarjeta extranjera en Alipay o WeChat Pay?
         fact_number: 3
@@ -73,15 +76,17 @@ reader_question_numbers:
 
 ## ¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?
 
-Según la guía de Shanghái, un pago de hasta 200 CNY con una tarjeta extranjera admitida en Alipay o WeChat Pay normalmente está exento de la comisión de la plataforma. Por encima de 200 CNY se puede cobrar el 3 % del importe total. Comprueba lo que aparece antes de confirmar y las comisiones de tu banco.
+En una compra en un comercio que acepte tu tarjeta extranjera vinculada a Alipay o WeChat Pay, la comisión estándar de la plataforma es cero hasta 200 yuanes inclusive. Por encima de 200 yuanes es el 3 % del importe total. Por ejemplo, la comisión sobre 201 yuanes es de 6,03 yuanes antes de descuentos. Comprueba el total en la aplicación y las comisiones de tu banco. [Guía de pagos del Ministerio de Comercio](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html)
 
-[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
+Si vinculas por primera vez una tarjeta internacional a Weixin Pay, la exención de Tencent dura 90 días naturales consecutivos desde tu primera transacción y cubre hasta 1.000 yuanes de gasto diario que cumpla las condiciones. Consulta la oferta en la aplicación. [Condiciones de Tencent](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
 
 ## ¿Quién escanea el código de pago?
 
 La guía del Ministerio de Comercio describe dos opciones. Puedes escanear el código de cobro del comercio o mostrar el código de pago de tu propia cartera para que lo escaneen. Comprueba el comercio y el importe antes de autorizar el pago.
 
 [www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+
+Si al escanear aparece una transferencia personal, pide el código de cobro del comercio: 请问有商家收款码吗？ Si el cajero tiene lector, puedes mostrarle el código de pago de tu aplicación. Si el banco rechaza la compra, consulta su aviso o contacta con el emisor. Si no sabes si se ha cobrado, revisa el historial y confírmalo con el cajero antes de repetir. Si el pago ha fallado, pregunta si aceptan la otra aplicación o efectivo. [Guía de pagos de Shanghái](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
 ## ¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?
 
