@@ -203,7 +203,7 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      # pull_request → review only the diff (default cap 25, plenty for a PR).
+      # pull_request → review only the diff (40 pages covers a complete locale).
       # workflow_dispatch → `--all` reviews EVERY content page, so the cap must
       # stay comfortably above the content-file count or the "full-site" scan
       # silently isn't. It has already been wrong once: the cap was 40 while the
@@ -223,7 +223,7 @@ jobs:
         env:
           GITHUB_BASE_REF: ${{ github.base_ref }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
-          SEO_REVIEW_MAX_FILES: ${{ github.event_name == 'workflow_dispatch' && '200' || '25' }}
+          SEO_REVIEW_MAX_FILES: ${{ github.event_name == 'workflow_dispatch' && '200' || '40' }}
 
       # Keep the report as an artifact: workflow_dispatch has no PR to comment on,
       # and the step summary cannot be retrieved via the API after the run.

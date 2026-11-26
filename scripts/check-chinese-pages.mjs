@@ -63,6 +63,9 @@ for (const page of chinese) {
   const model = json(new URL(page.json_url).pathname);
   const html = elements(route);
   const source = json(new URL(page.json_url.replace('/zh/', '/')).pathname);
+  const prose = html.find(n => attr(n, 'class')?.split(/\s+/).includes('prose'));
+  assert.ok(prose, route);
+  assert.doesNotMatch(text(prose), /\*\*/, route + ' contains an unrendered bold delimiter');
   assert.equal(model.lang, 'zh-CN');
   assert.equal(model.facts.length, source.facts.length, route);
   assert.equal(model.last_verified, source.last_verified, route);
