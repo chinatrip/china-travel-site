@@ -1,11 +1,11 @@
 ---
 title: Mobile Payment for Foreign Visitors (Alipay, WeChat Pay)
 date: 2026-06-15
-last_verified: 2026-11-23
+last_verified: 2026-11-26
 verified_against:
   - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
-  - https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html
-  - https://www.tencent.com/en-us/articles/2202372.html
+  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
+  - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
   - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
   - https://english.beijing.gov.cn/specials/paymentservices/news/202505/t20250528_4100629.html
   - https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html
@@ -44,7 +44,7 @@ review:
   status: audited
   page_audit: 2026-06-15
   citation_check: 2026-07-02
-  notes: "2026-11-23 scoped verification of merchant payments, personal transfers, the inclusive ¥200 threshold and the Weixin Pay first-card promotion. Sources are linked beside the updated guidance. Other topics retain their prior review dates. Earlier review history: 2026-09-18: added the 60-day new-user fee waiver and moved the WeChat fee rows onto a newer official source. Recommendation 3 of the 2026-09-17 lint report, which found this page — the one that owns the fee tables — lagging behind its own troubleshooting sibling after PR #83. That PR fixed payment-failures.md and overshot: it cited the 2026-03-26 Beijing notice and carried the 60-day waiver, while this page still cited only the May-2025 circular and did not mention the waiver at all. A reader who lands on the fee page rather than the troubleshooting page learned neither. Fixing one copy of an asymmetric pair created the asymmetry in the other direction, and no numeric check sees it because both pages agree on every number. ADDED: a third row for the promotional window — 0% on daily sub-¥1,000 transactions for 60 consecutive days from first use, capped at ¥30 saved per transaction, quoted from the 2026-03-26 notice, and flagged explicitly as a promotion rather than the standing threshold because ¥1,000 circulates in secondary sources as if it were. UPDATED: the under-¥200 row now quotes the 2026-03-26 wording verbatim and states that the threshold is PER TRANSACTION, which the May-2025 citation did not establish. The May-2025 circular is kept as the earlier record. SCOPE: WeChat rows only. The Alipay fee table is untouched — it already carried the correct hedge that Alipay publishes no fee schedule of its own, which is the distinction payment-failures.md was missing before #83. Limit tables, Tour Pass fees and refund windows were NOT re-verified; last_verified BUMPED to 2026-09-18 for the WeChat fee anchor only, page_audit and citation_check unchanged. --- 2026-07-17: Added two reader-facing sections per traveler feedback — (1) a 'Which payment method works where?' scenario matrix grounded in the existing Quick Decision / 'Where Mobile Pay Doesn't Work' / PBOC-mandate content (no new claims), and (2) an 'Is it safe to link a foreign card?' section framing card-linking as pay-as-you-go authorization rather than a stored balance, with device-bound security described as a layer not a guarantee (consistent with the Lost Phone section) and binding a foreign card recommended over opening a domestic account. No new external source added; other sections not re-verified this round; page_audit unchanged. --- 2026-07-02: focused re-verify with the TenPayGo addition — re-confirmed anchor Tier-1 facts (gov.cn April 2024 $5,000/$50,000 caps + foreign-card POS mandate; ¥200/3% threshold via the Beijing May 2025 circular); no policy reversal since the 2026-06-15 audit. Limit tables, refund windows, and failure modes retain their 2026-06-15 page_audit."
+  notes: "2026-11-26: Checked the merchant payment and fee guidance against the cited sources, including fallback instructions. Earlier review history: 2026-11-23 scoped verification of merchant payments, personal transfers, the inclusive ¥200 threshold and the Weixin Pay first-card promotion. Sources are linked beside the updated guidance. Other topics retain their prior review dates. Earlier review history: 2026-09-18: added the 60-day new-user fee waiver and moved the WeChat fee rows onto a newer official source. Recommendation 3 of the 2026-09-17 lint report, which found this page — the one that owns the fee tables — lagging behind its own troubleshooting sibling after PR #83. That PR fixed payment-failures.md and overshot: it cited the 2026-03-26 Beijing notice and carried the 60-day waiver, while this page still cited only the May-2025 circular and did not mention the waiver at all. A reader who lands on the fee page rather than the troubleshooting page learned neither. Fixing one copy of an asymmetric pair created the asymmetry in the other direction, and no numeric check sees it because both pages agree on every number. ADDED: a third row for the promotional window — 0% on daily sub-¥1,000 transactions for 60 consecutive days from first use, capped at ¥30 saved per transaction, quoted from the 2026-03-26 notice, and flagged explicitly as a promotion rather than the standing threshold because ¥1,000 circulates in secondary sources as if it were. UPDATED: the under-¥200 row now quotes the 2026-03-26 wording verbatim and states that the threshold is PER TRANSACTION, which the May-2025 citation did not establish. The May-2025 circular is kept as the earlier record. SCOPE: WeChat rows only. The Alipay fee table is untouched — it already carried the correct hedge that Alipay publishes no fee schedule of its own, which is the distinction payment-failures.md was missing before #83. Limit tables, Tour Pass fees and refund windows were NOT re-verified; last_verified BUMPED to 2026-09-18 for the WeChat fee anchor only, page_audit and citation_check unchanged. --- 2026-07-17: Added two reader-facing sections per traveler feedback — (1) a 'Which payment method works where?' scenario matrix grounded in the existing Quick Decision / 'Where Mobile Pay Doesn't Work' / PBOC-mandate content (no new claims), and (2) an 'Is it safe to link a foreign card?' section framing card-linking as pay-as-you-go authorization rather than a stored balance, with device-bound security described as a layer not a guarantee (consistent with the Lost Phone section) and binding a foreign card recommended over opening a domestic account. No new external source added; other sections not re-verified this round; page_audit unchanged. --- 2026-07-02: focused re-verify with the TenPayGo addition — re-confirmed anchor Tier-1 facts (gov.cn April 2024 $5,000/$50,000 caps + foreign-card POS mandate; ¥200/3% threshold via the Beijing May 2025 circular); no policy reversal since the 2026-06-15 audit. Limit tables, refund windows, and failure modes retain their 2026-06-15 page_audit."
 description: "Set up Alipay and WeChat Pay with an overseas card. See which QR payments work, the fee at exactly ¥200 and how to check the total before you pay."
 faqs:
   - q: >-
@@ -56,9 +56,9 @@ faqs:
       Pay — no Chinese bank account or Chinese SIM needed. You register with
       your own foreign mobile number.
   - q: "Why does my Alipay or WeChat Pay payment keep failing in China?"
-    a: "Check what the checkout screen asks you to do. For a personal transfer, ask for the shop’s merchant code. For a merchant purchase, select your linked card and follow any bank approval prompt. If the issuer declines the payment, check with your bank."
+    a: "A linked overseas card can pay for eligible merchant purchases. If scanning opens a personal transfer, ask for the merchant payment code. If the bank declines a purchase, check its message. If the status is unclear, check your transaction history and confirm with the cashier before trying again."
   - q: "How much does it cost to pay with a foreign card on Alipay or WeChat Pay?"
-    a: "At exactly ¥200 the standard wallet fee is zero. Above ¥200 the standard fee is 3% of the full payment. An eligible promotion can reduce it. Check the total shown in the app and any separate fee your card issuer charges."
+    a: "For an eligible merchant purchase with a linked overseas card, the standard wallet fee is zero on a single payment of ¥200 or less. Above ¥200 the standard fee is 3% of the full payment. An eligible promotion can reduce it. Check the total shown in the app and any separate fee your card issuer charges."
   - q: Should I still bring cash to China?
     a: >-
       Mobile pay is accepted almost everywhere, but carry ¥200-500 in small
@@ -92,7 +92,7 @@ Foreign cards behave differently by venue. This maps everyday situations to what
 | Where you're paying | Alipay / WeChat Pay + foreign card | Foreign card at POS / tap | Cash |
 |---|---|---|---|
 | Big stores, chains, sit-down restaurants (scan a QR) | ✅ | ⚠️ larger malls & hotels | ✅ |
-| Street stalls, small vendors | ⚠️ merchant QR only — a personal collect code will refuse | ❌ | ✅ safest |
+| Street stalls, small vendors | ⚠️ Check the scan result. If it opens a personal transfer, ask for the shop’s merchant payment code. | ❌ | ✅ safest |
 | Older street-hail taxis | ⚠️ many have no working QR | ❌ | ✅ |
 | DiDi ride-hailing | ✅ paid inside the app | ❌ | — |
 | Metro, Tier-1 cities (Beijing, Shanghai, etc.) | ✅ via the metro mini-program QR | ⚠️ some gates take foreign contactless tap — see [[wiki/concepts/transportation.md]] | ✅ ticket machine |
@@ -159,7 +159,7 @@ Two different numbers govern what you can spend, and they are easy to confuse:
 
 | Fee | Note |
 |---|---|
-| Single payment **up to and including ¥200** | No Alipay platform fee on an eligible foreign-card merchant payment. [Government payment guide](https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html) |
+| Single payment **up to and including ¥200** | No standard Alipay platform fee on an eligible foreign-card merchant payment. [Ministry of Commerce payment guide](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) |
 | Single payment **above ¥200** | Standard Alipay fee of 3% on the full payment. Check the displayed fee before confirming. |
 | Card-issuer foreign-transaction fee | Typically **1–3%**, set by your bank — not Alipay (trip.com Alipay guide) |
 | FX rate | Shown in-app before you confirm each payment — check the displayed amount for large purchases. |
@@ -202,9 +202,9 @@ Same two-number distinction as Alipay (regulatory ceiling vs. your account limit
 
 | Fee | Note |
 |---|---|
-| Single payment **up to and including ¥200** | No WeChat platform fee on an eligible foreign-card merchant payment. [Government payment guide](https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html) |
+| Single payment **up to and including ¥200** | No standard WeChat Pay platform fee on an eligible foreign-card merchant payment. [Ministry of Commerce payment guide](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) |
 | Single payment **above ¥200** | Standard WeChat fee of 3% on the full payment. Check the displayed fee before confirming. |
-| **First-time international-card users on Weixin Pay** | Tencent announced a 90-day fee waiver on eligible spending up to ¥1,000 per day. Check the offer shown in your wallet. [Tencent’s announcement](https://www.tencent.com/en-us/articles/2202372.html) |
+| **First-time international-card users on Weixin Pay** | If you link an international card to Weixin Pay for the first time, the fee waiver runs for 90 consecutive calendar days from your first transaction. It covers up to ¥1,000 of eligible spending per day. Check the offer in your wallet. [Tencent’s announcement](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/) |
 | Card-issuer foreign-transaction fee | Typically **1–3%**, set by your bank |
 | FX rate | Shown in-app before you confirm — check the displayed RMB amount for large purchases. |
 
@@ -233,12 +233,12 @@ Foreign-card-bound accounts have lower receive limits than mainland-resident acc
 
 ## How do QR-code payments work in China?
 
-Two distinct QR flows confuse first-time visitors:
+Alipay and WeChat Pay support two ways to pay a merchant:
 
-- **Scan-to-pay** (you scan the merchant's QR with your phone): default at large stores, restaurants, attractions — there is a static QR code posted or shown on a screen.
-- **Be scanned** (you show your phone's payment QR for the merchant to scan with their device): default at small vendors, taxis, market stalls — no static QR exists.
+- **Scan the merchant’s code** and check that the app opens a merchant purchase before selecting your card.
+- **Show your payment code** if the merchant has a scanner. Use the code from the wallet’s payment screen.
 
-Both apps support both flows. If a small vendor doesn't see a QR for you to scan, open the **payment / pay** button in the app to show your personal QR for them to scan instead.
+See the examples in [Shanghai’s payment guide](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html).
 
 ## Can I use Apple Pay, Google Pay, or PayPal in China?
 
@@ -287,7 +287,7 @@ Some merchants at covered venues may claim the POS machine "doesn't work" or pro
 
 ## How do I make sure I can always pay in China?
 
-Foreign users occasionally experience payment failures due to card verification issues, daily transaction limits, or network problems. Having a backup payment method (second app, cash ¥200-500, or physical card) is recommended. When Alipay fails, WeChat Pay almost always works (and vice versa) — with both apps set up, nearly every merchant accepts at least one of them.
+Once you have confirmed the payment failed, ask the merchant whether they accept your other wallet, cash or a physical card.
 
 **Recommended redundancy strategy**: Alipay (primary for most payments) + WeChat Pay (backup) + ¥200-500 cash for rare edge cases. If a payment fails anyway, see [[wiki/concepts/payment-failures.md]] for the full troubleshooting path.
 
@@ -297,12 +297,12 @@ Foreign users occasionally experience payment failures due to card verification 
 
 ## Why is my payment failing in China?
 
-The handful of causes behind almost every failed foreign-card payment:
+Use the checkout screen and your transaction history to decide what to do next:
 
-- **Personal vs merchant QR code** — foreign-card wallets can only pay **merchant** codes; a small vendor's personal collect code will refuse your payment (chinavigators marks "Split bills with friends" and "P2P transfers to contacts" as unavailable to foreign-card accounts — "receiving only possible"). Try the other app (the vendor may have a merchant code there), ask for a merchant code (商家码), or pay cash.
-- **VPN left on** — VPN traffic raises the fraud-detection risk score and can silently decline a payment ("an active VPN causes geographic IP mismatches that trigger fraud detection" — chinavigators). Toggle the VPN off for the payment, then back on.
+- **The scan opens a personal transfer** — a linked overseas card can fund eligible merchant purchases. Ask for the shop’s merchant payment code (商家收款码), let the cashier scan your payment code if they have a scanner, or ask to pay cash. [Shanghai’s payment guide](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+- **Network error or unclear payment status** — check your connection and transaction history. Confirm with the cashier whether they received payment before trying again.
 - **Bank declines a merchant payment** — Check the amount shown and follow any approval request from the issuer. Ask your bank about the transaction if it still fails.
-- **Risk-control blocks a previously working card with no warning** (traveler-reported, not independently verified — Shuimu BBS 2026-05-11) — unbind and re-bind the card, try the other platform, or fall back to cash / POS swipe.
+- **A previously working card is unavailable** — check any limit or verification message in the wallet. If the app gives no explanation, contact wallet support or use another payment method.
 - **Setup-stage failures** — card binding rejected (call your issuer, give a travel notification first) or WeChat registration stuck at contact-vouching (see the WeChat Pay setup section above).
 
 For the full symptom → cause → fix table — including SMS verification delays, refunds stuck past 30 days, cards that bind but can't be selected at checkout, and third-party apps that filter out foreign cards — see [[wiki/concepts/payment-failures.md]].
