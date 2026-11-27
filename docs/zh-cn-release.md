@@ -16,6 +16,7 @@
 | 离境退税 | 同人同日同店满 200 元。上海税务公布的实退额为含税价的 6% 或 9%，购物开单后 90 天内可随身携带或随行托运。小票和申请单须留作离境验核。[上海税务](https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html) |
 | 故宫门票 | 故宫未授权第三方代办门票预约，使用官方预约渠道；检票时携带订票证件。[故宫博物院](https://www.dpm.org.cn/subject_booking/) |
 | 酒店接待与登记 | 七部门规定不得以资质要求限制接待境外人员，旅馆负责办理住宿登记。中文稿已纠正英文源中“须持涉外许可证”的说法。[商务部等七部门](https://www.mofcom.gov.cn/zcfb/zc/art/2024/art_2389dfd945704c8f8247149f918bcaef.html) |
+| 北京地铁定期票 | 电子一日票 20 元、三日票 40 元。FAQ、票价表和预算示例已统一。[北京地铁乘车规定](https://www.bjsubway.com/support/ccgd/) |
 
 ## 页面清单
 
