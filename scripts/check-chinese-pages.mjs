@@ -26,6 +26,49 @@ function elements(path) {
   return nodes.get(path);
 }
 
+function descendants(node) {
+  return (node.childNodes ?? []).flatMap(child =>
+    child.tagName ? [child, ...descendants(child)] : []);
+}
+
+const articleBlocks = new Set([
+  'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'blockquote', 'ul', 'ol', 'li',
+  'table', 'thead', 'tbody', 'tr', 'td', 'th', 'pre', 'hr', 'img',
+]);
+
+// Compare the rendered pages in reading order, including the target section
+// of a link when the English and Chinese headings have different anchor IDs.
+function linkTarget(node, route) {
+  const href = attr(node, 'href');
+  const url = new URL(href, site + route);
+  if (url.origin !== site) return url.href;
+  const path = url.pathname.replace(/^\/zh\//, '/');
+  if (!url.hash || !url.pathname.endsWith('/')) return path + url.search + url.hash;
+  const fragment = decodeURIComponent(url.hash.slice(1));
+  const headings = elements(url.pathname).filter(n => /^h[1-6]$/.test(n.tagName));
+  const ordinal = headings.findIndex(n => attr(n, 'id') === fragment);
+  return path + url.search + '#' + (ordinal >= 0 ? 'heading-' + ordinal : fragment);
+}
+
+function compareTranslation(route, article) {
+  const original = route.slice(3) || '/';
+  function structure(path) {
+    const root = elements(path).find(n => article
+      ? attr(n, 'class')?.split(/\s+/).includes('prose')
+      : n.tagName === 'main');
+    assert.ok(root, path);
+    const entries = descendants(root);
+    const blocks = entries.filter(n => article
+      ? articleBlocks.has(n.tagName)
+      : !['script', 'style'].includes(n.tagName));
+    return {
+      blocks: blocks.map(n => article ? n.tagName : [n.tagName, attr(n, 'class'), attr(n, 'type'), attr(n, 'value')]),
+      links: entries.filter(n => n.tagName === 'a').map(n => linkTarget(n, path)),
+    };
+  }
+  assert.deepEqual(structure(route), structure(original), 'English/Chinese page structure or links: ' + route);
+}
+
 const indexed = json('api/v1/pages.json').pages;
 const sources = indexed.filter((p) => p.lang === 'en');
 const chinese = indexed.filter((p) => p.lang === 'zh-CN');
@@ -39,6 +82,7 @@ const sitemapIndex = read('sitemap-index.xml');
 const sitemap = [...sitemapIndex.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => read(new URL(m[1]).pathname)).join('');
 let facts = 0;
 for (const route of routes) {
+  compareTranslation(route, /^\/zh\/(guides|apps)\/[^/]+\/$/.test(route));
   const html = elements(route);
   assert.equal(attr(html.find(n => n.tagName === 'html'), 'lang'), 'zh-CN', route);
   assert.equal(attr(html.find(n => attr(n, 'rel') === 'canonical'), 'href'), site + route);
@@ -69,7 +113,7 @@ for (const page of chinese) {
   assert.equal(model.lang, 'zh-CN');
   assert.equal(model.facts.length, source.facts.length, route);
   assert.equal(model.last_verified, source.last_verified, route);
-  for (const url of source.sources) assert.ok(model.sources.includes(url), route + ' source ' + url);
+  assert.deepEqual(model.sources, source.sources, route + ' sources');
   const schema = html.filter(n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json')
     .map(n => JSON.parse(text(n))).find(s => s['@type'] === 'FAQPage');
   const qa = html.filter(n => n.tagName === 'dt' || n.tagName === 'dd').map(n => text(n).trim());

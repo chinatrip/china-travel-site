@@ -1,0 +1,92 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GuideCard from './GuideCard.astro';
+import { localizedEntries } from '../lib/localized-entries';
+import { buildCollectionPage, buildBreadcrumbList } from '../lib/item-list.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? '来华旅客常用的七款应用：微信、支付宝、高德地图、滴滴、12306、美团和饿了么，以及如何用境外手机号和银行卡开通。'
+  : 'The seven apps every China visitor needs — WeChat, Alipay, Amap, DiDi, 12306, Meituan, Ele.me — with setup steps for foreign phones and cards.';
+
+const apps = await localizedEntries('apps', zh);
+
+const collectionSchema = buildCollectionPage({
+  name: zh ? '中国旅行必备应用' : 'Essential Apps for China Travel',
+  description,
+  ...(zh && { lang: 'zh-CN' }),
+  route: prefix + '/apps/',
+  items: apps.map((app) => ({ name: app.data.title, route: app.href })),
+});
+
+const breadcrumbSchema = buildBreadcrumbList([
+  { name: zh ? '首页' : 'Home', route: prefix + '/' },
+  { name: zh ? '必备应用' : 'Essential Apps', route: prefix + '/apps/' },
+]);
+---
+
+<BaseLayout title={zh ? "必备应用" : "Essential Apps"} description={description}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-sm text-muted mb-6">
+      <a href={prefix + "/"} class="hover:text-primary transition-colors"><TranslatedText zh="首页">Home</TranslatedText></a>
+      <span class="mx-2">/</span>
+      <span class="text-gray-900"><TranslatedText zh="必备应用">Essential Apps</TranslatedText></span>
+    </nav>
+
+    <header class="mb-8">
+      <h1 class="text-3xl font-bold text-secondary mb-2"><TranslatedText zh="必备应用">Essential Apps</TranslatedText></h1>
+      <p class="text-muted text-lg"><TranslatedText zh="出发来中国前值得下载的应用。">Apps you should download before arriving in China.</TranslatedText></p>
+    </header>
+
+    <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+    <section class="prose prose-gray max-w-none mb-10">
+      <h2><TranslatedText zh="为什么要在抵达前安装">Why install these before you arrive</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="你在家常用的许多应用，如 Google 地图、Gmail、WhatsApp 和 Instagram，在中国大陆会受到网络限制，除非你抵达时已有可用的 VPN 或境外 eSIM。一个实用的办法是趁应用商店、手机号和银行卡都能正常使用，在登机前装好本地替代应用。其中一些还需要核验身份或银行卡，在家完成通常比抵达当天连酒店 Wi-Fi 办理容易。">Most of the apps you rely on at home — Google Maps, Gmail, WhatsApp, Instagram — are blocked
+        in mainland China unless you arrive with a working VPN or a foreign eSIM. The practical
+        answer is not to fight that, but to install the local equivalents before you board the
+        plane, while your app store, phone number, and bank cards all still work normally. Several
+        of these apps also involve identity or card verification steps that are far easier to
+        complete at home than over hotel Wi-Fi on arrival day.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="这七款应用分别有什么用">What these seven apps cover</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="这里列出的应用覆盖旅客常遇到的情形。微信和支付宝用于移动支付，都接受境外 Visa 和 Mastercard 卡，两者已在几乎所有地方取代现金。Google 地图在中国的数据不够可靠，高德地图则提供可在中国使用的英文导航。滴滴用于叫车，12306 是官方火车票预订渠道，美团和饿了么提供外卖和餐饮优惠。每篇应用说明都介绍能否用境外手机号注册、哪些环节需要护照或境外银行卡，以及设置时常见的问题。">The apps listed here cover the situations every visitor runs into. WeChat and Alipay handle
+        mobile payments — both accept foreign Visa and Mastercard, and between them they have
+        replaced cash almost everywhere. Amap provides navigation with an English interface that
+        actually works in China, where Google Maps data is unreliable. DiDi is the standard
+        ride-hailing app, 12306 is the official channel for train tickets, and Meituan and Ele.me
+        cover food delivery and restaurant deals. Each app page explains whether you can register
+        with an overseas phone number, which steps need a passport or a foreign card, and the common
+        setup failures to expect.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="怎样配合旅行指南使用">How this fits with the guides</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="应用说明侧重安装、注册和实际界面，旅行指南则解释这些服务背后的规则。如果从零开始，先安装微信和支付宝，参照">App pages focus on installation, registration, and the screens you will actually see; the
+        travel guides explain the systems behind them. If you are starting from zero: install WeChat
+        and Alipay and bind a card using the</TranslatedText>
+        <a href={prefix + "/guides/mobile-payment/"}><TranslatedText zh="移动支付指南">mobile payment guide</TranslatedText></a><TranslatedText zh="绑定银行卡；再阅读">, decide how you will get online
+        with the</TranslatedText> <a href={prefix + "/guides/vpn-or-esim/"}><TranslatedText zh="VPN 与 eSIM 选择指南">VPN-or-eSIM decision guide</TranslatedText></a><TranslatedText zh="，决定上网方式，最后按行程安装其他应用。">, then add the rest
+        based on your itinerary. The</TranslatedText> <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-departure checklist</TranslatedText></a> <TranslatedText zh="会把这些准备工作按顺序列出，方便在起飞前逐项完成。">sequences all
+        of this into a single list you can work through before your flight.</TranslatedText>
+      </p>
+    </section>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {apps.map((app) => (
+        <GuideCard
+          title={app.data.title}
+          href={app.href}
+          description={app.data.description}
+          lastVerified={app.data.last_verified}
+        />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

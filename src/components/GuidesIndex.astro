@@ -1,0 +1,94 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GuideCard from './GuideCard.astro';
+import { localizedEntries } from '../lib/localized-entries';
+import { buildCollectionPage, buildBreadcrumbList } from '../lib/item-list.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? '为来华境外旅客提供经来源核验的旅行指南，涵盖免签入境、移动支付、SIM 卡与 VPN、火车、酒店和安全。'
+  : 'Source-verified China travel guides for foreigners: visa-free entry, mobile payments, SIM cards and VPNs, trains, hotels, and safety.';
+
+const guides = await localizedEntries('guides', zh);
+
+const collectionSchema = buildCollectionPage({
+  name: zh ? '中国旅行指南' : 'China Travel Guides',
+  description,
+  ...(zh && { lang: 'zh-CN' }),
+  route: prefix + '/guides/',
+  items: guides.map((guide) => ({ name: guide.data.title, route: guide.href })),
+});
+
+const breadcrumbSchema = buildBreadcrumbList([
+  { name: zh ? '首页' : 'Home', route: prefix + '/' },
+  { name: zh ? '旅行指南' : 'Travel Guides', route: prefix + '/guides/' },
+]);
+---
+
+<BaseLayout title={zh ? "旅行指南" : "Travel Guides"} description={description}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-sm text-muted mb-6">
+      <a href={prefix + "/"} class="hover:text-primary transition-colors"><TranslatedText zh="首页">Home</TranslatedText></a>
+      <span class="mx-2">/</span>
+      <span class="text-gray-900"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></span>
+    </nav>
+
+    <header class="mb-8">
+      <h1 class="text-3xl font-bold text-secondary mb-2"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></h1>
+      <p class="text-muted text-lg"><TranslatedText zh="来中国旅行前和旅途中需要了解的实用信息。">Everything you need to know before and during your trip to China.</TranslatedText></p>
+    </header>
+
+    <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+    <section class="prose prose-gray max-w-none mb-10">
+      <h2><TranslatedText zh="这些指南涵盖哪些内容">What these guides cover</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="境外旅客在中国会遇到一些与其他地方很不一样的情况：入境政策时常调整，移动支付已在很大程度上取代现金，若未提前准备，Google、WhatsApp 和 Instagram 可能无法使用，而便利的交通网络往往依托中文应用。这些指南涵盖签证与入境方式、移动支付设置、上网（SIM 卡、eSIM 和 VPN）、火车与城市交通、外籍旅客的住宿规定、餐饮、医疗和紧急联系方式，也介绍首次来华容易忽略的住宿登记和购物退税。">Traveling in China as a foreigner means dealing with a few systems that work differently from
+        almost anywhere else: entry policies that change often, mobile payments that have largely
+        replaced cash, an internet where Google, WhatsApp, and Instagram don't work without
+        preparation, and an excellent transport network built around Chinese-language apps. These
+        guides cover each of those areas — visa and entry options, mobile payment setup, connectivity
+        (SIM cards, eSIMs, and VPNs), trains and city transport, accommodation rules for foreign
+        guests, food and dining, health care, and emergency contacts — plus the smaller things that
+        catch first-time visitors out, such as hotel registration and shopping tax refunds.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="指南如何核验">How the guides are verified</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="每篇指南都会对照一手资料核验。有官方来源时，我们会核对移民管理部门通知、使领馆公告和运营方文件。页面显示最近核验日期，方便你判断信息是否仍然适用。免签政策等变化较快的主题会标注“经常变化”，并更频繁地复核。规则变动时，我们会更新指南。所有指南均须通过审核才能发布。">Every guide is checked against primary sources — immigration notices, embassy announcements,
+        and operator documentation where official sources exist — and shows a last-verified date so
+        you can judge how current the information is. Fast-moving topics such as visa-free policies
+        are flagged as high-volatility and re-checked more frequently, and when a rule changes, the
+        guide is updated rather than left to age. No guide is published until it has been audited.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="从哪里开始">Where to start</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="如果是第一次来华，可以先看">If you are planning a first trip, begin with the</TranslatedText>
+        <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-departure checklist</TranslatedText></a><TranslatedText zh="，从证件到应用按顺序准备。接着，通过">, which puts the essentials in order, from
+        documents to apps. Then confirm how you can enter using the</TranslatedText>
+        <a href={prefix + "/guides/visa-types/"}><TranslatedText zh="签证与入境方式指南">visa and entry options guide</TranslatedText></a><TranslatedText zh="确认自己适用的入境方式，并在出发前设置好">, and set up</TranslatedText>
+        <a href={prefix + "/guides/mobile-payment/"}><TranslatedText zh="移动支付">mobile payment</TranslatedText></a> <TranslatedText zh="。许多旅客都希望自己能更早完成这一步。之后可以按行程阅读：出发前了解上网和交通，抵达后查住宿和餐饮，在旅途中按需查阅健康和安全指南。每篇指南也可独立阅读，例如只想知道酒店能否为外籍客人办理登记，可以直接查看相关主题。">before you fly — it is the one step most
+        travelers wish they had done earlier. After that, read by travel stage: connectivity and
+        transport before departure, accommodation and food on arrival, and the health and safety
+        guides as reference during your trip. Each guide also stands alone, so if you only need one
+        answer — say, whether your hotel can register foreign guests — you can jump straight to that
+        topic.</TranslatedText>
+      </p>
+    </section>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {guides.map((guide) => (
+        <GuideCard
+          title={guide.data.title}
+          href={guide.href}
+          description={guide.data.description}
+          lastVerified={guide.data.last_verified}
+        />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

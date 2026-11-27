@@ -80,6 +80,7 @@ export function resolveRecentlyVerified(entries, { limit, locale = 'en-US' } = {
   if (!Array.isArray(entries)) return [];
 
   const rows = [];
+  const sourceTitles = new Map();
   for (const entry of entries) {
     if (!entry || typeof entry !== 'object') continue;
     const { collection, id, slug, data } = entry;
@@ -91,9 +92,11 @@ export function resolveRecentlyVerified(entries, { limit, locale = 'en-US' } = {
     const isoDate = toISODate(data.last_verified);
     if (!isoDate) continue;
 
+    const url = `/${contentLocales[collection] ? routeBase(collection) : collection}/${routeKey}/`;
+    sourceTitles.set(url, entry.sourceTitle ?? data.title ?? '');
     rows.push({
       title: typeof data.title === 'string' ? data.title : '',
-      url: `/${contentLocales[collection] ? routeBase(collection) : collection}/${routeKey}/`,
+      url,
       isoDate,
       displayDate: toDisplayDate(isoDate, locale),
       sources: filterExternalSources(data.verified_against).map((url) => ({
@@ -105,7 +108,7 @@ export function resolveRecentlyVerified(entries, { limit, locale = 'en-US' } = {
 
   rows.sort((a, b) => {
     if (a.isoDate !== b.isoDate) return a.isoDate < b.isoDate ? 1 : -1; // date desc
-    return a.title.localeCompare(b.title); // title asc — stable tiebreak
+    return sourceTitles.get(a.url).localeCompare(sourceTitles.get(b.url)); // title asc — stable tiebreak
   });
 
   return typeof limit === 'number' && limit > 0 ? rows.slice(0, limit) : rows;

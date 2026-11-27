@@ -1,0 +1,115 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { buildOrganizationSchema } from '../lib/home-schema.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? '了解谁在维护 ChinaGuide.ai、指南如何优先对照官方文件核验，以及怎样联系编辑团队。'
+  : 'Who runs ChinaGuide.ai, how guides are source-checked — against official documentation wherever it exists — and how to reach the editorial team.';
+
+// AboutPage schema (#38): Google parses JSON-LD per page, so a bare
+// `{"@id": …}` mainEntity would dangle — the full Organization node is
+// inlined here instead. Same @id as the homepage entity and the node
+// GuideLayout inlines on every content page; same-@id duplication across
+// pages is how this repo keeps the entity resolvable everywhere.
+const { '@context': _ctx, ...organizationEntity } = buildOrganizationSchema(
+  new URL('/og-default.png', Astro.site).href,
+);
+const aboutPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  '@id': `https://chinaguide.ai${prefix}/about/#aboutpage`,
+  url: `https://chinaguide.ai${prefix}/about/`,
+  name: zh ? '关于 ChinaGuide.ai' : 'About ChinaGuide.ai',
+  description,
+  inLanguage: zh ? 'zh-CN' : 'en',
+  mainEntity: organizationEntity,
+};
+---
+
+<BaseLayout title={zh ? "关于" : "About"} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(aboutPageSchema)} />
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+    <header class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-bold text-secondary mb-2"><TranslatedText zh="关于 ChinaGuide.ai">About ChinaGuide.ai</TranslatedText></h1>
+      <p class="text-muted text-lg"><TranslatedText zh="为来华的境外旅客提供实用、经过来源核验的旅行指南。">Practical, source-verified travel guides for foreign visitors to China.</TranslatedText></p>
+    </header>
+
+    <section class="prose prose-gray max-w-none">
+      <h2><TranslatedText zh="这个网站介绍什么">What this site is</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="ChinaGuide.ai 关注境外旅客在中国实际遇到的难题：签证与入境规则、移动支付、上网、火车与城市交通、酒店住宿登记，以及值得在抵达前安装的中国应用。">ChinaGuide.ai covers the things that actually trip up foreign visitors on the ground in
+        China: visa and entry rules, mobile payments, internet connectivity, trains and city
+        transport, hotel registration, and the Chinese apps worth installing before you land.</TranslatedText>
+      </p>
+      <p>
+        <TranslatedText zh="关于中国旅行的信息更新很快：免签政策会调整，支付应用会修改外籍用户开通流程，预订规则也会变化。因此，我们撰写每个页面时都坚持一件事：核对你读到的信息，有官方一手资料时优先使用，并让你能看到上一次核验的时间。">Travel information about China goes stale fast — visa-free policies change, payment apps
+        revise their onboarding for foreigners, booking rules shift. So instead of another list of
+        sights, every page here is built around one promise: what you read has been checked against
+        sources — official, primary documentation wherever it exists — and you can see when that
+        check last happened.</TranslatedText>
+      </p>
+      <p>
+        <TranslatedText zh="如果是第一次来华，可以从">If you are planning a first trip, start with the</TranslatedText> <a href={prefix + "/guides/"}><TranslatedText zh="旅行指南">travel guides</TranslatedText></a><TranslatedText zh="、">, the</TranslatedText>
+        <a href={prefix + "/apps/"}><TranslatedText zh="必备应用">essential apps</TranslatedText></a><TranslatedText zh="或个性化">, or the personalized</TranslatedText>
+        <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-trip checklist</TranslatedText></a><TranslatedText zh="开始。">.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="谁在维护网站">Who runs it</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="ChinaGuide.ai 由">ChinaGuide.ai is maintained by the</TranslatedText> <strong><TranslatedText zh="ChinaGuide 编辑团队">ChinaGuide Editorial Team</TranslatedText></strong> <TranslatedText zh="维护。我们是一个小型团队，成员亲自使用过指南里介绍的支付应用、铁路订票系统，也办理过入境手续。我们不经营旅行社，不出售旅行团、签证或预订服务。网站的职责就是让这些信息准确可靠。">— a small
+        editorial team with first-hand experience using the systems these guides describe: the
+        payment apps, the railway booking flows, the entry procedures. We are not a travel agency
+        and we sell no tours, visas, or bookings; the site's only job is to keep this information
+        accurate.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="内容如何制作">How our content is made</TranslatedText></h2>
+      <p><TranslatedText zh="每篇指南在发布前都经过相同的流程。">Every guide goes through the same pipeline before you see it:</TranslatedText></p>
+      <ol>
+        <li>
+          <strong><TranslatedText zh="核对来源。">Source verification.</TranslatedText></strong> <TranslatedText zh="发布前对照来源核验说法，有官方文件时优先采用，例如移民管理部门通知、使领馆公告，以及支付平台、铁路和航空公司等运营方的资料。">Claims are checked against sources before
+          publication — official documentation wherever it exists, such as immigration notices,
+          embassy and consulate announcements, and operators' own materials (payment platforms,
+          railways, airlines).</TranslatedText>
+        </li>
+        <li>
+          <strong><TranslatedText zh="标出最近核验日期。">A visible "last verified" date.</TranslatedText></strong> <TranslatedText zh="每篇指南都显示上一次核验的时间，方便你自行判断信息是否仍然适用。">Each guide shows when its content was
+          last checked, so you can judge freshness for yourself.</TranslatedText>
+        </li>
+        <li>
+          <strong><TranslatedText zh="发布前审核。">A review gate before publication.</TranslatedText></strong> <TranslatedText zh="页面通过审阅，在编辑流程中标记为已审核后才会上线。草稿不会发布。">Pages go live only after passing
+          review and being marked as audited in our content pipeline. Drafts never ship.</TranslatedText>
+        </li>
+        <li>
+          <strong><TranslatedText zh="变化快的主题优先复核。">Faster re-checks for fast-moving topics.</TranslatedText></strong> <TranslatedText zh="我们按主题变化的快慢为指南分类。页面上会显示“经常变化”或“较稳定”等标签，签证政策等变化较快的主题复核得更频繁。">Guides are rated by how
+          quickly their subject changes — you'll see labels like "Changes often" or "Stable" on
+          each page — and high-volatility topics such as visa policy are re-verified more
+          frequently.</TranslatedText>
+        </li>
+        <li>
+          <strong><TranslatedText zh="自动质量审查。">Automated quality review.</TranslatedText></strong> <TranslatedText zh="每次内容改动也会经过 AI 自动审查，其中一项是检查常见问题的答案是否有正文依据，以便在发布前发现缺乏支持的说法。">Every content change also runs through an
+          automated AI review step that checks, among other things, that each FAQ answer is
+          actually supported by the body of the page — so unsupported claims get flagged
+          before a page ships.</TranslatedText>
+        </li>
+      </ol>
+      <p>
+        <TranslatedText zh="我们用 AI 工具辅助制作和审查内容，由人制定标准、核验来源并决定是否发布。完整标准见">We use AI tools to help produce and review content; people set the standards, verify the
+        sources, and make the final publication call. The full standards are in our</TranslatedText>
+        <a href={prefix + "/editorial-policy/"}><TranslatedText zh="编辑政策">editorial policy</TranslatedText></a><TranslatedText zh="。">.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="联系我们">Contact</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="有疑问、建议，或发现信息过时？请发邮件至">Questions, suggestions, or something out of date? Email</TranslatedText>
+        <a href="mailto:support@chinaguide.ai">support@chinaguide.ai</a><TranslatedText zh="。我们优先处理纠错。发现错误时直接告诉我们，是让所有读者最快看到更正的方式。">. Corrections get
+        priority — if you spot an error, telling us is the fastest way to get it fixed for
+        everyone.</TranslatedText>
+      </p>
+    </section>
+  </div>
+</BaseLayout>

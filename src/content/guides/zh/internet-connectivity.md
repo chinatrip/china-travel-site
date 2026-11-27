@@ -1,6 +1,6 @@
 ---
-title: 来华上网指南：移动网络、Wi-Fi 与境外服务
-description: 比较来华上网的几种方式，了解境外旅行 eSIM、本地 SIM 卡和 Wi-Fi 对常用网站与应用的影响。
+title: 境外旅客在华上网与网络防火墙
+description: 中国的网络防火墙会限制哪些服务（Google、WhatsApp、Instagram）？了解 2026 年整治后仍可用的 VPN，以及境外 eSIM 无需 VPN 即可绕开限制的原因。2026 年 6 月更新。
 lang: zh-CN
 source_en: guides/internet-connectivity
 source_last_verified: 2026-10-17
@@ -34,7 +34,7 @@ category: guide
 faqs:
   - q: 我需要 VPN 才能在中国访问 Google、WhatsApp 和 Instagram 吗？
     a: 仅当您通过中国 SIM 卡或本地 Wi-Fi 连接时。外国 eSIM（Airalo、Holafly、Nomad eSIM）通过中国大陆以外的网关通过国际漫游路由您的数据，因此它绕过防火墙并阻止没有 VPN 的服务工作。使用中国 SIM 卡或本地 Wi-Fi，您确实需要一个可用的 VPN。
-  - q: 对来华旅客来说，什么是最好的 eSIM 卡？
+  - q: 对于来中国旅游的游客来说，什么是最好的 eSIM 卡？
     a: 没有最好的选择 — 它们都绕过防火墙，无需单独的 VPN，因此请根据您关心的内容进行选择。想要捆绑 VPN：Holafly。经过一点设置和预算选择后就很舒服：Airalo。想要固定数据和无限套餐以及热点共享：Nomad eSIM。套餐和价格经常变化，因此在购买前请检查提供商当前的中国页面 - SIM 卡指南中包含每个提供商的比较。
   - q: 2026 年哪些 VPN 仍然可以在中国使用？
     a: 截至 2026 年 6 月，Astrill (StealthVPN) 和 ExpressVPN (Lightway) 是最一致的工作报告。不过，VPN 可靠性是一个不断变化的目标——一周运行的服务可能会在下一周被阻止，2026 年的打击行动扰乱了许多服务，仅依赖标准协议而不进行基于 TLS 的混淆（普通 WireGuard、OpenVPN、IKEv2）的提供商越来越失败。在飞行前安装并测试两个 VPN。

@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const read = (rel) =>
   readFileSync(fileURLToPath(new URL(rel, import.meta.url)), 'utf8');
 
-const aboutSrc = read('../src/pages/about.astro');
+const aboutSrc = read('../src/components/AboutPage.astro');
 const checklistSrc = read('../src/components/ChecklistPage.astro');
 const searchSrc = read('../src/components/SearchPage.astro');
 

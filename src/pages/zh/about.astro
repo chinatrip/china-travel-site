@@ -1,22 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { buildOrganizationSchema } from '../../lib/home-schema.mjs';
-const description = '认识 ChinaGuide 编辑团队，了解我们的旅行指南如何核验，以及如何反馈错误。';
-const { '@context': _, ...organization } = buildOrganizationSchema(new URL('/og-default.png', Astro.site).href);
-const schema = { '@context': 'https://schema.org', '@type': 'AboutPage', url: 'https://chinaguide.ai/zh/about/', inLanguage: 'zh-CN', name: '关于 ChinaGuide.ai', description, mainEntity: organization };
+import AboutPage from '../../components/AboutPage.astro';
 ---
-<BaseLayout title="关于 ChinaGuide.ai" description={description}>
-  <article class="prose max-w-3xl mx-auto px-4 sm:px-6 py-10">
-    <h1>关于 ChinaGuide.ai</h1>
-    <p>我们为来中国的境外旅客整理实用信息，解答旅途中常遇到的问题：持哪种护照可以免签，境外银行卡如何扫码付款，在哪里买火车票，抵达后怎样办理住宿登记。</p>
-    <h2>谁在维护指南？</h2>
-    <p>ChinaGuide 编辑团队的成员有在中国使用支付应用、预订火车票和办理入境手续的经验。网站提供旅行信息，不销售旅行团、签证或预订服务。</p>
-    <h2>信息从哪里来？</h2>
-    <p>我们优先核对移民管理部门、使领馆、支付平台和交通运营方的原始资料。指南列出核验日期和来源，并注明哪些信息来自旅客经验。政策变化快的主题会更频繁地复查。</p>
-    <p>团队可以使用 AI 协助起草和检查内容，编辑负责核验来源并决定是否发布。详见<a href="/zh/editorial-policy/">编辑与核验政策</a>。</p>
-    <h2>联系编辑团队</h2>
-    <p>发现错误、流程变更或资料过期，请将页面链接和相关依据发至 <a href="mailto:support@chinaguide.ai">support@chinaguide.ai</a>。纠错优先处理。</p>
-    <p>第一次来华，可以从<a href="/zh/guides/">旅行指南</a>、<a href="/zh/apps/">实用应用</a>或<a href="/zh/checklist/">行前清单</a>开始。</p>
-  </article>
-  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
-</BaseLayout>
+
+<AboutPage />

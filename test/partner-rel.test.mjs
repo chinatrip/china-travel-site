@@ -240,7 +240,7 @@ test('the partner-rel plugin is registered in the configured markdown pipeline',
 test('the components that render outbound source links ask for outboundRel', () => {
   for (const rel of [
     ['src/layouts/GuideLayout.astro', /rel=\{outboundRel\(src\)\}/],
-    ['src/pages/updates.astro', /rel=\{outboundRel\(src\.url\)\}/],
+    ['src/components/UpdatesPage.astro', /rel=\{outboundRel\(src\.url\)\}/],
   ]) {
     const [file, pattern] = rel;
     const src = readFileSync(join(here, '..', file), 'utf8');

@@ -1,36 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import GuideCard from '../../components/GuideCard.astro';
-import { getCollection } from 'astro:content';
-import { buildWebsiteSchema, buildOrganizationSchema } from '../../lib/home-schema.mjs';
-const description = '为境外旅客整理的中国旅行指南。从签证和过境免签到微信支付、购票与住宿登记，按旅程查找有来源和核验日期的说明。';
-const guides = await getCollection('guidesZh', ({data}) => data.status === 'audited');
-const featured = ['visa-types', 'mobile-payment', 'payment-failures'].flatMap(id => guides.filter(g => g.id === id));
-const website = buildWebsiteSchema(description);
-const schema = { ...website, '@id': 'https://chinaguide.ai/zh/#website', url: 'https://chinaguide.ai/zh/', inLanguage: 'zh-CN',
-  potentialAction: { ...website.potentialAction, target: { '@type': 'EntryPoint', urlTemplate: 'https://chinaguide.ai/zh/search/?q={search_term_string}' } } };
+import HomePage from '../../components/HomePage.astro';
 ---
-<BaseLayout title="来华旅行指南" description={description}>
-  <header class="bg-secondary text-white"><div class="max-w-5xl mx-auto px-4 sm:px-6 py-14">
-    <h1 class="text-4xl sm:text-5xl font-bold mb-4">来华旅行指南</h1>
-    <p class="text-lg text-gray-200 mb-6">从确认入境条件到第一次扫码付款，按你的行程准备。</p>
-    <form action="/zh/search/" role="search" class="flex gap-2 max-w-lg">
-      <input type="search" name="q" aria-label="搜索中文指南" placeholder="搜索签证、微信支付或火车票" class="min-w-0 flex-1 rounded-lg bg-white px-4 py-3 text-gray-900" />
-      <button class="rounded-lg bg-primary px-5 py-3 font-semibold text-white">搜索</button>
-    </form>
-  </div></header>
-  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
-    <h2 class="text-2xl font-bold text-secondary mb-4">出发前先看</h2>
-    <div class="grid gap-4 sm:grid-cols-3">
-      {featured.map(g => <GuideCard title={g.data.title} href={`/zh/guides/${g.id}/`} description={g.data.description} lastVerified={g.data.last_verified} />)}
-    </div>
-    <div class="grid sm:grid-cols-2 gap-4 mt-8">
-      <GuideCard title="旅行指南" href="/zh/guides/" description="按主题浏览交通、住宿登记、上网、就医等旅行实务。" />
-      <GuideCard title="实用应用" href="/zh/apps/" description="查找微信、支付宝、高德地图、滴滴、铁路 12306 等应用的使用说明。" />
-      <GuideCard title="生成行前清单" href="/zh/checklist/" description="按入境方式和目的地列出准备事项，随时勾选已完成的项目。" />
-      <GuideCard title="最近核验记录" href="/zh/updates/" description="查看每篇指南的核验日期及其所依据的来源。" />
-    </div>
-  </div>
-  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
-  <script type="application/ld+json" set:html={JSON.stringify(buildOrganizationSchema(new URL('/og-default.png', Astro.site).href))} />
-</BaseLayout>
+
+<HomePage />

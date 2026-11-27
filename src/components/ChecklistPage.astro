@@ -1,8 +1,10 @@
 ---
+import TranslatedText from './TranslatedText.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { itemsForChecklist } from '../lib/checklist-items.mjs';
 const { zh = false } = Astro.props;
 const allItems = itemsForChecklist(zh);
+const prefix = zh ? '/zh' : '';
 import { buildItemList } from '../lib/item-list.mjs';
 
 // ItemList of the published guide/app pages this checklist's static overview
@@ -23,23 +25,23 @@ const checklistItemList = buildItemList(zh ? '来华行前清单' : 'China Trip 
 ].map((path) => zh ? '/zh' + path : path));
 ---
 
-<BaseLayout title={zh ? "来华行前清单" : "China Readiness Checklist"} description={zh ? "按入境方式、目的地和出发日期生成行前清单，准备签证、支付、网络和交通。" : "Personalized pre-trip checklist for China: visa, payments, apps, connectivity, and more \u2014 based on your nationality, dates, and destinations."}>
+<BaseLayout title={zh ? "来华行前清单" : "China Readiness Checklist"} description={zh ? "根据你的国籍、日期和目的地生成来华行前清单，涵盖签证、支付、应用及上网等准备事项。" : "Personalized pre-trip checklist for China: visa, payments, apps, connectivity, and more \u2014 based on your nationality, dates, and destinations."}>
   <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
     <script type="application/ld+json" set:html={JSON.stringify(checklistItemList)} />
 
     <h1 class="text-3xl sm:text-4xl font-bold text-secondary mb-2">{zh ? "来华行前清单" : "China Readiness Checklist"}</h1>
-    <p class="text-muted text-lg mb-8">{zh ? "选择入境方式、目的地和关注事项，生成适合本次行程的清单。" : "Tell us about your trip and we'll generate a personalized preparation checklist."}</p>
+    <p class="text-muted text-lg mb-8">{zh ? "告诉我们你的旅行安排，即可生成个人行前准备清单。" : "Tell us about your trip and we'll generate a personalized preparation checklist."}</p>
 
     <!-- Form -->
     <div id="form-section" class="bg-white rounded-xl border border-gray-200 p-6 mb-8 shadow-sm">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <!-- Nationality -->
         <div>
-          <label for="nationality" class="block text-sm font-medium text-gray-700 mb-1">{zh ? "根据护照选择入境方式" : "Your nationality"}</label>
+          <label for="nationality" class="block text-sm font-medium text-gray-700 mb-1">{zh ? "你的国籍" : "Your nationality"}</label>
           <select id="nationality" class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
-            <option value="">{zh ? "请选择入境方式…" : "Select country..."}</option>
-            <option value="visa-free-30">{zh ? "符合 30 天单方面免签条件（如英国、法国、德国、澳大利亚护照）" : "UK, France, Germany, Australia, etc. (30-day visa-free)"}</option>
-            <option value="transit-240">{zh ? "符合 240 小时过境免签条件（含符合行程要求的美国护照持有人）" : "USA (240-hour transit only, no visa-free)"}</option>
+            <option value="">{zh ? "请选择国家或地区…" : "Select country..."}</option>
+            <option value="visa-free-30">{zh ? "英国、法国、德国、澳大利亚等（30 天免签）" : "UK, France, Germany, Australia, etc. (30-day visa-free)"}</option>
+            <option value="transit-240">{zh ? "美国（仅适用 240 小时过境免签，不享受一般免签）" : "USA (240-hour transit only, no visa-free)"}</option>
             <option value="visa-required">{zh ? "其他，需要提前办理签证" : "Other (visa required)"}</option>
           </select>
         </div>
@@ -84,36 +86,30 @@ const checklistItemList = buildItemList(zh ? '来华行前清单' : 'China Trip 
     <!-- Static overview (always-visible HTML so the page is indexable without JS) -->
     <section aria-labelledby="checklist-overview-heading" class="mb-8">
       <h2 id="checklist-overview-heading" class="text-xl font-semibold text-secondary mb-3">{zh ? "这份清单包含哪些准备事项？" : "What this China travel checklist covers"}</h2>
-      {zh ? (
-        <div class="text-sm text-muted space-y-3">
-          <p>先核对<a href="/zh/guides/visa-types/">赴华签证或免签条件</a>和旅行证件。如果要去西藏，请提前咨询<a href="/zh/guides/tibet-permits/">进藏旅游许可</a>。</p>
-          <p>出发前可以开通<a href="/zh/apps/alipay/">支付宝</a>或<a href="/zh/apps/wechat/">微信支付</a>，了解<a href="/zh/guides/mobile-payment/">外卡费用和备用付款方式</a>。再选好<a href="/zh/guides/sim-card/">手机上网方案</a>，用<a href="/zh/apps/amap/">高德地图</a>保存目的地，并确认<a href="/zh/guides/accommodation/">住宿及登记安排</a>。</p>
-        </div>
-      ) : (<>
-      <p class="text-sm text-muted mb-3">
+      <p class="text-sm text-muted mb-3"><TranslatedText zh="来中国旅行比去许多其他目的地要多做些准备，顺序也很重要。这份清单会带你逐项完成行前准备。首先确认自己能否免签入境。目前有 50 个国家的公民可单方面免签进入中国大陆并停留 30 天，国家移民管理局的最新名单见">
         Preparing for a trip to China takes more setup than most destinations, and the order matters. This China
         travel checklist walks you through every pre-departure step: confirming whether you qualify for visa-free
         entry — 50 countries currently qualify for 30-day unilateral visa-free entry to mainland China, see our
-        <a href="/guides/visa-types/" class="text-primary hover:underline">visa types guide</a> for the current NIA
+        </TranslatedText><a href={prefix + "/guides/visa-types/"} class="text-primary hover:underline"><TranslatedText zh="签证类型指南">visa types guide</TranslatedText></a><TranslatedText zh="。再确认护照的有效期至少还有六个月。如果行程包括拉萨，还需要办理"> for the current NIA
         list — checking that your passport is valid for at least six months, and arranging a
-        <a href="/guides/tibet-permits/" class="text-primary hover:underline">Tibet Travel Permit</a> if Lhasa is on
+        </TranslatedText><a href={prefix + "/guides/tibet-permits/"} class="text-primary hover:underline"><TranslatedText zh="进藏旅游许可">Tibet Travel Permit</TranslatedText></a><TranslatedText zh="。"> if Lhasa is on
         your itinerary.
-      </p>
-      <p class="text-sm text-muted">
-        Payments come next: download <a href="/apps/alipay/" class="text-primary hover:underline">Alipay</a> or
-        <a href="/apps/wechat/" class="text-primary hover:underline">WeChat Pay</a> and link a Visa or Mastercard
+      </TranslatedText></p>
+      <p class="text-sm text-muted"><TranslatedText zh="接下来准备付款方式。出发前下载">
+        Payments come next: download </TranslatedText><a href={prefix + "/apps/alipay/"} class="text-primary hover:underline"><TranslatedText zh="支付宝">Alipay</TranslatedText></a><TranslatedText zh="或"> or
+        </TranslatedText><a href={prefix + "/apps/wechat/"} class="text-primary hover:underline"><TranslatedText zh="微信支付">WeChat Pay</TranslatedText></a><TranslatedText zh="并绑定 Visa 或 Mastercard 卡。也带些现金，以备商家不接受移动支付。我们的"> and link a Visa or Mastercard
         before you fly, and carry a little cash for vendors that don't take mobile payments — our
-        <a href="/guides/mobile-payment/" class="text-primary hover:underline">mobile payment guide</a> shows which
+        </TranslatedText><a href={prefix + "/guides/mobile-payment/"} class="text-primary hover:underline"><TranslatedText zh="移动支付指南">mobile payment guide</TranslatedText></a><TranslatedText zh="说明了不同场合可用的付款方式。上网方面，境外"> shows which
         method works where. For connectivity, a
-        foreign <a href="/guides/sim-card/" class="text-primary hover:underline">eSIM</a> bypasses the Great Firewall
+        foreign </TranslatedText><a href={prefix + "/guides/sim-card/"} class="text-primary hover:underline"><TranslatedText zh="eSIM">eSIM</TranslatedText></a><TranslatedText zh="可直接访问受防火墙限制的服务，无须 VPN。使用本地 SIM 卡则须在抵达前装好 VPN。在中国无法使用谷歌地图，可安装"> bypasses the Great Firewall
         without a VPN, while a local SIM needs a VPN installed before arrival — and since Google Maps doesn't work in
-        China, install <a href="/apps/amap/" class="text-primary hover:underline">Amap</a> for navigation. Round
+        China, install </TranslatedText><a href={prefix + "/apps/amap/"} class="text-primary hover:underline"><TranslatedText zh="高德地图">Amap</TranslatedText></a><TranslatedText zh="导航。再装好其他必备应用，如用来打车的滴滴和购买火车票的 12306。核实"> for navigation. Round
         things out with essential apps (DiDi for ride-hailing, 12306 for train tickets),
-        <a href="/guides/accommodation/" class="text-primary hover:underline">accommodation</a> checks — not every
+        </TranslatedText><a href={prefix + "/guides/accommodation/"} class="text-primary hover:underline"><TranslatedText zh="住宿">accommodation</TranslatedText></a><TranslatedText zh="安排，因为并非每家酒店都能接待外国旅客。记得准备旅行保险，并保存紧急求助电话。填写上方表单，即可根据你的国籍、日期和目的地生成个人清单。"> checks — not every
         hotel can host foreign guests — and health basics like travel insurance and emergency numbers. Use the form
         above to generate a personalized version based on your nationality, dates, and destinations.
-      </p>
-      </>)}
+      </TranslatedText></p>
+
     </section>
 
     <!-- Results -->

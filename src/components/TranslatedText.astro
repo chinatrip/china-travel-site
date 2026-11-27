@@ -1,0 +1,5 @@
+---
+interface Props { zh: string }
+const { zh } = Astro.props;
+---
+{Astro.url.pathname.startsWith('/zh/') ? zh : <slot />}

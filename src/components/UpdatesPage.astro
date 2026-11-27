@@ -1,0 +1,70 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import { outboundRel } from '../lib/partner-links.mjs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { localizedEntries } from '../lib/localized-entries';
+import { resolveRecentlyVerified } from '../lib/recent-verified.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? 'ChinaGuide.ai 的全部指南和应用说明，按最近对照来源核验的日期排列。'
+  : 'The verification record for ChinaGuide.ai: every guide and app page, ordered by when it was last re-checked against its sources.';
+
+// Only published pages — same audited gate the homepage and listings use.
+const [guides, apps] = await Promise.all([
+  localizedEntries('guides', zh),
+  localizedEntries('apps', zh),
+]);
+
+// Full record, most-recently-verified first. No limit: this is the canonical,
+// indexable list that editorial-policy and any future "changelog" link point to.
+const records = resolveRecentlyVerified([...guides, ...apps], { locale: zh ? 'zh-CN' : 'en-US' });
+---
+
+<BaseLayout title={zh ? "最近核验记录" : "Recently Verified"} description={description}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+    <header class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-bold text-secondary mb-2"><TranslatedText zh="最近核验记录">Recently Verified</TranslatedText></h1>
+      <p class="text-muted text-lg max-w-2xl">
+        <TranslatedText zh="以下是对照来源核验过的页面，涵盖签证规则、支付应用、交通等主题，按核验日期由近到远排列。">Every page below was checked against its sources on the date shown — visa rules, payment
+        apps, transport, and more, newest verification first.</TranslatedText>
+      </p>
+      <p class="text-sm text-gray-500 mt-3">
+        <TranslatedText zh="这些核验遵循我们的">These checks follow our</TranslatedText> <a href={prefix + "/editorial-policy/"} class="text-primary hover:underline"><TranslatedText zh="编辑政策">Editorial Policy</TranslatedText></a><TranslatedText zh="。">.</TranslatedText>
+      </p>
+    </header>
+
+    <ul class="space-y-4">
+      {records.map((rec) => (
+        <li class="bg-white rounded-lg shadow-sm border border-gray-200 p-4 sm:p-5">
+          <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+            <a href={rec.url} class="text-lg font-semibold text-secondary hover:text-primary hover:underline">
+              {rec.title}
+            </a>
+            <span class="flex items-center gap-2 text-sm text-gray-500 shrink-0">
+              <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+              {zh ? '核验于' : 'Verified'} <time datetime={rec.isoDate}>{rec.displayDate}</time>
+            </span>
+          </div>
+          {rec.sources.length > 0 && (
+            <p class="mt-2 text-sm text-gray-500">
+              {zh ? '来源：' : 'Sources: '}
+              {rec.sources.map((src, i) => (
+                <>
+                  {i > 0 && <span aria-hidden="true">, </span>}
+                  <a
+                    href={src.url}
+                    rel={outboundRel(src.url)}
+                    target="_blank"
+                    class="text-primary hover:underline break-words"
+                  >{src.label}</a>
+                </>
+              ))}
+            </p>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

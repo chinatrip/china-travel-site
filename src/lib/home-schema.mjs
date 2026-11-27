@@ -29,24 +29,25 @@ export const SUPPORT_CONTACT_POINT = {
  * @param {string} description Homepage meta description (single source of truth).
  * @returns {object} schema.org WebSite
  */
-export function buildWebsiteSchema(description) {
+export function buildWebsiteSchema(description, lang = 'en') {
+  const home = lang === 'zh-CN' ? SITE + '/zh/' : SITE + '/';
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': `${SITE}/#website`,
+    '@id': `${home}#website`,
     name: BRAND,
     // Google Site Names reads alternateName — covers the brand spellings
     // issue #7 targets ("chinaguide" position 12, "china guide" 0 impressions).
     alternateName: ['ChinaGuide', 'China Guide'],
-    url: `${SITE}/`,
+    url: home,
     description,
-    inLanguage: 'en',
+    inLanguage: lang,
     publisher: { '@id': `${SITE}/#organization` },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `${SITE}/search/?q={search_term_string}`,
+        urlTemplate: `${home}search/?q={search_term_string}`,
       },
       'query-input': 'required name=search_term_string',
     },

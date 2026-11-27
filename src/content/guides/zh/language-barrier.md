@@ -1,6 +1,6 @@
 ---
-title: 在中国旅行时如何跨越语言障碍
-description: 不会说中文也能问路、点餐和乘车。了解翻译工具、离线资料、地址卡片和常用表达。
+title: 在中国旅行时的语言障碍与沟通方法
+description: 不会普通话也能在中国出行。了解哪些翻译应用需要 VPN、哪些可直接使用，以及拍照翻译、常用短语和应对沟通困难的办法。2026 年更新。
 lang: zh-CN
 source_en: guides/language-barrier
 source_last_verified: 2026-06-04
