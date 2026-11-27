@@ -11,3 +11,9 @@ The unmodified Site sync script was exercised with the prepared source: 52 pages
 Merge order: review/merge Wiki #131 first, then reconcile any generated Site sync PR with Site #169, and merge the explicitly aligned Site/Bot changes only after review. If Wiki changes, revalidate these consumers. No production deployment performed. Remaining source-monitoring and editorial coverage gaps are documented in the Wiki report; these checks do not certify every policy forever.
 
 Also preserved concurrent maintainer updates through Wiki `23af0ac` and Site `f12b047`; validation above was repeated after reconciliation. No force push or history replacement.
+
+## 27 November review follow-up
+
+Wiki #131 follow-up `8fd3fa9a635689809f551a0d24d08abbd00128cb` changes only the reader tip about a checkout connection error. The English and Spanish site pages and their existing `payment-failures.faq.3` routes retain the reader's question and the advice to check the connection, check payment history, and ask the shop before retrying. This is practical guidance, not a claim about VPNs or payment risk controls. The payment guide's sync base includes this follow-up; other pages retain the previously verified base.
+
+Local validation: 53 Wiki tests and lint (86 pages, no high-severity findings); 427 Site tests, both built FAQ routes, and matching content hashes for all 61 API pages built independently in UTC and Asia/Shanghai. The payment guide's three-way sync produced no conflict or content drift.

@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 // Coerce dates to strings since YAML auto-parses date-like values as Date objects
-const dateOrString = z.union([z.coerce.string(), z.date().transform((d) => d.toISOString().split('T')[0])]);
+const dateOrString = z.union([z.date().transform((d) => d.toISOString().slice(0, 10)), z.coerce.string()]);
 
 // Flexible schema matching the wiki's actual front matter format
 const contentSchema = z.object({

@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import matter from 'gray-matter';
 import {
   SITE,
   SCHEMA_VERSION,
@@ -13,6 +15,7 @@ import {
   buildPageModel,
   buildPagesIndex,
   buildFactDetail,
+  buildReaderGuidanceDetails,
   pageUrl,
   pageJsonUrl,
   pageMarkdownUrl,
@@ -79,6 +82,45 @@ test('contentHash is stable and changes with the body', () => {
   assert.notEqual(a, contentHash(data, 'body two'));
   assert.match(a, /^sha256:[0-9a-f]{64}$/);
 });
+
+test('contentHash treats equivalent FAQ verification dates identically', () => {
+  const data = (checked_at) => ({ faqs: [{ q: 'Q?', a: 'A.', checked_at }] });
+  const hash = (checkedAt) => contentHash(data(checkedAt), 'body');
+  const expected = hash('2026-11-26');
+  assert.equal(expected, hash(new Date('2026-11-26T00:00:00Z')));
+  assert.equal(expected, hash('Thu Nov 26 2026 08:00:00 GMT+0800 (China Standard Time)'));
+  assert.notEqual(expected, hash('2026-11-27'));
+});
+
+for (const { lang, directory, collection, question, steps } of [
+  {
+    lang: 'en', directory: '', collection: 'guides',
+    question: 'What if I see a network error at checkout?',
+    steps: [/check.*internet connection/i, /payment history/i, /ask the shop/i, /only try.*once you know it did not go through/i],
+  },
+  {
+    lang: 'es', directory: 'es/', collection: 'guidesEs',
+    question: '¿Qué hago si aparece un error de conexión?',
+    steps: [/comprueba.*conexión a internet/i, /historial de pagos/i, /pídele al comercio que lo confirme/i, /solo cuando sepas que no se realizó/i],
+  },
+]) {
+  test(`${lang} payment-failures FAQ 3 keeps the network error question and safe retry steps`, () => {
+    const file = new URL(`../src/content/guides/${directory}payment-failures.md`, import.meta.url);
+    const { data, content } = matter(readFileSync(file, 'utf8'));
+    const model = buildPageModel({ id: 'payment-failures', data, body: content }, collection);
+    const guidance = buildReaderGuidanceDetails(model, content, data.reader_question_numbers);
+    const id = (lang === 'es' ? 'es.' : '') + 'payment-failures.faq.3';
+    const matches = [...model.facts, ...guidance.map(({ fact }) => fact)].filter((fact) => fact.id === id);
+    assert.equal(matches.length, 1);
+    const [fact] = matches;
+    assert.equal(fact.question, question);
+    for (const step of steps) assert.match(fact.claim, step);
+    const [anchor] = fact.sources.map((source) => new URL(source).hash);
+    assert.ok(anchor);
+    assert.ok(model.sections.some(({ heading }) => heading === (lang === 'en' ?
+      'Travel tip — When a checkout fails' : 'Consejo de viaje — Si el cobro parece pendiente')));
+  });
+}
 
 test('buildFacts promotes FAQs with stable ids and provenance', () => {
   const facts = buildFacts(makeEntry(), 'guides');

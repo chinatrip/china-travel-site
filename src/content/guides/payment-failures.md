@@ -60,7 +60,7 @@ category: guide
 reader_question_numbers:
   Why does my Alipay or WeChat Pay payment keep failing in China?: 1
   Why can't I pay a small vendor or pay a friend back?: 2
-  Why does my payment fail when my VPN is on?: 3
+  What if I see a network error at checkout?: 3
   Why do payments of ¥200 or more get declined?: 4
   My card worked fine, then suddenly stopped — what happened?: 5
 ---
@@ -113,7 +113,7 @@ If a shop’s card terminal fails, ask the cashier which payment methods that ch
 
 - Why does my Alipay or WeChat Pay payment keep failing in China? — Check the transaction record, the merchant code and the message from the wallet or card issuer. If the payment is pending, confirm its status before trying again. [What if Alipay or WeChat Pay cannot verify my foreign card?](#what-if-alipay-or-wechat-pay-cannot-verify-my-foreign-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 - Why can't I pay a small vendor or pay a friend back? — Ask whether the code is for a merchant purchase or a personal transfer. A linked overseas credit card may cover the purchase while the transfer needs a different funding method. [Why can I pay a shop but not send my friend money from the same card?](#why-can-i-pay-a-shop-but-not-send-my-friend-money-from-the-same-card)
-- Why does my payment fail when my VPN is on? — A failed transaction alone does not identify a VPN as the cause. [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
+- What if I see a network error at checkout? — Check your internet connection and your payment history. If you are not sure whether you were charged, ask the shop to check. Only try the payment again once you know it did not go through. [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 - Why do payments of ¥200 or more get declined? — An eligible merchant payment of ¥200 has no standard wallet fee. The standard fee on ¥201 is ¥6.03 before promotions or bank charges. The amount alone cannot explain a decline. [What does it cost to use a linked overseas card?](#what-does-it-cost-to-use-a-linked-overseas-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 - My card worked fine, then suddenly stopped — what happened? — Check the payment record before retrying and ask the provider about the transaction. [What if Alipay or WeChat Pay cannot verify my foreign card?](#what-if-alipay-or-wechat-pay-cannot-verify-my-foreign-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
 

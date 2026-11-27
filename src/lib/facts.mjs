@@ -110,7 +110,9 @@ export function contentHash(data, body) {
     title: data?.title ?? null,
     last_verified: normalizeDate(data?.last_verified),
     body: String(body ?? '').trim(),
-    faqs: data?.faqs ?? [],
+    faqs: (data?.faqs ?? []).map((faq) => (
+      faq?.checked_at === undefined ? faq : { ...faq, checked_at: normalizeDate(faq.checked_at) }
+    )),
     sources: data?.verified_against ?? [],
   });
   return `sha256:${createHash('sha256').update(canonical).digest('hex')}`;

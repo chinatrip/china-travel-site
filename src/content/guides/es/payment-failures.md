@@ -52,7 +52,7 @@ sources: []
 reader_question_numbers:
   ¿Por qué mi pago con Alipay o WeChat Pay sigue fallando en China?: 1
   ¿Por qué no puedo pagar a un vendedor pequeño o devolverle el dinero a un amigo?: 2
-  ¿Por qué falla mi pago cuando mi VPN está encendida?: 3
+  ¿Qué hago si aparece un error de conexión?: 3
   ¿Por qué se rechazan los pagos de ¥200 o más?: 4
   Mi tarjeta funcionaba bien y de repente dejó de hacerlo, ¿qué pasó?: 5
 ---
@@ -89,7 +89,7 @@ Si falla el terminal de un comercio, pregunta qué otras formas de pago acepta e
 
 - ¿Por qué mi pago con Alipay o WeChat Pay sigue fallando en China? — Revisa el historial y el mensaje de la cartera o del banco. Si el cargo está pendiente, pregunta al comercio antes de repetir el pago. [¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?](#qué-hago-si-alipay-o-wechat-pay-no-verifica-mi-tarjeta) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 - ¿Por qué no puedo pagar a un vendedor pequeño o devolverle el dinero a un amigo? — Pregunta al comercio o al proveedor de la cartera por ese cobro concreto. [¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?](#qué-hago-si-alipay-o-wechat-pay-no-verifica-mi-tarjeta) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
-- ¿Por qué falla mi pago cuando mi VPN está encendida? — Un fallo por sí solo no identifica su causa. [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
+- ¿Qué hago si aparece un error de conexión? — Comprueba tu conexión a internet y el historial de pagos. Si no sabes si se hizo el cobro, pídele al comercio que lo confirme. Vuelve a intentar el pago solo cuando sepas que no se realizó. [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 - ¿Por qué se rechazan los pagos de ¥200 o más? — La comisión estándar por una compra de 200 yuanes es cero. Por 201 yuanes es de 6,03 antes de descuentos o comisiones bancarias. El importe por sí solo no explica un rechazo. [¿Cuánto cuesta pagar con una tarjeta extranjera vinculada?](#cuánto-cuesta-pagar-con-una-tarjeta-extranjera-vinculada) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 - Mi tarjeta funcionaba bien y de repente dejó de hacerlo, ¿qué pasó? — Revisa el historial y el mensaje de la cartera o del banco. Si el cargo está pendiente, pregunta al comercio antes de repetir el pago. [¿Qué hago si Alipay o WeChat Pay no verifica mi tarjeta?](#qué-hago-si-alipay-o-wechat-pay-no-verifica-mi-tarjeta) · [Consejo de viaje — Si el cobro parece pendiente](#consejo-de-viaje--si-el-cobro-parece-pendiente)
 
