@@ -1,18 +1,22 @@
 ---
-title: "How to Use WeChat Pay in China as a Foreigner (2026)"
-date: 2026-04-30
+title: WeChat Pay and WeChat mini programs
+date: 2026-11-19
 last_verified: 2026-11-26
 verified_against:
-  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
+  - https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+  - https://www.nia.gov.cn/n897453/c1806111/content.html
+  - https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm
+  - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
+  - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+  - https://apps.apple.com/us/app/wechat/id414478124
+  - https://play.google.com/store/apps/details?id=com.tencent.mm
+  - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+  - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
   - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
-  - https://www.wechat.com
-  - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
-  - https://www.dragontrail.com/resources/blog/how-to-get-a-wechat-account-from-overseas
-  - https://www.sinorbis.com/how-to-sign-up-for-a-wechat-personal-account
-sources:
-  - raw/12306-guide-for-foreign-business-visitors-2025.md
-  - raw/wechat-paypal-integration-2026.md
-  - raw/realchinaguide-payment-guide-2026.md
+sources: []
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/entities/alipay.md
@@ -21,134 +25,171 @@ related:
 volatility: medium
 review:
   status: audited
-  page_audit: 2026-06-09
-  citation_check: 2026-07-03
-  notes: "2026-11-26: Verified the foreign-card merchant fee schedule and its source. Earlier review history: 2026-07-03: added a TenPayGo cross-link (related + a payments-only alternative note) and re-verified the anchor payment facts to satisfy pr-lint. The foreign-card binding rule, the 0%-under-¥200 / 3%-over fee threshold, and the PBOC per-transaction/annual caps were re-confirmed against the gov.cn April 2024 circular + Beijing May 2025 circular that I re-checked on 2026-07-02 for mobile-payment — still current, no reversal. The contact-vouching thresholds remain community/guide-reported (Dragon Trail) and are already hedged in-body as indicative. The PayPal × TenPay Global integration (2026-05-27) is unchanged. Did NOT re-audit every mini-program listing this round (those retain the 2026-06-09 page_audit)."
-description: >-
-  WeChat is essential in China for messaging, payments, and mini-programs: how
-  foreigners set up WeChat Pay, bind a foreign card, and use 2026 PayPal
-  integration.
+  auditor: ChinaGuide source review
+  page_audit: 2026-11-26
+  citation_check: 2026-11-26
+  notes: "Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates. Retained Xing Chen’s 26 November description and Chinese merchant-code prompt when reconciling the concurrent PR update."
+description: Use WeChat Pay in China with an international card. Check the ¥200 fee threshold, first-card promotion and what to do if a merchant payment fails.
 faqs:
+  - q: What does it cost to use a linked overseas card?
+    a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+    fact_number: 5
+    checked_at: 2026-11-26
+  - q: How do I make a payment at a merchant?
+    a: The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment. If scanning opens a personal transfer instead, ask for the shop’s merchant payment code. The size of a shop alone does not identify its payment type.
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+    fact_number: 6
+    checked_at: 2026-11-26
+  - q: How do I register outside a hotel?
+    a: For a stay outside a hotel, the guest or host must register within 24 hours of moving in. Since 21 September 2026, registration is available nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
+    sources:
+      - https://www.nia.gov.cn/n897453/c1806111/content.html
+    fact_number: 7
+    checked_at: 2026-11-23
+  - q: Can visitors from the United States use a PayPal wallet at participating WeChat Pay merchants?
+    a: PayPal’s August 2026 announcement says eligible US PayPal account holders can use PayPal World to scan participating Weixin Pay merchant codes in China. Eligibility depends on the PayPal account and participating merchant, rather than US citizenship or the country your flight departs from. Check availability in your wallet before relying on it.
+    sources:
+      - https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm
+      - https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China
+    fact_number: 8
+    aliases:
+      - q: What is the WeChat Pay PayPal integration?
+        fact_number: 3
+    checked_at: 2026-11-23
+  - q: Where do I add an international card in WeChat?
+    a: After registering or signing in with your mobile number, open Me → Services → Wallet → Bank Cards. Follow the prompts for an eligible card. Shanghai lists Visa, Mastercard, American Express, JCB, Discover and Diners Club International for Weixin Pay.
+    sources:
+      - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
+    fact_number: 9
+    aliases:
+      - q: Can foreigners use WeChat Pay with a foreign card?
+        fact_number: 2
+  - q: Can I use WeChat for calls and messages on my trip?
+    a: WeChat (微信) supports messages, voice calls and video calls. Exchange contact details with your host or companions if you plan to use it to coordinate a pickup.
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+    fact_number: 10
+    checked_at: 2026-11-20
+  - q: Where can I download WeChat (微信) on iPhone?
+    a: Look for WeChat (微信) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    sources:
+      - https://apps.apple.com/us/app/wechat/id414478124
+    fact_number: 11
+    checked_at: 2026-11-23
+  - q: Where can I find the Android app for WeChat (微信)?
+    a: The linked Google Play listing is for WeChat. Check the listing and availability on your own device.
+    sources:
+      - https://play.google.com/store/apps/details?id=com.tencent.mm
+    fact_number: 12
+    checked_at: 2026-11-20
+  - q: How do I find ticketing mini programs inside WeChat?
+    a: Search WeChat for the service by name. Shanghai lists 猫眼 (Maoyan) and 大麦 (Damai) for performances, and 美团景点游玩 (Meituan attractions) among its visitor ticketing channels.
+    sources:
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 13
+    checked_at: 2026-11-20
   - q: Do I need WeChat to travel in China?
-    a: >-
-      It's highly recommended. WeChat is used for messaging, payments and
-      countless mini-programs, and many businesses and contacts expect it. Set
-      it up before arrival.
-  - q: Can foreigners use WeChat Pay with a foreign card?
-    a: >-
-      Yes — bind a foreign Visa, Mastercard, or JCB and basic payments work. Be
-      aware that some regions block the foreign-card linking feature entirely;
-      if you get stuck, use Alipay as your primary and keep some cash for
-      WeChat-only places.
-  - q: What is the WeChat Pay PayPal integration?
-    a: >-
-      As of May 2026, Tencent's TenPay Global and PayPal World are
-      interoperable, so PayPal users visiting China can pay at WeChat Pay
-      merchants using their PayPal account. It is initially open to US users,
-      with rollout to other countries still to be confirmed and fees and the
-      scan flow still open questions — verify before relying on it.
-  - q: Alipay or WeChat Pay — which should I set up?
-    a: >-
-      Set up both if you can. WeChat changes its interface often, which makes
-      its payment features harder to locate than Alipay's, but WeChat Pay is
-      essential for messaging and for merchants and exclusive mini-programs that
-      only take WeChat.
+    a: WeChat (微信) is a useful option for messaging, merchant payments and mini programs. Travellers choosing apps by task can also use Alipay for merchant payments and Railway 12306 for train bookings. Check which channel your host or venue uses.
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 1
+    checked_at: 2026-11-20
+  - q: What is the Weixin Pay first-card fee waiver?
+    a: "Tencent announced a fee waiver for people linking an international bank card to Weixin Pay for the first time: it starts with their first transaction and lasts 90 consecutive calendar days, covering eligible spending up to CNY 1,000 per day. This is a promotion, separate from the standard CNY 200 fee threshold. Check the offer and charge displayed in your wallet."
+    sources:
+      - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
+    fact_number: 14
+    checked_at: 2026-11-26
 category: app
+reader_question_numbers:
+  Alipay or WeChat Pay — which should I set up?: 4
 ---
 
-# How to Use WeChat Pay in China as a Foreigner (2026)
+# WeChat Pay and WeChat mini programs
 
-WeChat (Tencent) is a super-app combining messaging, social networking, payments, and Mini Programs. It's effectively required infrastructure for daily life and business communication in China.
+## What does it cost to use a linked overseas card?
 
-**Set up before you arrive** — WeChat registration from a foreign number often triggers a contact-vouching step that requires a qualifying contact to be available. This cannot be arranged reliably from inside China.
+For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
 
-## How do I set up WeChat Pay as a foreigner?
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
 
-1. Download WeChat (App Store / Google Play).
-2. Register with a **foreign mobile number**. WeChat may require an existing contact to scan a QR code to verify your account (risk-control measure, high probability for foreign registrations). As of June 2026, third-party registration guides report the contact (helper) typically needs to meet several conditions that differ by the helper's account type: the account should have been registered **6+ months for a mainland-China user** or **1+ month for an international user**; a **mainland-China helper should also have WeChat Pay activated** (this does not apply to international helpers, and there is no minimum-duration requirement); the helper should not have helped register another account in the past month; and should not have been blocked in the past month. These guides also cite a cap of **3 assisted registrations per year** per helper. WeChat does not publish these thresholds officially, so treat them as indicative and check the current in-app requirement. If no qualifying contact is available, WeChat in-app customer support can unlock the account but takes several days.
-3. Complete passport identity verification.
-4. **Me → Services → Wallet → Bank Cards → Add Bank Card.** Bind a Visa, Mastercard, or JCB. AMEX is bindable but has inconsistent merchant acceptance — use Visa or Mastercard as primary.
-5. Once verified, scan to pay or be scanned.
+## How do I make a payment at a merchant?
 
-## What are WeChat Pay's fees and limits?
+The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment. If scanning opens a personal transfer instead, ask for the shop’s merchant payment code. The size of a shop alone does not identify its payment type.
 
-| Situation | Fee |
-|---|---|
-| Eligible foreign-card merchant payment of ¥200 or less | No standard WeChat Pay platform fee |
-| Eligible foreign-card merchant payment above ¥200 | Standard fee of **3%** on the full payment |
-| Card issuer fees | Separate fees may apply, depending on your card |
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-See the [Ministry of Commerce payment guide](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) for the standard fee. If you link an international card to Weixin Pay for the first time, the fee waiver runs for 90 consecutive calendar days from your first transaction. It covers up to ¥1,000 of eligible spending per day. Check the offer in your wallet. [Tencent’s announcement](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+## How do I register outside a hotel?
 
-PBOC regulatory cap: ~¥36,000 per transaction for verified accounts; ~¥360,000 annual. Check your actual limit in-app: Wallet → Pay → Settings → Daily Limit.
+For a stay outside a hotel, the guest or host must register within 24 hours of moving in. Since 21 September 2026, registration is available nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
 
-## What can I do with WeChat Pay?
+[www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 
-- **Scan to pay**: works at virtually every merchant
-- **Wallet top-up**: receive RMB transfers from Chinese contacts — credited to your WeChat Wallet and not subject to foreign-card limits
-- **Mini Programs**: in-app services for delivery, hotels, tickets, and more
+## Can visitors from the United States use a PayPal wallet at participating WeChat Pay merchants?
 
-## What are WeChat's messaging features?
+PayPal’s August 2026 announcement says eligible US PayPal account holders can use PayPal World to scan participating Weixin Pay merchant codes in China. Eligibility depends on the PayPal account and participating merchant, rather than US citizenship or the country your flight departs from. Check availability in your wallet before relying on it.
 
-- Text / voice / video calls (free over data)
-- Group chats and Moments (a social feed)
-- Domestic contacts overwhelmingly use WeChat — including for business
+[en.gdfao.gov.cn](https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm)
 
-## Notes
+[Supporting source](https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China)
 
-- The account is tightly bound to your phone number — update promptly if the number changes.
-- English UI: Settings → General → Language.
-- WeChat interface changes frequently, making it harder to locate payment features than Alipay.
-- Some services and exclusive mini-programs require WeChat Pay specifically and do not accept Alipay (source: realchinaguide.com 2026).
-- **Regional restrictions**: Some regions block the foreign-card linking feature entirely. If stuck, use Alipay as primary and keep ¥200 cash for WeChat-only places.
-- **Lighter payments-only alternative**: if the WeChat registration and contact-vouching step is too much friction, Tencent's newer **TenPayGo** app lets foreign visitors pay at the same WeChat Pay merchant network with just an email and a foreign card — no Chinese number or vouching. It is still an early-stage rollout; see [[wiki/entities/tenpaygo.md]].
+## Where do I add an international card in WeChat?
 
-## What are WeChat mini-programs?
+After registering or signing in with your mobile number, open Me → Services → Wallet → Bank Cards. Follow the prompts for an eligible card. Shanghai lists Visa, Mastercard, American Express, JCB, Discover and Diners Club International for Weixin Pay.
 
-Mini Programs (小程序) are lightweight apps that run inside WeChat — no separate download or installation required. They behave like native apps but launch instantly from within WeChat's interface.
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html)
 
-### How to Access
+## Can I use WeChat for calls and messages on my trip?
 
-- **Search**: tap the search icon at the top of WeChat → type the Mini Program name → select results under the "Mini Programs" tab.
-- **QR code**: scan a Mini Program QR code (printed at restaurant tables, hotel desks, attraction entrances) — WeChat opens it directly.
-- **Recently used**: swipe down on the WeChat home screen to see your recently opened Mini Programs.
+WeChat (微信) supports messages, voice calls and video calls. Exchange contact details with your host or companions if you plan to use it to coordinate a pickup.
 
-### Tourist-Relevant Mini Programs
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html)
 
-| Mini Program | Use |
-|---|---|
-| DiDi (滴滴出行) | Ride-hailing — book without switching apps |
-| 12306 | Official train ticket booking and seat selection |
-| Hotel chain apps (Marriott, Hilton, IHG, etc.) | Booking, check-in status, loyalty points |
-| Attraction ticketing | Many major attractions (Palace Museum, West Lake, etc.) sell timed-entry tickets exclusively via their Mini Program or WeChat — physical ticket queues may not exist |
-| Restaurant ordering | Scan a QR code at a restaurant table → menu appears → order and pay without a server; common in chain restaurants and fast-casual dining |
-| Airport / transit | Real-time flight status, boarding pass display at some airlines |
-| Hellobike (哈啰单车) | Bike sharing — scan QR on bike to unlock, ¥1-2 per ride |
-| 美团外卖 (Meituan) | Food delivery — search, order, pay, track rider in real-time |
-| 大麦 (Damai) | Event/concert tickets — digital tickets with QR code entry |
-| 猫眼 (Maoyan) | Movie tickets and live performances |
-| City metro apps | Yitongxing (Beijing), Metro Daduhui (Shanghai), 广州地铁, 深圳地铁, 成都地铁 |
+## Travel tip — Connecting with your host
 
-### Why This Matters for Foreigners
+Ask which account your host uses and send a short test message before arrival. Keep their phone number and meeting point separately in case you lose access to your account.
 
-Many Chinese services do **not** have a separate English-language website or iOS/Android app — their primary user interface is a WeChat Mini Program. If a local recommends "scan the QR code" or you see a QR code at a ticketing counter, it almost always opens a Mini Program. Knowing how to navigate this flow prevents confusion and gates access to services that are otherwise hard to reach.
+## Where can I download WeChat (微信) on iPhone?
 
-Mini Program interfaces are usually Chinese-language; however, major hotel chains and some transit services include English options.
+Look for WeChat (微信) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
 
-### Mini Program Technical Details
+[apps.apple.com](https://apps.apple.com/us/app/wechat/id414478124)
 
-- Lightweight: under 10MB, launch in under 1 second
-- Inherit your WeChat Pay payment method automatically — no additional card setup needed
-- Foreign Visa/Mastercard works if linked to WeChat Pay
-- Recently opened mini-programs stay cached and work briefly offline, but QR codes and payments require an internet connection
-- Pin frequently used mini-programs for instant access
+## Where can I find the Android app for WeChat (微信)?
 
-(Source: realchinaguide.com 2026)
+The linked Google Play listing is for WeChat. Check the listing and availability on your own device.
 
-## How does the WeChat Pay PayPal integration work?
+[play.google.com](https://play.google.com/store/apps/details?id=com.tencent.mm)
 
-As of **May 27, 2026**, Tencent's cross-border platform **TenPay Global** and **PayPal World** are interoperable. PayPal users visiting China can pay at tens of millions of WeChat Pay merchants using their PayPal account. Initially open to US users; rollout to other countries TBC. Announced by Tencent Financial Technology VP 洪丹毅 at the 20th Shenzhen International Financial Expo. See [[wiki/concepts/mobile-payment.md]] for details and open questions on fees and scan flow.
+## How do I find ticketing mini programs inside WeChat?
 
-## See Also
+Search WeChat for the service by name. Shanghai lists 猫眼 (Maoyan) and 大麦 (Damai) for performances, and 美团景点游玩 (Meituan attractions) among its visitor ticketing channels.
 
-- [[wiki/concepts/mobile-payment.md]] — full WeChat Pay setup guide, PBOC policy, fee tables, vouching detail, common failure modes, PayPal integration
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
+
+## Do I need WeChat to travel in China?
+
+WeChat (微信) is a useful option for messaging, merchant payments and mini programs. Travellers choosing apps by task can also use Alipay for merchant payments and Railway 12306 for train bookings. Check which channel your host or venue uses.
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
+
+## Questions from travellers
+
+- Alipay or WeChat Pay — which should I set up? — Start with the wallet that supports your card and the first service you plan to use. If practical, set up the other one as a backup. [Where do I add an international card in WeChat?](#where-do-i-add-an-international-card-in-wechat) · [Do I need WeChat to travel in China?](#do-i-need-wechat-to-travel-in-china)
+
+## What is the Weixin Pay first-card fee waiver?
+
+Tencent announced a fee waiver for people linking an international bank card to Weixin Pay for the first time: it starts with their first transaction and lasts 90 consecutive calendar days, covering eligible spending up to CNY 1,000 per day. This is a promotion, separate from the standard CNY 200 fee threshold. Check the offer and charge displayed in your wallet.
+
+[Tencent announcement](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+
+[Shanghai guide to merchant payments and personal transfers](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+
+If scanning opens a personal transfer, ask the cashier for the shop’s merchant payment code: 请问有商家收款码吗？ If the cashier has a scanner, open the payment code in your wallet for them to scan. If the issuer declines a purchase, check your banking app or contact the issuer. If the status is unclear, check your transaction history and confirm with the cashier before trying again. Once a payment has failed, ask whether the merchant accepts your other wallet or cash. [Shanghai’s payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
