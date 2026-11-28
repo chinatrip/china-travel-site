@@ -70,6 +70,7 @@ export function contentChanges({ cwd, sinceDays = 180 } = {}) {
         'log',
         `--since=${sinceDays} days ago`,
         `--format=${FORMAT}`,
+        '--diff-merges=combined',
         '--name-only',
         '--',
         ...CONTENT_PATHS,

@@ -84,7 +84,7 @@ export function contentCommitDates(dirs, { cwd, stateOverride } = {}) {
 
   const stdout = execFileSync(
     'git',
-    ['log', `--format=${FORMAT}`, '--name-only', '--no-renames', '--', ...dirs],
+    ['log', `--format=${FORMAT}`, '--diff-merges=combined', '--name-only', '--no-renames', '--', ...dirs],
     { cwd, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] },
   );
   return parseGitLog(stdout);
