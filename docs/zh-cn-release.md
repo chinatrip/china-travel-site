@@ -17,6 +17,8 @@
 
 ## 逐页清单
 
+下表的“已译、已核对”记录本地构建与英文源的对照结果。11 月 28 日首次逐一请求 PR 的 54 个公开文章地址时，34 个返回旧版，20 个新增地址返回 HTTP 404。该轮工作流在检出仓库时中断。后续公开预览复测结果记录在 [PR #171 的验收说明](https://github.com/chinatrip/china-travel-site/pull/171)。[首次失败的 CI 运行](https://github.com/chinatrip/china-travel-site/actions/runs/46152377115/attempts/1)
+
 | 中文预览 | 英文源 | 源页核验日期 | FAQ 数 | 翻译及对照 |
 | --- | --- | --- | ---: | --- |
 | [在中国住酒店与办理住宿登记](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/accommodation/) | [guides/accommodation](../src/content/guides/accommodation.md) | 2026-11-23 | 6 | 已译、已核对 |
