@@ -1,17 +1,28 @@
 ---
-title: "Mini-Programs (WeChat & Alipay)"
-date: 2026-07-01
-sources: [raw/realchinaguide-mini-programs-2026.md]
-related: [wiki/concepts/mobile-payment.md, wiki/concepts/transportation.md, wiki/concepts/sim-card.md, wiki/concepts/attraction-ticketing.md, wiki/concepts/app-footprint.md]
-last_verified: 2026-07-01
+title: Using mini programs during a visit to China
+date: 2026-11-19
+sources: []
+related:
+  - wiki/concepts/mobile-payment.md
+  - wiki/concepts/transportation.md
+  - wiki/concepts/sim-card.md
+  - wiki/concepts/attraction-ticketing.md
+  - wiki/concepts/app-footprint.md
+  - wiki/entities/eleme.md
+last_verified: 2026-11-19
 verified_against:
-  - raw/realchinaguide-mini-programs-2026.md
+  - https://www.nia.gov.cn/n897453/c1806111/content.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/d4a59c454a294219a8a05369e341bb88.html
+  - https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html
+  - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
 volatility: medium
 review:
   status: audited
-  page_audit: 2026-06-09
-  citation_check: 2026-07-01
-  notes: "Single-source (realchinaguide.com). Mini-program names and flows verified against general knowledge. City metro app names cross-checked with transportation.md. 2026-07-01: added cross-link to /guides/chinese-phone-number/; re-verified — drift-scan 2026-W27 confirmed no Tier-1 drift, key sources spot-checked. Caveat: this page's only verified_against entry is a local raw snapshot (no online Tier-1 source to fetch), so this round's re-verify = re-reading that raw snapshot + relying on drift-scan 2026-W27 coverage; next re-verify should add an independent online source to cross-check."
+  auditor: ChinaGuide source review
+  page_audit: 2026-11-19
+  citation_check: 2026-11-19
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
 description: >-
   WeChat and Alipay mini-programs let foreigners do ride-hailing, food, metro
   and tickets — no app download, usually no +86 number, though a few services
@@ -47,75 +58,71 @@ faqs:
 category: guide
 ---
 
+<<<<<<< site
 ## What are mini-programs in China?
+=======
+# Using mini programs during a visit to China
+>>>>>>> wiki
 
-Mini-programs are lightweight applications that run inside WeChat and Alipay. They do not require separate downloads from the App Store or Google Play. For foreigners, they solve the biggest friction point in China: accessing local services without a Chinese phone number or bank account. That said, a few services still gate sign-up behind a +86 number — see [when you actually need a Chinese phone number](/guides/chinese-phone-number/).
+## How do I register outside a hotel?
 
-**Key advantages for foreigners:**
-- Inherit your WeChat Pay or Alipay payment method automatically (foreign Visa/Mastercard works)
-- No Chinese phone number required
-- No SMS verification needed (unlike standalone apps)
-- No deposit required for services like bike-sharing
-- Built-in translation (tap ··· → Translate) supports 18 languages; available since late 2024
+Since 21 September 2026 the guest or host can register nationwide through the NIA service website, the NIA 12367 app, or NIA mini programs in WeChat or Alipay. In-person registration remains available.
 
+<<<<<<< site
 ## How do I open a mini-program?
+=======
+[www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
+>>>>>>> wiki
 
-1. Open WeChat or Alipay
-2. Use the search bar to find the mini-program by name (Chinese characters work best; copy-paste recommended)
-3. Allow location permissions when prompted
-4. Payment connects automatically via your linked card
+## How can I request a ride?
 
-Pin frequently used mini-programs for instant access from the home screen.
+The Ministry of Commerce lists Alipay, WeChat and DiDi as channels for ordering a ride. Set the pick-up point and destination and check the vehicle and fare shown for your trip.
 
+<<<<<<< site
 ## Which mini-programs are essential for travelers in China?
+=======
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
+>>>>>>> wiki
 
-### Transport: DiDi (滴滴出行)
+## How can I buy a cinema ticket in Shanghai?
 
-Ride-hailing with English interface. Search '滴滴出行' in WeChat/Alipay, or download the standalone "DiDi - Rider" app (not "DiDi Rider", which is for outside China). Register with foreign phone number, add international credit card. Book rides in English, pay automatically.
+In WeChat, open Event Tickets under Payment and Services to reach Maoyan (猫眼). Choose a cinema, screening and seats. Alipay’s Movies entry opens Taopiaopiao (淘票票). Shanghai’s guide also lists Maoyan Pro in English for checking schedules and ratings. Use the regular ticketing service to buy a ticket.
 
-The mini-program version avoids phone verification issues that sometimes occur with the standalone app.
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/d4a59c454a294219a8a05369e341bb88.html)
 
-### Transport: Metro Apps
+## Which Shanghai visitor services are in Alipay’s Easy Go?
 
-Each major city has its own metro mini-program. Process is the same everywhere: search → connect payment → generate QR code → scan at turnstile entry and exit → payment auto-deducts.
+In Shanghai, search for Easy Go in Alipay (支付宝). The city lists food delivery, local transport, attraction information and ticket booking among its services. Check the operator, service area and final booking details in the mini program.
 
-| City | Mini-Program Name | Notes |
-|------|------------------|-------|
-| Shanghai | 大都会 (Metro Daduhui) | — |
-| Guangzhou | 广州地铁 | — |
-| Shenzhen | 深圳地铁 | Passport Lane at many stations |
-| Chengdu | 成都地铁 | Metro goes near the Panda Base |
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html)
 
-Note: Mini-programs are city-specific. When traveling between cities, you need to set up each city's metro mini-program separately (takes about 3 minutes).
+## Travel tip — Finding a service again
 
-### Transport: Bike-Sharing
+Save the Chinese name of the service and verify the operator, city and branch when opening a mini program from a search or QR code. Keep a separate record of bookings and check the payment result before trying another checkout.
 
-- **Hellobike (哈啰单车)**: Search in Alipay or WeChat. Scan QR code on bike to unlock, ride, lock to end. Usually 1-2 RMB per ride.
-- **Meituan Bike**: Inside the Meituan mini-program; look for bike icon.
+## How do I find an exhibition or show without installing another app?
 
-No deposit required for foreigners through mini-programs. Alipay often shows bike options directly on its homepage.
+In WeChat, search for a mini program by its Chinese name. Shanghai lists 猫眼 (Maoyan), 大麦 (Damai), 西岸生活 (Life West Bund) and 美团景点游玩 (Meituan attractions) as ticketing options. Check the venue’s own listing for the event you want.
 
-Tips:
-- Push lock firmly until you hear a click to end ride
-- If bike won't unlock, cancel in app and try another (no charge for failed unlocks)
-- Report broken bikes in the app and manually end ride with a photo
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
 
-### Entertainment: Damai (大麦)
+## What are WeChat and Alipay mini-programs?
 
-China's main event ticketing platform. Search '大麦' in WeChat/Alipay. Covers concerts, musicals, sports, comedy, exhibitions, indie gigs, and arena tours.
+These are services you can open inside the host app. For example, search WeChat for 猫眼 (Maoyan) to find shows, or open Easy Go in Alipay for Shanghai visitor services, including transport and attraction booking. The service you choose sets its own booking requirements.
 
-Tickets are digital: show QR code at venue with your passport. Interface is mostly Chinese but navigable with the built-in translate feature.
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html)
 
-### Entertainment: Maoyan (猫眼)
+## Travel tip — Looking up a nearby business
 
-Movie and performance ticketing. Search '猫眼' in WeChat/Alipay. Browse currently playing movies, select theater and seats, pay, receive digital ticket.
+Search for the business by its Chinese name. If you prefer not to share your location, try entering the address or district manually. Before scanning a table code or paying, check the branch name with the staff.
 
-Useful for finding theaters with English subtitles. Beijing and Shanghai have English comedy nights listed on Maoyan.
+## Travel tip — Saving a mini program you will use again
 
-### Food Delivery: Meituan Waimai (美团外卖)
+After opening a useful mini program in WeChat, check its menu for 添加到我的小程序 (add to My Mini Programs), if available in your version. Try reopening it before leaving the counter. Saving its Chinese name is an easy fallback if the menu looks different.
 
-Search '美团外卖' in WeChat or Alipay. Allow location permission to see nearby restaurants. Order food for delivery to your hotel or location.
+## Questions from travellers
 
+<<<<<<< site
 ### Food Delivery: 淘宝闪购 (formerly 饿了么/Ele.me)
 
 Alibaba-owned, integrates with Alipay. Search '淘宝闪购' or '饿了么' (old name still works) in Alipay or look for the icon on the homepage. Rebranded from "饿了么" in December 2025. Works identically to Meituan once set up. See [[wiki/entities/eleme.md]].
@@ -132,3 +139,7 @@ Alibaba-owned, integrates with Alipay. Search '淘宝闪购' or '饿了么' (old
 ## Do mini-programs need a VPN or Chinese number?
 
 Mini-programs need internet to generate QR codes and process payments. Get an eSIM or local SIM before relying on them. See [[wiki/concepts/sim-card.md]] for options.
+=======
+- Do mini-programs require a Chinese phone number? — Check the number accepted by the specific mini program. [Travel tip — Finding a service again](#travel-tip--finding-a-service-again)
+- Can I use mini-programs in English? — Check the language options provided by each service. [Which Shanghai visitor services are in Alipay’s Easy Go?](#which-shanghai-visitor-services-are-in-alipays-easy-go)
+>>>>>>> wiki

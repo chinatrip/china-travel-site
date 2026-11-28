@@ -1,35 +1,35 @@
 ---
-title: Internet Access and the Great Firewall for Foreign Visitors
-date: 2026-07-01
-last_verified: 2026-10-17
+title: Internet connectivity and mobile data in China
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://chinasurvivalkit.com/blog/china-firewall-test-websites-apps-guide
-  - https://landingin.syncosmic.com/blog/vpn-china-2026-what-actually-works
-  - https://www.airalo.com/china-esim
-  - https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
-  - https://www.nomadesim.com/help-center/en/articles/9886332-stay-connected-in-china-with-nomad-esim
-  - https://www.getnomad.app/china-esim
-  - https://esim.holafly.com/esim-china/
   - https://www.gov.uk/foreign-travel-advice/china/safety-and-security
-  - https://www.travel.state.gov/content/travel/en/traveladvisories/traveladvisories/china-travel-advisory.html
-sources:
-  - raw/internet-gfw-guide-2026.md
-  - raw/realchinaguide-vpn-guide-2026.md
-  - raw/realchinaguide-remote-work-2026.md
-  - raw/realchinaguide-tech-setup-2026.md
-  - raw/realchinaguide-troubleshooting-2026.md
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+  - https://english.beijing.gov.cn/latest/news/202512/t20251205_4322494.html
+  - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261116/04a076e8d4094ffcbea6fdce548932fe.html
+  - https://support.google.com/translate/answer/6142473?hl=en
+  - https://support.apple.com/en-us/105084
+  - https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-7-days/
+sources: []
 related:
   - wiki/concepts/sim-card.md
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/payment-failures.md
   - wiki/concepts/remote-work-china.md
   - wiki/concepts/language-barrier.md
+  - wiki/entities/wechat.md
+  - wiki/entities/amap.md
+  - wiki/entities/didi.md
+  - wiki/entities/12306.md
+  - wiki/entities/meituan.md
 volatility: high
 review:
   status: audited
-  page_audit: 2026-06-15
-  citation_check: 2026-10-17
-  notes: "2026-08-21: The Nomad eSIM partnership was ended by the site owner; this page carried all three of its artefacts and they are removed here. (a) The outbound link in the eSIM comparison table is gone — the row stays, because Nomad is a real provider and dropping it would leave the three-way comparison incomplete, but the link does not, because the site's rehype plugin stamps rel=\"sponsored\" on partner links and that label is wrong once nothing is exchanged. (b) The link-exchange disclosure blockquote is deleted: with no exchange it would be a false statement, and it was already half-wrong — the partner had linked back only from the zh-hans version of one article, not the two pages the arrangement described. (c) The standalone paragraph recommending Nomad (\"one of the easiest options to recommend\") is replaced by a pick-by-criterion sentence covering Holafly / Airalo / Nomad equally. That paragraph should not have survived the 2026-08-18 pass: that round rewrote the \"best eSIM\" FAQ away from a lead-with-a-recommendation shape for reading like advertising, and this paragraph had the same shape but was missed. The sentence \"A strong option for travelers who want straightforward China connectivity\" was also dropped from the table row for the same reason — neither the Holafly nor the Airalo row carries an endorsement like it. What is KEPT: Nomad in the neutral provider lists, the verified price comparison against Holafly ($25 vs $27.50, both fetched 2026-08-14), and Nomad's own quoted caveats about encryption and third-party VPNs — those are facts about a real vendor, checked independently, and they do not depend on a commercial relationship. last_verified NOT bumped: nothing was re-verified, commercial artefacts were removed. --- 2026-08-19: Rewrote the unsupported absolute in the VPN legal-status section. It read \"Airport security does not check for VPN apps on devices.\" — a flat safety assertion with no citation, sitting three lines under this page's own US State Department warning about device confiscation. qa/audits/internet-connectivity.md had already recorded it as high|unsupported on 2026-06-15 and left it untouched; the site's seo-review gate surfaced the FAQ restatement of it on 2026-08-19, which is what brought it back up. Its only traceable origin is summaries/realchinaguide-vpn-guide-2026.md (a third-party travel guide, review.status: draft, verified_against empty) — not a basis for asserting it as fact. Now stated as an absence of reports, explicitly not a documented policy, with no authoritative source claimed in either direction, and noting it does not lessen the legal risk stated above. The third-party summary itself was left as written: it faithfully records what that guide says. last_verified NOT bumped — nothing on this page was re-verified this round, a claim was weakened to match the evidence. The identical sentence was changed in the site copy in the same pass so the next content sync sees no divergence. Review of PR #71 caught that the first revision fixed only the body and left the SAME claim standing in this page's frontmatter FAQ (\"airport security doesn't check devices\") — the FAQ is what feeds the site's FAQPage JSON-LD and the answer engines that read it, so fixing the prose alone fixed the less-read half. Both now carry the same hedge. A full-vault sweep for every phrasing of the claim (not just the one string originally grepped) found no other live occurrence: raw/realchinaguide-*.md are verbatim captures of the third-party source and summaries/realchinaguide-vpn-guide-2026.md reports what that source says, so all four are correct as written. The other four high-severity audit items on this page remain open and untouched. --- 2026-08-14: Nomad eSIM added to the eSIM section under a reciprocal-link partnership (they link to /guides/internet-connectivity/ and /guides/vpn-or-esim/; we link to their China page). The outbound link carries rel=\"sponsored\" — applied at render time by the site's rehype-partner-rel plugin, which is why the markdown here is a plain link. Every Nomad claim was checked against Nomad's own official pages on 2026-08-14 before publishing: 'no external VPN needed' + routing via international servers (help-center article 9886332); both fixed-data (1GB/7d $4 … 50GB/45d $35) and unlimited (3d $12 / 5d $18 / 7d $25 / 10d $33) plans, network China Unicom / China Telecom (nomadesim.com/china-eSIM); hotspot/tethering supported, with Nomad's own caveat that stability varies by device and network (help-center article 9886336). The retained 'cheaper than Holafly' comparison: Nomad 7-day unlimited $25 vs Holafly $27.50, BOTH sides fetched from the vendors' own pages on 2026-08-14. (Review caught an error in the first revision of this PR: it cited Holafly at $27.30 — sim-card.md's 2026-06-01 figure — while labelling the comparison 'checked August 2026', i.e. an August verification date on a June number. Corrected. Separate follow-up: holafly.com's whole China ladder has drifted since 2026-06-01 — 3d $11.90, 5d $20.50, 7d $27.50, 10d $36.50, 15d $50.50, 30d $73.90 — so sim-card.md's Holafly prices are stale and need their own re-verification pass.) 2026-08-18 follow-ups (owner decisions): (a) the 'best eSIM' FAQ answer was rewritten from a lead-with-a-recommendation shape into a pick-by-criterion one covering Holafly / Airalo / Nomad / Ubigi equally — same reader intent, but it no longer reads as advertising and no longer conflicts with sim-card.md's FAQ; (b) a reader-facing disclosure of the link exchange now sits directly under the table, deliberately as body text rather than relying on rel=\"sponsored\", because the rel attribute cannot reach the .md siblings, llms.txt, or the FAQ JSON-LD that AI answer engines read; (c) sim-card.md was updated in the same PR to name Nomad, since it previously omitted it entirely while this page pointed readers there for pricing — Nomad is named there but NOT linked, as the agreement covers one outbound link on this page only. Nomad's own countervailing caveat is quoted in the body alongside its no-VPN claim: the eSIM 'does not encrypt data in the same way a traditional VPN would'. (Review iteration 2 caught an over-correction in that same passage: it had read 'if you want your traffic encrypted... you still want a VPN', which is false — HTTPS encrypts site traffic regardless, and what a VPN actually adds is concealing WHICH sites you reach from the network carrying the traffic. Rewritten accordingly, the unsourced 'true of roaming-based eSIMs generally' extrapolation dropped, and Nomad's hedge no longer restated more sharply than the source states it. The same help-center article's warning that a third-party VPN alongside the eSIM 'may interfere with its optimized functionality' is now included too, since the page advises carrying a backup VPN.) These vendor URLs are deliberately NOT added to verified_against — that list is for the independent sources the page's own claims are checked against, and a vendor page can only source claims about itself; the Nomad citations appear inline at the claim instead. last_verified NOT bumped: only the Nomad material was verified this round, the rest of the page was not re-checked. --- 2026-07-20: Added a reader-facing 'Can I access Google/Gmail/WhatsApp from my hotel in China?' section per traveler feedback. Its one non-generic claim — that some international-chain hotels (e.g. Holiday Inn, per one business traveler's report) have had room Wi-Fi reaching international services without a VPN — is explicitly framed as an unverified individual anecdote (not a guarantee, varies by property, changes over time); no hotel is presented as a reliable or endorsed option, and readers are steered to ask the hotel directly and to bring their own eSIM/VPN. No new external source added (the anecdote is traveler feedback, deliberately NOT asserted as verified fact); other sections not re-verified this round; page_audit unchanged. --- 2026-07-01: added cross-link to /guides/chinese-phone-number/; re-verified — drift-scan 2026-W27 confirmed no Tier-1 drift, key sources spot-checked. Caveat: verified_against source nordvpn.com/blog/vpn-for-china/ returned HTTP 403 this pass and was NOT re-confirmed; the page's headline claim (foreign eSIM bypasses the GFW without a VPN) is supported by the Airalo primary source + the State Dept citation + drift-scan 2026-W27 no-drift, so the date bump holds, but the NordVPN article itself was not re-checked this round. --- 2026-10-17: FULL RE-VERIFICATION (page was 89 days past last_verified and crosses the high-volatility 90-day gate on 2026-10-18). Sources read today: Airalo China page + help article, Nomad shop page + help article, Holafly China page (EN + zh), FCDO China safety page (updated 2026-08-27), chinasurvivalkit (updated 2026-10-08) and syncosmic (2026-03-30) as secondary/commercial sources, Shanghai gov Nihao China article. CORRECTED: (1) Holafly no longer sells a 7-day China unlimited plan (now 16-90 days; 16d $54.50, 30d $76.50), so the '$25 vs $27.50' Nomad-Holafly comparison was removed; Nomad's $25/7-day (2 GB/day then 1 Mbps) re-confirmed. (2) Dropped the unsourced 'Great Unplug' campaign claim and the 'WireGuard/OpenVPN/IKEv2 blocked with near-total accuracy' absolute, which contradicted this page's own troubleshooting advice. (3) Removed three over-absolute claims: eSIM 'bypasses the GFW entirely / all services work natively' is now attributed to providers and scoped to eSIM data; 'You cannot download a VPN after arrival' -> 'almost impossible in practice'; 'Free VPNs do not work' -> 'rarely work'. (4) 'typically Hong Kong or Singapore' -> 'exit points vary by provider and plan' (neither provider states fixed locations). (5) Google Maps is described as largely blocked/intermittent (not flatly blocked); Line removed from the blocked list (no source). (6) Legal section: added the live FCDO URL; removed the unverifiable State Department 'updated May 2026' stamp and the flat 'illegal in most cases' phrasing (travel.state.gov returns 403 to automated fetch; the advisory is cited without a retrieval claim); enforcement-targeting sentence is now attributed to travel/industry sources with no official confirmation claimed. (7) Fixed internal contradictions: multi-VPN budget $10-15 -> $15-40/month; '+86 needed for Alipay registration' -> Alipay accepts foreign numbers; Google Translate 'slower than native' removed as it contradicted the Baidu comparison. (8) Provider reliability could not be independently tested; the table is now dated 'mid-2026' and says so. DROPPED from verified_against: nordvpn.com (403 to fetch and vendor-interested). ADDED: Nomad help + shop, Holafly, FCDO, State Dept advisory URL. NOT CHECKED: actual provider reliability in China; Ubigi/Airalo 'cheapest' claims; existence of airport device screening."
+  auditor: ChinaGuide source review
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: >-
   What China's Great Firewall blocks (Google, WhatsApp, Instagram), which VPNs
   still work after the 2026 crackdown, and why a foreign eSIM bypasses it with
@@ -81,104 +81,83 @@ faqs:
 category: guide
 ---
 
-# Internet Access and the Great Firewall for Foreign Visitors
+# Internet connectivity and mobile data in China
 
+<<<<<<< site
 China's internet is filtered by the **Great Firewall (GFW, 防火长城)** — a nationwide system that blocks thousands of foreign websites and apps. Every internet connection inside mainland China — hotel Wi-Fi, local SIM data — passes through it, **unless you use a foreign eSIM** (see [Foreign eSIM](#how-does-a-foreign-esim-get-online-without-a-vpn) below). This page covers what's blocked, what works natively, and how to prepare.
 
 ## What is blocked in China?
+=======
+<span id="vpn-setup"></span>
 
-| Category | Blocked services |
-|---|---|
-| Search | Google, DuckDuckGo; Bing (intermittent) |
-| Email | Gmail (app and web) |
-| Messaging | WhatsApp, Telegram, Signal, Discord, Slack |
-| Social media | Facebook, Instagram, Twitter/X, Reddit, Snapchat, Pinterest, international TikTok |
-| Video | YouTube, Netflix, Twitch, Vimeo |
-| News | BBC, CNN, NYT, Reuters, Bloomberg, The Guardian and most major foreign outlets |
-| Cloud / productivity | Google Drive, Docs, Sheets, Meet; Dropbox; Notion; Medium |
-| Navigation | Google Maps (largely blocked; works intermittently and is unreliable), Google Translate (web and app) |
-| VPN infrastructure | VPN provider websites, most VPN app store listings |
+<span id="how-do-i-set-up-a-vpn-for-china"></span>
+>>>>>>> wiki
 
-As of 2026, the GFW blocks thousands of domains and services (source: chinasurvivalkit.com). The list changes — services occasionally get blocked or unblocked without announcement.
+## Will my usual online services be available?
 
+The UK government’s China travel advice lists Google, Facebook, YouTube and X among blocked services and notes licensing rules for VPN services. Save your itinerary and booking details offline. Check arrangements for essential communications before buying connectivity.
+
+<<<<<<< site
 ## What works in China without a VPN?
+=======
+[www.gov.uk](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)
+>>>>>>> wiki
 
-| Category | Working services |
-|---|---|
-| Email | Outlook / Hotmail, Yahoo Mail, Apple iCloud Mail |
-| Messaging | **WeChat** (dominant — set up before arrival), iMessage between Apple devices via phone number (requires iMessage enabled and cellular or Wi-Fi data) |
-| Navigation | **Amap / Gaode (高德地图)** ✅ recommended; Baidu Maps; Apple Maps |
-| Translation | Baidu Translate, DeepL, Microsoft Translator, WeChat in-app translation |
-| Payment | Alipay, WeChat Pay, most international banking apps |
-| Video | Bilibili, iQiyi, Youku, Tencent Video (Chinese content) |
-| Search | Baidu (Chinese-language results) |
+## Where can I get a local SIM card?
 
-**Public Wi-Fi note:** most free public Wi-Fi in China (airports, malls, metro stations) often requires SMS authentication to a Chinese mobile number to connect. Without a local SIM you may not be able to use it. A foreign eSIM or hotel Wi-Fi (which typically uses room credentials) avoids this barrier.
+Bring your passport or Foreign Permanent Resident ID Card to a service centre of a telecom operator such as China Mobile, China Telecom or China Unicom. Ask about data, voice minutes and the documents needed for the plan you want.
 
-## Can I access Google, Gmail and WhatsApp from my hotel in China?
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/)
 
-Usually not on the hotel Wi-Fi itself — like other in-country connections, standard hotel Wi-Fi runs through the Great Firewall, so Google, Gmail, WhatsApp and similar services are blocked unless you use a VPN or a foreign eSIM. Some business travelers report that certain international-chain hotels have had room Wi-Fi reaching international services without a VPN — one frequent visitor, for example, books Holiday Inn partly for this reason. **Treat this as individual travelers' past experience, not a guarantee:** it is not something we have verified, hotel network policies vary by property and change over time, and you should not count on it.
+<span id="foreign-esim--the-vpn-free-alternative"></span>
 
-If reliable access to Google / WhatsApp / office tools matters for your trip:
+<span id="how-does-a-foreign-esim-get-online-without-a-vpn"></span>
 
-- **Ask the hotel directly before booking** — "Does the room Wi-Fi have unrestricted international access, or will I need a VPN?"
-- **Bring your own option that doesn't depend on the hotel:** a foreign eSIM reaches international services without a VPN (covered in the foreign-eSIM section further down this page, and in [[wiki/concepts/sim-card.md]]), and a VPN — including a company VPN — set up before arrival is the standard business solution (see the VPN setup section further down this page).
+## Will a particular eSIM work on my phone?
 
-Don't rely on any single hotel's network for critical connectivity — carry your own eSIM or a tested VPN as the reliable path.
+The Ministry of Commerce says some operators offer eSIM service. Before buying, give the operator your exact handset model, purchase region and travel dates and ask which plan it can activate. Verify roaming and access to any service you depend on with your provider.
 
+<<<<<<< site
 ## What should I set up before arriving in China?
+=======
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/)
+>>>>>>> wiki
 
-**Install and set up these apps before you leave home.** Several key setup steps — binding a foreign card, SMS verification, the WeChat vouching step — are significantly easier or only possible while you're still on your home carrier with a non-Chinese IP address.
+## Can I get online at Beijing Daxing Airport without a Chinese mobile number?
 
-Once in China:
-- Google Play is blocked (Android users without a VPN cannot download apps).
-- App Store works but is region-restricted for some apps — the Chinese App Store version differs from the international one.
-- SMS verification for new accounts is less reliable on a fresh Chinese SIM.
+Connect to BDIA-FREE-WIFI at Beijing Daxing International Airport (北京大兴国际机场). Its login page lets foreign visitors authenticate by photographing the passport information page. The airport also lists kiosk authentication. Once online, you can use the National Immigration Administration’s arrival-card service.
 
-### Must-Have Apps
+[english.beijing.gov.cn](https://english.beijing.gov.cn/latest/news/202512/t20251205_4322494.html)
 
-**1. Alipay** — Primary payment method. Accepted at the overwhelming majority of merchants, restaurants, transport, and attractions.
+## Can I connect to Wi-Fi at Shanghai Hongqiao Terminal 1 without a local phone?
 
-- Install: App Store / Google Play (available outside China)
-- Register with your foreign phone number
-- Complete passport identity verification in-app
-- Bind a Visa or Mastercard under **Me → Bank Cards → Add Bank Card** (skip the "Tour Pass" prompt if it appears)
-- Make a small test payment (≤ ¥10) to confirm the card works
-- Call your card issuer to notify them of China travel — some issuers block the Alipay merchant code without pre-trip notification
+At Shanghai Hongqiao International Airport Terminal 1 (上海虹桥国际机场一号航站楼), select Airport-FreeWiFi-HQ. Overseas visitors without a local number can authenticate with a passport. The terminal also offers access codes through self-service kiosks.
 
-See [[wiki/concepts/mobile-payment.md]] for fee details and limits.
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261116/04a076e8d4094ffcbea6fdce548932fe.html)
 
-**2. WeChat** — Messaging, WeChat Pay (second payment method), Mini Programs (embedded apps for DiDi, 12306, attractions, hotels), and receiving money from local contacts.
+## Travel tip — Preparing for an unreliable connection
 
-> **Attraction booking via Mini Programs:** Many major attractions in China — including Tiananmen Square, the Palace Museum, and popular sites during peak periods — require advance ticket reservation through WeChat Mini Programs. Walk-up entry is often unavailable. During Golden Week and national holidays, unreserved visitors are turned away. Complete WeChat setup before departure so you can reserve tickets in advance. (Source: Reddit r/travelchina, 2026-05-08)
+Download the materials you will need while offline and test them in airplane mode. Keep hotel directions and tickets available separately from cloud storage. Agree on a second way to contact your companions if your usual service is unavailable.
 
-- Install: App Store / Google Play
-- Register with your foreign phone number
-- WeChat may require an existing WeChat contact to scan a QR code to verify your new account — this is a risk-control step that is frequently triggered for foreign-number registrations. Your contact must be registered for 6+ months, have WeChat Pay for 3+ months, not have vouched for another account in the past month, and not be banned. Find a qualifying contact and complete this step **before departure** — it can take days if done mid-trip.
-- Bind a Visa or Mastercard: **Me → Services → Wallet → Bank Cards → Add Bank Card**
-- Complete passport identity verification
+## Can I prepare an offline translation or map before arrival?
 
-See [[wiki/entities/wechat.md]] and [[wiki/concepts/mobile-payment.md]].
+In Google Translate, check whether a download is offered for your language pair and download it while connected. On iOS 17 or later, Apple Maps offers offline downloads in supported areas. Look up your exact destination and check for the download option before depending on it.
 
-**3. Amap (高德地图 / Gaode Maps)** — Google Maps is largely blocked by the Great Firewall and unreliable for navigation in China. Amap is the standard replacement for turn-by-turn navigation, transit directions, and ride-hailing.
+[support.google.com](https://support.google.com/translate/answer/6142473?hl=en) · [support.apple.com](https://support.apple.com/en-us/105084)
 
-- Install: Search "Amap" or "Gaode Maps" on App Store / Google Play
-- Open the app, switch to English (Settings → Language), and confirm the map loads your home city — this verifies the install is working before you need it in China
+## Travel tip — Asking about hotel Wi-Fi
 
-See [[wiki/entities/amap.md]].
+Ask the property how to sign in to its Wi-Fi, whether reception can help with registration, and how to contact your provider if the connection fails. Save the support contact while you still have internet access.
 
-**4. DiDi** — Main ride-hailing app. Cheaper and more available than taxis in most cities; English UI available.
+## Travel tip — Compare a seven-day Ubigi eSIM
 
-- Install: App Store / Google Play. On Google Play, install the **China DiDi** version — the global version does not work properly in mainland China.
-- Register with your foreign phone number
-- Bind a payment method (Alipay, WeChat Pay, or a foreign card directly in DiDi)
-- Set the app to English: Settings → Language
-- **Shortcut:** DiDi is also available as a Mini Program inside Alipay — if Alipay is already set up, you can hail rides directly from there without a separate DiDi app.
+Ubigi listed a one-off China unlimited-data eSIM for seven days at US$24 on its US-dollar product page when checked on 23 November 2026. Before buying, check the price in your currency, the activation conditions and the fair-use terms for high-speed data.
 
-See [[wiki/entities/didi.md]].
+[Ubigi China seven-day plan](https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-7-days/)
 
-**5. 12306 (China Railway)** — Required for purchasing high-speed rail (高铁) tickets. Foreigners can book directly with a passport number.
+## Questions from travellers
 
+<<<<<<< site
 - Install: Search "12306" on App Store. On Android outside China, the Google Play version may have limited availability — install the APK from 12306.cn if needed, or book via the English website at [www.12306.cn](https://www.12306.cn)
 - Register an account with your passport number
 - Add passenger information under **My → My Passengers**
@@ -352,3 +331,10 @@ The GFW does **not** apply in Hong Kong, Macau, or Taiwan. All standard internat
 
 - [[wiki/concepts/sim-card.md]] — foreign eSIM options that bypass GFW natively; local SIM options
 - [[wiki/concepts/mobile-payment.md]] — WeChat and Alipay setup before arrival
+=======
+- Do I need a VPN to access Google, WhatsApp and Instagram in China? — It depends on the network and the specific plan. A travel eSIM’s roaming data and the hotel’s local Wi-Fi can give you different access. [Will my usual online services be available?](#will-my-usual-online-services-be-available)
+- What is the best eSIM for tourists visiting China? — Compare plans for the same dates and check device support, hotspot use, top-ups and whether you need calls or SMS. [Will a particular eSIM work on my phone?](#will-a-particular-esim-work-on-my-phone)
+- Which VPNs still work in China in 2026? — Availability varies by network and time. [Will my usual online services be available?](#will-my-usual-online-services-be-available) · [Travel tip — Preparing for an unreliable connection](#travel-tip--preparing-for-an-unreliable-connection)
+- Can I download a VPN once I'm already in China? — Save the materials you need before the trip. [Travel tip — Preparing for an unreliable connection](#travel-tip--preparing-for-an-unreliable-connection)
+- Is it legal for tourists to use a VPN in China? — Consult the official travel advice and rules for your situation. A provider’s connectivity claim does not determine whether a particular use is permitted. [Will my usual online services be available?](#will-my-usual-online-services-be-available)
+>>>>>>> wiki

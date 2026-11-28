@@ -1,23 +1,14 @@
 ---
-title: "Why Did My Payment Fail in China?"
-date: 2026-06-15
+title: Foreign card payment failures in Alipay and WeChat Pay
+date: 2026-11-19
 last_verified: 2026-11-26
 verified_against:
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
-  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
   - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
-  - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
-  - https://english.beijing.gov.cn/specials/paymentservices/news/202505/t20250528_4100629.html
-  - https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html
-  - https://wise.com/sg/blog/link-wise-card-alipay-wechat-china
-  - https://m.unionpayintl.com/ZT/en/NHCAPP/
-  - https://www.unionpayintl.com/cn/mediaCenter/newsCenter/companyNews/3016318.shtml
-  - https://www.chinavigators.com/wechat-pay-foreigners-guide/
-  - https://wise.com/us/blog/alipay-limit
-  - https://wise.com/en-cn/blog/alipay-fee-international-cards
-  - https://www.chinasurvival.com/en/blog/why-wechat-and-alipay-fail-with-foreign-numbers-and-how-to-fix-it
 sources:
-  - raw_posts/2026-W18/travelchina.json
   - raw/shuimu-foreign-card-payment-guide-2026.md
 related:
   - wiki/concepts/mobile-payment.md
@@ -26,85 +17,107 @@ related:
 volatility: high
 review:
   status: audited
-  page_audit: 2026-06-12
-  citation_check: 2026-06-15
-  notes: "2026-11-26: Checked the merchant payment and fee guidance against the cited sources, including fallback instructions. Earlier review history: 2026-11-23 scoped verification of merchant payments, personal transfers, the inclusive ¥200 threshold and the Weixin Pay first-card promotion. Sources are linked beside the updated guidance. Other topics retain their prior review dates. Earlier review history: 2026-09-17 re-verification of the fee and limit anchors, prompted by the page crossing its 90-day high-volatility threshold (94 days) and blocking --ci-mode repo-wide. The notes below asked for exactly this: 'Fees/limits are high-volatility — recheck against mobile-payment.md before update.' THE NUMBERS SURVIVED; THE ATTRIBUTIONS DID NOT. (1) The ¥200 / 3% terms are still current, and now rest on a NEWER official source than before: Beijing municipal government 2026-03-26, verbatim 'All international bank card users are eligible for a waiver of the 3 percent transaction fee on every single transaction under 200 yuan' (added to verified_against; the May-2025 notice is kept as the earlier record). Also confirmed there that the threshold is PER TRANSACTION. (2) OVERCLAIM CORRECTED: the page asserted the ¥200/3% terms for 'Alipay and WeChat' and cited the Beijing notice as confirmation. That notice — and its March 2026 successor — cover WeChat Pay ONLY. The Alipay consumer help pages reachable from global.alipay.com describe merchant settlement, not foreign-card consumer fees, and the 3% in our Wise citation is Taobao/Tmall e-commerce, not offline merchant QR. Also tried: bjchy.gov.cn overseas-cards page (HTTP 473), english.shanghai.gov.cn banking-services page (content not extractable). Alipay's terms are now stated as the uniform secondary-source report they are, explicitly not as officially confirmed. The figure was NOT changed — only the strength of the claim. (3) UNDERCLAIM CORRECTED, opposite direction: the $5,000/transaction and $50,000/year figures were attributed to Wise and hedged as verification 'may be able to increase your limit to' them. They are the regulatory ceiling raised by the State Council in April 2024, and english.www.gov.cn — already in verified_against — states them verbatim. The hedge was removed and the attribution moved to the official source. The unverified-tier figures (~$500 / ~$2,000) remain Wise-only and are still attributed that way; that Wise page is dated 2025-07-30 and self-labels as over a year old. (4) ADDED, officially sourced and previously absent: the 60-consecutive-day full waiver on daily sub-¥1,000 transactions for new WeChat Pay users, capped at ¥30 per transaction. It explains the common 'my companion was not charged' case. Added to the body and to the ¥200 FAQ. SCOPE: last_verified BUMPED to 2026-09-17 because the fee and limit anchors genuinely were re-fetched today. NOTHING ELSE was re-checked — the merchant-vs-personal-QR rule, P2P send/receive asymmetry, VPN risk-control, SMS blocking, bank-blocks-binding and all six traveler-reported items retain their 2026-06-15 status, and page_audit (2026-06-12) and citation_check (2026-06-15) are unchanged. (5) CROSS-CHECK RESULT, and it inverts what I first assumed: mobile-payment.md had ALREADY made this distinction correctly and needs no fix. Its Alipay fee table says the Beijing circular confirms the threshold for the foreign-card 3% fee, then adds verbatim that 'Alipay is widely reported to apply the same ¥200 threshold, though Alipay does not publish an Alipay-specific fee schedule confirming it (traveler-/guide-reported for Alipay specifically, not independently verified from an Alipay source)'. It also already books $5,000/$50,000 as the regulatory PBOC ceiling. So payment-failures.md was the DEGRADED copy of a distinction its sibling already drew — and this page's own notes have said 'recheck against mobile-payment.md before update' since 2026-06-15, which is exactly the check that would have caught it. Worth naming as a gate blind spot: the two pages agreed on every NUMBER, so no consistency check flags them; they differed only in how strongly each claimed its evidence, and nothing compares that. mobile-payment.md is left unmodified here (its claims are sound); it could optionally cite the 2026-03-26 notice in place of the May-2025 one. Found by /wiki-lint 2026-09-17. --- Adopted into the wiki from the site GEO page (issue #18): site-route links converted to [[wiki/...]], and the full failure table consolidated here from mobile-payment.md (issue #22 item 3). Fix iteration 1 (2026-06-15): the 9 NOT_FOUND claims from the first Type-3 run were each resolved — merchant/personal-QR + P2P (receive-only), VPN-trips-fraud, unverified-account limits, 3%-on-full-amount, SMS-blocked, bank-blocks-binding, and balance-no-surcharge are now sourced to chinavigators / Wise / China Survival Kit (added to verified_against); the multi-week refund window, the platform-risk-control silent block, the redirect-filter, the checkout-unselectable card, and the WeChat contact-vouching framing are degraded in text to 'traveler-reported, not independently verified' (Shuimu BBS, outside verified_against). Re-run Type-3 (2026-06-15): 16 supported / 0 contradicted / 6 NOT_FOUND, where all 6 NOT_FOUND are the explicitly traveler-reported items (silent risk-control block, 3-D Secure binding step, checkout-unselectable card, redirect filter, WeChat contact-vouching, multi-week refund). Fees/limits are high-volatility — recheck against mobile-payment.md before update."
-description: "Foreign card linked to Alipay or WeChat Pay but a QR payment failed? Identify a transfer, ask for a merchant code in Chinese, or check a bank decline."
+  auditor: ChinaGuide source review
+  page_audit: 2026-11-26
+  citation_check: 2026-11-26
+  notes: "Retained statements checked within the scope of the linked publications. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates. Retained Xing Chen’s 26 November description and Chinese merchant-code prompt when reconciling the concurrent PR update."
+description: >-
+  Foreign card linked to Alipay or WeChat Pay but a QR payment failed? Identify
+  a transfer, ask for a merchant code in Chinese, or check a bank decline.
 faqs:
-  - q: "Why does my Alipay or WeChat Pay payment keep failing in China?"
-    a: "A linked overseas card can pay for eligible merchant purchases. If scanning opens a personal transfer, ask for the merchant payment code. If the bank declines a purchase, check its message. If the status is unclear, check your transaction history and confirm with the cashier before trying again."
-  - q: "Why can't I pay a small vendor or pay a friend back?"
-    a: "A linked overseas card can fund a purchase at a participating merchant. A transfer to another person needs a different funding method. Ask for the shop’s merchant payment code or have the cashier scan your payment code. If the card is unavailable, ask to pay in cash."
-  - q: "What if I see a network error at checkout?"
-    a: "First check connectivity and your transaction history. If the payment status is unclear, confirm it with the shop before trying again. Follow the error shown in the app."
-  - q: "Was my card declined because the payment was ¥200?"
-    a: "At exactly ¥200 the standard wallet fee for an eligible foreign-card merchant purchase is zero. Above ¥200 the standard fee is 3% of the full payment. An eligible promotion can reduce it. Check the total shown in the app and any separate fee your card issuer charges. The amount alone cannot identify a decline."
+  - q: Why does my Alipay or WeChat Pay payment keep failing in China?
+    a: >-
+      A linked overseas card can pay for eligible merchant purchases. If
+      scanning opens a personal transfer, ask for the merchant payment code. If
+      the bank declines a purchase, check its message. If the status is unclear,
+      check your transaction history and confirm with the cashier before trying
+      again.
+  - q: Why can't I pay a small vendor or pay a friend back?
+    a: >-
+      A linked overseas card can fund a purchase at a participating merchant. A
+      transfer to another person needs a different funding method. Ask for the
+      shop’s merchant payment code or have the cashier scan your payment code.
+      If the card is unavailable, ask to pay in cash.
+  - q: What if I see a network error at checkout?
+    a: >-
+      First check connectivity and your transaction history. If the payment
+      status is unclear, confirm it with the shop before trying again. Follow
+      the error shown in the app.
+  - q: Was my card declined because the payment was ¥200?
+    a: >-
+      At exactly ¥200 the standard wallet fee for an eligible foreign-card
+      merchant purchase is zero. Above ¥200 the standard fee is 3% of the full
+      payment. An eligible promotion can reduce it. Check the total shown in the
+      app and any separate fee your card issuer charges. The amount alone cannot
+      identify a decline.
   - q: 'My card worked fine, then suddenly stopped — what happened?'
-    a: "Check the wallet for a spending limit or a request to verify your identity. If the bank declined the purchase, check its message. If the status is unclear, confirm it with the cashier and check your history before retrying. Once you know the payment failed, ask whether the merchant accepts another wallet or cash."
+    a: >-
+      Check the wallet for a spending limit or a request to verify your
+      identity. If the bank declined the purchase, check its message. If the
+      status is unclear, confirm it with the cashier and check your history
+      before retrying. Once you know the payment failed, ask whether the
+      merchant accepts another wallet or cash.
 category: guide
 ---
 
-# Why Did My Payment Fail in China? Troubleshooting for Foreigners
+# Foreign card payment failures in Alipay and WeChat Pay
 
-**Card linked, but one QR payment fails?** Look at the next screen. If it asks you to transfer money to a person, ask the shop for its merchant payment code. If the shop has a scanner, open your payment code and let the cashier scan it. A linked overseas card can fund eligible purchases. Personal transfers have different funding requirements. [Shanghai’s payment guide](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+## What if Alipay or WeChat Pay cannot verify my foreign card?
 
-**Show the cashier:** 请问有商家收款码吗？ (*Do you have a merchant payment code?*) If the shop cannot accept the card through either route, ask whether you can pay in cash. For card setup, see [[wiki/concepts/mobile-payment.md]].
+Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction. If scanning opens a personal transfer, ask for the shop’s merchant payment code or ask whether the cashier can scan your wallet’s payment code. For a bank decline, follow the issuer’s message. If the status is unclear, check your transaction history and confirm with the cashier before trying again.
 
-## Why is my Alipay or WeChat Pay payment failing?
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-Find your symptom:
+## What does it cost to use a linked overseas card?
 
-| Symptom | Likely cause | Fix |
-|---|---|---|
-| One shop’s QR opens a personal transfer | The card is linked, but this transaction is a transfer | Ask for the merchant payment code or let the cashier scan your payment code |
-| Network error or unknown payment status | The connection may have dropped | Check the transaction history and confirm with the cashier before trying again |
-| Bank declines a merchant payment | The reason depends on the issuer | Check the final total and any bank approval request. If it still fails, ask your issuer about that transaction |
-| Limit reached quickly / blocked early | Account **not passport-verified** (unverified foreign accounts are capped at ~$500/transaction and ~$2,000/year; verification raises this — Wise) | Complete ID verification in-app |
-| A previously working card becomes unavailable | Check whether the wallet reports a limit or asks for verification | Follow the wallet or issuer prompt, ask support about the transaction, or use another payment method |
-| Card binding rejected at setup | Your **home bank blocks it** as overseas fraud ("your home bank might block it as overseas fraud" — China Survival Kit); a 3-D Secure approval step is sometimes involved (traveler-reported, not independently verified) | Call your bank; notify them of China travel first |
-| SMS verification code never arrives | Your carrier flags Chinese SMS servers as spam and blocks the text ("the SMS black hole" — China Survival Kit) | Resend; if persistent, register on a foreign carrier before arrival |
-| Card is missing from the payment-method list | This checkout may exclude the card | Ask if the cashier can take a merchant payment directly or use cash |
-| Third-party app redirects to Alipay/WeChat but only domestic cards appear | The redirect flow passes a filter that excludes foreign cards, even if one is already bound to the wallet (traveler-reported, not independently verified — Shuimu BBS 2026-05-11) | Open Alipay/WeChat directly and complete the payment from there instead |
-| WeChat registration stuck at "ask a friend to scan" | A contact-vouching step, reportedly triggered often for foreign-number registrations (traveler-reported, not independently verified) | Find a qualifying contact before arrival; WeChat in-app support can reportedly unlock it but may take several days (traveler-reported) — see [[wiki/concepts/mobile-payment.md]] for the vouching conditions |
-| Refund hasn't arrived | Cross-border refunds must clear currency conversion and compliance checks, so they can run slow (a specific multi-week window is traveler-reported, not independently verified) | Dispute via the merchant first, the app second, the card issuer third |
+For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
 
-## Why can't I pay a small vendor or pay a friend back?
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
 
-For both Alipay and WeChat Pay, a linked overseas card supports eligible merchant purchases. The Shanghai government lists personal transfers among the features unavailable with foreign credit cards. The screen after scanning gives you more information than the sticker or size of the shop. [Shanghai’s QR payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+## Where can I obtain RMB cash?
 
-For a purchase, ask for **商家收款码** (merchant payment code). In Alipay you can also open **Pay/Collect** and show your payment code to the cashier if they have a scanner. For paying a friend back, cash is a simple alternative.
+The Ministry of Commerce lists commercial banks, authorized money changers and self-service exchange machines. Look for currency-exchange signage. An ATM that accepts your international card is another option.
 
-## What if I see a network error at checkout?
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-Check your connection, then look at the transaction history and ask whether the shop received payment. If the status is unclear, confirm it before trying again. If the app reports an issuer decline, check your banking app or call the number on the card.
+## Travel tip — When a checkout fails
 
-## Was my card declined because the payment was ¥200?
+Read the error message and ask whether the merchant has another payment method. If a charge appears pending, check the wallet or card record before retrying. Keep the receipt or order reference for support, and hide payment codes and personal details in screenshots.
 
-For an eligible merchant purchase with a linked overseas card, the standard wallet fee is **¥0 up to and including ¥200**. Above ¥200 the standard fee is 3% of the *whole payment*. For example, on ¥201 the standard fee is ¥6.03 before promotions or separate issuer charges. The amount alone cannot tell you why a bank declined a payment. [Ministry of Commerce payment guide](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html)
+## Why can I pay a shop but not send my friend money from the same card?
 
-If you link an international card to Weixin Pay for the first time, the fee waiver runs for 90 consecutive calendar days from your first transaction. It covers up to ¥1,000 of eligible spending per day. Check the offer in your wallet. [Tencent’s announcement](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+Shanghai’s guide says foreign credit cards linked to WeChat Pay cannot fund personal transfers or red packets (红包). Its Alipay section explicitly excludes transfers. Eligible merchant payments are a separate use, and success at a shop does not establish that the card can fund a personal payment. A small merchant’s code is not necessarily a personal code.
 
-## My card worked, then suddenly stopped — why?
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
-Check the wallet’s message for a spending limit, identity verification or card approval. If the app reports a bank decline, check your banking app or ask your card issuer about the specific transaction. When the payment status is unclear, check the transaction history and confirm with the shop before trying again.
+## Travel tip — Checking a merchant code and account limit
 
-- If the payment failed, ask the merchant whether they accept the **other wallet**, cash or a physical card.
-- If the card remains unavailable without an explanation, contact wallet support before removing and adding it again.
-- Make sure your **passport ID verification** is complete. Unverified foreign accounts are capped low — Wise reports roughly **$500 per transaction / $2,000 per year**. The verified ceiling is not a third-party estimate but a regulatory limit, raised in April 2024 and stated verbatim on `english.www.gov.cn`: "The single transaction limit for overseas visitors using mobile payments on payment platforms has now been raised from 1,000 U.S. dollars to **5,000 dollars**. The annual cumulative transaction cap has been increased from 10,000 dollars to **50,000 dollars**." Verification does not merely "may be able to" raise your limit — it moves you onto that published ceiling.
-- Fall back to **cash** or, at covered venues (3-star+ hotels, 4A/5A attractions, national/provincial tourist resorts), a **foreign-card POS swipe**.
+Ask the cashier which merchant code to use or whether another payment method is available. Check the limit shown in your own wallet before a large purchase, and ask your bank about card and foreign transaction fees.
 
-## What's my fallback when nothing works?
+If scanning opens a personal transfer, ask the cashier for the shop’s merchant payment code: 请问有商家收款码吗？ If the cashier has a scanner, open the payment code in your wallet for them to scan. If the issuer declines a purchase, check your banking app or contact the issuer. If the status is unclear, check your transaction history and confirm with the cashier before trying again. Once a payment has failed, ask whether the merchant accepts your other wallet or cash. [Shanghai’s payment instructions](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
-In rough order:
+## Travel tip — What to tell the bank or wallet support
 
-1. **The other wallet** — ask the merchant whether they accept Alipay or WeChat Pay before switching.
-2. **Cash** — keep ¥200-500 in small bills; essential in tier-2/3 cities, taxis, and street stalls.
-3. **Foreign-card POS swipe** — under the April 2024 PBOC-led circular, all 3-star-and-above tourist hotels, 4A/5A national tourist attractions, and national/provincial tourist resorts must accept overseas bank cards at POS (source: english.www.gov.cn, April 2024); ask for the manager if a covered venue refuses.
-4. **Receive from a local** — a Chinese friend can send RMB into your wallet balance (chinavigators confirms receiving is possible for foreign-card accounts even though sending is not); balance is spent as RMB directly, and the foreign-card surcharge does not apply to it (Wise: the 3% handling fee is "only charged on the amount paid by credit card," not on Alipay account balance).
-5. **UnionPay "Nihao China"** — UnionPay's official foreign-visitor app (launched December 19, 2025; supports top-up from international Visa/Mastercard/UnionPay cards — source: UnionPay International, accessed 2026-06-12); treat as backup, not primary.
+Keep the error wording and the time, amount and merchant name from the failed attempt. Check whether the transaction is pending before trying another card. Ask the provider about that transaction while you can still identify the purchase.
 
-## See Also
+## Travel tip — A card terminal or restaurant code does not work
 
-- [[wiki/concepts/mobile-payment.md]] — full Alipay/WeChat setup, fees, limits
-- [[wiki/concepts/foreign-exchange.md]] — ATMs, cash limits, where cards work
-- [[wiki/concepts/internet-connectivity.md]] — mobile data and eSIM options
+If a shop’s card terminal fails, ask the cashier which payment methods that checkout accepts. Check your bank or wallet history before retrying, and keep the receipt or order number if the shop and the app show different results. A useful question is 可以换一种付款方式吗？ (May I pay another way?).
+
+## Questions from travellers
+
+- Why does my Alipay or WeChat Pay payment keep failing in China? — Check the transaction record, the merchant code and the message from the wallet or card issuer. If the payment is pending, confirm its status before trying again. [What if Alipay or WeChat Pay cannot verify my foreign card?](#what-if-alipay-or-wechat-pay-cannot-verify-my-foreign-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
+- Why can't I pay a small vendor or pay a friend back? — Ask whether the code is for a merchant purchase or a personal transfer. A linked overseas credit card may cover the purchase while the transfer needs a different funding method. [Why can I pay a shop but not send my friend money from the same card?](#why-can-i-pay-a-shop-but-not-send-my-friend-money-from-the-same-card)
+- What if I see a network error at checkout? — Check your internet connection and your payment history. If you are not sure whether you were charged, ask the shop to check. Only try the payment again once you know it did not go through. [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
+- Why do payments of ¥200 or more get declined? — An eligible merchant payment of ¥200 has no standard wallet fee. The standard fee on ¥201 is ¥6.03 before promotions or bank charges. The amount alone cannot explain a decline. [What does it cost to use a linked overseas card?](#what-does-it-cost-to-use-a-linked-overseas-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
+- My card worked fine, then suddenly stopped — what happened? — Check the payment record before retrying and ask the provider about the transaction. [What if Alipay or WeChat Pay cannot verify my foreign card?](#what-if-alipay-or-wechat-pay-cannot-verify-my-foreign-card) · [Travel tip — When a checkout fails](#travel-tip--when-a-checkout-fails)
+
+## What is the Weixin Pay first-card fee waiver?
+
+Tencent announced a fee waiver for people linking an international bank card to Weixin Pay for the first time: it starts with their first transaction and lasts 90 consecutive calendar days, covering eligible spending up to CNY 1,000 per day. This is a promotion, separate from the standard CNY 200 fee threshold. Check the offer and charge displayed in your wallet.
+
+[Tencent announcement](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+
+## Travel tip — Switching payment methods
+
+After confirming that a payment failed, ask whether the merchant accepts your other wallet, cash or a physical card. Setting up two wallets gives you another option; it does not guarantee that either will work at every checkout.
