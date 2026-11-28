@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import matter from 'gray-matter';
-import { contentSources, contentLocales } from './content-locales.mjs';
+import { contentSources, contentLocales, isPublishedPage } from './content-locales.mjs';
 
 export const DEFAULT_LOCALE = 'en';
 export const LOCALES = ['en', 'es', 'zh-CN'];
@@ -38,7 +38,7 @@ for (const { collection, dir } of contentSources) {
   for (const file of readdirSync(dir).filter((name) => name.endsWith('.md'))) {
     const source = `src/content/${section}/${file}`;
     if (!existsSync(source)) continue;
-    const published = (path) => (matter(readFileSync(path, 'utf8')).data.status ?? 'audited') === 'audited';
+    const published = (path) => isPublishedPage(matter(readFileSync(path, 'utf8')).data);
     if (!published(source) || !published(`${dir}/${file}`)) continue;
     const en = `/${section}/${file.slice(0, -3)}/`;
     register(en, lang, prefix + en);

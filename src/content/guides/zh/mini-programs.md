@@ -1,117 +1,125 @@
 ---
-title: 微信与支付宝小程序
-description: 外国旅客可以用微信和支付宝小程序打车、点餐、坐地铁和订票，无须另装应用。大多数服务也不要求 +86 手机号，少数仍需要。
-lang: zh-CN
-source_en: guides/mini-programs
-source_last_verified: 2026-07-01
-source_hash: 9df7398ac6e95726d99415bfe8cb28068038493d0b00cf555d45939ea15244d2
-date: 2026-07-01
-last_verified: 2026-07-01
-sources:
-  - raw/realchinaguide-mini-programs-2026.md
-verified_against:
-  - raw/realchinaguide-mini-programs-2026.md
+title: 在华旅行如何使用小程序
+date: 2026-11-19
+sources: []
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/transportation.md
   - wiki/concepts/sim-card.md
   - wiki/concepts/attraction-ticketing.md
   - wiki/concepts/app-footprint.md
+  - wiki/entities/eleme.md
+last_verified: 2026-11-19
+verified_against:
+  - https://www.nia.gov.cn/n897453/c1806111/content.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/d4a59c454a294219a8a05369e341bb88.html
+  - https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html
+  - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
 volatility: medium
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 查找移民管理部门的住宿登记服务，以及有关叫车方式的官方指引。
 faqs:
-  - q: 什么是微信和支付宝小程序？
-    a: 它们是在微信或支付宝内运行的轻量级应用程序——用于叫车、送餐、地铁票、共享单车和活动票务——因此您无需安装单独的应用程序。在微信或支付宝中输入名称（最好是汉字）搜索即可打开；付款通过您的关联卡自动连接。
-  - q: 小程序需要中国手机号码吗？
-    a: 通常不会。小程序的一个关键优势是，大多数都避免了独立应用程序通常需要的中国电话号码和短信验证——它们在微信或支付宝内部运行，并继承您的链接支付方式，因此外国 Visa 或万事达卡就足够了。例如，滴滴小程序回避了独立滴滴应用程序有时会出现的电话验证问题。一些服务仍然通过 +86 号码进行注册，因此它并不通用。
-  - q: 没有滴滴app如何叫车？
-    a: 使用支付宝或微信内的滴滴小程序 - 无需安装滴滴或拥有中国电话号码即可使用，并通过钱包进行支付。
-  - q: 我可以使用英文小程序吗？
-    a: 有些是这样的（滴滴有英文界面），但很多都是中文的。要导航这些内容，请使用主机应用程序的内置翻译功能 - 在微信或支付宝中，点击·→翻译（翻译），支持 18 种语言。如果缺少该选项，请更新应用程序。
+  - q: 在旅馆以外住宿，怎样办理登记？
+    a: 自 2026 年 9 月 21 日起，住宿人或留宿人可在全国通过国家移民管理局政务服务网站、“移民局12367”应用及其微信或支付宝小程序办理登记，也可现场办理。
+    sources:
+      - https://www.nia.gov.cn/n897453/c1806111/content.html
+    fact_number: 5
+  - q: 可以怎样叫车？
+    a: 商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 6
+    aliases:
+      - q: 不装滴滴出行应用怎么叫出租车？
+        fact_number: 3
+  - q: 在上海怎样买电影票？
+    a: 在微信“服务”的票务入口打开猫眼，选择影院、场次和座位。支付宝的电影入口可打开淘票票。上海指南还介绍了可用英文查看场次和评分的猫眼专业版；买票请使用常规票务服务。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/d4a59c454a294219a8a05369e341bb88.html
+    fact_number: 7
+  - q: 支付宝 Easy Go 有哪些上海游客服务？
+    a: 在上海可在支付宝内搜索 Easy Go。上海列出的服务有外卖、市内交通、景点信息及订票。请在小程序中核对运营方、服务范围和最终订单。
+    sources:
+      - https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html
+    fact_number: 8
+    checked_at: 2026-11-20
+  - q: 不另外安装应用，怎样找展览或演出？
+    a: 在微信内按中文名搜索小程序。上海列出的票务选项包括猫眼、大麦、西岸生活和美团景点游玩。具体活动请另查场馆发布的信息。
+    sources:
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 9
+    checked_at: 2026-11-20
+  - q: 微信和支付宝小程序是什么？
+    a: 小程序是可以在相应应用内部打开的服务。例如，在微信搜索猫眼找演出，或在支付宝打开 Easy Go 使用上海游客交通和景点预订等服务。具体预订要求由服务方规定。
+    sources:
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+      - https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html
+    fact_number: 1
+    checked_at: 2026-11-20
+category: guide
+reader_question_numbers:
+  小程序必须有中国手机号吗？: 2
+  小程序能用英语吗？: 4
+lang: zh-CN
+source_en: guides/mini-programs
+source_hash: 209b7539992623ecbdf6fd4f454b6bbc8074c1271ba9a7444a4afd0e1f7a5f74
+source_last_verified: 2026-11-19
 ---
 
-## 中国的小程序是什么？
+# 在华旅行如何使用小程序
 
-小程序是在微信和支付宝内部运行的轻量级应用程序。它们不需要从 App Store 或 Google Play 单独下载。对于外国人来说，他们解决了在中国最大的摩擦点：无需中国电话号码或银行账户即可访问本地服务。也就是说，一些服务仍然需要 +86 号码进行注册——当您确实需要中国电话号码时，请参阅[](/zh/guides/chinese-phone-number/)。
+## 在旅馆以外住宿，怎样办理登记？
 
-**对于外国人的主要优势：**
-- 自动继承您的微信支付或支付宝支付方式（国外Visa/Mastercard可以）
-- 无需中国电话号码
-- 无需短信验证（与独立应用程序不同）
-- 共享单车等服务无需押金
-- 内置翻译（点击···→翻译）支持18种语言；自 2024 年底起可用
+自 2026 年 9 月 21 日起，住宿人或留宿人可在全国通过国家移民管理局政务服务网站、“移民局12367”应用及其微信或支付宝小程序办理登记，也可现场办理。
 
-## 如何打开小程序？
+[www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 
-1. 打开微信或支付宝
-2. 使用搜索栏按名称查找小程序（汉字效果最好；建议复制粘贴）
-3. 出现提示时允许位置权限
-4. 付款通过您的关联卡自动连接
+## 可以怎样叫车？
 
-固定常用的小程序，以便从主屏幕即时访问。
+商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
 
-## 哪些小程序对于中国游客来说是必不可少的？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-### 交通：滴滴出行
+## 在上海怎样买电影票？
 
-英文界面的叫车服务。在微信/支付宝中搜索“滴滴出行”，或下载独立的“滴滴出行”应用程序（不是中国境外的“滴滴出行”）。使用国外电话号码注册，添加国际信用卡。用英语预订乘车服务，自动付款。
+在微信“服务”的票务入口打开猫眼，选择影院、场次和座位。支付宝的电影入口可打开淘票票。上海指南还介绍了可用英文查看场次和评分的猫眼专业版；买票请使用常规票务服务。
 
-小程序版本避免了独立应用程序有时会出现的电话验证问题。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/d4a59c454a294219a8a05369e341bb88.html)
 
-### 交通：地铁应用
+## 支付宝 Easy Go 有哪些上海游客服务？
 
-每个主要城市都有自己的地铁小程序。各地流程都是一样的：搜索→连接支付→生成二维码→进出闸扫码→付款自动扣款。
+在上海可在支付宝内搜索 Easy Go。上海列出的服务有外卖、市内交通、景点信息及订票。请在小程序中核对运营方、服务范围和最终订单。
 
-| 城市 | 小程序名称 | 注释 |
-|------|------------------|-------|
-| 上海 | 大都会(地铁大都汇) | — |
-| 广州 | 广州地铁 | — |
-| 深圳 | 深圳地铁 | 许多车站的护照通道 |
-| 成都 | 成都地铁 | 地铁靠近大熊猫基地 |
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html)
 
-注：小程序是针对特定城市的。城市之间出行时，需要分别设置每个城市的地铁小程序（大约需要3分钟）。
+## 旅行提示：怎样再次找到用过的服务
 
-### 交通：共享单车
+保存服务的中文名。通过搜索或二维码打开小程序时，核实运营方、城市和分店。单独保存预订信息，更换结账方式前先查支付结果。
 
-- **哈啰单车**：支付宝或微信搜索。扫描自行车上的二维码即可解锁、骑行、锁定结束。一般1-2元/次。
-- **美团单车**：美团小程序内；寻找自行车图标。
+## 不另外安装应用，怎样找展览或演出？
 
-外国人通过小程序无需押金。支付宝经常直接在其主页上显示自行车选项。
+在微信内按中文名搜索小程序。上海列出的票务选项包括猫眼、大麦、西岸生活和美团景点游玩。具体活动请另查场馆发布的信息。
 
-温馨提示：
-- 用力推锁，直到听到咔嗒声结束骑行
-- 如果自行车无法解锁，请在应用程序中取消并尝试另一辆（解锁失败不收取费用）
-- 在应用程序中报告损坏的自行车并用照片手动结束骑行
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
 
-### 娱乐：大麦
+## 微信和支付宝小程序是什么？
 
-中国主要赛事票务平台。在微信/支付宝中搜索“大麦”。涵盖音乐会、音乐剧、体育、喜剧、展览、独立演出和竞技场之旅。
+小程序是可以在相应应用内部打开的服务。例如，在微信搜索猫眼找演出，或在支付宝打开 Easy Go 使用上海游客交通和景点预订等服务。具体预订要求由服务方规定。
 
-门票为数字形式：在场地出示护照上的二维码。界面大部分是中文的，但可以通过内置翻译功能进行导航。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ExpatServices-Videos-WhatsNew/20250702/104ac119548743968fe343bb14d14bdd.html)
 
-### 娱乐：猫眼
+## 旅行提示：找附近的商家
 
-电影和演出票务。在微信/支付宝中搜索“猫眼”。浏览当前正在播放的电影，选择影院和座位，付款，接收数字门票。
+用中文店名搜索。如不愿共享定位，可手动输入地址或街区。扫描桌码或付款前，向店员核对分店。
 
-对于查找带有英文字幕的剧院很有用。北京和上海有猫眼列出的英语喜剧之夜。
+## 旅行提示：收藏以后还会用到的小程序
 
-### 外卖：美团外卖
+在微信打开实用的小程序后，可在菜单中查找“添加到我的小程序”（取决于所用版本），离开柜台前试着重新打开。如果菜单不同，也可以保存中文名以备搜索。
 
-在微信或支付宝中搜索“美团外卖”。允许位置权限查看附近的餐馆。订购食物并运送到您的酒店或地点。
+## 旅客常见问题
 
-### 外卖：淘宝闪购（原饿了么/饿了么）
-
-阿里巴巴旗下，与支付宝集成。在支付宝中搜索“淘宝闪购”或“饿了么”（旧名仍然有效）或在首页查找图标。 2025 年 12 月从“饿了么”更名。成立后与美团完全相同。参见[元素](/zh/apps/eleme/)。
-
-## 为什么小程序不起作用？
-
-| 问题 | 解决方案 |
-|---------|----------|
-| 付款失败 | 检查支付宝/微信支付卡是否有效；尝试更换支付方式 |
-| 要求中国电话号码 | 使用小程序版本而不是独立应用程序 |
-| 仅中文界面 | 点击··· → 翻译（翻译）；如果缺少选项则更新应用程序 |
-| 无法连接互联网，无法获取二维码 | 小程序缓存时间短，但需要连接二维码和支付；领取[SIM卡](/zh/guides/sim-card/) |
-
-## 小程序需要VPN或者中国号码吗？
-
-小程序需要互联网来生成二维码和处理支付。在依赖 eSIM 或本地 SIM 卡之前，先获取它们。选项见[SIM卡](/zh/guides/sim-card/)。
+- 小程序必须有中国手机号吗？ — 请按具体小程序核实可接受的号码。 [旅行提示：怎样再次找到用过的服务](#旅行提示怎样再次找到用过的服务)
+- 小程序能用英语吗？ — 请查看各服务提供的语言选项。 [支付宝 Easy Go 有哪些上海游客服务？](#支付宝-easy-go-有哪些上海游客服务)

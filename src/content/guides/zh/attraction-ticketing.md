@@ -1,21 +1,7 @@
 ---
-title: 中国景点购票与入园指南
-description: 用护照实名购票入园，了解每日限额、入园时段，以及参观故宫、长城和大熊猫需要提前多久预订。2026 年更新。
-lang: zh-CN
-source_en: guides/attraction-ticketing
-source_last_verified: 2026-06-04
-source_hash: 717f62a1e69d77bee9721813c2e1e51b7683ae9e13fa4e9b79659c9e5dac597e
-date: 2026-06-04
-last_verified: 2026-06-04
-sources:
-  - raw/realchinaguide-ticketing-admissions-2026.md
-  - raw/realchinaguide-14day-itinerary-2026.md
-verified_against:
-  - https://www.dpm.org.cn/Visit.html
-  - https://ticket.dpm.org.cn/
-  - https://www.trip.com/things-to-do/detail/the-palace-museum-76517/
-  - https://www.bmy.com.cn/guide.html
-  - https://www.badaling.cn/
+title: 北京故宫博物院门票与开放日
+date: 2026-11-19
+sources: []
 related:
   - wiki/concepts/trip-planning.md
   - wiki/concepts/city-guides.md
@@ -23,134 +9,214 @@ related:
   - wiki/concepts/mobile-payment.md
   - wiki/entities/trip-com.md
 volatility: medium
-category: guide
+verified_against:
+  - https://intl.dpm.org.cn/visit
+  - https://www.dpm.org.cn/Visit.html
+  - https://www.beijing.gov.cn/fwcj/calendar/bwgzl/6623d27081e5641581784ebb.html
+  - https://english.beijing.gov.cn/12345hotline/faqs/all/202506/t20250620_4117980.html
+  - https://en.xa.gov.cn/CultureTravel/Attractions/1691691506530373634.html
+  - https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html
+  - https://www.bjhr.gov.cn/zwgk/zfxxgkjg/qzfbmdh/fzggwdh/fgzdly/202405/t20240528_3696959.html
+  - https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/
+  - https://english.beijing.gov.cn/specials/ticketing/index.html
+  - https://fgw.hunan.gov.cn/fgw/jgzc11/202507/t20250724_33748635.html
+  - https://fgw.hunan.gov.cn/fgw/xxgk_70899/tzgg/202508/t20250825_33782047.html
+  - https://hunan.gov.cn/hnszf/hnyw/szdt/202611/t20261114_34101824.html
+  - https://fgw.sc.gov.cn/scsfgw/uploadfiles/2019112410065911407.pdf
+  - https://www.panda.org.cn/en/service/ticket/
+  - https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202609/t20260924_4880476.html
+  - https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html
+  - https://english.beijing.gov.cn/specials/strollthroughbeijing/lifeintheoldcity/202611/t20261110_4939976.html
+  - https://english.beijing.gov.cn/specials/ticketing/
+  - https://www.dpm.org.cn/singles_detail/259831.html
+  - https://english.beijing.gov.cn/whatson/events/travelling/202406/t20240627_3730064.html
+  - https://whhlyt.hunan.gov.cn/whhlyt/wldh2022jt/202208/t20220823_27716245.html
+  - https://english.beijing.gov.cn/latest/news/202408/t20240822_3780055.html
+  - https://www.shanghaidisneyresort.com/en/priority-entrance-to-shanghai-disneyland/
+last_verified: 2026-11-23
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 参观前核对淡旺季、需另购的门票及闭馆公告。
 faqs:
-  - q: 需要提前预订中国景点门票吗？
-    a: 对于大多数全球知名网站来说，是的。中国采用实名制、与护照挂钩的购票方式，并设有每日上限和时段，因此您不能只到场——故宫提前 7 天发售门票，在旺季几分钟内就能售完。当地的寺庙、公园和市场通常都是步行可达的。
-  - q: 进入中国景点需要什么？
-    a: 您的实体护照——与预订时使用的护照相同，而不是照片或复印件。在景区检票口，工作人员扫描您的二维码并将其与您的护照号码进行匹配；使用外国护照或人工值机通道（如果有）。
-  - q: 外国人预订景点门票的最佳方式是什么？
-    a: Trip.com 对于外国人来说是最实用的：它不需要 VPN，有英文界面，接受外国卡、PayPal 和支付宝，并保存护照资料以自动填写未来的预订。
-  - q: 故宫应该提前多久预订？
-    a: 提前 7 天 20:00 预订，每日批量（约 40,000 张门票）发售，旺季几分钟内即可售完，周一闭馆。如果显示已售完，请选择另一个日期并预订下一个 20:00 发售的门票，而不是指望现场购票。
+  - q: 什么时候可以参观北京故宫博物院？
+    a: 故宫博物院一般周一闭馆，法定节假日除外。订票前请查开放公告，留意除夕及临时闭馆安排。常规门票 4 至 10 月为 60 元，11 月至次年 3 月为 40 元。珍宝馆和钟表馆另售票。
+    sources:
+      - https://intl.dpm.org.cn/visit
+      - https://www.dpm.org.cn/Visit.html
+      - https://www.beijing.gov.cn/fwcj/calendar/bwgzl/6623d27081e5641581784ebb.html
+    fact_number: 5
+  - q: 故宫可以当天买票吗？
+    a: 故宫博物院要求提前预约，并注明不售当日票。境外旅客网上预约时填写护照号码。珍宝馆和钟表馆门票各为 10 元。
+    sources:
+      - https://intl.dpm.org.cn/visit
+    fact_number: 6
+  - q: 预约表单不接受境外手机号怎么办？
+    a: 北京 12345 服务提示境外旅客通过故宫博物院官方网站英文版预约。请按院方对证件及联系方式的说明填写。
+    sources:
+      - https://english.beijing.gov.cn/12345hotline/faqs/all/202506/t20250620_4117980.html
+    fact_number: 7
+  - q: 参观兵马俑博物馆要多少钱？
+    a: 西安市临潼区秦始皇帝陵博物院公布的普通成人票为 120 元。境外旅客用护照预约，应携带护照原件入园。请按参观日期查询博物院票务页面。
+    sources:
+      - https://en.xa.gov.cn/CultureTravel/Attractions/1691691506530373634.html
+      - https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html
+    fact_number: 8
+  - q: 慕田峪长城、天坛和颐和园的成人基本门票各多少钱？
+    a: 怀柔区公布的慕田峪长城成人门票为 40 元。北京市公布的天坛基本门票旺季 15 元、淡季 10 元；颐和园旺季 30 元、淡季 20 元。联票及另行收费的景点可能更贵。
+    sources:
+      - https://www.bjhr.gov.cn/zwgk/zfxxgkjg/qzfbmdh/fzggwdh/fgzdly/202405/t20240528_3696959.html
+      - https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/
+      - https://english.beijing.gov.cn/specials/ticketing/index.html
+    fact_number: 9
+  - q: 张家界公布的门票价格包含什么？
+    a: 湖南公布的武陵源核心景区门票为 165 元，连续四天有效，不含交通费。天门山是独立景区，门票政府指导价为 72 元。比较总价前，请核对所选票种的交通及索道费用。
+    sources:
+      - https://fgw.hunan.gov.cn/fgw/jgzc11/202507/t20250724_33748635.html
+      - https://fgw.hunan.gov.cn/fgw/xxgk_70899/tzgg/202508/t20250825_33782047.html
+      - https://hunan.gov.cn/hnszf/hnyw/szdt/202611/t20261114_34101824.html
+    fact_number: 10
+  - q: 成都大熊猫繁育研究基地成人门票多少钱？
+    a: 成都大熊猫繁育研究基地公布的成人票为每人 55 元。请在基地官方预订服务中查询日期和入园时段。
+    sources:
+      - https://fgw.sc.gov.cn/scsfgw/uploadfiles/2019112410065911407.pdf
+      - https://www.panda.org.cn/en/service/ticket/
+    fact_number: 11
+  - q: 如何预约参观天安门广场？
+    a: 北京天安门广场免费开放，须实名预约。管理部门 2026 年国庆通知规定提前一至七天预约，常规试行办法写的是最多提前十天。请在官方平台查看当下可选日期，按预约时段和安检口入场。故宫博物院和国家博物馆需分别预约。
+    sources:
+      - https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202609/t20260924_4880476.html
+      - https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html
+    fact_number: 12
+    checked_at: 2026-11-23
+  - q: 恭王府博物馆周一开放吗？
+    a: 北京旅游指南列出的恭王府博物馆例行闭馆日为周一，法定节假日除外。请核对计划参观日的馆方通知。
+    sources:
+      - https://english.beijing.gov.cn/specials/strollthroughbeijing/lifeintheoldcity/202611/t20261110_4939976.html
+    fact_number: 13
+  - q: 北京八奇洞有老年优惠票吗？
+    a: 北京景点名录列明，60 周岁至不满 65 周岁凭有效证件享优惠，年满 65 周岁凭有效证件免票。参观前请向景区核实现行订票条件和接受的证件。
+    sources:
+      - https://english.beijing.gov.cn/specials/ticketing/
+      - https://english.beijing.gov.cn/specials/ticketing/index.html
+    fact_number: 14
+    checked_at: 2026-11-23
+  - q: 故宫普通参观门票什么时候开放预约？
+    a: 故宫通常周一闭馆（法定节假日除外），并公布了提前预约的规定。北京市在 2024 年 8 月曾报道，对网上预约或支付遇到困难的境外散客，工作人员可协助办理当日补票。这是特定时期的协助措施。现行参观规定没有承诺售罄后持护照到窗口就能入院。
+    sources:
+      - https://www.dpm.org.cn/singles_detail/259831.html
+      - https://english.beijing.gov.cn/whatson/events/travelling/202406/t20240627_3730064.html
+      - https://english.beijing.gov.cn/latest/news/202408/t20240822_3780055.html
+    fact_number: 15
+    aliases:
+      - q: 参观故宫要提前多久预约？
+        fact_number: 4
+  - q: 湖南的交通指南列出了张家界哪些景点？
+    a: 湖南旅行指南在武陵源交通指引中提到金鞭溪、袁家界和百龙天梯。交通费与景区门票应分别核对。
+    sources:
+      - https://whhlyt.hunan.gov.cn/whhlyt/wldh2022jt/202208/t20220823_27716245.html
+    fact_number: 16
+category: guide
+reader_question_numbers:
+  中国的景点门票需要提前预订吗？: 1
+  进入中国景点需要带什么？: 2
+  境外旅客如何预订景点门票最合适？: 3
+lang: zh-CN
+source_en: guides/attraction-ticketing
+source_hash: cd3496506fea6659a4edae778f7911e43a61333cc6ff51b67ac66fe12ac8e0d3
+source_last_verified: 2026-11-23
 ---
 
-# 中国景点购票与入园指南
+# 北京故宫博物院门票与开放日
 
-> 中国使用与护照相关的实名票务系统，大多数主要景点均设有每日上限和时段。您不能“只是出现”在全球著名的网站上。使用您的护照号码提前在线预订，并携带您的实体护照前往景区检票口。
+## 什么时候可以参观北京故宫博物院？
 
----
+故宫博物院一般周一闭馆，法定节假日除外。订票前请查开放公告，留意除夕及临时闭馆安排。常规门票 4 至 10 月为 60 元，11 月至次年 3 月为 40 元。珍宝馆和钟表馆另售票。
 
-## 中国的实名制票务系统是如何运作的？
+[intl.dpm.org.cn](https://intl.dpm.org.cn/visit) · [www.dpm.org.cn](https://www.dpm.org.cn/Visit.html) · [www.beijing.gov.cn](https://www.beijing.gov.cn/fwcj/calendar/bwgzl/6623d27081e5641581784ebb.html)
 
-每个主要景点都将其门票与一个护照号码绑定，并在门口检查，因此门票不能共享——您需要提前预订并携带实体护照。
+## 故宫可以当天买票吗？
 
-- 每张门票都与特定的护照号码相关，并在入场时进行检查（二维码 + 身份证件匹配）
-- 门票不能与他人共享或使用
-- 入场时：每人二维码扫描+身份证匹配；有时，如果扫描仪出现故障，工作人员会键入
-- 景区检票口需要您的**实体护照**（不仅仅是照片/复印件）
+故宫博物院要求提前预约，并注明不售当日票。境外旅客网上预约时填写护照号码。珍宝馆和钟表馆门票各为 10 元。
 
----
+[intl.dpm.org.cn](https://intl.dpm.org.cn/visit)
 
-## 外国人订票最好的平台是什么？
+## 预约表单不接受境外手机号怎么办？
 
-对于大多数外国游客来说，Trip.com 是最简单的选择：它以英语运行，接受境外银行卡，并且无需 VPN 即可在中国使用。
+北京 12345 服务提示境外旅客通过故宫博物院官方网站英文版预约。请按院方对证件及联系方式的说明填写。
 
-### 为什么选择携程
-- 在中国无需 VPN 即可工作
-- 接受国外付款方式（信用卡、PayPal、支付宝）
-- 英文界面
-- 护照资料自动填写后续预订
+[english.beijing.gov.cn](https://english.beijing.gov.cn/12345hotline/faqs/all/202506/t20250620_4117980.html)
 
-### 设置
-1. 安装应用程序（iOS/Android）
-2. 创建帐户（电子邮件）并验证
-3. 添加乘客：帐户 > 乘客 > 确切的护照详细信息
-4. 添加付款方式：账户 > 付款方式 > 卡、PayPal 或支付宝
+## 参观兵马俑博物馆要多少钱？
 
-### 在门口
-- 遵循“外国护照/手动办理登机手续”通道（如果有）
-- 交出护照；工作人员扫码匹配预订
-- 有些网站在扫描护照后打印纸质机票
+西安市临潼区秦始皇帝陵博物院公布的普通成人票为 120 元。境外旅客用护照预约，应携带护照原件入园。请按参观日期查询博物院票务页面。
 
----
+[en.xa.gov.cn](https://en.xa.gov.cn/CultureTravel/Attractions/1691691506530373634.html) · [www.bmy.com.cn](https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html)
 
-## 我应该提前多久预订主要景点？它们的费用是多少？ (2026)
+## 慕田峪长城、天坛和颐和园的成人基本门票各多少钱？
 
-开放公园的预订周期从当天到热门景点的 7 至 14 天不等，而上海迪士尼乐园等旺季门票的预订周期则长达 15 至 30 天。下表列出了每个景点的窗口和大概的票价。
+怀柔区公布的慕田峪长城成人门票为 40 元。北京市公布的天坛基本门票旺季 15 元、淡季 10 元；颐和园旺季 30 元、淡季 20 元。联票及另行收费的景点可能更贵。
 
-| 景点 | 提前预订 | 价格（元） | 注释 |
-|-----------|-----------|-------------|-------|
-| 故宫（北京） | 7天20:00发布 | ~60 | 每日上限~40k；高峰期几分钟内就卖光了；周一休息 |
-| 长城——慕田峪 | 1-3天（高峰期）；当日非高峰时段 | 〜40+缆车 | 工作日早上最好 |
-| 天坛 | 1-7天 | 约 15 个公园 + 约 20 个大厅 | 很少卖完 |
-| 颐和园 | 1-3天 | ~30 | 春/秋季最忙 |
-| 熊猫基地（成都） | 3-7 天必需（夏季） | ~55 | 8:00 入场最佳（熊猫活跃） |
-| 张家界国家森林公园 | 3-5天 | ~225（4 天通行证） | 缆车单独出售 |
-| 天门山 | 5-7天必备 | 〜260 包括。缆车 | 很快就卖完了；雾风险 |
-| 兵马俑（西安） | 3-7天 | ~120 | 距离市中心40公里 |
-| 上海中心大厦 | 1-3天 | ~180-220 | 日落时最佳 |
-| 上海迪士尼乐园 | 7-14 天以上 | ~399-699（动态） | 周末/节假日高峰 |
-| 漓江游船（桂林） | 3-5天 | ~200-300 | 4-5小时到达阳朔 |
+[www.bjhr.gov.cn](https://www.bjhr.gov.cn/zwgk/zfxxgkjg/qzfbmdh/fzggwdh/fgzdly/202405/t20240528_3696959.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/ticketing/index.html)
 
----
+## 张家界公布的门票价格包含什么？
 
-## 我应该什么时候预订每种类型的景点？
+湖南公布的武陵源核心景区门票为 165 元，连续四天有效，不含交通费。天门山是独立景区，门票政府指导价为 72 元。比较总价前，请核对所选票种的交通及索道费用。
 
-| 何时预订 | 景点 |
-|-------------|-------------|
-| 提前 15-30 天 | 上海迪士尼乐园（高峰期）、部分国家公园通行证 |
-| 提前 7-14 天 | 故宫、兵马俑、天门、熊猫基地（夏季）、漓江 |
-| 提前3-7天 | 长城（峰）、颐和园、天坛、张家界公园 |
-| 提前1-3天 | 大多数寺庙/较小的景点、当地旅游；长城（淡季） |
-| 同一天 | 没有上限的公园、开放的街道、市场、许多寺庙 |
+[fgw.hunan.gov.cn](https://fgw.hunan.gov.cn/fgw/jgzc11/202507/t20250724_33748635.html) · [fgw.hunan.gov.cn](https://fgw.hunan.gov.cn/fgw/xxgk_70899/tzgg/202508/t20250825_33782047.html) · [hunan.gov.cn](https://hunan.gov.cn/hnszf/hnyw/szdt/202611/t20261114_34101824.html)
 
----
+## 成都大熊猫繁育研究基地成人门票多少钱？
 
-## 什么不需要提前预约？
+成都大熊猫繁育研究基地公布的成人票为每人 55 元。请在基地官方预订服务中查询日期和入园时段。
 
-- 寺庙群：雍和宫（北京）、许多当地寺庙
-- 公园和花园：景山公园（北京）、人民公园（成都）
-- 文化街：王府井、锦里、宽窄巷子、南京路、西街（阳朔）
-- 市场和胡同：普遍开放
+[fgw.sc.gov.cn](https://fgw.sc.gov.cn/scsfgw/uploadfiles/2019112410065911407.pdf) · [www.panda.org.cn](https://www.panda.org.cn/en/service/ticket/)
 
-**一般规则：** 如果它是全球知名的，就预订。如果是本地/露天，请步行上去。
+## 如何预约参观天安门广场？
 
----
+北京天安门广场免费开放，须实名预约。管理部门 2026 年国庆通知规定提前一至七天预约，常规试行办法写的是最多提前十天。请在官方平台查看当下可选日期，按预约时段和安检口入场。故宫博物院和国家博物馆需分别预约。
 
-## 有哪些购票技巧可以帮助外国游客？
+[tamgw.beijing.gov.cn](https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202609/t20260924_4880476.html) · [tamgw.beijing.gov.cn](https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html)
 
-- **故宫当天：** 在极少数情况下，当应用程序显示售完时，外国人仍然可以凭护照在售票处购买（不保证）
-- **护照识别问题：** 去除空格/特殊字符；仅使用护照号码；联系携程支持
-- **扫描仪无法读取护照：** 清理资料页，改变角度，要求手动输入，出示携程确认信息
-- **学生：** 凭有效学生证多次享受50%折扣； ISIC 接受度 ~50/50
-- **长者：** 60/65+凭护照年龄验证折扣
+## 恭王府博物馆周一开放吗？
 
----
+北京旅游指南列出的恭王府博物馆例行闭馆日为周一，法定节假日除外。请核对计划参观日的馆方通知。
 
-## 旺季应该注意什么？
+[english.beijing.gov.cn](https://english.beijing.gov.cn/specials/strollthroughbeijing/lifeintheoldcity/202611/t20261110_4939976.html)
 
-- 黄金周（10 月 1 日至 7 日）、农历新年和暑假提前 10 至 15 天售完
-- 许多博物馆和宫殿**周一闭馆**（预订前请确认）
-- 可以严格执行时间段（在指定的窗口内到达）
-- 山区天气会破坏能见度（优先选择天门、黄山的灵活/可退款门票）
-- 早场时段首先售完；下午会比较凉爽，人也稍微少一些
+## 北京八奇洞有老年优惠票吗？
 
----
+北京景点名录列明，60 周岁至不满 65 周岁凭有效证件享优惠，年满 65 周岁凭有效证件免票。参观前请向景区核实现行订票条件和接受的证件。
 
-## 如果票已售完或我预订了错误的日期怎么办？
+[english.beijing.gov.cn](https://english.beijing.gov.cn/specials/ticketing/)
 
-| 问题 | 解决方案 |
-|---------|----------|
-| Trip.com 已售罄 | 查看官方网站（如果可用）或尝试Klook/Viator；故宫：尝试当日售票处 |
-| 购买日期错误 | 检查取消窗口；重新预订；尝试退款 |
-| 天气/疾病取消 | 与携程聊天；经常可以重新安排；保险可能有帮助 |
+## 故宫普通参观门票什么时候开放预约？
 
----
+故宫通常周一闭馆（法定节假日除外），并公布了提前预约的规定。北京市在 2024 年 8 月曾报道，对网上预约或支付遇到困难的境外散客，工作人员可协助办理当日补票。这是特定时期的协助措施。现行参观规定没有承诺售罄后持护照到窗口就能入院。
 
-## 另请参阅
+[www.dpm.org.cn](https://www.dpm.org.cn/singles_detail/259831.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/whatson/events/travelling/202406/t20240627_3730064.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/latest/news/202408/t20240822_3780055.html)
 
-- [行程规划](/zh/guides/trip-planning/) — 何时避开高峰日期
-- [城市指南](/zh/guides/city-guides/) — 城市特定景点指南
-- [小程序](/zh/guides/mini-programs/)——票务微信小程序
-- [手机支付](/zh/guides/mobile-payment/)——预订时的支付设置
+## 湖南的交通指南列出了张家界哪些景点？
+
+湖南旅行指南在武陵源交通指引中提到金鞭溪、袁家界和百龙天梯。交通费与景区门票应分别核对。
+
+[whhlyt.hunan.gov.cn](https://whhlyt.hunan.gov.cn/whhlyt/wldh2022jt/202208/t20220823_27716245.html)
+
+## 旅行提示：票售罄或日期订错时怎么办
+
+查看场馆自己的预约日历、开放日、放票说明、可用证件与取消条款。所选时段售罄时，可选其他时间或改在附近散步。先确认原票能否退款，再购买替代票。
+
+## 旅行提示：决定先预约什么
+
+确定日期后，从最不想错过的景点开始。查其开放预约时间、证件和取消条款，再安排可灵活调整的活动。所需时段已满，可选其他官方时段，或将当天行程换成逛公园或街区。
+
+## 旅行提示：通过度假区预订上海迪士尼乐园
+
+优先使用上海迪士尼度假区官网或应用。度假区也列有官方微信公众号和飞猪旗舰店。购买前核对日期、游客证件信息、退款条款，并确认所选票种是否还需预约。
+
+[上海迪士尼度假区的酒店和门票预订渠道](https://www.shanghaidisneyresort.com/en/priority-entrance-to-shanghai-disneyland/)
+
+## 旅客常见问题
+
+- 中国的景点门票需要提前预订吗？ — 先查看你最重视的景点的官方订票页，核对放票日期、受理证件及能否购买当日票。 [什么时候可以参观北京故宫博物院？](#什么时候可以参观北京故宫博物院) · [故宫普通参观门票什么时候开放预约？](#故宫普通参观门票什么时候开放预约)
+- 进入中国景点需要带什么？ — 查阅场馆入场须知，带上预订使用的证件，并备好门票或预订确认单。 [参观兵马俑博物馆要多少钱？](#参观兵马俑博物馆要多少钱) · [如何预约参观天安门广场？](#如何预约参观天安门广场)
+- 境外旅客如何预订景点门票最合适？ — 先查看你最重视的景点的官方订票页，核对放票日期、受理证件及能否购买当日票。 [预约表单不接受境外手机号怎么办？](#预约表单不接受境外手机号怎么办) · [旅行提示：票售罄或日期订错时怎么办](#旅行提示票售罄或日期订错时怎么办)

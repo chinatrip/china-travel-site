@@ -1,22 +1,7 @@
 ---
-title: 境外旅客在中国究竟需要哪些应用？
-description: 按服务逐项查看哪些需要安装独立应用，哪些可在微信或支付宝小程序里使用，以及只安装这两个钱包能做什么。
-lang: zh-CN
-source_en: guides/app-footprint
-source_last_verified: 2026-07-20
-source_hash: 136e9175763e2f3e54504b11dab61d2bbc037997df98c7253483876884bf608a
-date: 2026-07-20
-last_verified: 2026-07-20
-sources:
-  - raw/realchinaguide-mini-programs-2026.md
-  - raw/realchinaguide-tech-setup-2026.md
-  - raw/realchinaguide-transport-guide-2026.md
-  - raw/realchinaguide-navigation-guide-2026.md
-verified_against:
-  - raw/realchinaguide-mini-programs-2026.md
-  - raw/realchinaguide-tech-setup-2026.md
-  - raw/realchinaguide-transport-guide-2026.md
-  - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
+title: 来华旅行常用应用
+date: 2026-11-19
+sources: []
 related:
   - wiki/concepts/mini-programs.md
   - wiki/concepts/mobile-payment.md
@@ -27,58 +12,128 @@ related:
   - wiki/entities/amap.md
   - wiki/entities/didi.md
   - wiki/entities/trip-com.md
+last_verified: 2026-11-26
+verified_against:
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://www.12306.cn/en/faq.html
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+  - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+  - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+  - https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US
+  - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+  - https://www.apple.com/hk/en/legal/privacy/data/en/apple-maps/
 volatility: medium
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 按行程中的出行和付款需求选择应用。
 faqs:
-  - q: 在中国旅行需要下载很多应用程序吗？
-    a: 不需要。最少要有两个钱包——微信和支付宝。大多数服务（滴滴、地铁、自行车、送餐、火车、票务）都以小程序的形式运行，因此您很少需要为每项服务单独的应用程序。用于导航的 Amap 是主要的独立应用程序，iPhone 用户可以使用 Apple 地图。
-  - q: 哪些应用程序必须单独下载安装？
-    a: 实际上，只需您的钱包——微信和支付宝——以及针对 Android 用户的地图高德地图。几乎所有其他内容都可以通过微信或支付宝小程序访问，无需自行下载。
-  - q: 我可以在网络浏览器中使用这些中国服务吗？
-    a: 其中一些——Trip.com、12306（英文网站）和大众点评都有网页版。大多数中文服务都是为应用程序或小程序而不是浏览器构建的，因此请计划使用您的手机。
+  - q: 哪款地图可以用英语导航？
+    a: 根据上海发布的高德地图指南，英文版可规划驾车、公共交通、步行和骑行路线。保存目的地名称和地址，出发前核对所选位置。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
+    fact_number: 4
+  - q: 我能用护照买火车票吗？
+    a: 铁路 12306 英文网站和应用支持持护照购票。线上核验如需人工审核，可按提示上传护照资料页，或携带有效护照到车站窗口办理。乘车时携带购票使用的证件原件。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://www.12306.cn/en/faq.html
+    fact_number: 5
+  - q: 可以怎样叫车？
+    a: 商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 6
+  - q: 用绑定的境外银行卡付款如何收费？
+    a: 上海市政府指南指出，通过支付宝或微信支付绑定符合条件的境外银行卡，单笔不超过 200 元通常免平台手续费。超过 200 元时，可能按整笔金额收取 3%。例如单笔 201 元，未计优惠减免或发卡行另收费用时，手续费为 6.03 元。请核对结账时的金额。单凭手续费门槛无法判断银行拒付原因。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+    fact_number: 7
+    checked_at: 2026-11-26
+  - q: 第一次来中国旅行应该安装哪些应用？
+    a: 按行程选择。用美团点外卖，用大众点评找餐馆、看评价，用高德地图导航、滴滴出行叫车、铁路 12306 买火车票。可用微信联系他人，用支付宝或微信支付向商户付款。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+    fact_number: 8
+    checked_at: 2026-11-20
+    aliases:
+      - q: 在中国旅行需要下载很多应用吗？
+        fact_number: 1
+  - q: 能通过浏览器使用这些服务吗？
+    a: 中国铁路在 12306.cn 提供网上售票，Trip.com 网站也接受预订。部分服务需要应用或小程序，比如上海指南提到可在微信内通过美团小程序订景点门票。具体以该运营方的预订说明为准。
+    sources:
+      - https://www.12306.cn/en/faq.html
+      - https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 3
+    checked_at: 2026-11-20
+  - q: 哪些需要单独下载安装？
+    a: 按需要决定。可以在 12306 网站购票，上海部分票务可通过微信或支付宝办理。如果想单独安装地图，高德地图是一个选择。这些服务指南没有规定最少须安装多少应用。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+      - https://www.12306.cn/en/faq.html
+    fact_number: 2
+    checked_at: 2026-11-20
+category: guide
+lang: zh-CN
+source_en: guides/app-footprint
+source_hash: 97c1b07624769eb57bd0dbde8aa47e9c8355a134c3670df8e348d56fe0b32237
+source_last_verified: 2026-11-26
 ---
 
-# 境外旅客在中国究竟需要哪些应用？
+# 来华旅行常用应用
 
-一次旅行，你不需要在手机里装满中国应用程序。对于大多数访问者来说，**最低安装设置是两个钱包——微信和支付宝**。其中，*小程序*（微信或支付宝内运行的轻量级应用，无需单独下载）涵盖打车、地铁、共享单车、外卖、火车、景点门票等。通常需要自己的应用程序的一项服务是用于导航的**Amap**，而 iPhone 用户可以依靠 Apple 地图来进行基本的点对点路线选择。 **Trip.com**是可选的，也可以在普通网络浏览器中使用。
+## 哪款地图可以用英语导航？
 
-小程序的工作原理参见[小程序](/zh/guides/mini-programs/)，以及[移动支付](/zh/guides/mobile-payment/)设置两个钱包。
+根据上海发布的高德地图指南，英文版可规划驾车、公共交通、步行和骑行路线。保存目的地名称和地址，出发前核对所选位置。
 
-## 我需要下载所有这些应用程序吗？ （按服务服务）
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html)
 
-图例： ✅ 有效 · ⚠️ 有条件/部分 · ❌ 否 · — 不适用
+## 我能用护照买火车票吗？
 
-| 服务 | 需要自己的应用程序吗？ | 可通过小程序访问 | 也可以在网络上使用吗？ | 老外抓到 |
-|---|---|---|---|---|
-| **微信支付** | ✅ 是的 — 安装微信 | 它*是*一个主机应用程序 | ❌ | 从国外号码注册通常需要合格的联系人为您提供担保 |
-| **支付宝** | ✅ 是的 — 安装支付宝 | 它*是*一个主机应用程序 | ❌ | 低摩擦：国外SIM+护照，直接绑定境外银行卡 |
-| **滴滴**（网约车） | ❌没有 | ✅ 微信和支付宝 | — | 小程序避免了独立应用程序可能存在的电话验证问题 |
-| **高德地图**（导航） | ✅ 在 Android 上是的 — **您通常必须安装的一个应用程序** | ❌ | — | 无需帐户； iPhone 用户可以使用 Apple 地图进行基本导航 |
-| **大众点评**（餐厅点评） | ❌没有 | ✅ 微信 | ✅ 网络 | 接受国外号码浏览；优惠券/团购需要中国支付方式 |
-| **美团**（送货/酒店/自行车） | ❌没有 | ✅ 微信和支付宝（送餐、自行车） | — | 酒店预订和某些功能可能需要独立应用程序或 +86 号码；首先设置一个钱包 |
-| **饿了么/淘宝闪购**（发货） | ❌没有 | ✅支付宝 | — | 支付宝小程序继承您已验证的支付宝身份 |
-| **12306**（火车票） | ❌ 没有 — 有一个英文应用程序 | ✅ 微信和支付宝 | ✅ 网页（英文） | 外国护照号码有时会被拒绝；身份验证可能需要 1-2 天 |
-| **携程网**（酒店/航班/机票） | ❌没有 | — | ✅ 网络 | 最适合外国人：电子邮件注册、境外银行卡/PayPal、24/7 英语 |
-| **地铁**（城市交通） | ❌没有 | ✅ 微信和支付宝（每个城市） | — | 1线城市容易；一些较小的城市只能使用本地卡。北京全网通、上海也采取国外非接触式卡在门口刷卡——见[交通](/zh/guides/transportation/) |
-| **共享单车** | ❌没有（哈罗单车、美团单车） | ✅ 微信和支付宝 | — | 无需通过小程序存款；滴滴单车确实需要滴滴APP |
-| **景点门票** | ❌没有 | ✅ 微信和支付宝 | ⚠️ Trip.com 或官方售票网站 | 实名、护照挂钩； Trip.com是最简单的途径，而官方或小程序预订可能会遇到更多注册摩擦 |
+铁路 12306 英文网站和应用支持持护照购票。线上核验如需人工审核，可按提示上传护照资料页，或携带有效护照到车站窗口办理。乘车时携带购票使用的证件原件。
 
-*“网络”栏仅标记具有记录的浏览器选项的服务。大多数中国服务都是为应用程序或小程序设计的，因此空白的网络单元意味着“使用应用程序或小程序”，而不是网站经过测试并失败。*
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
 
-## 最小安装集
+## 可以怎样叫车？
 
-如果您没有安装其他任何东西，请安装这些：
+商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
 
-1. **微信**——消息加微信支付，以及大多数小程序的宿主。
-2. **支付宝**——支付加主机支付（滴滴、地铁、自行车、淘宝闪购）。
-3. **Amap** — 导航，Android 上。 **iPhone用户可以跳过**并使用Apple Maps进行基本路线选择。
-4. *（可选）* **携程网**——酒店、火车、航班、机票英文；也适用于浏览器。
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-表中的滴滴、地铁、共享单车、美团、淘宝闪购、铁路 12306 和景点购票，通常都可通过**微信或支付宝小程序**使用，无需逐个安装。少数独立应用仍要求用 +86 中国大陆手机号注册；小程序通常可沿用钱包中已核验的身份。可参阅[移动支付指南](/zh/guides/mobile-payment/)与[哪些服务需要中国大陆手机号](/zh/guides/chinese-phone-number/)。
+## 用绑定的境外银行卡付款如何收费？
 
-## 另请参阅
+上海市政府指南指出，通过支付宝或微信支付绑定符合条件的境外银行卡，单笔不超过 200 元通常免平台手续费。超过 200 元时，可能按整笔金额收取 3%。例如单笔 201 元，未计优惠减免或发卡行另收费用时，手续费为 6.03 元。请核对结账时的金额。单凭手续费门槛无法判断银行拒付原因。
 
-- [小程序](/zh/guides/mini-programs/)——如何打开和使用小程序
-- [移动支付](/zh/guides/mobile-payment/)——使用境外银行卡设置微信支付和支付宝
-- [交通](/zh/guides/transportation/)——地铁、滴滴、火车深度解析
-- [景点票务](/zh/guides/attraction-ticketing/)——护照联动票务及携程
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
+
+## 第一次来中国旅行应该安装哪些应用？
+
+按行程选择。用美团点外卖，用大众点评找餐馆、看评价，用高德地图导航、滴滴出行叫车、铁路 12306 买火车票。可用微信联系他人，用支付宝或微信支付向商户付款。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf)
+
+## 旅行提示：只设置用得上的应用
+
+先选好付款方式、地图和联系接待人的工具。按行程添加叫车、订火车票或外卖应用。在能接收验证码时打开应用，先试搜一个目的地，确认能用。
+
+## 能通过浏览器使用这些服务吗？
+
+中国铁路在 12306.cn 提供网上售票，Trip.com 网站也接受预订。部分服务需要应用或小程序，比如上海指南提到可在微信内通过美团小程序订景点门票。具体以该运营方的预订说明为准。
+
+[www.12306.cn](https://www.12306.cn/en/faq.html) · [www.trip.com](https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
+
+## 哪些需要单独下载安装？
+
+按需要决定。可以在 12306 网站购票，上海部分票务可通过微信或支付宝办理。如果想单独安装地图，高德地图是一个选择。这些服务指南没有规定最少须安装多少应用。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
+
+## 旅行提示：在 iPhone 上用苹果地图辅助看路线
+
+在 iPhone 上也可用苹果地图对照路线。苹果说明，其在中国的地图服务由高德地图提供。离开酒店前，用中文搜索目的地，保存入口位置或截图。到达后对照步行路线和路牌。
+
+[苹果地图与隐私](https://www.apple.com/hk/en/legal/privacy/data/en/apple-maps/)

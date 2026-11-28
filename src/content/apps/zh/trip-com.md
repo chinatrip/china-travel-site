@@ -1,122 +1,188 @@
 ---
-title: Trip.com（携程国际版）
-description: 通过携程的英文应用 Trip.com 预订中国酒店、火车、航班和景点门票，支持境外银行卡付款，无须 VPN。2026 年 6 月更新。
-lang: zh-CN
-source_en: apps/trip-com
-source_last_verified: 2026-06-04
-source_hash: c689591ec8be1e0dbaadf6ced68bcde4746549ac548997458be613fe96037625
-date: 2026-06-04
-last_verified: 2026-06-04
-sources:
-  - raw/realchinaguide-ticketing-admissions-2026.md
-  - raw/realchinaguide-14day-itinerary-2026.md
-  - raw/realchinaguide-pretrip-preparation-2026.md
-  - raw/realchinaguide-money-costs-2026.md
-verified_against:
-  - https://www.trip.com/pages/customer-service/
-  - https://www.trip.com/things-to-do/
-  - https://www.seat61.com/China.htm
+title: 用 Trip.com 预订酒店
+date: 2026-11-19
+sources: []
 related:
   - wiki/concepts/attraction-ticketing.md
   - wiki/concepts/accommodation.md
   - wiki/concepts/transportation.md
   - wiki/entities/12306.md
+verified_against:
+  - https://group.trip.com/
+  - https://english.shanghai.gov.cn/cmsres/11/11a3dd13306c44d6a744ce1575ad8ed4/016e480d2524ff7a6b905577d6557c77.pdf
+  - https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html
+  - https://www.nia.gov.cn/n897453/c1806111/content.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+  - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+  - https://www.trip.com/pages/support/?locale=en-xx
+  - https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US
+  - https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345
+  - https://play.google.com/store/apps/details?id=ctrip.english
+  - https://www.trip.com/ask/questions/trip.com-call-center.html/
+  - https://au.trip.com/guide/train/12306-vs-trip.com.html
+last_verified: 2026-11-23
 volatility: medium
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 确认预订信息、前台需要的证件和可以使用的付款方式。
 faqs:
-  - q: 外国人可以使用Trip.com预订中国旅游吗？
-    a: 是的。 Trip.com是携程的国际平台，在中国无需VPN，有英文界面，接受国外Visa/Mastercard、PayPal和支付宝，这使其成为游客最实用的预订应用程序。
-  - q: Trip.com 购买中国火车票是否收费？
-    a: 这取决于路线，并且可以为零：Trip.com 宣传“无预订费”，而 Seat61 报告火车票大约为 30 元（约 5 美元），用户报告根据路线为 5-8 美元，仅在预订成功时收费。实际的权衡是英文界面，可以避免12306的外国护照问题。
-  - q: 可以在携程上预订中国景点门票吗？
-    a: 是的。 Trip.com 提供故宫等主要景点的实名、与护照相关的门票。在登机口出示您的护照，以便工作人员可以使用外国护照或手动办理登机手续通道（如果有）进行扫描和匹配。
-  - q: Trip.com 比直接在中国预订便宜吗？
-    a: 并非总是如此。 12306等直销平台是免费的，美团等中国应用程序可以以更低的价格列出相同的酒店房间。 Trip.com 提供的交换条件是英文界面和外国卡支持，因此您可能需要为实际完成的预订支付少量溢价。
+  - q: 旅客可以用 Trip.com 预订住宿吗？
+    a: 政府面向旅客的指南列出 Trip.com（携程）网上订房和电话预订等方式。如准备在酒店使用国际银行卡，请提前问酒店能否接受你的卡。
+    sources:
+      - https://english.shanghai.gov.cn/cmsres/11/11a3dd13306c44d6a744ce1575ad8ed4/016e480d2524ff7a6b905577d6557c77.pdf
+    fact_number: 5
+    aliases:
+      - q: 外国人可以使用 Trip.com 预订中国行程吗？
+        fact_number: 1
+  - q: 酒店可以因没有特殊资质而拒绝接待外国旅客吗？
+    a: 中国有关部门联合发布的通知要求地方部门及网络平台不得设置限制旅馆接待境外人员的资质要求。旅馆仍须为住客办理住宿登记。请确认预订并携护照入住。
+    sources:
+      - https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html
+      - https://www.nia.gov.cn/n897453/c1806111/content.html
+    fact_number: 6
+  - q: 谁负责为我办理住宿登记？
+    a: 旅馆为入住的外国旅客办理登记。在旅馆以外的住所住宿，外国人本人或留宿人应在入住后 24 小时内向当地公安机关登记。
+    sources:
+      - https://www.nia.gov.cn/n897453/c1806111/content.html
+    fact_number: 7
+  - q: 怎样提前预订接送机？
+    a: 商务部指南介绍，可在 Trip.com 的 Cars（用车）栏目选择 Airport Transfer（接送机）。输入航班信息，确认前核对报价和会合说明。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 8
+  - q: 预订旅行时可以比较哪些服务？
+    a: 上海指南列出可在携程订机票、酒店和火车票，也可直接用铁路 12306 购买火车票。在上海订房还可比较美团。请对齐日期、房型和取消条款，再比较总价。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+    fact_number: 9
+    checked_at: 2026-11-20
+  - q: 怎样就订单变更联系 Trip.com？
+    a: 请通过 Trip.com 客服查询订单。核对具体客房、客票或接送安排的取消条款，包括供应商的规定。联系客服前保存预订编号。
+    sources:
+      - https://www.trip.com/pages/support/?locale=en-xx
+      - https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US
+    fact_number: 10
+    checked_at: 2026-11-20
+  - q: 在 iPhone 上从哪里下载 Trip.com？
+    a: 在 App Store 搜索“Trip.com”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+    sources:
+      - https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345
+    fact_number: 11
+    checked_at: 2026-11-23
+  - q: 在哪里下载 Trip.com 的 Android 应用？
+    a: '链接指向 Trip.com: Book Flights, Hotels 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。'
+    sources:
+      - https://play.google.com/store/apps/details?id=ctrip.english
+    fact_number: 12
+    checked_at: 2026-11-20
+  - q: Trip.com 的英语客服是否全天服务？
+    a: Trip.com 列明，机票、酒店、火车票和用车提供全球 24 小时英语客服。其他产品和当地语言热线的服务时段可能不同。打开应用中的 Customer Service，查找对应订单的联系渠道。
+    sources:
+      - https://www.trip.com/ask/questions/trip.com-call-center.html/
+    fact_number: 13
+    checked_at: 2026-11-20
+  - q: 可以在 Trip.com 买中国景点门票吗？
+    a: Trip.com 网站和应用列有景点门票。请核对具体产品、可用证件、取消政策及场馆官方渠道。余票因场馆而异。
+    sources:
+      - https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US
+    fact_number: 3
+    checked_at: 2026-11-20
+  - q: 用 Trip.com 买中国火车票会收手续费吗？
+    a: Trip.com 澳大利亚订票指南说明，付款前的价格明细可能列出平台服务费。可在 Trip.com 和 12306 比较同一日期、车次和席别，再核对本人订单的最终总价。
+    sources:
+      - https://au.trip.com/guide/train/12306-vs-trip.com.html
+    fact_number: 2
+    checked_at: 2026-11-20
+category: app
+reader_question_numbers:
+  在中国用 Trip.com 比直接预订便宜吗？: 4
+lang: zh-CN
+source_en: apps/trip-com
+source_hash: 6a5843c2a2f2c24657d749a6062ce37ba8b29548b15eb22db4aa7d08ab5f54d1
+source_last_verified: 2026-11-23
 ---
 
-# Trip.com（携程国际版）
+# 用 Trip.com 预订酒店
 
-Trip.com是中国最大的旅游预订服务公司携程旗下的国际平台。由于其英文界面、国外支付方式以及涵盖酒店、火车、航班和景点门票的覆盖范围，它成为最受外国游客推荐的来华预订平台。
+## 旅客可以用 Trip.com 预订住宿吗？
 
-## 主要事实
+政府面向旅客的指南列出 Trip.com（携程）网上订房和电话预订等方式。如准备在酒店使用国际银行卡，请提前问酒店能否接受你的卡。
 
-| 属性 | 详情 |
-|-----------|--------|
-| 母公司 | Trip.com 集团（原携程网） |
-| 中文名 | 携程 (Ctrip) |
-| 平台 | iOS、安卓、网页 |
-| 在中国无需 VPN 即可工作 | 是的 |
-| 付款方式 | 国外信用卡/借记卡、PayPal、支付宝 |
-| 语言 | 英语、中文等多种 |
-| 主要服务 | 酒店、航班、火车、景点门票、租车 |
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/cmsres/11/11a3dd13306c44d6a744ce1575ad8ed4/016e480d2524ff7a6b905577d6557c77.pdf)
 
-## 为什么向外国人推荐携程网
+## 酒店可以因没有特殊资质而拒绝接待外国旅客吗？
 
-- **在中国无需VPN即可使用**（不像Booking.com，后者可能不可靠）
-- **直接接受国外付款**（Visa、Mastercard、PayPal）
-- **护照资料：** 添加一次，后续预订自动填写
-- **英文客服**（24/7聊天）
-- **价格：** 与国际OTA相当；中国国内平台（美团）可能会为经济型/精品酒店提供较低的价格，但携程的英文界面和境外银行卡支持使其成为实用的选择
-- **景点门票：** 中国主要景点（故宫等）实名制护照联票
-- **火车票：** 预订中国铁路（12306）车票，英文界面；与直接预订 12306 相比，增加了服务费（Seat61 报告 30 元/~5 美元；用户报告按路线不同 5-8 美元不等，仅在预订成功时收取）
+中国有关部门联合发布的通知要求地方部门及网络平台不得设置限制旅馆接待境外人员的资质要求。旅馆仍须为住客办理住宿登记。请确认预订并携护照入住。
 
-## 设置
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html) · [www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 
-1. 安装应用程序（iOS/Android）或使用 trip.com 网站
-2. 创建帐户（电子邮件验证）
-3. 添加乘客：帐户 > 乘客 > 输入准确的护照详细信息
-4. 添加付款方式：账户 > 付款方式 > 卡、PayPal 或支付宝
+## 谁负责为我办理住宿登记？
 
-## 游客服务
+旅馆为入住的外国旅客办理登记。在旅馆以外的住所住宿，外国人本人或留宿人应在入住后 24 小时内向当地公安机关登记。
 
-### 酒店
-- 过滤“接受外国护照”（至关重要——许多中国酒店拒绝外国客人）
-- 中国本地房源（精品和经济型酒店）比西方在线旅行平台更丰富
-- 注：中国国内平台（美团）可能列出相同房间更便宜； Trip.com的价值在于英文界面+接受境外银行卡
+[www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 
-### 火车票
-- 预订12306（中国铁路）车票，英文界面
-- 定价：Trip.com 宣传“免预订费”；价格可能比12306直销略高
-- 优点：避免12306护照识别问题和纯中文界面
-- 车票约提前 15 至 30 天发售
+## 怎样提前预订接送机？
 
-### 景点门票
-- 主要景点实名绑定护照预订
-- 入园时出示护照，由工作人员扫码核对预订信息
-- 如设有“外国护照／人工检票”通道，请走该通道
+商务部指南介绍，可在 Trip.com 的 Cars（用车）栏目选择 Airport Transfer（接送机）。输入航班信息，确认前核对报价和会合说明。
 
-### 航班
-- 可搜索和预订国内航班
-- 通常与直接向航空公司订票的价格相近
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-## 比较：Trip.com 与 Direct 平台
+## 预订旅行时可以比较哪些服务？
 
-| 方面 | 携程网 | 直达（12306，官方网站） |
-|--------|----------|-------------------------------|
-| 语言 | 英语 | 仅中文（大部分） |
-| 付款方式 | 境外银行卡、PayPal | 中国卡、支付宝 |
-| 服务费 | 每张门票约 5-8 美元（约 30-60 元） | 免费 |
-| 护照支持 | 光滑 | 外国护照经常出现问题 |
-| 客户支持 | 英语 24/7 | 仅中文 |
-| 景点门票 | 不错的选择 | 更宽（但有中文界面） |
+上海指南列出可在携程订机票、酒店和火车票，也可直接用铁路 12306 购买火车票。在上海订房还可比较美团。请对齐日期、房型和取消条款，再比较总价。
 
-## 局限性
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html)
 
-- 火车票服务费（为了方便值得支付）
-- 并非所有景点均可使用（部分景点需要官方中文平台）
-- 酒店取消政策各不相同（预订前请查看）
-- 一些仅限国内的促销活动无法通过国际版本获得
+## 旅行提示：预订付款前
 
-## 温馨提示
+按相同日期比较预订平台和运营方的价格。核对取消条款、相关的行李或早餐安排以及应付总金额，保存预订确认及运营方另行提供的编号。
 
-- 提前 2-3 周预订火车以获得最佳可用性
-- 提前 7 天 20:00 预订故宫（官网发布，稍后可在 Trip.com 上查看）
-- 使用 Trip.com 的重新安排/退款聊天功能了解与天气相关的变化（通常很灵活）
-- 预订可退款客房，直至您确认酒店接受外国护照
+## 怎样就订单变更联系 Trip.com？
 
-## 另请参阅
+请通过 Trip.com 客服查询订单。核对具体客房、客票或接送安排的取消条款，包括供应商的规定。联系客服前保存预订编号。
 
-- [景点售票](/zh/guides/attraction-ticketing/) — 实名制售票如何运作
-- [住宿](/zh/guides/accommodation/) — 酒店预订和外国护照要求
-- [交通](/zh/guides/transportation/) — 火车票预订指南
-- [12306](/zh/apps/12306/)——直达中国铁路平台（更便宜，对外国人来说更难）
+[www.trip.com](https://www.trip.com/pages/support/?locale=en-xx) · [www.trip.com](https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US)
+
+## 在 iPhone 上从哪里下载 Trip.com？
+
+在 App Store 搜索“Trip.com”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+
+[apps.apple.com](https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345)
+
+## 在哪里下载 Trip.com 的 Android 应用？
+
+链接指向 Trip.com: Book Flights, Hotels 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+
+[play.google.com](https://play.google.com/store/apps/details?id=ctrip.english)
+
+## Trip.com 的英语客服是否全天服务？
+
+Trip.com 列明，机票、酒店、火车票和用车提供全球 24 小时英语客服。其他产品和当地语言热线的服务时段可能不同。打开应用中的 Customer Service，查找对应订单的联系渠道。
+
+[www.trip.com](https://www.trip.com/ask/questions/trip.com-call-center.html/)
+
+## 可以在 Trip.com 买中国景点门票吗？
+
+Trip.com 网站和应用列有景点门票。请核对具体产品、可用证件、取消政策及场馆官方渠道。余票因场馆而异。
+
+[www.trip.com](https://www.trip.com/contents/service-guideline/terms.html?curr=QAR&locale=en-US)
+
+## 旅行提示：行程受阻时怎么处理
+
+如天气导致行程变化，使用订单详情联系 Trip.com 或运营方。请对方书面说明改订或退款条款，并将回复与预订记录一起保存。
+
+## 用 Trip.com 买中国火车票会收手续费吗？
+
+Trip.com 澳大利亚订票指南说明，付款前的价格明细可能列出平台服务费。可在 Trip.com 和 12306 比较同一日期、车次和席别，再核对本人订单的最终总价。
+
+[Trip.com](https://au.trip.com/guide/train/12306-vs-trip.com.html)
+
+## 旅客常见问题
+
+- 在中国用 Trip.com 比直接预订便宜吗？ — 在相同日期和取消条件下比较最终价格。 [旅行提示：预订付款前](#旅行提示预订付款前)
+
+Trip.com 与携程是携程集团旗下两个不同品牌。本文介绍的国际服务请使用 Trip.com 网站或应用。 [携程集团](https://group.trip.com/)

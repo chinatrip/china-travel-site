@@ -16,3 +16,12 @@ export function routeBase(collection) {
   const { prefix, section } = contentLocales[collection];
   return `${prefix}/${section}`.slice(1);
 }
+
+// Both the Astro loader and the alternate-language manifest read this gate.
+// A file on disk may be a draft even when its top-level status is omitted.
+export function isPublishedPage(page) {
+  return (page.status ?? 'audited') === 'audited'
+    && page.review?.status === 'audited'
+    && Array.isArray(page.verified_against)
+    && page.verified_against.length > 0;
+}

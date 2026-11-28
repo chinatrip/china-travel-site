@@ -1,171 +1,161 @@
 export const checklistItems = [
-  // VISA
-  { id: 'visa-free-confirm', category: 'visa', title: 'Confirm your visa-free eligibility', description: '50 countries qualify for 30-day unilateral visa-free entry to mainland China — check the current NIA list.', link: '/guides/visa-types/', conditions: { nationalities: ['visa-free-30'] }, priority: 'high' },
-  { id: 'visa-transit-confirm', category: 'visa', title: 'Check 240-hour transit-free policy', description: 'US citizens can transit through China for up to 240 hours without a visa at 65 ports.', link: '/guides/visa-types/', conditions: { nationalities: ['transit-240'] }, priority: 'high' },
-  { id: 'visa-apply', category: 'visa', title: 'Apply for a tourist (L) visa', description: 'Apply at your nearest Chinese embassy or consulate. Processing takes 4-7 business days.', link: '/guides/visa-types/', conditions: { nationalities: ['visa-required'] }, priority: 'high' },
-  { id: 'passport-validity', category: 'visa', title: 'Check passport validity (6+ months)', description: 'Your passport must be valid for at least 6 months beyond your planned stay.', link: '/guides/visa-types/', priority: 'high' },
-  { id: 'hotel-confirmation', category: 'visa', title: 'Print hotel booking confirmations', description: 'Immigration may ask for proof of accommodation at entry.', link: '/guides/accommodation/', priority: 'medium' },
-
-  // CONNECTIVITY
-  { id: 'esim-buy', category: 'connectivity', title: 'Buy an eSIM for China', description: 'Foreign eSIMs bypass the Great Firewall — no VPN needed. Airalo, Holafly, Ubigi are popular choices.', link: '/guides/sim-card/', conditions: { concerns: ['connectivity'] }, priority: 'high' },
-  { id: 'vpn-setup', category: 'connectivity', title: 'Download and test a VPN', description: 'If using a local SIM, you need a VPN for Google, WhatsApp, Instagram, etc. Set up BEFORE arrival.', link: '/guides/internet-connectivity/', conditions: { concerns: ['connectivity'] }, priority: 'high' },
-  { id: 'offline-maps', category: 'connectivity', title: 'Download Amap (offline maps)', description: 'Google Maps is blocked in China. Amap works offline and has English UI.', link: '/apps/amap/', conditions: { concerns: ['connectivity'] }, priority: 'medium' },
-  { id: 'translation-app', category: 'connectivity', title: 'Install a translation app', description: 'Baidu Translate or Microsoft Translator work without VPN in China.', link: '/guides/internet-connectivity/', conditions: { concerns: ['connectivity'] }, priority: 'medium' },
-
-  // PAYMENT
-  { id: 'payment-learn', category: 'payment', title: 'Learn where each payment method works', description: 'Alipay/WeChat vs foreign card vs cash — which one works at taxis, metro, street stalls, hospitals, and government offices.', link: '/guides/mobile-payment/', conditions: { concerns: ['payment'] }, priority: 'high' },
-  { id: 'alipay-setup', category: 'payment', title: 'Download Alipay and bind your card', description: 'Link an eligible international card. The standard fee is waived up to and including ¥200; above ¥200 it is 3% of the full transaction.', link: '/apps/alipay/', conditions: { concerns: ['payment'] }, priority: 'high' },
-  { id: 'wechat-setup', category: 'payment', title: 'Download WeChat Pay and bind your card', description: 'Same fee structure as Alipay. WeChat is also essential for communication.', link: '/apps/wechat/', conditions: { concerns: ['payment'] }, priority: 'high' },
-  { id: 'cash-prepare', category: 'payment', title: 'Bring some cash (¥500-1000)', description: 'Small vendors and some transport may not accept mobile pay. ATMs available at airports.', link: '/guides/foreign-exchange/', conditions: { concerns: ['payment'] }, priority: 'medium' },
-  { id: 'bank-notify', category: 'payment', title: 'Notify your bank about China travel', description: 'Prevent your card from being blocked for suspicious foreign transactions.', link: '/guides/foreign-exchange/', conditions: { concerns: ['payment'] }, priority: 'medium' },
-
-  // APPS
-  { id: 'app-alipay', category: 'apps', title: 'Install Alipay', description: 'Essential for payments everywhere in China.', link: '/apps/alipay/', priority: 'high' },
-  { id: 'app-wechat', category: 'apps', title: 'Install WeChat', description: 'Messaging, payments, mini-programs, and daily life in China.', link: '/apps/wechat/', priority: 'high' },
-  { id: 'app-amap', category: 'apps', title: 'Install Amap (Gaode Maps)', description: 'Best navigation app in China. Google Maps does not work.', link: '/apps/amap/', priority: 'high' },
-  { id: 'app-didi', category: 'apps', title: 'Install DiDi', description: 'Ride-hailing (like Uber). Works with Alipay/WeChat Pay.', link: '/apps/didi/', priority: 'medium' },
-  { id: 'app-12306', category: 'apps', title: 'Install 12306 (train tickets)', description: 'Official China Railway booking app. Register with passport before departure.', link: '/apps/12306/', conditions: { concerns: ['transport'] }, priority: 'medium' },
-  { id: 'app-meituan', category: 'apps', title: 'Install Meituan', description: 'Food delivery, hotel booking, bike rental. Often 20-30% cheaper than international OTAs.', link: '/apps/meituan/', priority: 'low' },
-
-  // TRANSPORT
-  { id: '12306-register', category: 'transport', title: 'Register on 12306 with your passport', description: 'Do this before arrival — verification can take 1-2 days.', link: '/apps/12306/', conditions: { concerns: ['transport'] }, priority: 'high' },
-  { id: 'metro-payment', category: 'transport', title: 'Learn how to pay for metro rides', description: 'Most cities: Alipay QR code at turnstile, or buy single-journey tickets at machines.', link: '/guides/transportation/', conditions: { concerns: ['transport'] }, priority: 'medium' },
-  { id: 'airport-transfer', category: 'transport', title: 'Plan airport-to-city transfer', description: 'Options: metro, airport bus, DiDi, or taxi. Metro is cheapest; DiDi is most convenient.', link: '/guides/transportation/', conditions: { concerns: ['transport'] }, priority: 'medium' },
-
-  // ACCOMMODATION
-  { id: 'hotel-foreigner', category: 'accommodation', title: 'Confirm hotel accepts foreigners', description: 'Not all hotels are licensed to host foreign guests. Verify before booking.', link: '/guides/accommodation/', conditions: { concerns: ['accommodation'] }, priority: 'high' },
-  { id: 'passport-copy', category: 'accommodation', title: 'Prepare passport copies', description: 'Hotels photocopy your passport at check-in for police registration. Carry a spare copy.', link: '/guides/residence-registration/', conditions: { concerns: ['accommodation'] }, priority: 'medium' },
-
-  // HEALTH & SAFETY
-  { id: 'travel-insurance', category: 'health', title: 'Buy travel insurance', description: 'Cover medical emergencies and trip disruption. Check if it covers China specifically.', link: '/guides/health-medical/', conditions: { concerns: ['health'] }, priority: 'high' },
-  { id: 'emergency-numbers', category: 'health', title: 'Save emergency numbers', description: 'Police: 110 | Ambulance: 120 | Fire: 119 | Your embassy number.', link: '/guides/emergency-safety/', conditions: { concerns: ['health'] }, priority: 'medium' },
-  { id: 'vaccines-check', category: 'health', title: 'Check recommended vaccinations', description: 'Hepatitis A, Typhoid recommended. Rabies if visiting rural areas.', link: '/guides/health-medical/', conditions: { concerns: ['health'] }, priority: 'medium' },
-
-  // TIBET SPECIAL
-  { id: 'tibet-permit', category: 'visa', title: 'Apply for Tibet Travel Permit', description: 'Required for all foreign visitors. Must book through a licensed travel agency. Apply 20+ days ahead.', link: '/guides/tibet-permits/', conditions: { cities: ['tibet'] }, priority: 'high' },
-  { id: 'tibet-altitude', category: 'health', title: 'Prepare for altitude sickness', description: 'Lhasa is 3,650m. Consider Diamox (prescription). Get travel insurance with evacuation cover.', link: '/guides/tibet-permits/', conditions: { cities: ['tibet'] }, priority: 'high' },
+  { id: 'visa-free-confirm', category: 'visa', title: 'Check the exemption for your passport', description: 'Match the purpose, length of stay and travel dates to the applicable exemption.', link: '/guides/visa-types/', conditions: { nationalities: ['visa-free-30'] }, priority: 'high' },
+  { id: 'visa-transit-confirm', category: 'visa', title: 'Check each stop on your transit route', description: 'Confirm the entry and exit ports, onward ticket and permitted stay area.', link: '/guides/china-transit-area-check/', conditions: { nationalities: ['transit-240'] }, priority: 'high' },
+  { id: 'visa-apply', category: 'visa', title: 'Check the tourist visa checklist', description: 'Use the instructions of the office accepting your application.', link: '/guides/visa-types/', conditions: { nationalities: ['visa-required'] }, priority: 'high' },
+  { id: 'passport-validity', category: 'visa', title: 'Check your passport and entry route', description: 'Use the passport-validity rule for your own route and travel dates.', link: '/guides/visa-types/', priority: 'high' },
+  { id: 'hotel-confirmation', category: 'accommodation', title: 'Confirm your hotel booking', description: 'Ask about the check-in document and accepted payment method.', link: '/guides/accommodation/', conditions: { concerns: ['accommodation'] }, priority: 'high' },
+  { id: 'esim-buy', category: 'connectivity', title: 'Check your mobile plan', description: 'Ask the operator which service it can activate for your handset and travel dates.', link: '/guides/sim-card/', conditions: { concerns: ['connectivity'] }, priority: 'high' },
+  { id: 'vpn-setup', category: 'connectivity', title: 'Plan access to essential services', description: 'Ask your provider and, for work travel, your employer about supported connections. Keep an offline copy of important information.', link: '/guides/internet-connectivity/', conditions: { concerns: ['connectivity'] }, priority: 'high' },
+  { id: 'offline-maps', category: 'connectivity', title: 'Save a route for offline use', description: 'Save the hotel address and the last part of the route. Test your saved map or screenshot with mobile data off.', link: '/apps/amap/', conditions: { concerns: ['connectivity'] }, priority: 'medium' },
+  { id: 'translation-app', category: 'connectivity', title: 'Try a translation app', description: 'Try translating a menu photo or speaking an address. Save important phrases in both languages.', link: '/guides/language-barrier/', conditions: { concerns: ['connectivity'] }, priority: 'medium' },
+  { id: 'payment-learn', category: 'payment', title: 'Check card support and fees', description: 'Compare linked-card fees at checkout and check your issuer’s own charges.', link: '/guides/mobile-payment/', conditions: { concerns: ['payment'] }, priority: 'high' },
+  { id: 'alipay-setup', category: 'payment', title: 'Set up Alipay for merchant payments', description: 'Register and follow the card-linking prompts while you can receive verification messages.', link: '/apps/alipay/', conditions: { concerns: ['payment'] }, priority: 'high' },
+  { id: 'wechat-setup', category: 'payment', title: 'Set up WeChat Pay if you plan to use it', description: 'Check card support with your issuer and check the fee shown for your purchase.', link: '/apps/wechat/', conditions: { concerns: ['payment'] }, priority: 'high' },
+  { id: 'cash-prepare', category: 'payment', title: 'Prepare a payment backup', description: 'Carry some RMB in smaller notes if convenient. Choose the amount to fit your plans.', link: '/guides/foreign-exchange/', conditions: { concerns: ['payment'] }, priority: 'medium' },
+  { id: 'bank-notify', category: 'payment', title: 'Check travel settings with your bank', description: 'Save the support number and ask about overseas use, verification and fees.', link: '/guides/payment-failures/', conditions: { concerns: ['payment'] }, priority: 'medium' },
+  { id: 'app-alipay', category: 'apps', title: 'Install Alipay (支付宝) for payments', description: 'Follow the setup guide if you plan to scan merchant payment codes.', link: '/apps/alipay/', priority: 'high' },
+  { id: 'app-wechat', category: 'apps', title: 'Install WeChat (微信) for messaging', description: 'Exchange contact details with a host or companion before travelling.', link: '/apps/wechat/', priority: 'high' },
+  { id: 'app-amap', category: 'apps', title: 'Save your destination in Amap', description: 'Keep the Chinese name and address of your accommodation for the journey.', link: '/apps/amap/', priority: 'high' },
+  { id: 'app-didi', category: 'apps', title: 'Install DiDi (滴滴出行) to book rides', description: 'Save the Chinese destination and check the pickup point in the app.', link: '/apps/didi/', priority: 'medium' },
+  { id: 'app-12306', category: 'apps', title: 'Use Railway 12306 (铁路12306) for train tickets', description: 'Check the exact station and the identity document on your booking.', link: '/apps/12306/', conditions: { concerns: ['transport'] }, priority: 'medium' },
+  { id: 'app-meituan', category: 'apps', title: 'Install Meituan (美团) for food delivery', description: 'Tap 外卖 to browse nearby restaurants. Ask where your accommodation accepts deliveries.', link: '/apps/meituan/', priority: 'low' },
+  { id: '12306-register', category: 'transport', title: 'Prepare for a rail booking', description: 'Carry the original document you used to buy your ticket.', link: '/apps/12306/', conditions: { concerns: ['transport'] }, priority: 'high' },
+  { id: 'metro-payment', category: 'transport', title: 'Choose how to pay for a metro ride', description: 'Look up local ticket options, first and last trains, and the station exit you need.', link: '/guides/transportation/', conditions: { concerns: ['transport'] }, priority: 'medium' },
+  { id: 'airport-transfer', category: 'transport', title: 'Arrange your pickup', description: 'Confirm your meeting point and exact destination.', link: '/apps/didi/', conditions: { concerns: ['transport'] }, priority: 'high' },
+  { id: 'hotel-foreigner', category: 'accommodation', title: 'Confirm arrival arrangements with the property', description: 'Ask about late check-in, the exact entrance and any deposit so you can plan your arrival.', link: '/guides/accommodation/', conditions: { concerns: ['accommodation'] }, priority: 'high' },
+  { id: 'passport-copy', category: 'accommodation', title: 'Keep a secure backup of travel documents', description: 'Save a protected copy separately from your passport and carry the original where required.', link: '/guides/accommodation/', conditions: { concerns: ['accommodation'] }, priority: 'medium' },
+  { id: 'travel-insurance', category: 'health', title: 'Check medical coverage', description: 'Ask your insurer about treatment and evacuation for your itinerary.', link: '/guides/health-medical/', conditions: { concerns: ['health'] }, priority: 'high' },
+  { id: 'emergency-numbers', category: 'health', title: 'Save emergency numbers', description: 'Save 110 for police, 119 for fire and 120 for emergency medical assistance.', link: '/guides/emergency-safety/', conditions: { concerns: ['health'] }, priority: 'high' },
+  { id: 'vaccines-check', category: 'health', title: 'Discuss travel health before departure', description: 'Give a travel clinician your itinerary, planned activities and vaccination history.', link: '/guides/health-medical/', conditions: { concerns: ['health'] }, priority: 'medium' },
+  { id: 'tibet-permit', category: 'visa', title: 'Check the permit for your Tibet itinerary', description: 'Confirm current requirements for the route and dates before booking.', link: '/guides/tibet-permits/', conditions: { cities: ['tibet'] }, priority: 'high' },
+  { id: 'tibet-altitude', category: 'health', title: 'Plan for high altitude', description: 'Discuss your route with a travel clinician and check evacuation coverage with your insurer.', link: '/guides/tibet-permits/', conditions: { cities: ['tibet'] }, priority: 'high' },
+  { id: 'private-registration', category: 'accommodation', title: 'Plan private accommodation registration', description: 'Decide with your host who will complete registration.', link: '/guides/residence-registration/', conditions: { concerns: ['accommodation'] }, priority: 'high' },
 ];
 
 const chinese = {
   "visa-free-confirm": [
-    "确认是否符合免签条件",
-    "目前有 50 个国家的公民可单方面免签进入中国大陆并停留 30 天。请核对国家移民管理局的最新名单。"
+    "核对所持护照的免签条件",
+    "核对旅行目的、停留时间和出行日期是否符合适用的免签规定。"
   ],
   "visa-transit-confirm": [
-    "核对 240 小时过境免签政策",
-    "美国公民可从 65 个口岸免签过境中国，最长停留 240 小时。"
+    "逐站核对过境路线",
+    "确认入境和出境口岸、续程客票以及允许停留的区域。"
   ],
   "visa-apply": [
-    "申请旅游签证（L 字签证）",
-    "向就近的中国使领馆申请，办理时间为 4 至 7 个工作日。"
+    "查看旅游签证材料清单",
+    "以受理你申请的机构公布的说明为准。"
   ],
   "passport-validity": [
-    "检查护照有效期（至少六个月）",
-    "计划停留期结束后，护照须至少还有六个月有效期。"
+    "核对护照和入境方式",
+    "按你自己的路线和日期确认护照有效期要求。"
   ],
   "hotel-confirmation": [
-    "打印酒店预订确认单",
-    "入境时，边检人员可能要求出示住宿证明。"
+    "确认酒店预订",
+    "询问入住时要出示什么证件，以及酒店接受哪些付款方式。"
   ],
   "esim-buy": [
-    "购买来华使用的 eSIM",
-    "境外 eSIM 可绕过网络防火墙，无须使用 VPN。常见选择有 Airalo、Holafly 和 Ubigi。"
+    "核对手机套餐",
+    "告诉运营商你的手机型号和出行日期，询问可以开通什么服务。"
   ],
   "vpn-setup": [
-    "下载并测试 VPN",
-    "使用本地 SIM 卡时，访问 Google、WhatsApp、Instagram 等服务需要 VPN。请在抵达前完成设置。"
+    "安排重要服务的访问方式",
+    "向运营商确认支持哪些连接方式。因公出行时也问问雇主。重要信息请离线保存。"
   ],
   "offline-maps": [
-    "下载高德地图（离线地图）",
-    "谷歌地图在中国受到屏蔽。高德地图支持离线使用，并提供英文界面。"
+    "保存可离线查看的路线",
+    "保存酒店地址和最后一段路线，关闭移动数据测试地图或截图。"
   ],
   "translation-app": [
-    "安装翻译应用",
-    "百度翻译和微软翻译在中国均可使用，无须 VPN。"
+    "试用翻译应用",
+    "试着翻译菜单照片或用语音说出地址。把重要短语的两种语言都保存下来。"
   ],
   "payment-learn": [
-    "了解各种付款方式的适用场合",
-    "乘出租车、坐地铁、逛摊位、去医院或到政府办事时，分别能用支付宝或微信支付、境外银行卡还是现金？"
+    "核对银行卡的支持范围和费用",
+    "结账时比较绑卡手续费，并查询发卡行另收的费用。"
   ],
   "alipay-setup": [
-    "下载支付宝并绑定银行卡",
-    "绑定符合条件的国际银行卡。单笔不超过 200 元（含）免常规手续费，超过 200 元则按整笔金额收取 3%。"
+    "开通支付宝以便向商家付款",
+    "趁还能接收验证码时注册，并按提示绑定银行卡。"
   ],
   "wechat-setup": [
-    "下载微信并为微信支付绑卡",
-    "收费规则与支付宝相同。微信也是日常沟通的必备工具。"
+    "如计划使用微信支付，提前完成设置",
+    "向发卡行确认支持情况，付款时查看界面显示的手续费。"
   ],
   "cash-prepare": [
-    "准备一些现金（500 至 1,000 元）",
-    "小商贩和部分交通服务可能不接受移动支付。机场有自动取款机。"
+    "准备备用付款方式",
+    "方便的话带些小面额人民币，根据自己的行程决定金额。"
   ],
   "bank-notify": [
-    "将来华行程告知发卡行",
-    "避免银行因境外交易疑似异常而停用你的银行卡。"
+    "向银行确认境外用卡设置",
+    "保存客服电话，询问境外使用、身份验证和费用。"
   ],
   "app-alipay": [
-    "安装支付宝",
-    "在中国各地付款时都用得上。"
+    "安装支付宝用于付款",
+    "如果准备扫码向商家付款，按指南完成设置。"
   ],
   "app-wechat": [
-    "安装微信",
-    "用来发消息、付款、使用小程序及处理在中国的日常事务。"
+    "安装微信用于联系他人",
+    "出发前与接待人或同行者交换联系方式。"
   ],
   "app-amap": [
-    "安装高德地图（Amap）",
-    "这是在中国导航的最佳应用。谷歌地图无法使用。"
+    "在高德地图中保存目的地",
+    "保存住宿地点的中文名称和地址，方便路上查找。"
   ],
   "app-didi": [
-    "安装滴滴",
-    "滴滴是类似 Uber 的网约车应用，支持支付宝和微信支付。"
+    "安装滴滴出行用于叫车",
+    "保存目的地中文地址，并在应用中核对上车点。"
   ],
   "app-12306": [
-    "安装铁路 12306（火车票）",
-    "这是中国铁路官方订票应用。请在出发前用护照注册。"
+    "用铁路 12306 订火车票",
+    "核对预订记录上的车站全名和身份证件。"
   ],
   "app-meituan": [
-    "安装美团",
-    "可点外卖、订酒店、租单车。价格往往比国际在线旅行平台低 20% 至 30%。"
+    "安装美团用于点外卖",
+    "点击“外卖”浏览附近餐馆。询问住宿地点在哪里接收外卖。"
   ],
   "12306-register": [
-    "用护照注册铁路 12306",
-    "请在抵达前注册，核验可能需要一到两天。"
+    "准备购买火车票",
+    "随身携带购票时使用的证件原件。"
   ],
   "metro-payment": [
-    "了解地铁如何付费",
-    "在多数城市，你可以在闸机扫支付宝乘车码，也可以到售票机购买单程票。"
+    "选择地铁付款方式",
+    "查询当地票种、首末班车时间和所需的车站出口。"
   ],
   "airport-transfer": [
-    "规划从机场到市区的路线",
-    "可选地铁、机场巴士、滴滴或出租车。地铁最便宜，滴滴最方便。"
+    "安排接车",
+    "确认会合地点和目的地的准确位置。"
   ],
   "hotel-foreigner": [
-    "确认酒店能接待外国旅客",
-    "并非所有酒店都持有接待外宾的许可，请在预订前确认。"
+    "与住宿方确认抵达安排",
+    "询问能否晚到入住、入口在哪里，以及是否需要押金。"
   ],
   "passport-copy": [
-    "准备护照复印件",
-    "入住时，酒店会复印护照以便办理公安住宿登记。请随身带一份备用复印件。"
+    "安全备份旅行证件",
+    "妥善保存备份，与护照原件分开放置。需要时携带原件。"
   ],
   "travel-insurance": [
-    "购买旅行保险",
-    "选择涵盖医疗急症和行程中断的保险，确认保障范围明确包括中国。"
+    "核对医疗保险范围",
+    "就你的行程询问保险公司是否承保治疗和紧急转运。"
   ],
   "emergency-numbers": [
-    "保存紧急电话号码",
-    "报警 110，急救 120，火警 119。也请保存本国驻华使馆电话。"
+    "保存紧急求助电话",
+    "报警 110，火警 119，医疗急救 120。"
   ],
   "vaccines-check": [
-    "查看建议接种的疫苗",
-    "建议接种甲肝和伤寒疫苗。前往农村地区时还建议接种狂犬病疫苗。"
+    "出发前咨询旅行健康问题",
+    "把行程、计划参加的活动和疫苗接种情况告诉旅行医学专业人员。"
   ],
   "tibet-permit": [
-    "申请进藏旅游许可",
-    "所有外国旅客均须办理，并须通过有资质的旅行社预订。至少提前 20 天申请。"
+    "核对进藏行程所需许可",
+    "预订前按路线和日期确认现行要求。"
   ],
   "tibet-altitude": [
-    "为高原反应做准备",
-    "拉萨海拔 3,650 米。可考虑使用处方药乙酰唑胺（Diamox），并购买涵盖紧急转运的旅行保险。"
+    "为高海拔行程做准备",
+    "和旅行医学专业人员讨论路线，并向保险公司核对紧急转运保障。"
+  ],
+  "private-registration": [
+    "安排私人住所住宿登记",
+    "与留宿人商量由谁办理登记。"
   ]
 };
 

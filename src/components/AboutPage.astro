@@ -55,14 +55,12 @@ const aboutPageSchema = {
       <p>
         <TranslatedText zh="如果是第一次来华，可以从">If you are planning a first trip, start with the</TranslatedText> <a href={prefix + "/guides/"}><TranslatedText zh="旅行指南">travel guides</TranslatedText></a><TranslatedText zh="、">, the</TranslatedText>
         <a href={prefix + "/apps/"}><TranslatedText zh="必备应用">essential apps</TranslatedText></a><TranslatedText zh="或个性化">, or the personalized</TranslatedText>
-        <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-trip checklist</TranslatedText></a><TranslatedText zh="开始。">.</TranslatedText>
+        <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-trip checklist</TranslatedText></a><TranslatedText zh="。">.</TranslatedText>
       </p>
 
       <h2><TranslatedText zh="谁在维护网站">Who runs it</TranslatedText></h2>
       <p>
-        <TranslatedText zh="ChinaGuide.ai 由">ChinaGuide.ai is maintained by the</TranslatedText> <strong><TranslatedText zh="ChinaGuide 编辑团队">ChinaGuide Editorial Team</TranslatedText></strong> <TranslatedText zh="维护。我们是一个小型团队，成员亲自使用过指南里介绍的支付应用、铁路订票系统，也办理过入境手续。我们不经营旅行社，不出售旅行团、签证或预订服务。网站的职责就是让这些信息准确可靠。">— a small
-        editorial team with first-hand experience using the systems these guides describe: the
-        payment apps, the railway booking flows, the entry procedures. We are not a travel agency
+        <TranslatedText zh="ChinaGuide.ai 由">ChinaGuide.ai is maintained by the</TranslatedText> <strong><TranslatedText zh="ChinaGuide 编辑团队">ChinaGuide Editorial Team</TranslatedText></strong><TranslatedText zh="。我们不经营旅行社，也不销售旅游产品、签证或预订服务。维护信息准确是本站唯一的职责。">. We are not a travel agency
         and we sell no tours, visas, or bookings; the site's only job is to keep this information
         accurate.</TranslatedText>
       </p>
@@ -91,10 +89,7 @@ const aboutPageSchema = {
           frequently.</TranslatedText>
         </li>
         <li>
-          <strong><TranslatedText zh="自动质量审查。">Automated quality review.</TranslatedText></strong> <TranslatedText zh="每次内容改动也会经过 AI 自动审查，其中一项是检查常见问题的答案是否有正文依据，以便在发布前发现缺乏支持的说法。">Every content change also runs through an
-          automated AI review step that checks, among other things, that each FAQ answer is
-          actually supported by the body of the page — so unsupported claims get flagged
-          before a page ships.</TranslatedText>
+          <strong><TranslatedText zh="自动质量审查。">Automated quality review.</TranslatedText></strong> <TranslatedText zh="内容提交审核时，AI 辅助检查会标记指南正文缺乏依据的问答。编辑会对照引用的资料核实旅行信息。">For content pull requests, an AI-assisted check can flag FAQ answers that the guide does not support. Editors compare travel claims with the cited publications.</TranslatedText>
         </li>
       </ol>
       <p>

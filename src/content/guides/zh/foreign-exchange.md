@@ -1,143 +1,255 @@
 ---
-title: 在中国换汇与使用现金
-description: 境外旅客如何在自动取款机取现、在哪里可以使用境外银行卡、随身带多少现金，以及等值 5,000 美元的申报门槛。
-lang: zh-CN
-source_en: guides/foreign-exchange
-source_last_verified: 2026-09-20
-source_hash: 365f5f1dfb1ad2a7374f79c6a8a1b7eb497760aff4f23792d891825823cbaea1
-date: 2026-05-04
-last_verified: 2026-09-20
-sources:
-  - raw/12306-guide-for-foreign-business-visitors-2025.md
+title: 人民币现金、换汇与取款机
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://www.you.co/sg/blog/china-atm-withdrawal-guide/
-  - https://wise.com/gb/blog/atms-in-china
-  - https://www.travelchinacheaper.com/how-to-exchange-money-in-china
-  - http://english.customs.gov.cn/statics/88707c1e-aa4e-40ca-a968-bdbdbb565e4f.html
-  - https://en.nia.gov.cn/n147428/n147498/n147770/n147895/c158995/content.html
-  - https://english.shanghai.gov.cn/en-CustomsRegulations/20231212/9a3c7f512d464e0798be3fc76c8dd6f2.html
-  - https://www.bankofchina.com/sourcedb/whpj/enindex_1619.html
+  - https://www.safe.gov.cn/tianjin/2026/0917/3134.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+  - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+  - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
+  - https://www.safe.gov.cn/tianjin/2021/0524/1665.html
+  - https://www.safe.gov.cn/tianjin/2024/0430/2466.html
+  - https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf
+  - https://english.shanghai.gov.cn/en-BankingServices/20240204/dde94493721e442589a68c93ef933693.html
+  - https://www.quanzhou.gov.cn/zfb/hdjl/zxft/fthf/20151119/20151119/
+  - https://travel.state.gov/content/dam/NEWTravelAssets/pdfs/Checklist%20for%20Holiday%20Travel.pdf
+  - https://english.shanghai.gov.cn/en-PaymentMethods/20240313/6f4e58272f1a4cea9aec59c518915bdf.html
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html
+  - https://www.xuancheng.gov.cn/OpennessContent/show/1562053.html
+  - https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html
+  - https://www.safe.gov.cn/tianjin/file/file/20240430/d3fbd7f1221e457c89c668fa0fc0e876.doc
+sources:
+  - raw/realchinaguide-money-costs-2026.md
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/accommodation.md
   - wiki/concepts/shopping-tax-refund.md
   - wiki/concepts/payment-failures.md
 volatility: medium
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 核对跨境携带现金的限额，了解换汇渠道和当地取款须知。
 faqs:
-  - q: 在中国我应该带现金还是使用ATM？
-    a: 大部分开支都可以用移动支付，但给小商贩付款时最好备些现金。从中国 ATM（中国银行、中国工商银行）提取人民币通常比柜台兑换更方便，并且接近银行汇率减去费用 - 首先检查您自己银行的外国 ATM 收费。
-  - q: 我可以带多少现金进入中国？
-    a: 入境时没有金额上限，但有申报义务。人民币现钞达到 20,000 元，或外币达到等值 5,000 美元，就须申报；恰好 20,000 元人民币也要走红色通道。出境时要区分币种：人民币同样是 20,000 元及以上须申报，外币则以入境时申报的数额为准，超出该记录的部分需要外汇管理部门或授权银行出具证明。若入境时携带超过等值 5,000 美元并打算再携带出境，请在入境时申报并保留经签注的申报单。
-  - q: 中国的商店接受外国 Visa 或 Mastercard 信用卡吗？
-    a: 外国卡的直接受理主要限于国际酒店、大型百货商店和一些连锁店。对于日常消费，请将您的卡绑定至支付宝或微信支付。
+  - q: 每次出入境可以携带多少人民币现金？
+    a: 每人每次出入境可携带人民币现金不超过 20,000 元。外币另有规定。人民币限额是上限，申报后也不能超过。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 5
+  - q: 在哪里可以取得人民币现金？
+    a: 商务部指南列出的渠道包括商业银行、获准经营兑换业务的机构及自助兑换机，可留意货币兑换标识。也可使用支持本人国际银行卡的自动取款机。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+    fact_number: 6
+    checked_at: 2026-11-23
+  - q: 在上海的自动取款机上能取多少钱？
+    a: 据上海指南，境外银行卡单笔取款常见限额为 3,000 元。取款机可能有自身上限，发卡行也可能设每日或每月限额。请在准备提取特定金额前分别核实。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+    fact_number: 7
+  - q: 银行卡丢了怎么办？
+    a: 商务部建议银行卡遗失后尽快向发卡行挂失。把银行电话保存在丢卡后也能找到的地方。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 8
+  - q: 外国人怎样在中国申请银行卡？
+    a: 商务部指引外国人携护照或外国人永久居留身份证前往商业银行网点申办银行卡。请向网点询问本人申请还需提供什么资料。
+    sources:
+      - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+    fact_number: 9
+  - q: 哪些旅游场所纳入银行卡受理政策范围？
+    a: 有关部门的联合通知要求，三星级及以上旅游饭店、国家 4A 级和 5A 级旅游景区、国家级和省级旅游度假区，以及国家级旅游休闲街区，应支持境内外银行卡支付。消费前向具体场所核实支持的卡组织。
+    sources:
+      - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
+    fact_number: 10
+    aliases:
+      - q: 中国的商店接受境外发行的 Visa 或 Mastercard 吗？
+        fact_number: 3
+  - q: 携带外币现金入境何时必须申报？
+    a: 一般旅客进入中国内地，外币现钞折合超过 5,000 美元的，应向海关书面申报。当天多次或短期内多次往返者，第二次及以后入境携带外币现钞，不论金额均须申报。人民币现金另有上限。
+    sources:
+      - https://www.safe.gov.cn/tianjin/2021/0524/1665.html
+    fact_number: 11
+  - q: 携带外币现金出境需要携带证吗？
+    a: 一般出境且近期入境申报金额不能覆盖拟带出金额时，折合不超过 5,000 美元通常无须携带证；超过 5,000 美元至 10,000 美元（含）须向指定银行申领携带证。超过 10,000 美元原则上不得带出，少数例外须经外汇管理部门批准。最近一次入境现钞申报可能影响可带出金额。如无覆盖该金额的申报记录，当天第二次及以后出境上限为等值 500 美元，15 天内第二次及以后出境上限为等值 1,000 美元。多次往返请在出发前向海关核实。
+    sources:
+      - https://www.safe.gov.cn/tianjin/2024/0430/2466.html
+      - https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf
+      - https://www.safe.gov.cn/tianjin/file/file/20240430/d3fbd7f1221e457c89c668fa0fc0e876.doc
+    fact_number: 12
+    checked_at: 2026-11-23
+  - q: 可以在中国银行把剩余人民币兑回外币吗？
+    a: 按国家外汇管理局指引，将之前兑换后剩余的人民币兑回外币时，须提供有效身份证件及原兑换水单，水单自兑换之日起 24 个月内可用。当日累计不超过等值 500 美元，或离境前在境内关外场所当日累计不超过等值 1,000 美元，仅需身份证件。兑换前请核实柜台位置和适用规定。
+    sources:
+      - https://english.shanghai.gov.cn/en-BankingServices/20240204/dde94493721e442589a68c93ef933693.html
+      - https://www.safe.gov.cn/tianjin/2026/0917/3134.html
+    fact_number: 13
+    checked_at: 2026-11-23
+  - q: 在哪里可以换日常使用的小面额人民币？
+    a: 商业银行网点提供小面额人民币兑换，可在柜台换小额纸币，或换取装有不同面额现金的等值“零钱包”。部分网点也有自助兑换。
+    sources:
+      - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+    fact_number: 14
+  - q: 在上海取人民币时应认哪个标识？
+    a: 在自动取款机上找境外银行卡所属卡组织的标识。据上海支付指南，兼容的取款机可以提取人民币。取款机和发卡行可能分别设有限额。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+    fact_number: 15
+  - q: 怎样通过两个特征识别 2015 年版 100 元人民币？
+    a: 将钞票对光观察，正面左下部可见白色“100”水印。靠近上方的“中国人民银行”行名有凹凸感。这些特征适用于这一面额及版别。
+    sources:
+      - https://www.quanzhou.gov.cn/zfb/hdjl/zxft/fthf/20151119/20151119/
+    fact_number: 16
+  - q: 准备在境外用卡，需要通知银行吗？
+    a: 美国国务院的境外旅行清单建议提前告诉银行或信用卡公司。请查询发卡行如何处理旅行通知。
+    sources:
+      - https://travel.state.gov/content/dam/NEWTravelAssets/pdfs/Checklist%20for%20Holiday%20Travel.pdf
+    fact_number: 17
+  - q: 能用境外手机号开通数字人民币钱包吗？
+    a: 据上海支付指南，旅客可用境外手机号注册中国人民银行的数字人民币应用。请核实钱包的充值选项，在受理数字人民币的商家使用。
+    sources:
+      - https://english.shanghai.gov.cn/en-PaymentMethods/20240313/6f4e58272f1a4cea9aec59c518915bdf.html
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html
+    fact_number: 18
+  - q: 中国银联是什么？
+    a: 中国银联运营全国银行卡交易处理和清算网络。中国人民银行于 2002 年批准其设立。
+    sources:
+      - https://www.xuancheng.gov.cn/OpennessContent/show/1562053.html
+    fact_number: 19
   - q: 在中国哪里可以换钱？
-    a: 中国银行分行和机场柜台可兑换主要货币——请携带护照。 ATM 取款往往比柜台兑换更加方便且更具竞争力。
+    a: 例如，北京支付指南列出机场和市内的银行柜台及取款机，可用于取得人民币。在柜台请询问能否兑换所持现钞及相关费用。用卡取款请核对取款机和发卡行的条款。
+    sources:
+      - https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html
+    fact_number: 4
+    checked_at: 2026-11-20
+category: guide
+reader_question_numbers:
+  去中国应该带现金还是用自动取款机？: 1
+  可以带多少现金进入中国？: 2
+lang: zh-CN
+source_en: guides/foreign-exchange
+source_hash: 40df6abfaab746281433e4a4cc4784dbb503c82c4c34e1b5e5fd08d848f81840
+source_last_verified: 2026-11-23
 ---
 
-# 在中国换汇与使用现金
+# 人民币现金、换汇与取款机
 
-移动支付（支付宝/微信支付）覆盖了中国绝大多数的日常支出，但现金对于街头小贩、小型出租车、农村地区仍然是必不可少的，并且作为备用。此页面涵盖 ATM 访问、货币兑换和现金处理。
+## 每次出入境可以携带多少人民币现金？
 
-## 在中国我应该携带多少现金？
+每人每次出入境可携带人民币现金不超过 20,000 元。外币另有规定。人民币限额是上限，申报后也不能超过。
 
-**建议随时携带：200-500 元小额纸币**（10 元、20 元、50 元面额）。
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-其中包括：街头食品和市场摊位、没有二维码标牌的旧出租车、小镇交通以及移动支付失败时的紧急情况。较大的城市（北京、上海、广州、深圳）很少需要；较小的城市和农村地区对其依赖程度更高。
+## 在哪里可以取得人民币现金？
 
-## 在中国如何从ATM机提取现金？
+商务部指南列出的渠道包括商业银行、获准经营兑换业务的机构及自助兑换机，可留意货币兑换标识。也可使用支持本人国际银行卡的自动取款机。
 
-### 使用哪些银行
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-并非所有中国 ATM 机都接受境外银行卡。寻找机器上的**Visa**、**Mastercard**或**银联**标志。最可靠的境外银行卡银行：
+## 在上海的自动取款机上能取多少钱？
 
-| 银行 | 覆盖范围 | 注释 |
-|---|---|---|
-| **中国银行** | 全国各大城市及旅游胜地 | Visa 和 Mastercard 始终可靠；英文ATM用户界面 |
-| **工商银行** | 中国最大的ATM网络 | 广泛接受境外银行卡；良好的机场和城市覆盖 |
-| **中国建设银行** | 强大的城市覆盖 | Visa/Mastercard 一般可靠 |
-| **汇丰/花旗银行分行** | 仅限主要城市 | 这些银行持卡人的最低费用 |
+据上海指南，境外银行卡单笔取款常见限额为 3,000 元。取款机可能有自身上限，发卡行也可能设每日或每月限额。请在准备提取特定金额前分别核实。
 
-避免：小型村镇银行 ATM 和便利店 ATM——境外银行卡受理不可靠。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
 
-### 费用和限额
+## 银行卡丢了怎么办？
 
-| 项目 | 典型图 | 注释 |
-|---|---|---|
-| 中国银行ATM机手续费 | **每笔交易20-30 元**（来源：YouTrip 2026 ATM指南；因银行而异） | 无论您的发卡机构是哪家，均由中国银行收取 |
-| 您的开户银行费用 | **1–3% + 固定费用** | 由您的银行设置；差异很大——旅行前检查 |
-| 每笔交易限额 | **2,500-5,000 元**（来源：YouTrip 2026 ATM指南） | 因机器和银行而异 |
-| 每日提款限额 | **20,000 元**（来源：Wise，截至2026年6月；YouTrip引用了较低的10,000 元上限，因此请与您的银行确认） | 一天内所有 ATM 交易；您的开户银行可能会施加下限 |
+商务部建议银行卡遗失后尽快向发卡行挂失。把银行电话保存在丢卡后也能找到的地方。
 
-**策略：** 少量多次提取，以尽量减少每笔交易的费用。对于大多数短途旅行来说，每次 2,000 至 3,000 元比较实用。
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-### ATM 实用技巧
+## 外国人怎样在中国申请银行卡？
 
-- 尽可能在营业时间内使用银行分行内的 ATM——如果保留卡的话，可以降低盗刷风险，并且有工作人员可以使用。
-- 如果 ATM 机扣留了您的卡，请立即直接前往银行柜台。带上您的护照；分行可以保留该卡供您领取或就退货流程提供建议。留存的外卡可能无法当场退还，所以不要依赖单卡。
-- 有些 ATM 很快就会超时；在插入卡之前准备好 PIN 码。
+商务部指引外国人携护照或外国人永久居留身份证前往商业银行网点申办银行卡。请向网点询问本人申请还需提供什么资料。
+
+[english.www.gov.cn](https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf)
+
+## 哪些旅游场所纳入银行卡受理政策范围？
+
+有关部门的联合通知要求，三星级及以上旅游饭店、国家 4A 级和 5A 级旅游景区、国家级和省级旅游度假区，以及国家级旅游休闲街区，应支持境内外银行卡支付。消费前向具体场所核实支持的卡组织。
+
+[english.www.gov.cn](https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html)
+
+## 携带外币现金入境何时必须申报？
+
+一般旅客进入中国内地，外币现钞折合超过 5,000 美元的，应向海关书面申报。当天多次或短期内多次往返者，第二次及以后入境携带外币现钞，不论金额均须申报。人民币现金另有上限。
+
+[www.safe.gov.cn](https://www.safe.gov.cn/tianjin/2021/0524/1665.html)
+
+## 携带外币现金出境需要携带证吗？
+
+一般出境且近期入境申报金额不能覆盖拟带出金额时，折合不超过 5,000 美元通常无须携带证；超过 5,000 美元至 10,000 美元（含）须向指定银行申领携带证。超过 10,000 美元原则上不得带出，少数例外须经外汇管理部门批准。最近一次入境现钞申报可能影响可带出金额。如无覆盖该金额的申报记录，当天第二次及以后出境上限为等值 500 美元，15 天内第二次及以后出境上限为等值 1,000 美元。多次往返请在出发前向海关核实。
+
+[www.safe.gov.cn](https://www.safe.gov.cn/tianjin/2024/0430/2466.html) · [www.safe.gov.cn](https://www.safe.gov.cn/beijing/file/file/20250901/f03a39d891024861a8ce859dab124f06.pdf)
+
+[补充来源](https://www.safe.gov.cn/tianjin/file/file/20240430/d3fbd7f1221e457c89c668fa0fc0e876.doc)
+
+## 可以在中国银行把剩余人民币兑回外币吗？
+
+按国家外汇管理局指引，将之前兑换后剩余的人民币兑回外币时，须提供有效身份证件及原兑换水单，水单自兑换之日起 24 个月内可用。当日累计不超过等值 500 美元，或离境前在境内关外场所当日累计不超过等值 1,000 美元，仅需身份证件。兑换前请核实柜台位置和适用规定。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-BankingServices/20240204/dde94493721e442589a68c93ef933693.html)
+
+[补充来源](https://www.safe.gov.cn/tianjin/2026/0917/3134.html)
+
+## 在哪里可以换日常使用的小面额人民币？
+
+商业银行网点提供小面额人民币兑换，可在柜台换小额纸币，或换取装有不同面额现金的等值“零钱包”。部分网点也有自助兑换。
+
+[english.www.gov.cn](https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf)
+
+## 在上海取人民币时应认哪个标识？
+
+在自动取款机上找境外银行卡所属卡组织的标识。据上海支付指南，兼容的取款机可以提取人民币。取款机和发卡行可能分别设有限额。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
+
+## 怎样通过两个特征识别 2015 年版 100 元人民币？
+
+将钞票对光观察，正面左下部可见白色“100”水印。靠近上方的“中国人民银行”行名有凹凸感。这些特征适用于这一面额及版别。
+
+[www.quanzhou.gov.cn](https://www.quanzhou.gov.cn/zfb/hdjl/zxft/fthf/20151119/20151119/)
+
+## 准备在境外用卡，需要通知银行吗？
+
+美国国务院的境外旅行清单建议提前告诉银行或信用卡公司。请查询发卡行如何处理旅行通知。
+
+[travel.state.gov](https://travel.state.gov/content/dam/NEWTravelAssets/pdfs/Checklist%20for%20Holiday%20Travel.pdf)
+
+## 能用境外手机号开通数字人民币钱包吗？
+
+据上海支付指南，旅客可用境外手机号注册中国人民银行的数字人民币应用。请核实钱包的充值选项，在受理数字人民币的商家使用。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-PaymentMethods/20240313/6f4e58272f1a4cea9aec59c518915bdf.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html)
+
+## 中国银联是什么？
+
+中国银联运营全国银行卡交易处理和清算网络。中国人民银行于 2002 年批准其设立。
+
+[www.xuancheng.gov.cn](https://www.xuancheng.gov.cn/OpennessContent/show/1562053.html)
+
+## 旅行提示：取一些现金应付小额消费
+
+核实发卡行的取款和换汇费用。接受取款机提供的货币转换前，阅读币种及总额。备用卡和少量现金请与主要钱包分开放置。
 
 ## 在中国哪里可以换钱？
 
-### 去哪里兑换
+例如，北京支付指南列出机场和市内的银行柜台及取款机，可用于取得人民币。在柜台请询问能否兑换所持现钞及相关费用。用卡取款请核对取款机和发卡行的条款。
 
-| 频道 | 评价质量 | 速度 | 注释 |
-|---|---|---|---|
-| **中国银行分行** | 最佳可用（银行的销售利率 - 略低于中间利率，但最接近零售客户的利率） | 慢（30-60 分钟，排队） | 需要护照；出现在外汇柜台；最适合大量 |
-| **机场兑换柜台** | 明显比银行差（通常差 10-20%，来源：travelchinacheaper.com） | 快 | 抵达时只需支付少量费用即可支付即时费用；避免进行大型交易 |
-| **ATM取款** | 接近银行利率（减去费用） | 快 | 实际上相当于小/中金额的银行利率；方便 |
-| **酒店兑换处** | 变化多端，往往很差 | 快 | 仅作为最后手段使用 |
-| **非官方街头交易** | 避免 | — | 假钞和零钱很常见；非法的 |
+[english.beijing.gov.cn](https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html)
 
-**推荐方式：** 抵达后在中国银行ATM机上提取500-1000元，以备不时之需；如果您需要大量现金进行长途旅行，请在银行分行兑换较大金额。
+## 旅行提示：在附近有人可协助时取款
 
-### 支持的货币
+如可能需要帮助，选择营业时间内的银行网点。核实取款及换汇费用，保存银行联系方式。
 
-中国银行和大多数商业银行可兑换人民币的主要货币：美元、欧元、英镑、日元、港币、澳元、加元、瑞士法郎、新加坡元、韩元、泰铢。
+## 旅行提示：按实际消费币种做预算
 
-不太常见的货币可能只能在主要城市的中国银行主要分行兑换 - 在使用非主要货币前往较小城市之前请确认。
+在 RealChinaGuide 记录的 2025 年 9 月旅行中，两名旅客在北京和上海的房费约为每间每晚 50 欧元。引用历史预算前，先分清按房间还是按人计价，再查询本人出行日期的人民币价格和银行卡的换汇费用。
 
-### 汇率参考
+## 旅客常见问题
 
-中国银行在bankofchina.com上发布实时汇率（提供英文版）。柜台使用的汇率是银行的卖出价（卖出价），比中间价稍差。 ATM 取款使用的费率接近中间费率加上银行卡网络的兑换差价。
-
-### 出发时兑换剩余人民币
-
-您可以在银行网点或机场兑换柜台将未使用的人民币兑换成外币。保留您的原始兑换收据（水单）——银行可能会要求其验证人民币是通过合法渠道获得的，尤其是金额较大的情况。重新转换过程需要您的护照。
-
-## 我可以带多少现金进入中国？
-
-| 现金类型 | 限制 | 需要声明 |
-|---|---|---|
-| **人民币** | 申报**20,000 元或以上**，进出（海关总署旅客指南） | **达到门槛即须申报**。海关总署的红色通道表上写着“2万元人民币及以上现金”，所以正好是2万元人民币需要申报，而不仅仅是超过2万元的金额。申报的金额可能需要证明文件，超出部分可能会被拒绝或没收。对于游客来说很少有问题 |
-| **携带外币入境** | 金额无统一上限；达到**等值 5,000 美元**时主动申报 | 海关总署的指南直接指出：*“对带入的外币、旅行支票、信用证没有数量限制。”*申报是义务，不是上限。 **请注意指南本身的不一致之处**：其红色通道表显示“$5,000 或以上”，而其外汇部分显示“超过 $5,000USD”。为了安全起见，申报金额正好为 5,000 美元。 NIA 增加了一项例外：同一天或短时间内多次入境的旅客无需书面声明 |
-| **外币出境** | 受您**入境时声明的**管辖 | 海关总署：*“海关将在旅客离境时根据最后一次入境时的申报放行现金。”*因此，如果您携带超过 5,000 美元并计划将其带出，请在入境时提交**两份申报表**——海关签注并在出境时退还一份。 **如果您没有入境申报单，或者携带的金额超过记录**，海关总署只发布*“超出申报记录的部分须凭外汇主管部门或其授权银行出具的证明放行”*——这是您在其他地方读到的“银行许可证”的真正依据，它附加在**超出您申报金额**的部分，而不是每次出境超过5,000美元的部分 |
-
-申报是在入境海关表格上进行的。如果您携带大量物品，请保留收据——海关可能会要求提供合法来源的证据。
-
-## 中国的商店接受境外银行卡吗？
-
-除 ATM 外，外国 Visa 和 Mastercard 还可在以下地点的 POS 上使用：
-
-- 三星级及以上酒店（中国人民银行2024年4月通知要求，来源：english.www.gov.cn — 实践中遵守情况各异；参见[住宿](/zh/guides/accommodation/)）
-- 国际连锁餐厅及各大百货公司
-- 部分超市（沃尔玛、家乐福、麦德龙）
-
-大多数普通商户、街头小贩、小餐馆和廉价商店**不**在 POS 上接受境外银行卡 - 这就是为什么绑定境外银行卡的支付宝或微信支付是实用的日常解决方案（参见[移动支付](/zh/guides/mobile-payment/)）。
-
-## 外国人可以在中国银行开户吗？
-
-外国游客可在商业银行网点开立中国境内银行账户并领取**银联借记卡**。这对于长期停留非常有用——中国银行卡可以实现支付宝和微信支付的全部功能（包括 P2P 转账、更高限额以及拒绝境外银行卡的服务）。
-
-**要求：** 有效护照（或外国人永久居留身份证）。一些银行还可能要求提供居住、就业或注册证明。
-
-**流程：** 持护照到各商业银行网点银行柜台办理（中国银行、工商银行、建设银行等均提供此项服务）。留出时间进行文书工作和身份检查；该过程通常在单次分支机构访问期间完成。
-
-**实用注意事项：** 妥善保管卡片。如果丢失，请立即向银行报告。短期游客一般不需要中国银行卡，将境外银行卡绑定支付宝/微信支付即可满足日常消费。
-
-> 资料来源：*2025年商务外籍人士在华工作生活指南*（english.[www.gov.cn](http://www.gov.cn)）。
-
-## 另请参阅
-
-- [移动支付](/zh/guides/mobile-payment/)——绑定境外银行卡支付宝/微信支付进行日常消费
-- [住宿](/zh/guides/accommodation/)——酒店前台外卡支付
+- 去中国应该带现金还是用自动取款机？ — 可以从自动取款机取款，留一些现金备用。认准本人银行卡所属卡组织的标识，确认前查看费用。 [在哪里可以取得人民币现金？](#在哪里可以取得人民币现金) · [旅行提示：取一些现金应付小额消费](#旅行提示取一些现金应付小额消费)
+- 可以带多少现金进入中国？ — 人民币与外币适用不同的海关规定。请按实际携带的币种和金额核对。 [每次出入境可以携带多少人民币现金？](#每次出入境可以携带多少人民币现金) · [携带外币现金入境何时必须申报？](#携带外币现金入境何时必须申报)

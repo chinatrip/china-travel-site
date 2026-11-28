@@ -1,16 +1,19 @@
 ---
-title: 境外旅客使用高德地图：在中国用英文导航（2026）
-description: 高德地图是中国领先的导航应用，在无法使用谷歌地图的地方也能导航。了解如何切换英文、使用离线地图、规划公交路线和叫车。
-lang: zh-CN
-source_en: apps/amap
-source_last_verified: 2026-06-09
-source_hash: 62d05d8eef842cbd9090fd815b967e4c0c31adb34a52c9ecf9086d4048dc921f
-date: 2026-06-01
-last_verified: 2026-06-09
-sources:
-  - raw/realchinaguide-navigation-guide-2026.md
+title: 用高德地图进行英文导航
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://mobile.amap.com
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
+  - https://travel.gc.ca/destinations/china
+  - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250123/78d115a256af4c29a607b3d326ac2d8a.html
+  - https://english.shanghai.gov.cn/en-UsefulApps/20240223/06d761174b294dad869d395cc3e38382.html
+  - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
+  - https://apps.apple.com/us/app/amap-global/id461703208
+  - https://play.google.com/store/apps/details?id=com.autonavi.minimap
+  - https://wap.amap.com/offline/index.html
+  - https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202408/t20240826_13556747.html
+  - https://developer.amap.com/api/skill/ready-to-use/amap-ride-hailing-skill
+sources: []
 related:
   - wiki/concepts/transportation.md
   - wiki/concepts/internet-connectivity.md
@@ -18,144 +21,135 @@ related:
   - wiki/concepts/language-barrier.md
   - wiki/entities/dianping.md
 volatility: low
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 了解支持哪些路线规划方式，并准备好目的地的中文地址。
 faqs:
-  - q: 高德地图有英文版吗？
-    a: 是的——高德地图有英文模式，还有针对外国游客的“高德全球”版本。这是自谷歌地图被屏蔽以来中国最可靠的导航。
-  - q: 使用高德地图需要 VPN 或中国号码吗？
-    a: 不需要VPN——高德地图是中国服务，运行正常。核心导航无需中国电话号码即可使用，但应用内叫车支付等某些功能最好与链接钱包配合使用。
-  - q: 高德地图可以离线使用吗？
-    a: 是的 — 提前下载离线城市地图，无需数据即可导航，可用作备份并保存 eSIM 数据。
-  - q: 外国人如何在高德地图上搜索地点？
-    a: 用英文搜索主要地标，或粘贴中文名称/地址（例如，您的酒店预订中的名称/地址）。将您的酒店保存为中文目的地有助于司机和导航。
+  - q: 哪款地图可以用英语导航？
+    a: 根据上海发布的高德地图指南，英文版可规划驾车、公共交通、步行和骑行路线。保存目的地名称和地址，出发前核对所选位置。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
+    fact_number: 5
+    aliases:
+      - q: 高德地图支持英文吗？
+        fact_number: 1
+  - q: 怎样向司机说清目的地？
+    a: 加拿大旅行提示建议携带用中文写下的目的地、酒店名称和地址。向酒店索取中文地址，保存可离线出示的副本。
+    sources:
+      - https://travel.gc.ca/destinations/china
+    fact_number: 6
+  - q: 高德地图上哪些地点有英文名称？
+    a: 高德英文地图对景点、餐厅、酒店等地点提供英文标注。查具体目的地时，请保留订单上的中文名或地址，核对搜索结果是否正确。
+    sources:
+      - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250123/78d115a256af4c29a607b3d326ac2d8a.html
+    fact_number: 7
+  - q: 出发前能在高德地图上查看哪些路线信息？
+    a: 输入起点和目的地，打开公交路线，查看公交或地铁的上下车站和步行接驳路线。骑行模式区分自行车和电动自行车路线，并显示预计时间和距离。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240223/06d761174b294dad869d395cc3e38382.html
+    fact_number: 8
+  - q: 抵达前应在高德地图上保存什么？
+    a: 可以在出发前收藏酒店和计划游览的地点。随身保存中文地址及分店名称，方便叫车或问路。
+    sources:
+      - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
+    fact_number: 9
+    checked_at: 2026-11-20
+  - q: 在 iPhone 上从哪里下载 AMap Global (高德地图)？
+    a: 在 App Store 搜索“AMap Global (高德地图)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+    sources:
+      - https://apps.apple.com/us/app/amap-global/id461703208
+    fact_number: 10
+    checked_at: 2026-11-23
+  - q: 在哪里下载 AMap Global (高德地图) 的 Android 应用？
+    a: 链接指向 AMap Global 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+    sources:
+      - https://play.google.com/store/apps/details?id=com.autonavi.minimap
+    fact_number: 11
+    checked_at: 2026-11-20
+  - q: 高德地图能离线使用吗？
+    a: 高德中文版帮助文档介绍了下载城市离线地图并在已下载范围内搜索的方法。请在所用版本中查找功能，联网时下载正确的城市，并在飞行模式下试搜。该指南未涵盖实时路况或国际版本的全部功能。
+    sources:
+      - https://wap.amap.com/offline/index.html
+    fact_number: 3
+    checked_at: 2026-11-20
+category: app
+reader_question_numbers:
+  使用高德地图需要 VPN 或中国手机号吗？: 2
+  外国游客如何在高德地图上搜索地点？: 4
+lang: zh-CN
+source_en: apps/amap
+source_hash: 82890080a4d50d1882a5bed828d505736b9cde3586ddde5bf2e01368536b15bb
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客使用高德地图：在中国用英文导航（2026）
+# 用高德地图进行英文导航
 
-高德地图（高德地图，又称高德地图）是中国使用最广泛的导航应用程序，由阿里巴巴集团运营。它是外国游客推荐的地图工具，因为谷歌地图被防火墙屏蔽，并且没有可靠的中国离线数据。
+## 哪款地图可以用英语导航？
 
-## 外国人为什么用高德地图？
+根据上海发布的高德地图指南，英文版可规划驾车、公共交通、步行和骑行路线。保存目的地名称和地址，出发前核对所选位置。
 
-- **谷歌地图在中国大陆被屏蔽**——高德地图是功能替代品。
-- 提供英语 UI 模式。
-- 无需 VPN 即可实现实时路况、公共交通路线和路线规划导航。
-- 中国大陆的 POI（兴趣点）数据比任何国际可用的地图服务都更加完整和准确。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html)
 
-## 如何下载高德地图？
+## 怎样向司机说清目的地？
 
-中国境外的两家商店均可购买 — 在抵达前安装：
+加拿大旅行提示建议携带用中文写下的目的地、酒店名称和地址。向酒店索取中文地址，保存可离线出示的副本。
 
-- **iOS**：App Store→搜索“高德地图”或“高德地图”
-- **Android**：Google Play → 搜索“高德地图”
+[travel.gc.ca](https://travel.gc.ca/destinations/china)
 
-无需注册帐户即可使用基本导航。
+## 高德地图上哪些地点有英文名称？
 
-## 高德地图有哪些主要功能？
+高德英文地图对景点、餐厅、酒店等地点提供英文标注。查具体目的地时，请保留订单上的中文名或地址，核对搜索结果是否正确。
 
-### 路线规划导航
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250123/78d115a256af4c29a607b3d326ac2d8a.html)
 
-- 带语音指导的驾驶、骑行和步行模式。
-- 语音指导默认中文；在**设置→语音→英语**中切换为英语。
-- 实时流量叠加和重新路由。
+## 出发前能在高德地图上查看哪些路线信息？
 
-### 英文界面模式
+输入起点和目的地，打开公交路线，查看公交或地铁的上下车站和步行接驳路线。骑行模式区分自行车和电动自行车路线，并显示预计时间和距离。
 
-通过**我→设置→语言→英语**启用。游客较少地区的 POI 名称可能仍以汉字显示；可以用英文或中文（拼音或字符）进行搜索。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240223/06d761174b294dad869d395cc3e38382.html)
 
-### 地铁和公共交通路线
+## 抵达前应在高德地图上保存什么？
 
-- 输入您的起点和终点；选择地铁/公交车组合的“公交”选项卡。
-- 显示估计票价、线路换乘和步行路段。
-- 覆盖中国所有拥有地铁系统的主要城市。
+可以在出发前收藏酒店和计划游览的地点。随身保存中文地址及分店名称，方便叫车或问路。
 
-### 餐厅搜索与大众点评整合
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html)
 
-- 在高德地图中搜索餐厅时，显示的评分和评论来自中国领先的餐厅评论平台**大众点评**（大众点评）。
-- 点击结果即可查看营业时间、照片和用户评论； “预订”按钮链接到预订或交付。
+## 旅行提示：找对地址
 
-### 网约车聚合
+英文搜索出现多个结果时，用中文名称搜索。核对行政区和门牌号，然后保存定位或截图。没信号时，最后几个转弯的路线截图也能帮助找路。
 
-- 高德地图将多个网约车平台（滴滴、曹操等）聚合在一个预订界面中。
-- 对于价格比较很有用 - 从一个屏幕上选择各种服务的最低票价。
-- 通过您选择的任何服务进行付款；需要支付宝或微信支付。
+## 在 iPhone 上从哪里下载 AMap Global (高德地图)？
 
-### 离线地图下载
+在 App Store 搜索“AMap Global (高德地图)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
 
-- **我→离线地图→下载**—选择城市或省份。
-- 离线地图无需移动数据即可导航；路由重新计算仍然需要连接。
-- 建议用于覆盖范围不稳定的区域或避免产生数据费用。
+[apps.apple.com](https://apps.apple.com/us/app/amap-global/id461703208)
 
-## 如何在高德地图上进行英文搜索？
+## 在哪里下载 AMap Global (高德地图) 的 Android 应用？
 
-两者都运作良好。温馨提示：
+链接指向 AMap Global 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
 
-- **酒店名称**：输入英文品牌名称（例如“北京万豪酒店”）——它可以可靠解析。
-- **景点**：各大景点英文名称；对于较小或乡村的目的地，请使用汉字（从您的行程或预订确认中复制）。
-- **地址**：中文地址格式为省→市→区→街道→门牌号；粘贴预订确认信息是最可靠的方法。
+[play.google.com](https://play.google.com/store/apps/details?id=com.autonavi.minimap)
 
-## 苹果地图和高德地图：在中国哪个更好？
+## 高德地图能离线使用吗？
 
-**iPhone用户：** 苹果地图在中国大陆运行良好。苹果公司的中国地图数据来自高德（Amap），因此路线精度是相当的——你不需要下载Amap来进行基本的点对点导航。
+高德中文版帮助文档介绍了下载城市离线地图并在已下载范围内搜索的方法。请在所用版本中查找功能，联网时下载正确的城市，并在飞行模式下试搜。该指南未涵盖实时路况或国际版本的全部功能。
 
-不过，当您有以下需求时，仍然推荐 iPhone 用户使用高德地图：
-- 公共交通路线及实时发车时间
-- 大众点评餐厅点评直接在地图界面
-- 网约车聚合（滴滴、曹操等一屏）
-- 覆盖不稳定地区的离线地图下载
+[wap.amap.com](https://wap.amap.com/offline/index.html)
 
-**Android用户：** Google Maps在中国大陆被屏蔽，Google Play没有VPN就无法使用——需要Amap。
+## 旅行提示：在重庆约车要说清所在楼层
 
-## 如何将高德地图设置为英文？
+重庆洪崖洞的一楼和十一楼均有街道出入口。约车时，把定位和街道或入口名称一起发给司机。拍下标牌，发一句“我在一楼入口”，可避免双方到错楼层。
 
-- 启用英语：**我→设置→语言→英语**。
-- 界面大部分是翻译的。餐厅名称和较小的兴趣点可能仍以中文显示，但地址和路线方向以英文显示。
-- **已知问题**：高德地图有时会在应用更新后重置为中文。每当您发现 UI 恢复时，请重新检查您的语言设置。
-- 搜索有英文和中文两种版本。对于没有英文版本的目的地，请从翻译应用程序或预订确认信息中复制粘贴中文字符。
+[洪崖洞的临街楼层](https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202408/t20240826_13556747.html)
 
-## 如何离线使用高德地图？
+## 旅行提示：用高德地图叫车
 
-- 路径：**我→离线地图→下载**→选择城市或省份。
-- 离线地图无需移动数据即可实现路线导航。实时功能（实时交通、公交时刻表更新）仍然需要连接。
-- **推荐**：每天早上离开酒店或离开祖国之前下载所有计划城市的地图。
-- 当数据耗尽（常见于有上限的 eSIM 套餐）或在没有信号的地铁站时特别有用。
+已安装高德地图，可在需要时找“高德打车”。下单前查看上车点、可选车型和预计车费。如果也在其他应用比价，确认只有一个订单正在呼叫车辆。
 
-## 我可以通过高德地图预订出租车吗？
+[高德打车服务](https://developer.amap.com/api/skill/ready-to-use/amap-ride-hailing-skill)
 
-- 高德地图有一个内置的叫车聚合器——点击任何目的地的汽车图标即可预订。
-- 当您通过高德地图叫车时，**司机的应用程序中会自动填写目的地**，消除了沟通障碍。
-- 滴滴繁忙或价格飙升时作为备份：高德地图同时查询多个平台（滴滴、曹操、T3等）。
-- 付款需要在预订服务中链接支付宝或微信支付。
+## 旅客常见问题
 
-## 高德地图与谷歌地图：它们如何比较？
-
-| 方面 | 高德地图 | 谷歌地图 |
-|--------|------|-------------|
-| 在中国无需 VPN 即可工作 | 是的 | 否 — 被 GFW 阻止 |
-| Google 地图的 VPN 可靠性 | N/A | 据报告，正常运行时间约为 50%；中途掉落 |
-| 中国POI数据准确性 | 最新、全面 | 过时的、不完整的 |
-| 英文界面 | 部分（大部分UI，部分POI中文） | 满 |
-| 中国离线地图 | 优秀城市级下载 | 可用但不太详细 |
-| 地铁/巴士路线 | 实时、集成 | 中国过境数据有限 |
-| 网约车整合 | 内置（滴滴+其他） | 中国没有 |
-| 中国境外覆盖范围 | 仅限大陆 | 全球 |
-
-**底线**：使用高德地图作为您在中国的主要导航。仅将 Google 地图（带 VPN）作为全球背景或规划跨境路线的辅助参考。
-
-## 与谷歌地图相比，高德地图有哪些局限性？
-
-- 覆盖范围仅限**中国大陆**——没有香港、澳门或海外目的地的路线数据。
-- 即使在英文模式下，某些 POI 名称也仅以中文字符显示。
-- 街景图像（全景）是可用的，但在大多数区域不如 Google 街景那么精美。
-- 该应用程序假设您在中国 - 如果您在着陆之前打开它，地图可能会默认为看似随机的位置。
-
-## 与其他服务集成
-
-- **滴滴**：点击高德地图上的汽车图标，无需切换应用即可叫车。
-- **淘宝闪购（原饿了么，外卖）**：通过高德地图餐厅搜索结果即可。
-- **支付宝**：如果您使用支付宝/淘宝账户登录，您保存的地址和付款方式将保留。
-
-## 另请参阅
-
-- [交通](/zh/guides/transportation/) — 交通概览，包括地铁、火车和网约车
-- [互联网连接](/zh/guides/internet-connectivity/) — GFW 上下文和 VPN 指南
-- [滴滴](/zh/apps/didi/)——滴滴直接打车或通过高德地图聚合打车
+- 使用高德地图需要 VPN 或中国手机号吗？ — 请查看打算使用的具体功能有哪些要求。 [哪款地图可以用英语导航？](#哪款地图可以用英语导航) · [高德地图能离线使用吗？](#高德地图能离线使用吗)
+- 外国游客如何在高德地图上搜索地点？ — 试用中文地名，或粘贴酒店的中文地址。开始导航前，核对地图中的分店和入口。 [出发前能在高德地图上查看哪些路线信息？](#出发前能在高德地图上查看哪些路线信息) · [旅行提示：找对地址](#旅行提示找对地址)

@@ -1,52 +1,77 @@
-# 简体中文版覆盖与核验记录
+# 简体中文对照记录
 
-2026 年 11 月 27 日，以网站 main 的 `0bb1fc9` 为翻译基线。24 篇指南、10 篇应用说明均有中文正文；另有首页、两个目录、搜索、清单、关于、编辑政策和最近核验记录，共 42 个中文页面。每篇保留英文源路径、源页核验日期、来源列表和英文内容指纹。下表中的核验日期取自英文源，不以翻译完成日期替代。
+2026 年 11 月 28 日，对照 Site #169 合入后的英文基线 539732c。54 篇已发布内容都有简体中文对照稿，其中 44 篇指南、10 篇应用说明。八个共用模板页面包括首页、指南目录、应用目录、搜索、出行清单、关于、编辑政策和最近核验记录。中文版本供同事对照英文审阅，本轮使用 Codex 直接翻译。
 
-中文初稿使用机器辅助翻译，随后校对入境条件、金额与币种、应用名称、双语短语和注音。按构建产物逐页比对标题、来源、FAQ 数量、语言链接及章节目标；142 条中文 FAQ 的页面显示、结构化数据和事实详情逐条对照。此记录区分译文对照检查与重新调查政策的日期。
+## 核对结果
 
-首页、目录、关于、编辑政策、最近核验记录、搜索和清单与英文页共用模板。正文、问答、金额、日期和政策条件均以对应英文源为准。与主管机构资料存在出入的英文表述单列在 PR #171，供英文编辑处理。
+- 逐页比较渲染后的段落、标题、表格、列表、链接及章节锚点，并比对英文来源、核验日期，以及页面、FAQPage 结构化数据和 JSON 中的问答。下表的日期沿用英文事实核验记录。
+- 502 条中文 FAQ 使用各自的来源和核验日期。另有 35 个旧问法别名及 84 条历史读者问答。基线的 714 个中译前事实接口与联合构建逐个比较，JSON 响应一致。
+- 发布过滤和语言切换共用审核条件。每份中文 Markdown 记录 source_en、source_last_verified 和 source_hash。Wiki 同步回归检查了英文修改能进入复核报告，以及同步后站点维护的中文文件字节保持一致。
+- npm test 通过 436 项测试及后续构建检查。完整覆盖检查通过 62 个中文页面、502 条 FAQ、119 个历史问答地址。Chrome 在 1280 和 375 像素宽度实测语言切换、表格、搜索「签证」「过境免签」「微信支付」和出行清单的生成、勾选、跨语言持久化、刷新及重置。
 
-## 页面清单
+## 易错译名与适用条件
 
-| 中文页 | 英文源 | 源页核验日期 | FAQ 数 | 翻译 / 译文核验 | 本次对照的主管机构或平台资料 |
-| --- | --- | --- | ---: | --- | --- |
-| [境外旅客在中国住宿指南](https://chinaguide.ai/zh/guides/accommodation/) | [guides/accommodation](../src/content/guides/accommodation.md) | 2026-07-16 | 4 | 已译 / 已核对 | [旅馆办理住宿登记](https://en.nia.gov.cn/n147413/c237295/content.html) |
-| [境外旅客在中国究竟需要哪些应用？](https://chinaguide.ai/zh/guides/app-footprint/) | [guides/app-footprint](../src/content/guides/app-footprint.md) | 2026-07-20 | 3 | 已译 / 已核对 | [微信内打开小程序](https://www.tencent.com/products/weixin-mini-programs/) |
-| [中国景点购票与入园指南](https://chinaguide.ai/zh/guides/attraction-ticketing/) | [guides/attraction-ticketing](../src/content/guides/attraction-ticketing.md) | 2026-06-04 | 4 | 已译 / 已核对 | [故宫官方实名预约](https://www.dpm.org.cn/subject_booking/) |
-| [在中国需要 +86 手机号吗？](https://chinaguide.ai/zh/guides/chinese-phone-number/) | [guides/chinese-phone-number](../src/content/guides/chinese-phone-number.md) | 2026-06-12 | 5 | 已译 / 已核对 | [境外护照在营业厅办卡](https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html) |
-| [境外旅客城市指南](https://chinaguide.ai/zh/guides/city-guides/) | [guides/city-guides](../src/content/guides/city-guides.md) | 2026-07-20 | 4 | 已译 / 已核对 | [北京景点实名预约](https://www.dpm.org.cn/subject_booking/) |
-| [境外旅客来华礼仪指南](https://chinaguide.ai/zh/guides/cultural-etiquette/) | [guides/cultural-etiquette](../src/content/guides/cultural-etiquette.md) | 2026-06-12 | 4 | 已译 / 已核对 | [用餐小费与服务费](https://english.shanghai.gov.cn/en-FAQs-LivinginShanghai/20231214/6e73c9e64a174827beeb9b588af1255d.html) |
-| [离开中国：出境手续与回国入境海关](https://chinaguide.ai/zh/guides/departure-customs/) | [guides/departure-customs](../src/content/guides/departure-customs.md) | 2026-09-20 | 4 | 已译 / 已核对 | [海关申报与限制物品](https://online.customs.gov.cn/static/pages/guides/000629014002/000629014002.html) |
-| [境外旅客在华安全与应急求助](https://chinaguide.ai/zh/guides/emergency-safety/) | [guides/emergency-safety](../src/content/guides/emergency-safety.md) | 2026-07-17 | 4 | 已译 / 已核对 | [报警、急救与火警号码](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/notes/202404/t20240424_3635054.html) |
-| [境外旅客在中国点餐与用餐](https://chinaguide.ai/zh/guides/food-dining/) | [guides/food-dining](../src/content/guides/food-dining.md) | 2026-07-17 | 4 | 已译 / 已核对 | [外卖下单及订单备注](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html) |
-| [在中国换汇与使用现金](https://chinaguide.ai/zh/guides/foreign-exchange/) | [guides/foreign-exchange](../src/content/guides/foreign-exchange.md) | 2026-09-20 | 4 | 已译 / 已核对 | [入境现钞申报表](https://online.customs.gov.cn/static/pages/guides/000629014002/000629014002.html) |
-| [境外旅客在华健康与医疗指南](https://chinaguide.ai/zh/guides/health-medical/) | [guides/health-medical](../src/content/guides/health-medical.md) | 2026-07-20 | 4 | 已译 / 已核对 | [高海拔适应与就医](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html) |
-| [境外旅客在华上网与网络防火墙](https://chinaguide.ai/zh/guides/internet-connectivity/) | [guides/internet-connectivity](../src/content/guides/internet-connectivity.md) | 2026-10-17 | 5 | 已译 / 已核对 | [指定套餐的国际漫游路由](https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP) |
-| [在中国旅行时的语言障碍与沟通方法](https://chinaguide.ai/zh/guides/language-barrier/) | [guides/language-barrier](../src/content/guides/language-barrier.md) | 2026-06-04 | 4 | 已译 / 已核对 | [北京地铁站英文标识](https://english.beijing.gov.cn/latest/news/202101/t20210105_2198629.html) |
-| [微信与支付宝小程序](https://chinaguide.ai/zh/guides/mini-programs/) | [guides/mini-programs](../src/content/guides/mini-programs.md) | 2026-07-01 | 4 | 已译 / 已核对 | [微信小程序无需另装应用](https://www.tencent.com/products/weixin-mini-programs/) |
-| [境外旅客移动支付指南（支付宝与微信支付）](https://chinaguide.ai/zh/guides/mobile-payment/) | [guides/mobile-payment](../src/content/guides/mobile-payment.md) | 2026-11-26 | 4 | 已译 / 已核对 | [外卡商户付款手续费](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) |
-| [我在中国付款为什么会失败？](https://chinaguide.ai/zh/guides/payment-failures/) | [guides/payment-failures](../src/content/guides/payment-failures.md) | 2026-11-26 | 5 | 已译 / 已核对 | [外卡付款与费用边界](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) |
-| [住宿登记](https://chinaguide.ai/zh/guides/residence-registration/) | [guides/residence-registration](../src/content/guides/residence-registration.md) | 2026-10-08 | 4 | 已译 / 已核对 | [旅馆外住宿登记及网上渠道](https://en.nia.gov.cn/n147413/c237295/content.html) |
-| [境外旅客在中国购物与退税](https://chinaguide.ai/zh/guides/shopping-tax-refund/) | [guides/shopping-tax-refund](../src/content/guides/shopping-tax-refund.md) | 2026-09-20 | 4 | 已译 / 已核对 | [退税门槛、实退额及托运](https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html) |
-| [来华使用 eSIM 还是 SIM 卡？两种方案分别要花多少钱？](https://chinaguide.ai/zh/guides/sim-card/) | [guides/sim-card](../src/content/guides/sim-card.md) | 2026-10-08 | 4 | 已译 / 已核对 | [营业厅实名办卡证件](https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html) |
-| [进藏旅游许可与高原健康](https://chinaguide.ai/zh/guides/tibet-permits/) | [guides/tibet-permits](../src/content/guides/tibet-permits.md) | 2026-09-18 | 4 | 已译 / 已核对 | [入藏函、旅行社与证件区别](https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html) |
-| [中国交通出行指南](https://chinaguide.ai/zh/guides/transportation/) | [guides/transportation](../src/content/guides/transportation.md) | 2026-06-09 | 5 | 已译 / 已核对 | [实名火车票和有效护照](https://www.12306.cn/en/faq.html) |
-| [规划中国旅行：出行时间、预算与天数](https://chinaguide.ai/zh/guides/trip-planning/) | [guides/trip-planning](../src/content/guides/trip-planning.md) | 2026-09-08 | 4 | 已译 / 已核对 | [2026 年国庆假期](https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568275.html) |
-| [赴华旅游与访问的签证和入境方式](https://chinaguide.ai/zh/guides/visa-types/) | [guides/visa-types](../src/content/guides/visa-types.md) | 2026-11-26 | 4 | 已译 / 已核对 | [过境身份与临时入境许可](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html) |
-| [来华上网选 VPN 还是 eSIM？（2026 年指南）](https://chinaguide.ai/zh/guides/vpn-or-esim/) | [guides/vpn-or-esim](../src/content/guides/vpn-or-esim.md) | 2026-10-17 | 6 | 已译 / 已核对 | [运营商说明的漫游路径](https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP) |
-| [境外旅客如何用 12306 订中国火车票（2026）](https://chinaguide.ai/zh/apps/12306/) | [apps/12306](../src/content/apps/12306.md) | 2026-06-09 | 4 | 已译 / 已核对 | [实名购票与检票证件](https://www.12306.cn/en/faq.html) |
-| [境外旅客如何在中国开通支付宝（2026）](https://chinaguide.ai/zh/apps/alipay/) | [apps/alipay](../src/content/apps/alipay.md) | 2026-11-26 | 4 | 已译 / 已核对 | [境外卡单笔手续费](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html) |
-| [境外旅客使用高德地图：在中国用英文导航（2026）](https://chinaguide.ai/zh/apps/amap/) | [apps/amap](../src/content/apps/amap.md) | 2026-06-09 | 4 | 已译 / 已核对 | [英文地图的设置与使用](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html) |
-| [大众点评（Dianping）](https://chinaguide.ai/zh/apps/dianping/) | [apps/dianping](../src/content/apps/dianping.md) | 2026-06-04 | 4 | 已译 / 已核对 | [餐厅榜单与查找](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250627/1d003a13325c4bb09788c8e75424eded.html) |
-| [境外旅客如何在中国用滴滴打车（2026）](https://chinaguide.ai/zh/apps/didi/) | [apps/didi](../src/content/apps/didi.md) | 2026-06-09 | 4 | 已译 / 已核对 | [境外号码和银行卡叫车](https://english.shanghai.gov.cn/cmsres/bc/bc6ec66aeae141be891dcd66857033b2/39558e0fd5209d4fa5add1b1d6f58b6c.pdf) |
-| [境外旅客使用饿了么（淘宝闪购）指南（2026）](https://chinaguide.ai/zh/apps/eleme/) | [apps/eleme](../src/content/apps/eleme.md) | 2026-06-09 | 4 | 已译 / 已核对 | [饿了么更名淘宝闪购](https://alihome.alibaba-inc.com/en-US/about-alibaba-businesses-1894256634985709568) |
-| [境外旅客使用美团：外卖与酒店优惠（2026）](https://chinaguide.ai/zh/apps/meituan/) | [apps/meituan](../src/content/apps/meituan.md) | 2026-06-09 | 4 | 已译 / 已核对 | [手机号注册和外卖下单](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html) |
-| [TenPayGo：腾讯的支付应用（2026）](https://chinaguide.ai/zh/apps/tenpaygo/) | [apps/tenpaygo](../src/content/apps/tenpaygo.md) | 2026-10-08 | 5 | 已译 / 已核对 | [应用发布及版本记录](https://apps.apple.com/us/app/tenpaygo/id6778755338) |
-| [Trip.com（携程国际版）](https://chinaguide.ai/zh/apps/trip-com/) | [apps/trip-com](../src/content/apps/trip-com.md) | 2026-06-04 | 4 | 已译 / 已核对 | [预订服务及客服入口](https://www.trip.com/pages/customer-service/) |
-| [境外旅客如何在中国使用微信支付（2026）](https://chinaguide.ai/zh/apps/wechat/) | [apps/wechat](../src/content/apps/wechat.md) | 2026-11-26 | 4 | 已译 / 已核对 | [首笔交易及优惠限额](https://www.tencent.com/zh-hk/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/) |
+- 出入境材料中的 National Immigration Administration（NIA）使用“国家移民管理局”。保留“外国人永久居留身份证”“港澳居民来往内地通行证（非中国籍）”及其适用对象。正文、表格、链接文字和每条问答分别与英文检查。 [国家移民管理局政务服务平台](https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply) · [国家移民管理局证件公告](https://www.nia.gov.cn/n897453/c1659665/content.html)
+- 保留过境目的地“第三国或地区”。240 小时从入境次日零时起算，四川限列出的 11 市，九寨沟所在阿坝州不在其中。24 小时过境如需离开口岸限定区域，须向口岸出入境边防检查机关申请临时入境许可。 [过境免签政策](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html) · [停留区域表](https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm) · [起算说明](https://www.yantai.gov.cn/col/col64318/dswqfb/zc/art/2026/art_64a39b65569e4202b70d2162254cbff9.html)
+- 符合条件的境外卡商户支付，单笔恰好 200 元通常免平台手续费。单笔 201 元如按整笔收 3%，为 6.03 元，另核对优惠和发卡行收费。微信支付首次绑国际卡优惠自首笔交易起连续 90 个自然日，符合条件的消费每日最多 1,000 元。 [上海支付指南](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html) · [腾讯公告](https://www.tencent.com/en-us/articles/2202338.html)
 
-## 验收与后续维护
+## 逐页清单
 
-- 运行 `npm test` 验证构建、内部链接、译文时效、事实接口以及 Wiki 同步。交付整站译文时再运行 `node scripts/check-chinese-pages.mjs --full-coverage`，确保当前英文发布清单没有待补条目。搜索页保留 noindex。
-- 在桌面和手机宽度打开签证指南，切换英文、西语和简体中文。微信页提供中英文。搜索「签证」「过境免签」「微信支付」，打开对应文章。清单使用同一组任务 ID，可跨语言读取勾选状态。
-- Wiki 同步仍以英文 Markdown 为写入目标。源页的正文、FAQ、标题、摘要、核验日期或核验来源有变化时，同步报告列出对应译文，CI 提示复核。逐项对照修改后，更新 `source_last_verified`，使用 `src/lib/translation-source.mjs` 导出的 `translationSourceHash` 计算英文文件的新 `source_hash`。
+| 中文预览 | 英文源 | 源页核验日期 | FAQ 数 | 翻译及对照 |
+| --- | --- | --- | ---: | --- |
+| [在中国住酒店与办理住宿登记](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/accommodation/) | [guides/accommodation](../src/content/guides/accommodation.md) | 2026-11-23 | 6 | 已译、已核对 |
+| [来华旅行常用应用](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/app-footprint/) | [guides/app-footprint](../src/content/guides/app-footprint.md) | 2026-11-26 | 7 | 已译、已核对 |
+| [北京故宫博物院门票与开放日](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/attraction-ticketing/) | [guides/attraction-ticketing](../src/content/guides/attraction-ticketing.md) | 2026-11-23 | 12 | 已译、已核对 |
+| [在中国网上办理私人住所住宿登记](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/china-accommodation-registration-online/) | [guides/china-accommodation-registration-online](../src/content/guides/china-accommodation-registration-online.md) | 2026-11-17 | 2 | 已译、已核对 |
+| [中国入境卡：网上填写、纸质表格与免填情形](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/china-arrival-card/) | [guides/china-arrival-card](../src/content/guides/china-arrival-card.md) | 2026-11-23 | 2 | 已译、已核对 |
+| [按护照和签证申请地核对赴华入境规定](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/china-entry-country-rules/) | [guides/china-entry-country-rules](../src/content/guides/china-entry-country-rules.md) | 2026-11-17 | 4 | 已译、已核对 |
+| [240 小时过境免签：停留区域与离境时限](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/china-transit-area-check/) | [guides/china-transit-area-check](../src/content/guides/china-transit-area-check.md) | 2026-11-23 | 3 | 已译、已核对 |
+| [如何办理中国手机号](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/chinese-phone-number/) | [guides/chinese-phone-number](../src/content/guides/chinese-phone-number.md) | 2026-11-19 | 2 | 已译、已核对 |
+| [按季节和停留天数规划中国城市行程](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/city-guides/) | [guides/city-guides](../src/content/guides/city-guides.md) | 2026-11-20 | 15 | 已译、已核对 |
+| [在华旅行应了解的当地规定](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/cultural-etiquette/) | [guides/cultural-etiquette](../src/content/guides/cultural-etiquette.md) | 2026-11-23 | 8 | 已译、已核对 |
+| [从中国回国时的海关免税限额](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/departure-customs/) | [guides/departure-customs](../src/content/guides/departure-customs.md) | 2026-11-20 | 17 | 已译、已核对 |
+| [在华紧急求助与护照遗失处理](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/emergency-safety/) | [guides/emergency-safety](../src/content/guides/emergency-safety.md) | 2026-11-23 | 18 | 已译、已核对 |
+| [在中国用餐与点外卖](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/food-dining/) | [guides/food-dining](../src/content/guides/food-dining.md) | 2026-11-23 | 24 | 已译、已核对 |
+| [人民币现金、换汇与取款机](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/foreign-exchange/) | [guides/foreign-exchange](../src/content/guides/foreign-exchange.md) | 2026-11-23 | 16 | 已译、已核对 |
+| [来华就医与行前健康准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/health-medical/) | [guides/health-medical](../src/content/guides/health-medical.md) | 2026-11-23 | 29 | 已译、已核对 |
+| [中国个人所得税居民身份](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/individual-income-tax/) | [guides/individual-income-tax](../src/content/guides/individual-income-tax.md) | 2026-11-23 | 13 | 已译、已核对 |
+| [在中国上网与使用移动数据](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/internet-connectivity/) | [guides/internet-connectivity](../src/content/guides/internet-connectivity.md) | 2026-11-23 | 6 | 已译、已核对 |
+| [如何说明目的地与寻找口译服务](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/language-barrier/) | [guides/language-barrier](../src/content/guides/language-barrier.md) | 2026-11-20 | 22 | 已译、已核对 |
+| [在华旅行如何使用小程序](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/mini-programs/) | [guides/mini-programs](../src/content/guides/mini-programs.md) | 2026-11-19 | 6 | 已译、已核对 |
+| [使用支付宝与微信支付](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/mobile-payment/) | [guides/mobile-payment](../src/content/guides/mobile-payment.md) | 2026-11-26 | 9 | 已译、已核对 |
+| [澳大利亚护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-australia/) | [guides/passport-australia](../src/content/guides/passport-australia.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [加拿大护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-canada/) | [guides/passport-canada](../src/content/guides/passport-canada.md) | 2026-11-23 | 3 | 已译、已核对 |
+| [法国护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-france/) | [guides/passport-france](../src/content/guides/passport-france.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [德国护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-germany/) | [guides/passport-germany](../src/content/guides/passport-germany.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [印度护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-india/) | [guides/passport-india](../src/content/guides/passport-india.md) | 2026-11-19 | 4 | 已译、已核对 |
+| [日本护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-japan/) | [guides/passport-japan](../src/content/guides/passport-japan.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [新加坡护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-singapore/) | [guides/passport-singapore](../src/content/guides/passport-singapore.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [韩国护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-south-korea/) | [guides/passport-south-korea](../src/content/guides/passport-south-korea.md) | 2026-11-19 | 2 | 已译、已核对 |
+| [英国护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-united-kingdom/) | [guides/passport-united-kingdom](../src/content/guides/passport-united-kingdom.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [美国护照：申办准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/passport-united-states/) | [guides/passport-united-states](../src/content/guides/passport-united-states.md) | 2026-11-19 | 3 | 已译、已核对 |
+| [支付宝和微信支付绑定境外卡后付款失败怎么办](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/payment-failures/) | [guides/payment-failures](../src/content/guides/payment-failures.md) | 2026-11-26 | 5 | 已译、已核对 |
+| [在华停留期间工作](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/remote-work-china/) | [guides/remote-work-china](../src/content/guides/remote-work-china.md) | 2026-11-20 | 4 | 已译、已核对 |
+| [在华居留许可与延期](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/residence-permit/) | [guides/residence-permit](../src/content/guides/residence-permit.md) | 2026-11-23 | 12 | 已译、已核对 |
+| [在中国办理住宿登记](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/residence-registration/) | [guides/residence-registration](../src/content/guides/residence-registration.md) | 2026-11-23 | 8 | 已译、已核对 |
+| [2025 年 9 月四城游：中国旅行日记](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/september-2025-four-city-travel-account/) | [guides/september-2025-four-city-travel-account](../src/content/guides/september-2025-four-city-travel-account.md) | 2026-11-20 | 0 | 已译、已核对 |
+| [境外旅客在中国办理离境退税的条件与步骤](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/shopping-tax-refund/) | [guides/shopping-tax-refund](../src/content/guides/shopping-tax-refund.md) | 2026-11-20 | 15 | 已译、已核对 |
+| [中国的 SIM 卡与 eSIM 服务](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/sim-card/) | [guides/sim-card](../src/content/guides/sim-card.md) | 2026-11-23 | 6 | 已译、已核对 |
+| [外国人在中国就业的社会保险](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/social-insurance/) | [guides/social-insurance](../src/content/guides/social-insurance.md) | 2026-11-19 | 8 | 已译、已核对 |
+| [进藏旅游许可与高海拔行前准备](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/tibet-permits/) | [guides/tibet-permits](../src/content/guides/tibet-permits.md) | 2026-11-19 | 10 | 已译、已核对 |
+| [中国的火车、网约车和公共交通票券](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/transportation/) | [guides/transportation](../src/content/guides/transportation.md) | 2026-11-23 | 35 | 已译、已核对 |
+| [规划中国旅行](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/trip-planning/) | [guides/trip-planning](../src/content/guides/trip-planning.md) | 2026-11-23 | 9 | 已译、已核对 |
+| [赴华签证与免签入境：按行程核对条件](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/visa-types/) | [guides/visa-types](../src/content/guides/visa-types.md) | 2026-11-23 | 24 | 已译、已核对 |
+| [来华旅行如何选择上网方式](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/vpn-or-esim/) | [guides/vpn-or-esim](../src/content/guides/vpn-or-esim.md) | 2026-11-19 | 2 | 已译、已核对 |
+| [外国人来华工作许可](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/guides/work-permit/) | [guides/work-permit](../src/content/guides/work-permit.md) | 2026-11-23 | 17 | 已译、已核对 |
+| [用 12306 买火车票：护照、改签与退票](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/12306/) | [apps/12306](../src/content/apps/12306.md) | 2026-11-23 | 15 | 已译、已核对 |
+| [来华旅客使用支付宝指南](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/alipay/) | [apps/alipay](../src/content/apps/alipay.md) | 2026-11-26 | 10 | 已译、已核对 |
+| [用高德地图进行英文导航](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/amap/) | [apps/amap](../src/content/apps/amap.md) | 2026-11-23 | 8 | 已译、已核对 |
+| [用大众点评查找餐馆和商家](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/dianping/) | [apps/dianping](../src/content/apps/dianping.md) | 2026-11-23 | 6 | 已译、已核对 |
+| [用滴滴出行叫车](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/didi/) | [apps/didi](../src/content/apps/didi.md) | 2026-11-23 | 11 | 已译、已核对 |
+| [在上海用淘宝闪购点外卖](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/eleme/) | [apps/eleme](../src/content/apps/eleme.md) | 2026-11-23 | 5 | 已译、已核对 |
+| [用美团点外卖、订酒店和骑共享单车](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/meituan/) | [apps/meituan](../src/content/apps/meituan.md) | 2026-11-23 | 12 | 已译、已核对 |
+| [来华旅客使用 TenPayGo 指南](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/tenpaygo/) | [apps/tenpaygo](../src/content/apps/tenpaygo.md) | 2026-11-23 | 7 | 已译、已核对 |
+| [用 Trip.com 预订酒店](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/trip-com/) | [apps/trip-com](../src/content/apps/trip-com.md) | 2026-11-23 | 11 | 已译、已核对 |
+| [微信支付与微信小程序](https://pr-171-china-travel-site.yiyang-pku.workers.dev/zh/apps/wechat/) | [apps/wechat](../src/content/apps/wechat.md) | 2026-11-26 | 11 | 已译、已核对 |
+
+后续英文正文、问答、历史编号、核验日期或来源变动时，查看同步报告列出的中文页。按英文修订重新对照译文后更新来源指纹。英文疑点记录在 PR 中。

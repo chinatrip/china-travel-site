@@ -1,317 +1,145 @@
 ---
-title: 境外旅客在华上网与网络防火墙
-description: 中国的网络防火墙会限制哪些服务（Google、WhatsApp、Instagram）？了解 2026 年整治后仍可用的 VPN，以及境外 eSIM 无需 VPN 即可绕开限制的原因。2026 年 6 月更新。
-lang: zh-CN
-source_en: guides/internet-connectivity
-source_last_verified: 2026-10-17
-source_hash: 0e89d2ab82e9742c6c5218bdab7acb08769afb89da4a71580d17a621f0527aa6
-date: 2026-07-01
-last_verified: 2026-10-17
-sources:
-  - raw/internet-gfw-guide-2026.md
-  - raw/realchinaguide-vpn-guide-2026.md
-  - raw/realchinaguide-remote-work-2026.md
-  - raw/realchinaguide-tech-setup-2026.md
-  - raw/realchinaguide-troubleshooting-2026.md
+title: 在中国上网与使用移动数据
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://chinasurvivalkit.com/blog/china-firewall-test-websites-apps-guide
-  - https://landingin.syncosmic.com/blog/vpn-china-2026-what-actually-works
-  - https://www.airalo.com/china-esim
-  - https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
-  - https://www.nomadesim.com/help-center/en/articles/9886332-stay-connected-in-china-with-nomad-esim
-  - https://www.getnomad.app/china-esim
-  - https://esim.holafly.com/esim-china/
   - https://www.gov.uk/foreign-travel-advice/china/safety-and-security
-  - https://www.travel.state.gov/content/travel/en/traveladvisories/traveladvisories/china-travel-advisory.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+  - https://english.beijing.gov.cn/latest/news/202512/t20251205_4322494.html
+  - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261116/04a076e8d4094ffcbea6fdce548932fe.html
+  - https://support.google.com/translate/answer/6142473?hl=en
+  - https://support.apple.com/en-us/105084
+  - https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-7-days/
+sources: []
 related:
   - wiki/concepts/sim-card.md
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/payment-failures.md
   - wiki/concepts/remote-work-china.md
   - wiki/concepts/language-barrier.md
+  - wiki/entities/wechat.md
+  - wiki/entities/amap.md
+  - wiki/entities/didi.md
+  - wiki/entities/12306.md
+  - wiki/entities/meituan.md
 volatility: high
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 核对能否访问所需服务，并询问运营商你的设备支持哪些连接方式。
 faqs:
-  - q: 我需要 VPN 才能在中国访问 Google、WhatsApp 和 Instagram 吗？
-    a: 仅当您通过中国 SIM 卡或本地 Wi-Fi 连接时。外国 eSIM（Airalo、Holafly、Nomad eSIM）通过中国大陆以外的网关通过国际漫游路由您的数据，因此它绕过防火墙并阻止没有 VPN 的服务工作。使用中国 SIM 卡或本地 Wi-Fi，您确实需要一个可用的 VPN。
-  - q: 对于来中国旅游的游客来说，什么是最好的 eSIM 卡？
-    a: 没有最好的选择 — 它们都绕过防火墙，无需单独的 VPN，因此请根据您关心的内容进行选择。想要捆绑 VPN：Holafly。经过一点设置和预算选择后就很舒服：Airalo。想要固定数据和无限套餐以及热点共享：Nomad eSIM。套餐和价格经常变化，因此在购买前请检查提供商当前的中国页面 - SIM 卡指南中包含每个提供商的比较。
-  - q: 2026 年哪些 VPN 仍然可以在中国使用？
-    a: 截至 2026 年 6 月，Astrill (StealthVPN) 和 ExpressVPN (Lightway) 是最一致的工作报告。不过，VPN 可靠性是一个不断变化的目标——一周运行的服务可能会在下一周被阻止，2026 年的打击行动扰乱了许多服务，仅依赖标准协议而不进行基于 TLS 的混淆（普通 WireGuard、OpenVPN、IKEv2）的提供商越来越失败。在飞行前安装并测试两个 VPN。
-  - q: 我到达中国后可以下载 VPN 吗？
-    a: 这非常困难——应用程序商店和 VPN 网站在中国境内基本上被封锁。在抵达之前下载并测试您的 VPN。如果你没有这样做，解决方法是有限的，而且没有一个是可靠的：在你起飞前保存的镜像下载链接、酒店的帮助、着陆时的机场 Wi-Fi、短暂借用已经有 VPN 的设备，或者等到香港或澳门。
-  - q: 游客在中国使用VPN合法吗？
-    a: 官方上它是受限制的，而不是自由合法的：美国国务院 (2026) 警告 VPN 使用在大多数情况下是非法的，可能会导致设备没收、罚款或拘留，而中国要求 VPN 必须获得政府许可。在实践中，执法的目标是提供商和分销商，而不是使用 VPN 进行个人通信的个人游客，而且据我们所知，没有关于机场安全检查抵达旅客设备上 VPN 应用程序的报告 - 但这只是没有报告，而不是保证。您自己权衡风险并查看您所在国家/地区的官方旅行建议。
+  - q: 平时使用的网络服务在中国也能访问吗？
+    a: 英国政府的赴华旅行提示将 Google、Facebook、YouTube 和 X 列为受到屏蔽的服务，也提到 VPN 服务的许可规定。请离线保存行程和订单，购买上网服务前核实必要的通信安排。
+    sources:
+      - https://www.gov.uk/foreign-travel-advice/china/safety-and-security
+    fact_number: 6
+  - q: 在哪里可以办理本地 SIM 卡？
+    a: 携带护照或外国人永久居留身份证前往中国移动、中国电信或中国联通等运营商的营业厅。询问所选套餐的流量、通话分钟数和所需材料。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+    fact_number: 7
+  - q: 某款 eSIM 能在我的手机上用吗？
+    a: 商务部指引指出，部分运营商提供 eSIM 服务。购买前将手机的确切型号、购买地区和旅行日期告知运营商，确认能开通哪种套餐。漫游和所需服务的可用性也请向运营商核实。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+    fact_number: 8
+  - q: 没有中国手机号，能在北京大兴机场上网吗？
+    a: 在北京大兴国际机场连接 BDIA-FREE-WIFI。登录页允许外国旅客通过拍摄护照资料页进行身份验证，机场也提供自助机验证。联网后可使用国家移民管理局的入境卡填报服务。
+    sources:
+      - https://english.beijing.gov.cn/latest/news/202512/t20251205_4322494.html
+    fact_number: 9
+  - q: 没有本地手机号，能连接上海虹桥机场一号航站楼的 Wi-Fi 吗？
+    a: 在上海虹桥国际机场一号航站楼选择 Airport-FreeWiFi-HQ。没有本地号码的境外旅客可用护照验证，也可从航站楼自助终端获取上网码。
+    sources:
+      - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261116/04a076e8d4094ffcbea6fdce548932fe.html
+    fact_number: 10
+  - q: 抵达前能准备好离线翻译或离线地图吗？
+    a: 在谷歌翻译中查看所需语言对是否支持下载，联网时下载。苹果地图在 iOS 17 及以上版本可下载受支持区域的离线地图。请搜索具体目的地，确认有下载选项后再依赖该功能。
+    sources:
+      - https://support.google.com/translate/answer/6142473?hl=en
+      - https://support.apple.com/en-us/105084
+    fact_number: 11
+    checked_at: 2026-11-20
+category: guide
+reader_question_numbers:
+  在中国访问 Google、WhatsApp 和 Instagram 需要 VPN 吗？: 1
+  游客去中国使用哪种 eSIM 比较合适？: 2
+  2026 年哪些 VPN 还能在中国使用？: 3
+  到中国后还可以下载 VPN 吗？: 4
+  游客在中国使用 VPN 合法吗？: 5
+lang: zh-CN
+source_en: guides/internet-connectivity
+source_hash: 27340d95e7cfe5972bc0a195ed29497afdc6541152d61b76e88ae0e5c5d8293b
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客在华上网与网络防火墙
+# 在中国上网与使用移动数据
 
-中国的互联网受到**防火墙（GFW，防火墙长城）** 的过滤——这是一个封锁数千个外国网站和应用程序的全国性系统。中国大陆境内的每个互联网连接——酒店 Wi-Fi、本地 SIM 数据——都会经过它，**除非您使用外国 eSIM**（请参阅下面的[外国 eSIM](#国外的esim在没有vpn的情况下如何上网)）。本页介绍了哪些内容被阻止、哪些内容可以本机运行以及如何准备。
+<span id="vpn-setup"></span>
 
-## 在中国被封锁的是什么？
+<span id="how-do-i-set-up-a-vpn-for-china"></span>
 
-| 类别 | 被阻止的服务 |
-|---|---|
-| 搜索 | 谷歌、DuckDuckGo；兵（间歇性） |
-| 电子邮件 | Gmail（应用程序和网络） |
-| 消息传递 | WhatsApp、Telegram、Signal、Discord、Slack |
-| 社交媒体 | Facebook、Instagram、Twitter/X、Reddit、Snapchat、Pinterest、国际 TikTok |
-| 视频 | YouTube、Netflix、Twitch、Vimeo |
-| 新闻动态 | BBC、CNN、纽约时报、路透社、彭博社、卫报和大多数主要外国媒体 |
-| 云/生产力 | Google 云端硬盘、文档、表格、会议； Dropbox；概念;中等 |
-| 导航 | Google 地图（大部分被屏蔽；工作间歇性且不可靠）、Google 翻译（网络和应用程序） |
-| VPN基础设施 | VPN 提供商网站、大多数 VPN 应用商店列表 |
+## 平时使用的网络服务在中国也能访问吗？
 
-截至 2026 年，GFW 屏蔽了数千个域名和服务（来源：chinasurvivalkit.com）。该列表发生变化——服务有时会在没有通知的情况下被阻止或解除阻止。
+英国政府的赴华旅行提示将 Google、Facebook、YouTube 和 X 列为受到屏蔽的服务，也提到 VPN 服务的许可规定。请离线保存行程和订单，购买上网服务前核实必要的通信安排。
 
-## 在中国没有 VPN 的情况下怎么办？
+[www.gov.uk](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)
 
-| 类别 | 工作服务 |
-|---|---|
-| 电子邮件 | Outlook / Hotmail、雅虎邮件、Apple iCloud 邮件 |
-| 消息传递 | **微信**（主要 — 抵达前设置）、通过电话号码在 Apple 设备之间发送 iMessage（需要启用 iMessage 以及蜂窝或 Wi-Fi 数据） |
-| 导航 | **Amap / 高德地图** ✅ 推荐；百度地图；苹果地图 |
-| 翻译 | 百度翻译、DeepL、微软翻译、微信应用内翻译 |
-| 付款方式 | 支付宝、微信支付、大多数国际银行应用程序 |
-| 视频 | Bilibili、爱奇艺、优酷、腾讯视频（中文内容） |
-| 搜索 | 百度（中文结果） |
+## 在哪里可以办理本地 SIM 卡？
 
-**公共Wi-Fi 注意：** 中国大多数免费公共Wi-Fi（机场、商场、地铁站）通常需要短信验证中国手机号码才能连接。如果没有本地 SIM 卡，您可能无法使用它。国外的 eSIM 或酒店 Wi-Fi（通常使用房间凭证）可以避免这一障碍。
+携带护照或外国人永久居留身份证前往中国移动、中国电信或中国联通等运营商的营业厅。询问所选套餐的流量、通话分钟数和所需材料。
 
-## 我可以从我在中国的酒店访问 Google、Gmail 和 WhatsApp 吗？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/)
 
-通常不在酒店 Wi-Fi 本身上 - 与其他国内连接一样，标准酒店 Wi-Fi 需要通过防火墙，因此除非您使用 VPN 或外国 eSIM，否则 Google、Gmail、WhatsApp 和类似服务都会被阻止。一些商务旅行者报告说，某些国际连锁酒店的房间 Wi-Fi 可以在没有 VPN 的情况下连接到国际服务——例如，一位常客预订假日酒店的部分原因就是这个原因。 **将此视为个人旅行者过去的经历，而不是保证：** 这不是我们验证的内容，酒店网络政策因酒店而异且随时间而变化，您不应指望它。
+<span id="foreign-esim--the-vpn-free-alternative"></span>
 
-如果可靠地访问 Google/WhatsApp/办公工具对您的旅行很重要：
+<span id="how-does-a-foreign-esim-get-online-without-a-vpn"></span>
 
-- **预订前直接询问酒店**——“房间Wi-Fi是否可以无限制国际上网，还是需要VPN？”
-- **自带不依赖于酒店的选项：** 外国 eSIM 无需 VPN 即可获得国际服务（在本页下方的外国 eSIM 部分和[sim 卡](/zh/guides/sim-card/)中进行了介绍），并且在抵达之前设置的 VPN（包括公司 VPN）是标准的商业解决方案（请参阅本页下方的 VPN 设置部分）。
+## 某款 eSIM 能在我的手机上用吗？
 
-不要依赖任何一家酒店的网络来实现关键连接 - 携带您自己的 eSIM 或经过测试的 VPN 作为可靠的路径。
+商务部指引指出，部分运营商提供 eSIM 服务。购买前将手机的确切型号、购买地区和旅行日期告知运营商，确认能开通哪种套餐。漫游和所需服务的可用性也请向运营商核实。
 
-## 到达中国之前我应该准备什么？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/)
 
-**在您离开家之前安装并设置这些应用程序。** 几个关键的设置步骤 - 绑定境外银行卡、短信验证、微信凭证步骤 - 会明显更容易，或者只有在您仍然使用非中国 IP 地址的本地运营商时才可能实现。
+## 没有中国手机号，能在北京大兴机场上网吗？
 
-到达中国后：
-- Google Play 被屏蔽（没有 VPN 的 Android 用户无法下载应用程序）。
-- App Store 可以使用，但某些应用程序受到地区限制 - 中国 App Store 版本与国际版本不同。
-- 在新的中国 SIM 卡上，新帐户的短信验证不太可靠。
+在北京大兴国际机场连接 BDIA-FREE-WIFI。登录页允许外国旅客通过拍摄护照资料页进行身份验证，机场也提供自助机验证。联网后可使用国家移民管理局的入境卡填报服务。
 
-### 必备应用程序
+[english.beijing.gov.cn](https://english.beijing.gov.cn/latest/news/202512/t20251205_4322494.html)
 
-**1.支付宝**——主要支付方式。被绝大多数商家、餐馆、交通和景点所接受。
+## 没有本地手机号，能连接上海虹桥机场一号航站楼的 Wi-Fi 吗？
 
-- 安装：App Store / Google Play（中国境外可用）
-- 使用您的外国电话号码注册
-- 在应用程序内完成护照身份验证
-- **我的→银行卡→添加银行卡**绑定一张Visa或Mastercard（如果出现“Tour Pass”提示则跳过）
-- 进行小额测试付款（≤ 10 元）以确认该卡有效
-- 致电您的发卡机构，通知他们有关中国旅行的信息 - 一些发卡机构在没有旅行前通知的情况下屏蔽了支付宝商户代码
+在上海虹桥国际机场一号航站楼选择 Airport-FreeWiFi-HQ。没有本地号码的境外旅客可用护照验证，也可从航站楼自助终端获取上网码。
 
-费用详情及限额请参见[移动支付](/zh/guides/mobile-payment/)。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261116/04a076e8d4094ffcbea6fdce548932fe.html)
 
-**2.微信**——消息、微信支付（第二种支付方式）、小程序（滴滴、12306、景点、酒店的嵌入式应用程序）以及从本地联系人收款。
+## 旅行提示：为网络不稳定做准备
 
-> **通过小程序预订景点：** 中国的许多主要景点——包括天安门广场、故宫博物院以及高峰期的热门景点——都需要通过微信小程序提前预订门票。通常无法直接进入。黄金周和国定假日期间，未预约的游客将被拒绝。出发前完成微信设置，以便提前订票。 （来源：Reddit r/travelchina，2026-05-08）
+下载断网时要用的资料，在飞行模式测试。酒店路线和客票请保留云存储以外的副本。与同行者约好备用联系方式，以防日常使用的服务无法连接。
 
-- 安装：App Store / Google Play
-- 使用您的外国电话号码注册
-- 使用境外手机号注册微信时，可能需要已有微信用户扫码辅助验证。文中列出的条件包括账号已注册至少 6 个月、已使用微信支付至少 3 个月、近一个月未辅助其他账号注册，且账号状态正常。建议**出发前**根据应用提示完成验证，以免旅途中等待数天。
-- 绑定Visa或Mastercard：**我→服务→钱包→银行卡→添加银行卡**
-- 完成护照身份验证
+## 抵达前能准备好离线翻译或离线地图吗？
 
-参见[微信](/zh/apps/wechat/)和[手机支付](/zh/guides/mobile-payment/)。
+在谷歌翻译中查看所需语言对是否支持下载，联网时下载。苹果地图在 iOS 17 及以上版本可下载受支持区域的离线地图。请搜索具体目的地，确认有下载选项后再依赖该功能。
 
-**3． Amap (高德地图 / 高德地图)** — 谷歌地图在很大程度上被防火墙屏蔽，在中国导航不可靠。高德地图是路线导航、公交路线和叫车服务的标准替代品。
+[support.google.com](https://support.google.com/translate/answer/6142473?hl=en) · [support.apple.com](https://support.apple.com/en-us/105084)
 
-- 安装：在App Store / Google Play搜索“高德地图”或“高德地图”
-- 打开应用程序，切换到英语（设置 → 语言），然后确认地图加载您的家乡城市 - 这会在您在中国需要之前验证安装是否正常工作
+## 旅行提示：询问酒店 Wi-Fi
 
-参见[地图](/zh/apps/amap/)。
+向住宿方询问如何登录 Wi-Fi、前台能否协助注册，以及网络中断时如何联系服务商。趁还能上网时保存客服联系方式。
 
-**4．滴滴**——主要打车应用。在大多数城市，比出租车更便宜、更方便；提供英文用户界面。
+## 旅行提示：比较 Ubigi 七天 eSIM 套餐
 
-- 安装：App Store / Google Play。在Google Play上安装**中国滴滴**版本——全球版本在中国大陆无法正常使用。
-- 使用您的外国电话号码注册
-- 绑定支付方式（支付宝、微信支付或滴滴直接绑定境外银行卡）
-- 将应用程序设置为英语：设置 → 语言
-- **快捷方式：** 滴滴也可以作为支付宝内的小程序使用——如果支付宝已经设置，您可以直接从支付宝打车，无需单独的滴滴应用程序。
+2026 年 11 月 23 日核对时，Ubigi 的美元产品页列有一次性购买、24 美元的中国七天不限量数据 eSIM。购买前确认本人支付币种的价格、激活条件及高速流量公平使用条款。
 
-参见[滴滴](/zh/apps/didi/)。
+[Ubigi 中国七天套餐](https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-7-days/)
 
-**5． 12306（中国铁路）** — 购买高铁车票所需。外国人可以直接用护照号码预订。
+## 旅客常见问题
 
-- 安装：在App Store搜索“12306”。在中国境外的 Android 上，Google Play 版本的可用性可能有限 - 如果需要，请从 12306.cn 安装 APK，或通过英文网站[www.12306.cn](https://www.12306.cn)预订
-- 使用您的护照号码注册帐户
-- 在**我的→我的乘客**下添加乘客信息
-- 确认您可以搜索路线 — 尝试北京→上海搜索以验证帐户是否有效
-
-参见[12306](/zh/apps/12306/)。
-
-**6. VPN（2 个以上提供商）** — 如果您需要访问被阻止的服务（Google、Gmail、WhatsApp、Instagram、Facebook、YouTube、大多数西方新闻网站）。
-
-- **出发前准备：** 请在**入境前**下载并测试准备使用的 VPN。有些服务商的网站抵达后可能无法访问，届时下载或购买会有困难。
-- 安装您选择的 VPN（请参阅下面的[VPN 设置](#如何设置适用于中国的-vpn)以获取提供商建议）
-- 订阅计划并验证其在您所在国家/地区的连接
-- 保持应用程序更新 — 过时的 VPN 应用程序通常会在防火墙更新后停止工作
-- 注意：使用 VPN 进行支付应用程序（支付宝、微信支付）有时会触发欺诈检测。如果交易意外拒绝，则在完成付款时禁用 VPN。
-
-### 推荐应用程序
-
-**7.美团(美团)**——送餐、酒店预订、共享单车、本地娱乐一应俱全。
-
-- 安装：App Store / Google Play。国际版有部分英文支持；完整中文版有更多功能。
-- 使用您的外国电话号码注册。 “设置”中提供英文界面，但部分菜单仍为中文。
-
-参见[美团](/zh/apps/meituan/)。
-
-**8.银联“你好中国”**——2025年12月推出的专为外国游客设计的补充支付应用程序。接受国际 Visa、Mastercard 和银联卡。如果支付宝或微信支付失败，可用作备份，并包括主要城市的交通卡充值。
-
-- 安装：在App Store / Google Play搜索“你好中国”或“银联你好中国”
-- 注册并绑定卡。覆盖范围仍在扩大——将其视为备份，而不是主要的。
-
-### 翻译应用程序
-
-| 应用程序 | 无需 VPN 即可工作 | 注释 |
-|---|---|---|
-| **百度翻译** | ✅ 是的 | 最好的无 VPN 选项；包括相机/照片翻译；免费但广告较多 |
-| **微信翻译** | ✅ 是的 | 微信对话中点击翻译；还可以在微信扫描功能中通过摄像头翻译菜单 |
-| **谷歌翻译** | 需要VPN | 照片/相机模式有效且准确；需要VPN。抵达前离线下载语言包。 |
-| **深L** | ✅ 是的 | 适合欧洲语言；有限的中文用户体验 |
-| **微软翻译** | ✅ 是的 | 扎实的相机翻译；不太受欢迎但可靠 |
-
-**餐厅实用提示：** 二维码菜单在中国几乎已普及，并且只有中文。谷歌翻译相机模式（需要VPN）或百度翻译相机模式（不需要VPN）都适用于拍照和翻译菜单。百度速度较慢，但不需要VPN。
-
-### 额外的出发前检查清单
-
-- [ ] **下载离线地图**（Apple 地图或 Google 地图离线区域 — 供 VPN 关闭时参考）
-- [ ] **下载您需要的语言的谷歌翻译离线包**
-- [ ] **下载娱乐**（Netflix 节目、音乐）以供离线使用 - 假设 VPN 有时可能会失败
-- [ ] **下载百度翻译**作为免VPN翻译后备
-
-## 如何设置适用于中国的 VPN？
-
-### 为什么您需要 VPN
-
-如果没有 VPN，您将无法访问 Gmail、WhatsApp、Google 地图、YouTube 和大多数西方通信工具。对于许多游客来说，这些都是必不可少的。正常运行的 VPN 可以恢复对大多数被阻止服务的访问。
-
-### 抵达前安装
-
-VPN 提供商网站在中国被屏蔽。应用商店为中国帐户的用户删除了 VPN 应用。 **实际上在抵达后下载或设置VPN几乎是不可能的。** 在航班起飞前安装至少两个VPN应用程序并购买订阅。
-
-### 可靠的提供商（截至 2026 年中期）
-
-下面的大约每月费用是典型的长期计划费率，并随促销活动而变化 - 购买前请检查每个提供商的网站。排名反映了截至 2026 年中期以中国为中心的外籍人士和旅行者群体，并随着 GFW 的发展而变化；我们没有独立的中国测试，无法在 2026 年 10 月重新测试提供商的可靠性。
-
-| 提供者 | 中国议定书 | 大约。成本 | 可靠性 | 注释 |
-|---|---|---|---|---|
-| **阿斯特里尔** | 隐形VPN | ~$15–30/月 | 经常被中国外籍人士社区评为最可靠的；隐形协议 | 对抗 GFW 的长期记录；昂贵 |
-| **ExpressVPN** | 光路混淆 | ~$8–13/月 | 受到好评；光路协议；中国频繁更新 | 30 天退款保证；即使 VPN 关闭，应用内聊天也能正常工作 |
-| **冲浪鲨** | 无边界模式 | ~$2–5/月 | 报告褒贬不一； NoBorders 模式有帮助但不一致 | 预算选项；到达前启用 NoBorders |
-| **NordVPN** | 混淆的服务器 | ~$4–8/月 | 近年来在中国遇到重大困难；不建议作为主要 | 中国的深度包检查已经超过了NordVPN的混淆；仅保留作为备份。 |
-| **暗影袜** | SOCKS5代理 | 自托管/各不相同 | 非常高（自托管） | 高级用户的技术选项；比商业 VPN 更难阻止；不方便用户使用 |
-
-> 注意：仅依赖标准的、未混淆的协议（WireGuard、OpenVPN、IKEv2）的提供商在中国通常会失败；据报道，具有基于 TLS 混淆功能的提供商仍然可以正常工作。 GFW 检测不断改进，因此将任何提供商排名视为容易过期的。
-
-VPN 可靠性随着 GFW 的发展而迅速变化。没有提供商保证连接。在政治敏感时期（国庆、人大会议等）表现会下降。出发前务必安装 2 个以上提供商。
-
-**免费VPN很少起作用。** 免费VPN在中国经常失败——它们缺乏躲避GFW所需的混淆功能，并且通常会很快被封锁。绝大多数经验丰富的旅行者表示，只有经过中国测试的付费提供商才有机会。
-
-在旅行前立即查看以中国为重点的科技网站（例如 VPNmentor、Comparitech China 指南）的最新评论 — GFW 检测不断改进，提供商排名也发生变化。
-
-### 多VPN备份策略
-
-**订阅至少 2 个 VPN 提供商**（总计约 15-40 美元/月，具体取决于提供商）。这是经验丰富的中国旅行者提出的最重要的 VPN 推荐。
-
-- 如果其中一个 VPN 被阻止，请立即切换到备用 VPN。
-- 推荐组合：ExpressVPN + Astrill，或 ExpressVPN + Surfshark。
-- 多名旅行者报告说，单一 VPN 设置发生了灾难性的故障（几天没有西方互联网，无法下载替代方案，因为 VPN 网站也被阻止）。
-- 在政治敏感时期（10 月 1 日国庆日、党代表大会），即使是最好的 VPN 也会遇到困难——备份变得至关重要。
-
-### VPN 的可靠性如何？
-
-VPN 在中国的可靠性无法得到保证。 GFW 使用机器学习来检测和阻止 VPN 流量。在政治敏感日期（国庆节、党代会、重大纪念日）前后，联系会减弱。即使是可靠的 VPN 也会遇到中断的情况。安装两个提供程序并在其中一个失败时进行切换。
-
-**高峰时段降级：** VPN 速度通常在晚上 7 点至 10 点网络拥塞最严重时变得无法使用。在这些时间之外计划消耗大量数据的任务（视频通话、流媒体）。
-
-**电池消耗：** 持续维持 VPN 连接会显着消耗电池电量。携带移动电源。
-
-### 外国游客的法律地位
-
-**法律地位（重要）：** 美国国务院的中国旅行咨询警告称，使用VPN“在大多数情况下可能是非法的”，并可能导致您的设备被没收、罚款或拘留（travel.state.gov，中国旅行咨询）。 [英国 FCDO](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)指出 VPN 需要获得中国政府的许可。旅游和行业消息人士称，执法历来针对的是 VPN 提供商和分销商，而不是使用 VPN 进行个人通信的外国游客——我们没有发现官方证实这一点。旅客应了解法律风险并自行做出明智的决定。本维基仅提供信息 - 请咨询您所在国家/地区的官方旅行咨询。
-
-据我们所知，没有关于机场安检对抵达旅客的设备进行 VPN 应用程序检查的报道。这是缺乏报告而不是书面政策——该页面无论如何都没有权威来源——并且它并不能减少上述法律风险。
-
-### VPN 故障排除
-
-当您的 VPN 在中国停止工作时，请按顺序尝试以下步骤：
-
-1. **切换服务器位置**——尝试香港、日本、新加坡或美国服务器。
-2. **更改协议** — 循环使用 OpenVPN、Lightway (ExpressVPN)、IKEv2、L2TP。
-3. **强制关闭并重启**VPN应用程序。
-4. **清除浏览器缓存和cookie**-即使VPN处于活动状态，某些应用程序也会缓存块。尝试隐身/私人浏览模式。
-5. **重新启动设备**——有时网络堆栈需要完全重置。
-6. **联系 VPN 支持** — ExpressVPN 和 Astrill 提供 24/7 聊天。即使 VPN 本身已关闭，ExpressVPN 的应用内聊天也能正常工作。离线保存支持电子邮件地址作为备份。
-7. **切换到备用 VPN** — 如果主 VPN 失败超过 30 分钟，请激活第二个提供商。
-
-**常见的计时问题：** 昨天有效的VPN今天可能无法使用——GFW不断更新阻止列表。稍后再试；连接通常会在数小时内恢复。
-
-### 如果您忘记在中国之前安装 VPN
-
-这是一个困难的情况，因为 VPN 提供商网站本身被封锁。选项：
-
-1. **询问您的酒店** — 一些酒店会帮助客人在其设备上设置 VPN，或提供具有 VPN 访问权限的商务中心计算机。
-2. **使用已保存的镜像链接** — ExpressVPN 为订阅者提供特殊的中国镜像下载网址。如果您在抵达前将这些内容保存在笔记应用程序中，它们可能仍然有效。
-3. **等到香港或澳门**——GFW在那里不适用；您可以自由下载并配置VPN应用程序，然后返回大陆。
-4. **机场 WiFi** — 着陆后，机场 WiFi 可能允许初始 VPN 连接。在离开机场之前立即进行测试。
-5. **使用其他旅行者的设备**——作为最后的手段，从已经运行 VPN 的设备短暂访问 VPN 网站。
-
-**预防：** 将VPN设置指南保存为离线PDF。在笔记应用程序中保存镜像链接。通过电子邮件将 VPN 下载链接发送给您自己（可通过 Outlook/Yahoo 访问，无需 VPN）。
-
-## 国外的eSIM在没有VPN的情况下如何上网？
-
-外国 eSIM（Airalo、Holafly、Nomad eSIM、Ubigi）通过中国大陆以外的网关路由数据，因此被阻止的服务通常无需 VPN 即可运行 - 提供商声称有关路由，而不是独立审计，并且它仅适用于 eSIM 数据（酒店和公共 Wi-Fi 仍被过滤）。成本从小型固定数据包的几美元到 30 天无限套餐的大约 70-77 美元（2026 年 10 月 17 日检查）——当前每个提供商的定价表和比较位于[sim 卡](/zh/guides/sim-card/)中。
-
-**权衡：** eSIM 仅提供数据 - 没有中国电话号码（+86）。如果您需要 +86 号码进行应用程序注册或短信验证，则还需要本地实体 SIM 卡。请参阅[如何获取中国电话号码](/zh/guides/chinese-phone-number/)了解选项以及哪些应用程序实际上需要一个。
-
-对于停留数周且不需要本地号码的访客来说，eSIM 方法是最可靠的连接解决方案。
-
-### eSIM + VPN 组合
-
-以下所有三个提供商都通过国际漫游绕过 GFW — 没有一个*需要*VPN。 “内置 VPN”列指示提供商是否还捆绑 VPN 应用程序以增加冗余。
-
-| eSIM 提供商 | 内置VPN？ | 最适合 | 注释 |
-|---|---|---|---|
-| **浩飞** | 有（捆绑） | 想要零设置麻烦的旅行者 | 经常在旅行者社区推荐。无限数据。在晚上高峰时段，捆绑 VPN 可能比专用 VPN 慢——有些还带有备用 VPN。 |
-| **艾拉洛** | 否 | 经济型旅客对科技感到满意 | 受欢迎的预算选择。通过漫游无需任何 VPN 即可工作。目前的套餐定价维持在[SIM卡](/zh/guides/sim-card/)中。 |
-| **Nomad eSIM** | 否 | 灵活性、易用性和计划选择 | 灵活的固定数据和针对不同行程长度的无限计划。通过国际漫游无需单独的 VPN 即可工作，并支持热点/网络共享。其 7 天无限套餐是**25 美元**（4G/5G 下 2 GB/天，然后 1 Mbps；2026 年 10 月 17 日检查）。 Holafly 的中国无限套餐现在从 16 天开始，因此购买前请比较当前价格。 |
-
-选择哪一款取决于您关心的内容：用于冗余的捆绑 VPN (Holafly)、短固定数据包的常见预算选择 (Airalo)，或者固定数据和支持热点的无限选项 (Nomad eSIM)。这三者都将数据路由到大陆之外，因此选择取决于计划形状和价格，而不是防火墙访问。
-
-**旁路的工作原理：** Nomad eSIM、Airalo 或 Holafly 等提供商提供的外国旅行 eSIM 通过*国际漫游进行连接*，移动数据通过中国大陆以外的基础设施路由（退出点因提供商和计划而异） - 因此对于 GFW，您会显示为国际漫游用户。这使得 Google、WhatsApp 和社交媒体等服务无需单独的 VPN 即可保持访问。 Airalo 和 Nomad eSIM 等独立旅行 eSIM 就是以这种方式工作的，而一些提供商也可能捆绑单独的 VPN 服务。 Airalo 自己的文件证实其中国 eSIM“不需要 VPN”（来源：airalo.com，2026 年 10 月 17 日访问），而 Nomad 对其中国计划也做了同样的声明——“不需要外部 VPN”（nomadesim.com，2026 年 10 月 17 日访问）。请注意这会带来什么，不会带来什么：旁路是一种*路由*效果。它改变了**你的数据存在的位置**，而不是它的加密方式——你与网站的连接仍然通过普通的 HTTPS 运行，就像在家里一样。 Nomad 对自己的产品也表达了同样的观点，称 eSIM“不会像传统 VPN 那样加密数据”（nomadesim.com，访问时间：2026 年 10 月 17 日）。 VPN 的附加功能是隐藏**您从承载流量的网络连接到的**个站点； eSIM 本身并不能做到这一点。上述两个无 VPN 声明都是提供商声明，而不是独立的路由审核，一些旅行者仍然携带单独的 VPN 作为备份，以防漫游路由降级 - 不过请注意，Nomad 自己的帮助页面警告说，与 eSIM 一起运行第三方 VPN“可能会干扰其优化功能”，因此如果您的连接出现问题，请在假设 eSIM 出现故障之前尝试关闭 VPN。
-
-**VPN 数据开销：** 在有上限的数据套餐中，VPN 加密会增加大约 20-30% 的额外数据使用量。将这一点纳入您的数据计划选择中。
-
-**双卡策略：** 一些旅行者购买Holafly eSIM是为了数据+VPN的便利，再加上一张中国移动实体SIM卡（约10美元）用于中国电话号码（对某些本地服务有用；支付宝本身接受外国号码）。两全其美。
-
-## 快速参考：被阻止 → 替代方案
-
-| 被阻止 | 改用 | 需要VPN吗？ |
-|---|---|---|
-| 谷歌地图 | Amap (高德地图) | 否 |
-| 谷歌翻译 | 百度翻译/微信翻译 | 否 |
-| WhatsApp | 微信 | 否 |
-| 邮箱 | Outlook 或雅虎邮件 | 否（或 VPN） |
-| YouTube | VPN 或 Bilibili 提供中文内容 | 是的，适用于 YouTube |
-| 谷歌搜索 | VPN | 是的 |
-| Instagram / 推特 | VPN | 是的 |
-
-## 香港、澳门、台湾地区是否适用防火墙？
-
-GFW **不适用于**香港、澳门或台湾。所有标准国际服务在这些地区都可以正常运行，无需 VPN。
-
-## 另请参阅
-
-- [SIM卡](/zh/guides/sim-card/)——本地绕过GFW的国外eSIM选项；本地 SIM 卡选项
-- [手机支付](/zh/guides/mobile-payment/)——抵达前设置微信和支付宝
+- 在中国访问 Google、WhatsApp 和 Instagram 需要 VPN 吗？ — 取决于网络及具体套餐。旅行 eSIM 的漫游数据和酒店的本地 Wi-Fi 能访问的服务可能不同。 [平时使用的网络服务在中国也能访问吗？](#平时使用的网络服务在中国也能访问吗)
+- 游客去中国使用哪种 eSIM 比较合适？ — 按相同日期比较套餐，核对设备支持、热点共享、充值选项，以及是否需要通话和短信。 [某款 eSIM 能在我的手机上用吗？](#某款-esim-能在我的手机上用吗)
+- 2026 年哪些 VPN 还能在中国使用？ — 能否使用取决于网络和时间。 [平时使用的网络服务在中国也能访问吗？](#平时使用的网络服务在中国也能访问吗) · [旅行提示：为网络不稳定做准备](#旅行提示为网络不稳定做准备)
+- 到中国后还可以下载 VPN 吗？ — 请在出发前保存所需资料。 [旅行提示：为网络不稳定做准备](#旅行提示为网络不稳定做准备)
+- 游客在中国使用 VPN 合法吗？ — 请查看适用于本人情况的官方旅行提示及规定。服务商关于网络连通性的说法不能用来判断某种用途是否获准。 [平时使用的网络服务在中国也能访问吗？](#平时使用的网络服务在中国也能访问吗)

@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { isPublishedPage } from '../src/lib/content-locales.mjs';
 import {
   DEFAULT_LOCALE,
   LOCALES,
@@ -24,6 +25,14 @@ test('English is the default locale served from the root', () => {
   assert.equal(DEFAULT_LOCALE, 'en');
   assert.ok(LOCALES.includes('en'));
   assert.ok(LOCALES.includes('es'));
+});
+
+test('translation routes and language links require an audited review and sources', () => {
+  const page = { review: { status: 'audited' }, verified_against: ['https://example.org/source'] };
+  assert.equal(isPublishedPage(page), true);
+  for (const change of [{ status: 'draft' }, { review: {} }, { review: undefined }, { verified_against: [] }]) {
+    assert.equal(isPublishedPage({ ...page, ...change }), false);
+  }
 });
 
 test('localeOf infers locale from the path prefix', () => {

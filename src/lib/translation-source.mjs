@@ -5,7 +5,7 @@ import matter from 'gray-matter';
 // YAML should not invalidate all the work of reviewing the translation.
 export function translationSourceHash(raw) {
   const { data, content } = matter(raw);
-  const keys = ['title', 'description', 'faqs', 'last_verified', 'verified_against', 'related', 'status'];
+  const keys = ['title', 'description', 'faqs', 'reader_question_numbers', 'last_verified', 'verified_against', 'related', 'status'];
   const snapshot = keys.map((key) => data[key] ?? null);
   snapshot.push(content.trim().replaceAll('\r\n', '\n'));
   return createHash('sha256').update(JSON.stringify(snapshot)).digest('hex');

@@ -1,221 +1,144 @@
 ---
-title: 来华使用 eSIM 还是 SIM 卡？两种方案分别要花多少钱？
-description: Airalo、Holafly 和 Nomad 表示，其中国 eSIM 无需 VPN 即可绕开网络防火墙。Ubigi 的情况尚不明确。价格核对于 2026 年 10 月，文中也介绍带 +86 号码的 SIM 卡。
-lang: zh-CN
-source_en: guides/sim-card
-source_last_verified: 2026-10-08
-source_hash: 137fb2e51d601bd0424b5dc627075ca12febc314bc74c2ec68f5e6fc332505fb
-date: 2026-07-01
-last_verified: 2026-10-08
-sources:
-  - raw/12306-guide-for-foreign-business-visitors-2025.md
-  - raw_posts/2026-W18/travelchina.json
-  - raw/realchinaguide-esim-guide-2026.md
+title: 中国的 SIM 卡与 eSIM 服务
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://www.airalo.com/china-esim
-  - https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
-  - https://esimdb.com/china/airalo
-  - https://esim.holafly.com/esim-china/
-  - https://www.nomadesim.com/china-eSIM
-  - https://www.nomadesim.com/help-center/en/articles/9886332-stay-connected-in-china-with-nomad-esim
-  - https://www.nomadesim.com/help-center/en/articles/9886336-hotspot-tethering-on-nomad-esim
-  - https://cellulardata.ubigi.com/travel-to-china/internet-and-esim-data-plans-china/
-  - https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-7-days/
-  - https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-15-days/
-  - https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-unlimited-30-days/
-  - https://cellulardata.ubigi.com/blog/articles/best-esim-for-china-plans-prices-coverage/
-  - https://chinaguidelines.com/en/posts/sim
-  - https://www.trip.com/guide/phone/china-sim-card.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
   - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
-  - https://english.shanghai.gov.cn/en-MobileAndInternet/20231214/aa9cb3290ab84bbbbd60d0b74c27fdfb.html
-  - https://www.ant-intl.com/en/news/detail/?id=ant_group_mastercard_and_partners_extend_iternational_consumer_friendly_zones
-  - https://technode.com/2019/12/02/china-facial-recognition-sim-card/
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Mobilephone/20260813/cb62ccf29651428f995a92255cd3291a.html
+  - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/stepsim/202312/t20231219_3503994.html
+  - https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
+  - https://touch.shio.gov.cn/jsp/zfxw_detail_mobile.jsp?id=20240710225811831
+  - https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html
+  - https://www.nomadesim.com/china-eSIM
+  - https://esim.holafly.com/esim-china/
+sources: []
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/internet-connectivity.md
   - wiki/concepts/mini-programs.md
   - wiki/concepts/remote-work-china.md
 volatility: high
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 了解如何办理本地通信服务，以及怎样确认手机和运营商是否兼容。
 faqs:
-  - q: 如果我在中国使用外国 eSIM，是否需要 VPN？
-    a: 通常不会——但这是提供商的声明，而不是独立的路由审核。 Airalo、Holafly 和 Nomad 均表示其中国 eSIM 数据在中国大陆之外路由，因此 Google、WhatsApp 和 Instagram 无需单独的 VPN 即可处理 eSIM 数据（2026 年 10 月检查）。 Ubigi 自己的材料相互矛盾，所以在依赖它之前先询问 Ubigi。您仍然需要在中国酒店或机场 Wi-Fi 上使用 VPN，因为该网络有防火墙。
-  - q: 哪些 eSIM 卡最适合中国？
-    a: 没有单一的最佳选择。 Holafly 在中国移动销售无限制套餐，并表示其中包含 VPN； Airalo 在中国联通运营，销售无限数据包和固定数据包； Nomad eSIM 提供固定数据和无限流量套餐以及热点共享； Ubigi 在 2026 年 10 月推出了最便宜的 7 天无限套餐（24 美元）和便宜的 3 GB 套餐（7 美元），但其无 VPN 状态尚不清楚。 Airalo、Holafly 和 Nomad 表示，他们的 eSIM 无需单独的 VPN 即可工作 - 将其视为提供商的声明，而不是经过审计的事实。有关数据大小的信息，请参阅下面的数据使用说明。
-  - q: 在抵达中国之前我应该​​购买多少 eSIM 数据流量？
-    a: 作为一个粗略的起点，计划每 10 天大约 5 GB 的数据——这个数字是一位旅行者报告的大量使用地图的数据，而不是保证的平均值——如果您希望上传照片、流媒体视频或连续导航，请选择无限制的计划而不是固定的上限。预先下载您所在城市的离线 Google 地图可以节省大量数据。在出发前通过二维码安装 eSIM，并仅在着陆后打开数据，因为有效期时钟从首次连接时开始。
-  - q: 我需要中国电话号码吗？
-    a: 大多数短期旅行者不这样做。支付宝、微信支付和滴滴接受外国号码，预订火车票（12306或Trip.com）可以使用电子邮件注册，蚂蚁集团表示，游客无需中国大陆电话号码也可以使用支付宝。 +86 号码主要有助于美团、大众点评或高德地图等一些本地生活应用程序的使用，而外国号码在这些应用程序中的使用效果不一致——仅当您需要其中之一时才另外购买实体 SIM 卡。
+  - q: 在哪里可以办理本地 SIM 卡？
+    a: 携带护照或外国人永久居留身份证前往中国移动、中国电信或中国联通等运营商的营业厅。询问所选套餐的流量、通话分钟数和所需材料。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+    fact_number: 5
+  - q: 某款 eSIM 能在我的手机上用吗？
+    a: 商务部指引指出，部分运营商提供 eSIM 服务。购买前将手机的确切型号、购买地区和旅行日期告知运营商，确认能开通哪种套餐。漫游和所需服务的可用性也请向运营商核实。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+    fact_number: 6
+  - q: 如何查中国内地 SIM 卡的余额？
+    a: 中国移动用户发送 YE 到 10086，中国联通用户发送 102 到 10010，中国电信用户发送 102 到 10001。电话客服依次为 10086、10010 和 10000。
+    sources:
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
+    fact_number: 7
+  - q: 如何给中国内地 SIM 卡充值？
+    a: 北京指南列有运营商营业厅、官方应用和客服热线。微信、支付宝也提供话费充值。下单时核对运营商、号码、金额和可用支付方式。绑定的境外银行卡可能不支持某笔充值；失败时请换用运营商支持的渠道。
+    sources:
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
+    fact_number: 8
+    checked_at: 2026-11-23
+  - q: 可以网上办 SIM 卡，还是需要去门店？
+    a: 取决于运营商和城市。上海指南介绍了持护照去运营商门店办理的方式；所举的 Nihao Mobile 示例支持网上订购，激活需护照、入境材料和自拍视频。北京另列有网上预约、到首都或大兴机场取卡的方式。请按所选产品的说明办理。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Mobilephone/20260813/cb62ccf29651428f995a92255cd3291a.html
+      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/stepsim/202312/t20231219_3503994.html
+    fact_number: 9
+  - q: 在中国使用境外 eSIM，还需要 VPN 吗？
+    a: 取决于套餐和连接方式。Airalo 表示，其覆盖中国大陆的中国、亚洲区域和全球套餐会将移动数据路由至境外，用该 eSIM 的蜂窝数据时，可无须另用 VPN 访问 Google 和 WhatsApp。切换网络后请核实本人服务商和套餐的情况。
+    sources:
+      - https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
+    fact_number: 1
+    checked_at: 2026-11-20
+category: guide
+reader_question_numbers:
+  哪些 eSIM 适合在中国用？: 2
+  来中国前应购买多少 eSIM 流量？: 3
+  我需要中国手机号吗？: 4
+lang: zh-CN
+source_en: guides/sim-card
+source_hash: 86991d06deea0f84b335e714f602da1a483166c2390697f88006e412c08fec3e
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客在中国使用 SIM 卡和 eSIM
+# 中国的 SIM 卡与 eSIM 服务
 
-外国游客在中国大陆有三种连接选项，每种选项都有不同的设置、成本和防火墙影响。
+## 在哪里可以办理本地 SIM 卡？
 
-## 我应该购买中国的 eSIM 还是 SIM 卡？
+携带护照或外国人永久居留身份证前往中国移动、中国电信或中国联通等运营商的营业厅。询问所选套餐的流量、通话分钟数和所需材料。
 
-| 选项 | 最适合 | 防火墙绕过 | 设置时间 |
-|---|---|---|---|
-| **国外旅行eSIM**（Airalo、Holafly、Nomad eSIM、Ubigi） | 行程≤30天；不需要 +86 电话号码并希望零 VPN 麻烦的访客 | ✅ 通常 — Airalo、Holafly 和 Nomad 会声明其在中国大陆以外的数据路由，因此 Google/YouTube/Gmail/WhatsApp 无需单独的 VPN 即可运行（2026 年 10 月检查）； Ubigi自己的材料是矛盾的（见下文） | 约 2 分钟（二维码安装） |
-| **本地实体SIM卡** | 停留时间较长；任何想要从本地生活应用程序获得 +86 号码短信代码的人 | ❌ 否——中文网络流量；需要为被阻止的网站使用单独的 VPN | 亲自前往柜台（护照+面部扫描） |
-| **国际漫游** | 短期住宿，成本比便利更重要 | 通常是的，如果您的运营商通过您的家庭网络将漫游数据路由回 - 请与您的运营商确认 | 无 |
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/)
 
-关于漫游，中国 SIM 卡指南指出，“如果您的漫游使用本国路由，通常可以正常工作；如果您的流量通过中国本地网络路由，则可能仍会被防火墙阻止”——而且漫游通常很昂贵（chinaguidelines.com，查看于 2026 年 10 月 08 日）。
+## 某款 eSIM 能在我的手机上用吗？
 
-对于大多数短途旅行来说，中国电话号码的重要性并不如您想象的那么大。该指南还提到了核心旅行需求——“支付、叫车、公共交通、酒店预订和高铁票通常不需要中国电话号码”：支付宝、微信支付和滴滴接受国际号码，12306/携程网可以使用电子邮件注册。 +86 号码仍然有用的是一些本地生活应用程序（美团、大众点评、高德地图等），这些应用程序对外国号码的支持“不一致”。请参阅[我们获取中国电话号码的完整指南](/zh/guides/chinese-phone-number/)哪些服务实际上需要一个电话号码以及如何获取+86号码。
+商务部指引指出，部分运营商提供 eSIM 服务。购买前将手机的确切型号、购买地区和旅行日期告知运营商，确认能开通哪种套餐。漫游和所需服务的可用性也请向运营商核实。
 
-## 我应该在中国购买哪种 eSIM 卡，价格是多少？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/)
 
-> **注：** 面向中国销售的四大国外旅行 eSIM 卡中的三个在其自己的材料中声明数据在中国大陆境外路由，因此被阻止的网站可以使用**没有单独的 VPN**（检查于 2026 年 10 月 08 日）。 Airalo 的帮助中心：“不需要 VPN”； “您的流量通过中国大陆以外的安全网关路由”。 Nomad：“不需要外部 VPN”。 Holafly 的中国页面：“无需安装额外的 VPN”即可使用 WhatsApp、Google 和 Instagram，并且还表示该计划中包含 VPN。 **Ubigi 不清楚：** 其中国计划页面不再提及任何有关 VPN 或防火墙的信息，其自己的中国博客文章（2026 年 7 月）均表示 Ubigi“通过中国大陆以外的网络”路由数据，因此您“可以在没有 VPN 的情况下访问”Google 和 WhatsApp，更进一步，“eSIM ……不会绕过防火墙”和“您将需要 VPN”。在依赖 Ubigi 之前先询问一下它。这些是提供商自己的声明，而不是独立的路由审计，而且波动性很大——购买前请确认提供商当前的中国页面。该绕过仅适用于 eSIM 数据——中国酒店/机场 Wi-Fi 仍受防火墙保护。
+## 如何查中国内地 SIM 卡的余额？
 
-价格很接近，四者的区别在于规划形状和网络，而不是价格。对于 7 天的旅行，无限制计划 **$24–$27.50**（Ubigi $24、Nomad $25、Airalo $27、Holafly $27.50）。入门级固定数据包起价为 **$4**，容量为 1 GB，期限为 3-7 天，具体取决于提供商（Holafly 只销售无限套餐）。 “无限”并不是在任何地方都不受限制：Airalo 每天前 3 GB 提供全速，然后是 1 Mbps； Ubigi 每天全速提供 5 GB，然后是 2 Mbps； Holafly 表示，运营商可能会实施长达一天的合理使用减速。 Nomad 的中国页面描述了每日高速津贴，以及每日计划的 512 kbps；检查计划详细信息以了解其无限条款。阶梯移动——购买前检查提供商当前的中国页面。
+中国移动用户发送 YE 到 10086，中国联通用户发送 102 到 10010，中国电信用户发送 102 到 10001。电话客服依次为 10086、10010 和 10000。
 
-| 提供者 | 使用网络 | 示例计划 | 覆盖范围 |
-|---|---|---|---|
-| **艾拉洛** | 中国联通 | 无限数据套餐：3天 **$11.50**； 5天 **$19**； 7天 **$27**； 10天 **$35**; 15天 **$49**； 30 天 **$69**（每天前 3 GB 全速，然后 1 Mbps）。还出售固定数据套餐：1 GB / 3d **$4**； 5GB/30天**15.50美元**； 20GB/30天 **$39–40**； 50 GB / 30 天 **$49–59**（价格因套餐而异，根据 esimdb.com）。 | 大陆;亚洲和全球区域计划也涵盖中国 |
-| **浩飞** | 中国移动 (CMCC) | 仅限无限：3天 **$11.90**； 5天 **$20.50**； 7天 **$27.50**； 10天 **$37.50**; 15天 **$51.50**; 30天 **$76.50**（热点共享1GB/天） | 仅限大陆 - 不含香港或台湾 |
-| **Nomad eSIM** | 中国联通/中国电信 | 无限：3d **$12**； 5天 **$18**； 7天 **$25**； 10天 **$33**。固定数据：1GB/7d **$4**； 3GB/30天**9美元**； 5GB/30天**13.50美元**； 10GB/30天**17美元**； 20 GB / 30天 **$25**（均显示为促销价，通常为$22和$30）； 50 GB / 45 天**35 美元**。支持热点/网络共享。 | 内地 |
-| **乌比吉** | 中国电信 | 无限制：7天 **$24**； 15天 **$48**; 30 天**69 美元**（每天全速 5 GB，然后 2 Mbps）。固定数据：1GB/7d **$4**； 3GB/30天**7美元**； 10GB/7天**14美元**； 25GB/30天**33美元** | 内地；亚洲地区计划也已售出 |
+[english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html)
 
-> **以上四项套餐于 2026 年 10 月 8 日核验**，来源为 airalo.com、esimdb.com、esim.holafly.com、nomadesim.com 和 cellulardata.ubigi.com。与 8 月 18 日和 21 日的记录相比，Holafly 上调了 10、15 和 30 天套餐价格，原价分别为 36.50、50.50 和 73.90 美元。Ubigi 新增**24 美元的 7 天不限量套餐**（8 月 21 日尚无此项），不限量套餐的全速流量为**每天**5 GB，其页面列出的网络为**中国电信**，此前本站记录为中国移动或中国联通。Airalo 与 Nomad 价格未变。Holafly 表示合理使用限速最多持续一天；来源页未能证实此前提到的每月约 90 GB。
+## 如何给中国内地 SIM 卡充值？
 
-**如何激活。** 出发前通过二维码安装eSIM。该计划通常在 eSIM 首次连接到中国大陆的网络时开始（Holafly、Nomad 和 Ubigi 均如此），并且您可能需要为 eSIM 线路打开数据漫游。 Nomad 计划必须在购买后 60 天内激活，否则会自动启动；未激活的 Ubigi 计划将在 6 个月后过期。您的手机必须支持 eSIM 且已解锁运营商（iPhone XS 或较新的 Pixel / Galaxy 旗舰机 - 请在提供商的兼容性列表中检查您的具体型号）。
+北京指南列有运营商营业厅、官方应用和客服热线。微信、支付宝也提供话费充值。下单时核对运营商、号码、金额和可用支付方式。绑定的境外银行卡可能不支持某笔充值；失败时请换用运营商支持的渠道。
 
-**权衡。** 外国 eSIM 只提供数据 — 没有 +86 电话号码。如果您需要的本地应用程序坚持需要一个，请另外获取一张物理 SIM 卡。
+[english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html)
 
-### Airalo 与 Holafly：详细比较（Reddit 共识，2026）
+## 可以网上办 SIM 卡，还是需要去门店？
 
-基于对 200 多份 Reddit 旅行者报告的分析（来源：realchinaguide.com，2026-06）；从提供商页面更新的价格和网络：
+取决于运营商和城市。上海指南介绍了持护照去运营商门店办理的方式；所举的 Nihao Mobile 示例支持网上订购，激活需护照、入境材料和自拍视频。北京另列有网上预约、到首都或大兴机场取卡的方式。请按所选产品的说明办理。
 
-| 因素 | 艾拉洛 | 霍拉夫莱 |
-|---|---|---|
-| **数据** | 无限计划，加上固定数据选项（1–50 GB） | 仅无限制（1 GB/天热点） |
-| **GFW绕过** | 内置 — Airalo 规定数据路由通过中国大陆以外的网关，无需单独的 VPN | 内置 — Holafly 表示不需要额外的 VPN，并表示已包含 VPN |
-| **网络** | 中国联通（城市较强） | 中国移动（农村/偏远地区实力较强） |
-| **价格（7天无限次）** | **$27**（2026年10月） | **$27.50**（2026 年 10 月） |
-| **最适合** | 想要联通覆盖或更便宜的短期固定数据计划的旅行者 | 大多数旅行者、大量数据用户、简单追求者 |
-| **支持** | 好 | 良好，对激活问题反应灵敏 |
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Mobilephone/20260813/cb62ccf29651428f995a92255cd3291a.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/stepsim/202312/t20231219_3503994.html)
 
-**Reddit 评价：** 两者都绕过防火墙，无需单独的 VPN。 Holafly 和 Airalo 的 7 天无限套餐价格接近；根据首选基础网络（联通与中国移动）以及您是否想要更便宜的短固定数据选项（Airalo）进行选择。
+## 旅行提示：选择流量、通话和短信服务
 
-### GFW 绕过和 VPN 备份
+确认具体套餐是否包含本地号码、来电、短信和热点共享。与现有套餐的漫游方案比较，包括如何接收银行验证消息。将运营商激活说明和客服信息离线保存。
 
-- **内置旁路**：Airalo、Holafly 和 Nomad eSIM 声明其数据通过中国大陆以外的网关路由，因此 Google / WhatsApp / Instagram 可以使用 eSIM 数据，无需单独的 VPN（2026 年 10 月检查）； Ubigi 的陈述是矛盾的（见上面的注释）。一些旅客反映晚上网速较慢，因此需要配备备用 VPN，或者使用仍受防火墙保护的中国酒店/机场 Wi-Fi。 Nomad 警告称，在其 eSIM 之上运行的第三方 VPN“可能会干扰其优化功能”。
-- **VPN 数据开销**（仅当您在顶部运行 VPN 时）：旅行者指南估计 VPN 加密会增加大约 20-30% 的额外数据使用量。将其纳入任何固定数据计划中。
-- **如果行程依赖 VPN**，请**在来华前**安装并试用。入境后可能无法打开服务商网站或找到应用商店下载入口。使用经境外网关传输流量的旅行 eSIM 时，其移动数据连接通常不受这一问题影响。
+## 旅行提示：确认激活和充值方式
 
-### 激活时间和第一小时检查清单
+安装旅行 eSIM 前，核实何时触发激活、何时到期。选择准备用于移动数据的 SIM 卡，趁还能联系客服时测试。购买不限量套餐前，问清能否充值及是否限速。
 
-1. **出发前1-2天**：购买eSIM并扫描二维码安装配置文件。暂时不要打开它。
-2. **落地时**：启用eSIM数据连接（以及该线路的数据漫游）。有效性时钟在第一次连接时启动。
-3. **在机场（有WiFi作为后备）**：
-   - 在 eSIM 数据上测试 WhatsApp / Google / Instagram，以确认内置 GFW 绕过功能有效。
-   - 如果您携带备用 VPN，请将其打开并确认其连接。
-   - 如果出现问题，请在机场 WiFi 仍然可用时进行故障排除。
+## 旅行提示：按实际流量选套餐
 
-### 固定数据计划的数据使用提示
+估算看视频、上传照片或给电脑开热点的频率。比较速度和追加流量条款，查询余额并保存客服联系方式。
 
-- **出发前下载计划城市的离线地图**——节省大量数据。
-- 导航、翻译应用程序和 VPN 是最大的数据消耗者。一名旅行者在 10 天内大量使用 Google 地图，消耗了 5 GB 的内存。
-- 预算示例：Airalo 5 GB 套餐（约 15 美元）+ 预下载的离线地图可覆盖两周的轻度到中度使用，无需单独的 VPN。
-- 如果您打算上传照片、流式传输视频或连续使用导航，请考虑使用无限制计划。
+## 在中国使用境外 eSIM，还需要 VPN 吗？
 
-### 双 SIM 卡策略（适用于需要 +86 号码的旅行者）
+取决于套餐和连接方式。Airalo 表示，其覆盖中国大陆的中国、亚洲区域和全球套餐会将移动数据路由至境外，用该 eSIM 的蜂窝数据时，可无须另用 VPN 访问 Google 和 WhatsApp。切换网络后请核实本人服务商和套餐的情况。
 
-对于同时需要不受限制的互联网和 +86 电话号码的旅客：
+[Airalo](https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP)
 
-1. **插槽1（eSIM）**：国外旅行eSIM（例如Holafly或Airalo），用于数据+GFW旁路。
-2. **插槽 2（物理 SIM 卡）**：+86 号码的本地 SIM 卡 — 用于来自本地生活方式应用程序的 SMS 代码，其中外国号码工作不一致。 **不需要**注册支付宝：支付宝接受外国手机号码，蚂蚁集团表示，绑定国际卡的游客可以“无需中国大陆银行账户或电话号码”使用支付宝（蚂蚁国际，2024）。机场柜台和网上的旅游 SIM 套餐价格约为 12 至 17 美元，为期 7 至 10 天（请参阅下表）。
+## 旅行提示：按自己的行程比较两款套餐
 
-这提供了“两全其美”——完整的西方应用程序访问权限以及需要访问权限的应用程序的本地号码。
+对照相同旅行日期、流量、热点条款，以及能否接收所需电话或短信。记录比价日期和准确的套餐名称；看似相近的套餐可能有不同条件。
 
-## 如何获得中国本地SIM卡？
+## 旅行提示：核实机场 SIM 卡促销
 
-### 三大国有运营商
+上海 2024 年 7 月的一篇报道介绍了中国移动浦东机场二号航站楼柜台首日 3 GB 的优惠，并列有另外定价的短期 SIM 卡。这是当时的例子。出行时，请向运营商确认在售游客套餐、流量有效期、是否含号码及用完后如何处理。天津市通信管理局指引旅客携护照前往运营商自营柜台，并查询运营商公布的资费。
 
-中国的移动市场由三大国有运营商瓜分。对于短期游客来说，没有一个比其他的要好得多——除非您有特定的需求，否则可以根据商店的邻近程度进行选择。
+[上海关于浦东机场套餐的报道](https://touch.shio.gov.cn/jsp/zfxw_detail_mobile.jsp?id=20240710225811831) · [天津市通信管理局 SIM 卡办理指南](https://tjca.miit.gov.cn/bsfw/bszn/art/2026/art_4cdc69ee883e409990033d44b49e0fab.html)
 
-| 承运人 | 优势 | 客户热线 |
-|---|---|---|
-| 中国移动 (CMCC) | 最广泛的农村/内陆覆盖范围 | 10086 |
-| 中国联通 | 通常是外国游客最简单的选择；城市稳定； Airalo 的 eSIM 网络 | 10010 |
-| 中国电信 | 通常物有所值；适合华南地区 | 10000 |
+## 旅行提示：比较 Nomad、Holafly 及其他中国旅行 eSIM
 
-（热线电话号码参见北京和上海市政府指南；在上海，它们以 021- 前缀列出。运营商强度参见 chinaguidelines.com，于 2026 年 10 月 8 日检查。政府指南均未说明营业时间或英文菜单选项。）
+Nomad 和 Holafly 都列有中国旅行 eSIM。按本人日期，将其现行套餐页面与 Ubigi 或本地运营商作比较。核实设备兼容性、何时开始计时、天数、流量、热点限制、号码和短信支持，以及超过公平使用门槛后的处理方式。断开 Wi-Fi 前保存安装和客服说明。
 
-### 免费旅游SIM卡促销（中国移动）
+[Nomad 中国套餐](https://www.nomadesim.com/china-eSIM) · [Holafly 中国套餐](https://esim.holafly.com/esim-china/)
 
-据旅行者报道（2026年，来自本页消息来源），中国移动在旅游区的大型旗舰店向外国游客免费提供SIM卡（4张卡，每张10GB，总计40GB）——登记时需要护照。这些 SIM 卡在防火墙后面运行（不包括 VPN），但提供 +86 号码。 **此促销活动是用户报告的，未经中国移动官方渠道独立验证（2026年10月未重新检查）**-将其视为未经确认，请在旗舰店询问，并预计可用性会因城市和商店而异。
+## 旅客常见问题
 
-### 哪里购买
-
-| 频道 | 成本 | 注释 |
-|---|---|---|
-| **机场承运柜台**（北京首都、上海浦东、广州白云等） | 通常高于城市商店 | 抵达方便；计划以游客为导向 |
-| **在线，机场或商店提货**（例如Trip.com，你好手机） | 类似于 机场套餐 | 让您在飞行前比较计划；取车时仍需亲自出示护照 |
-| **开利城市旗舰店** | 最低 | 更多计划选择；更适合长期住宿——参观大型官方运营商商店而不是小型手机商店 |
-
-chinaguidelines.com 和 Trip.com 都将机场计划描述为比城市商店或在线选项更贵（查看于 2026 年 10 月 08 日）。
-
-### 所需文件
-
-- **您的护照原件**-检查的每个来源都需要它。 Trip.com：“所有购买中国SIM卡都需要有效护照……这是中国法律，没有例外。”
-- **您的签证——根据Trip.com，针对运营商商店SIM卡。** Trip.com对SIM卡类型的比较显示，本地实体SIM卡“需要护照+签证才能注册；仅在运营商商店”，而其针对机场和在线旅游SIM卡的提示仅提到护照。上海市政府指南和chinaguidelines.com仅列出了护照。为了安全起见，请携带您的护照和签证（或入境印章）。
-- 有些商店可能还会要求提供当地地址（您的酒店可以使用）；所检查的来源均未将此列为要求。
-
-### 实名注册
-
-每一张中国SIM卡都必须注册买家的真实身份。在柜台您将：
-
-1. 扫描您的护照。
-2. 根据工信部的规定，自 2019 年 12 月 1 日起运营商申请新号码时需要拍摄一张实时脸部照片并与您的身份证件进行匹配（动点科技，2019-12-02）。
-3. 签署客户协议（通常为中文）。
-
-登记由本人亲自完成。您还可以在线订购：上海市指南指出，“可以通过你好移动在线办理三大移动公司的SIM卡”，该公司提供英语服务、在线订购和送货服务，携程网还在线销售游客SIM卡以供机场取货。无论哪种方式，chinaguidelines.com 指出“您仍然需要亲自出示护照进行实名登记和领取 SIM 卡”。
-
-### 典型的旅游套餐（机场/在线）
-
-| 有效性 | 典型封装 | 大概价格 |
-|---|---|---|
-| 7–10 天 | 20–35 GB 数据 + 100–150 分钟通话 | 12-17 美元（约 85-120 元） |
-| 15天 | 30–50 GB 数据 + 200 分钟通话 | 17-21 美元（约 125-150 元） |
-| 30天 | 50–80 GB 数据 + 300 分钟通话 | 27-35 美元（约 195-250 元） |
-
-（根据 chinaguidelines.com，2026 年 10 月 8 日查看：这些“主要反映目前在机场柜台和在线平台上可见的旅游套餐。城市航空公司商店通常有更便宜的选择，特别是对于停留时间较长的人来说。”）
-
-留意您的余额：据报道，当余额用完时，预付费号码通常会停止工作，直到您充值为止。
-
-### 充值和余额
-
-- 运营商APP（移动/联通/电信官方APP）
-- 支付宝或微信→*手机充值*（绑定银行卡即可；参见[手机支付](/zh/guides/mobile-payment/)）
-- 运营商商店的自助支付终端
-- 运营商商店柜台
-- 通过短信查询余额：发送“YE”至10086（中国移动）、“102”至10010（中国联通）或“102”至10001（中国电信）——根据北京市指南
-
-## 为什么我的 eSIM 或 SIM 卡在中国无法使用？
-
-| 症状 | 可能的原因 | 修复 |
-|---|---|---|
-| 柜台登记被拒绝 | 护照或入境身份问题 | 询问商店缺少什么；尝试大型官方运营商商店 |
-| 短信验证码未到达 | 运营商对海外中继短信的反垃圾邮件过滤器或漫游网关问题 | 通过其他运营商短暂接收，或使用中国朋友的号码 |
-| 数据有效，但 Google/YouTube 无效 | 意料之中——中国SIM卡穿越防火墙 | 使用 VPN，或并行运行外国 eSIM |
-| 已安装 eSIM 但在中国没有数据 | eSIM 线路的数据漫游已关闭，或者未选择 eSIM 用于移动数据 | 选择数据eSIM并为其开启数据漫游；如果仍然失败，请联系提供商支持 |
-| 数月未使用后号码停止工作 | 据报道，长期休眠的预付费号码通常会被回收 | 保持余额充值；否则下次访问时预计会有新号码 |
-
-## 我在香港、澳门或台湾需要不同的 SIM 卡吗？
-
-如果没有单独的漫游附加服务，中国大陆的 SIM 卡**无法在香港、澳门或台湾使用**——尽管有“中国”品牌，但这些司法管辖区是不同的。 Holafly 表示，其中国 eSIM 仅适用于中国大陆。过境旅客应计划单独的连接（专用的香港 SIM 卡、漫游包或亚洲区域 eSIM 卡，例如 Airalo 或 Ubigi）。
-
-## 我的 SIM 或 eSIM 会绕过防火墙吗？
-
-中国 SIM 卡为您提供中国网络互联网，这会阻止大多数非中国服务：
-
-- Google（搜索、Gmail、YouTube、地图、云端硬盘）
-- 元（Facebook、Instagram、WhatsApp、Threads）
-- X / Twitter、TikTok、Reddit 全球版
-- 大多数非中文新闻网站
-
-使用中国大陆 SIM 卡访问这些服务通常需要 VPN。如果计划使用，应**在入境前**装好，因为抵达后可能无法访问服务商网站或应用商店中的下载页。通过境外网关传输数据的旅行 eSIM 则采用不同的网络路径。
-
-另请参阅：[互联网连接](/zh/guides/internet-connectivity/)，了解防火墙、VPN 选项以及无需 VPN 即可运行的应用程序的完整详细信息。
+- 哪些 eSIM 适合在中国用？ — 按相同日期比较套餐，核对设备支持、热点共享、充值选项，以及是否需要通话和短信。 [某款 eSIM 能在我的手机上用吗？](#某款-esim-能在我的手机上用吗) · [旅行提示：选择流量、通话和短信服务](#旅行提示选择流量通话和短信服务)
+- 来中国前应购买多少 eSIM 流量？ — 按本人用量估算，比较套餐流量、限速和追加流量的条件。 [旅行提示：选择流量、通话和短信服务](#旅行提示选择流量通话和短信服务)
+- 我需要中国手机号吗？ — 仅含数据的套餐可能已足够导航和发消息。如所需服务依赖通话或短信，就可能要选其他套餐。请按计划使用的预订渠道核实。 [在哪里可以办理本地 SIM 卡？](#在哪里可以办理本地-sim-卡) · [旅行提示：选择流量、通话和短信服务](#旅行提示选择流量通话和短信服务)

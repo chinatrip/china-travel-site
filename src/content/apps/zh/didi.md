@@ -1,93 +1,175 @@
 ---
-title: 境外旅客如何在中国用滴滴打车（2026）
-description: 滴滴是中国的网约车应用，类似 Uber。用境外号码注册，通过支付宝或微信付款，并用中文地址或地图定位设置目的地。
-lang: zh-CN
-source_en: apps/didi
-source_last_verified: 2026-06-09
-source_hash: ecce5f5fe55fbf8a808cb57b79b216591cb5d95ffd718721719261fa41a154a4
-date: 2026-04-30
-last_verified: 2026-06-09
-sources:
-  - raw/12306-guide-for-foreign-business-visitors-2025.md
-  - raw/reddit-pain-points-research-2026.md
-  - raw/realchinaguide-transport-guide-2026.md
+title: 用滴滴出行叫车
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://www.didiglobal.com
-  - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://travel.gc.ca/destinations/china
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html
+  - https://kolkata.china-consulate.gov.cn/eng/zlgxw/202404/t20240411_11280092.htm
+  - https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054
+  - https://play.google.com/store/apps/details?id=com.sdu.didi.psnger
+  - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260802/f314cad958d4426f832031a1c87fe1e9.html
+sources: []
 related:
   - wiki/concepts/transportation.md
   - wiki/concepts/mobile-payment.md
   - wiki/entities/alipay.md
   - wiki/entities/amap.md
 volatility: medium
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 了解叫车渠道，确认上车点并准备好目的地的中文名称或地址。
 faqs:
-  - q: 外国人在中国可以用滴滴吗？
-    a: 是的。滴滴是中国最大的网约车平台，覆盖绝大多数城市，是外国游客的默认选择。有两种方法。首先，安装应用程序并使用您的外国手机号码注册 - 设置中提供英文用户界面。在Google Play上搜索“滴滴出行App”（中国版），因为全球滴滴出行App在中国大陆无法正常使用；如有疑问，请在出发前安装。其次，完全跳过单独的应用程序：滴滴在支付宝（点击主屏幕上的滴滴图标）或微信（搜索滴滴出行）内作为小程序运行——如果您已经设置了支付宝或手机存储空间有限，这很有用。支付时，可链接支付宝或微信支付，或直接在App中绑定国外Visa/Mastercard卡；截至 2026 年，这三个标准都已被可靠接受。
-  - q: 我如何支付滴滴费用？
-    a: 截至 2026 年，三种选项可以可靠运行：支付宝、微信支付或直接在应用程序中绑定的外国 Visa/Mastercard（我→钱包→添加卡）。对于大多数游客来说，支付宝是最简单的方法——首先进行设置，然后将其链接到滴滴，或者简单地将滴滴作为支付宝应用程序内的小程序运行，这样游乐设施就会通过您现有的设置。价格是在预订时预先显示的，因此无需与司机讨价还价。作为基准，典型的城市乘车费用约为 10-30 元，大约是同等距离地铁票价的 10-15 倍，因此，合理的模式是大多数白天出行乘坐地铁，深夜乘坐滴滴出行（24/7 运行，而地铁晚上 11:30 左右关门）、机场、行李、雨天以及 3 人以上团体，其中分摊票价使其具有竞争力。
-  - q: 如果我不会说中文，如何告诉滴滴司机要去哪里？
-    a: 您可以在匹配司机之前在应用程序中设置目的地，因此几乎不需要说中文——司机只需很少的沟通即可跟随 GPS。输入中文酒店名称或地址（从高德地图或您的预订确认信中复制），或直接在应用内地图上放置图钉。假设司机不会说英语：用中文预先写好您的目的地，如果您需要发消息或打电话，请使用应用内翻译功能。价格是预先显示的，因此在骑行过程中也无需协商。如果您到达新的地方并且手边没有中文地址，那么在叫车之前从预订确认信中复制该地址是最可靠的方法。
-  - q: 如果滴滴司机找不到我怎么办？
-    a: 通常问题在于接载点：滴滴无法随心所欲地接你——应用程序会指定一个特定的接载点，该点可能距离你所站的地方步行 5 分钟，司机不会等待太久，所以在车到达之前步行到指定的点。在机场和高铁站，按照应用内的引导前往指定的滴滴接送区域，而不是在一般到达出口等待。如果仍然无法连接，请使用应用内翻译器与司机进行通信。另外，司机取消预订在高峰时段很常见，因为司机对目的地很挑剔——立即重新预订，如果这种情况反复发生，请尝试不同的车型（例如从 Express 切换到出租车）或步行到更繁忙的接送地点。当滴滴繁忙时，高德地图会聚合多种网约车服务并作为后备。
+  - q: 可以怎样叫车？
+    a: 商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 5
+  - q: 怎样向司机说清目的地？
+    a: 加拿大旅行提示建议携带用中文写下的目的地、酒店名称和地址。向酒店索取中文地址，保存可离线出示的副本。
+    sources:
+      - https://travel.gc.ca/destinations/china
+    fact_number: 6
+    aliases:
+      - q: 不会说中文，怎么告诉滴滴司机目的地？
+        fact_number: 3
+  - q: 可以用国际手机号叫车吗？
+    a: 商务部指南介绍，可用国际手机号和银行卡注册滴滴出行。核对上下车地点，然后选择此次行程提供的服务。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 7
+    aliases:
+      - q: 外国人可以在中国用滴滴吗？
+        fact_number: 1
+  - q: 怎样核实滴滴车辆并联系司机？
+    a: 司机接单后，上车前将应用显示的车牌与车辆核对。可以打电话或发消息联系司机，应用提供消息翻译。司机可能请你确认下单手机号的后四位。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html
+    fact_number: 8
+  - q: 怎样将滴滴切换为英语？
+    a: 打开滴滴的“我的 → 设置 → 通用 → 语言”，选择 English 并确认。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html
+    fact_number: 9
+  - q: 在滴滴叫车时会看到哪些服务名称？
+    a: 中国领事机构的一份指南列有 Express（快车）、Taxi（出租车）、Premier（专车）和 Luxe（豪华车）。请按上车点可用的服务选择，并核对显示的价格。
+    sources:
+      - https://kolkata.china-consulate.gov.cn/eng/zlgxw/202404/t20240411_11280092.htm
+    fact_number: 10
+  - q: 在 iPhone 上从哪里下载 DiDi China (滴滴出行)？
+    a: 在 App Store 搜索“DiDi China (滴滴出行)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+    sources:
+      - https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054
+    fact_number: 11
+    checked_at: 2026-11-23
+  - q: 在哪里下载 DiDi China (滴滴出行) 的 Android 应用？
+    a: '链接指向 DiDi China: Ride Hailing 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。'
+    sources:
+      - https://play.google.com/store/apps/details?id=com.sdu.didi.psnger
+    fact_number: 12
+    checked_at: 2026-11-20
+  - q: 在上海虹桥火车站怎么找到网约车？
+    a: 按站内地面标识，前往订单为你的车辆显示的上客点。P10 地下一层设有一个上客区；走去前请核对本人订单上的楼层和位置。
+    sources:
+      - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260802/f314cad958d4426f832031a1c87fe1e9.html
+    fact_number: 13
+    checked_at: 2026-11-20
+  - q: 滴滴怎么付款？
+    a: 上海指南介绍了通过微信或支付宝预订滴滴的方法。通过钱包预订的行程，结束后从该钱包扣款。请查看本人订单显示的价格及付款方式。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html
+    fact_number: 2
+    checked_at: 2026-11-20
+  - q: 滴滴司机找不到我怎么办？
+    a: 在行程详情中查看司机位置并联系对方。上海指南介绍，可致电司机，或使用带英文翻译的应用内消息。发送具体上车区或标牌信息，上车前核对车牌。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html
+    fact_number: 14
+    checked_at: 2026-11-20
+    aliases:
+      - q: 如果滴滴司机找不到我怎么办？
+        fact_number: 4
+category: app
+lang: zh-CN
+source_en: apps/didi
+source_hash: c886b0dac3f63aec7739bc6974f92ec02c0a47cf894767793bf15d5d89af96d4
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客如何在中国用滴滴打车（2026）
+# 用滴滴出行叫车
 
-滴滴是中国最大的网约车平台，覆盖绝大多数城市。这是外国游客的默认选项。
+## 可以怎样叫车？
 
-## 外国人如何使用滴滴出行？
+商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
 
-1. 从 App Store 或 Google Play 下载滴滴应用。 **在Google Play上搜索“滴滴出行App”（中国版）——全球滴滴出行App在中国大陆无法正常使用。** 如有疑问，请在出发前安装该App。
-2. 使用**国外手机号码注册** — 设置中有英文界面。
-3. 添加支付方式：支付宝、微信支付或直接在应用内绑定Visa/Mastercard（我→钱包→添加卡）。截至 2026 年，这三者都已被滴滴可靠接受。
-4. 输入您的目的地并叫车。驱动程序会自动匹配。
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-## 滴滴有哪些车型可供选择？
+## 怎样向司机说清目的地？
 
-| 类型 | 描述 |
-|------|-------------|
-| 快车（快车） | 经济舱——最常见 |
-| 出租车 | 通过滴滴出行预订计程车；与街头冰雹相同的计程车费 |
-| Premier (专车) | 舒适度更高，车辆更好 |
-| Luxe（豪华车） | 商务/行政 |
-| 顺风车 | 拼车 — 注意：适用运营限制（深夜旅行中单独女性乘客的性别规则） |
+加拿大旅行提示建议携带用中文写下的目的地、酒店名称和地址。向酒店索取中文地址，保存可离线出示的副本。
 
-## 滴滴有共享单车吗？
+[travel.gc.ca](https://travel.gc.ca/destinations/china)
 
-滴滴还经营共享单车——打开滴滴应用程序并扫描任何滴滴品牌自行车上的二维码即可解锁。
+## 可以用国际手机号叫车吗？
 
-## 注释
+商务部指南介绍，可用国际手机号和银行卡注册滴滴出行。核对上下车地点，然后选择此次行程提供的服务。
 
-- **目的地输入：** 输入中文酒店名称或地址（高德地图复印件/您的预订确认信）；应用程序内的地图也接受大头针掉落。
-- **指定接载点：** 滴滴无法在任何地方接您——应用程序会指定一个特定的接载点，该接载点可能距离您所在的位置有5分钟的步行路程。在司机到达之前步行至指定地点；司机们不会等待太久。 （来源：Reddit r/travelchina，2026-05-08）
-- **通过支付宝滴滴：** 滴滴可作为支付宝应用程序内的小程序使用 - 点击支付宝主屏幕上的滴滴图标。如果支付宝已经设置，您并不需要单独的滴滴应用程序。
-- 如果需要，请使用应用程序内翻译器与司机沟通。
-- 机场和高铁站都有指定的滴滴接送区域——按照应用内的指导到达正确的区域，而不仅仅是到达出口。有关地铁和机场快线的替代方案，请参阅[中国的交通](/zh/guides/transportation/)。
-- 对于丢失物品，请使用滴滴应用内**失物招领**（我的行程→行程→报失）。
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-## 给外国人的实用技巧
+## 怎样核实滴滴车辆并联系司机？
 
-- **支付宝是滴滴最简单的支付方式**。先设置[支付宝](/zh/apps/alipay/)，然后关联滴滴。作为替代方案，也可以直接在滴滴的支付设置中添加外国 Visa/Mastercard。
-- **司机不会说英语。** 使用应用内翻译功能或用中文预先写好您的目的地。价格预先显示 - 无需协商。驾驶员只需极少的通信即可遵循 GPS。
-- **高峰时段司机取消订单的情况很常见**司机对目的地很挑剔。立即重新预订。如果这种情况反复发生，请尝试不同的汽车类型（例如，从 Express 换成 Taxi）或步行到更繁忙的上车地点。
-- **典型乘车费用：** 大多数城市出行为 10-30 元。对于同等距离，这比地铁贵 10-15 倍。
-- **滴滴 24/7 运营**——地铁大约晚上 11:30 关闭，使得滴滴成为深夜出行的默认选择。
-- **滴滴繁忙时：** [高德地图](/zh/apps/amap/)（高德地图）内置打车预订，聚合多种网约车服务。使用它作为后备。
-- **安全与街头出租车：** 滴滴被认为比街头叫车出租车更安全——行程被跟踪、价格固定、司机身份得到验证。
-- **小程序接入：** 在微信或支付宝中搜索“滴滴出行”即可打开滴滴，无需单独下载APP。如果您设置了支付宝但手机存储空间有限，则非常有用。
+司机接单后，上车前将应用显示的车牌与车辆核对。可以打电话或发消息联系司机，应用提供消息翻译。司机可能请你确认下单手机号的后四位。
 
-## 中国的滴滴出行和地铁哪个更便宜？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html)
 
-| 场景（北京） | 滴滴 | 地铁 |
-|---|---|---|
-| 单城行程（5公里） | ~¥15–25 | ¥3–5 |
-| 机场接送 | ~¥80–150 | 25 元（机场快线） |
-| 一日乘坐 3 次 | ~¥60–90 | 20 元（3日无限次通行证） |
+## 怎样将滴滴切换为英语？
 
-**建议：** 白天90%的出行默认乘坐地铁。为机场、深夜、行李情况、雨天和 3 人以上团体预订滴滴（分摊费用使滴滴更具竞争力）。
+打开滴滴的“我的 → 设置 → 通用 → 语言”，选择 English 并确认。
 
-## 在中国，滴滴出行有哪些替代方案？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html)
 
-- **Amap（高德地图）：** 打车聚合器——同时调用包括滴滴在内的多种服务，可用于价格比较，并在滴滴繁忙时作为后备。
-- **街头出租车：** 街上冰雹；计程车费；现金总是被接受。
+## 在滴滴叫车时会看到哪些服务名称？
+
+中国领事机构的一份指南列有 Express（快车）、Taxi（出租车）、Premier（专车）和 Luxe（豪华车）。请按上车点可用的服务选择，并核对显示的价格。
+
+[kolkata.china-consulate.gov.cn](https://kolkata.china-consulate.gov.cn/eng/zlgxw/202404/t20240411_11280092.htm)
+
+## 旅行提示：找到接你的司机
+
+查看应用中的上车楼层、区域和柱号，在机场或车站尤其重要。双方找不到彼此时，可以发标牌上的文字。上车前核对车辆和车牌。
+
+## 在 iPhone 上从哪里下载 DiDi China (滴滴出行)？
+
+在 App Store 搜索“DiDi China (滴滴出行)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+
+[apps.apple.com](https://apps.apple.com/us/app/didi-china-ride-hailing/id554499054)
+
+## 在哪里下载 DiDi China (滴滴出行) 的 Android 应用？
+
+链接指向 DiDi China: Ride Hailing 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+
+[play.google.com](https://play.google.com/store/apps/details?id=com.sdu.didi.psnger)
+
+## 在上海虹桥火车站怎么找到网约车？
+
+按站内地面标识，前往订单为你的车辆显示的上客点。P10 地下一层设有一个上客区；走去前请核对本人订单上的楼层和位置。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260802/f314cad958d4426f832031a1c87fe1e9.html)
+
+## 滴滴怎么付款？
+
+上海指南介绍了通过微信或支付宝预订滴滴的方法。通过钱包预订的行程，结束后从该钱包扣款。请查看本人订单显示的价格及付款方式。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html)
+
+## 滴滴司机找不到我怎么办？
+
+在行程详情中查看司机位置并联系对方。上海指南介绍，可致电司机，或使用带英文翻译的应用内消息。发送具体上车区或标牌信息，上车前核对车牌。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/4e46975d38f148cb9cf830021d349c46.html)
+
+## 旅行提示：提前到达上车点
+
+安全条件允许时，在车辆抵达前走到指定上车点。在繁忙机场或车站，按应用上的楼层、区域核对标识；司机在别处等候时，发消息说明你的位置。

@@ -1,84 +1,143 @@
 ---
-title: 大众点评（Dianping）
-description: 大众点评类似中国的 Yelp，可按星级、图片菜单和人均价格挑选高分餐厅。评价以中文为主，建议备好翻译工具。
-lang: zh-CN
-source_en: apps/dianping
-source_last_verified: 2026-06-04
-source_hash: 5145905c324d4e4098acda8753220d1d1ffff7f48f591cc508b448d99bd638dd
-date: 2026-06-04
-last_verified: 2026-06-04
+title: 用大众点评查找餐馆和商家
+date: 2026-11-19
+last_verified: 2026-11-23
+verified_against:
+  - https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
+  - https://travel.gc.ca/destinations/china
+  - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+  - https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20250709/d2cee37808e448d5b3e5ac0a14f7ed6a.html
+  - https://apps.apple.com/us/app/dianping-discover-good-places/id351091731
+  - https://play.google.com/store/apps/details?id=com.dianping.v1
+  - https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
+  - https://www.meituan.com/news/NN260625162008376
+  - https://rules-center.meituan.com/m/detail/guize/11?activeRule=1
+  - https://rules-center.meituan.com/m/detail/guize/486?activeRule=1
 sources:
   - raw/realchinaguide-food-dining-2026.md
-  - raw/realchinaguide-city-guides-2026.md
-verified_against:
-  - https://www.meituan.com/en-US/about-us
-  - https://www.antgroup.com/en
-  - https://www.trip.com/things-to-do/
 related:
   - wiki/concepts/food-dining.md
   - wiki/concepts/city-guides.md
   - wiki/entities/meituan.md
   - wiki/entities/amap.md
 volatility: low
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 用顾客评价挑选商家，出发前再确认到店所需的信息。
 faqs:
-  - q: 什么是大众点评，外国人可以用吗？
-    a: 大众点评是中国领先的餐厅评论应用程序，类似于Yelp。外国人可以用它来发现——星级、照片菜单和食物照片无需阅读中文即可导航——尽管评论本身是中文的，需要翻译工具。
-  - q: 需要下载大众点评APP吗？
-    a: 不需要。您可以在微信内以小程序的形式打开“大众点评”，无需单独下载。还提供独立应用程序（App Store / Google Play），高德地图将大众点评评级直接拉入其地图结果中。
-  - q: 如何在大众点评上找到素食或清真餐厅？
-    a: 搜索“素食”搜索素食，搜索“清真”搜索清真食品。列表还显示人均消费和必点菜，帮助您在不阅读完整评论的情况下进行选择。
-  - q: 大众点评星级是什么意思？
-    a: 评级采用 5 星评分：4.0+ 表示不错，4.5+ 表示非常好，最好避免低于 3.5 的评级。允许位置访问，以便附近的餐厅结果准确。
+  - q: 大众点评适合用来做什么？
+    a: 上海市政府网站介绍，大众点评用于查看顾客评价。可先根据评价选几处，再向商家直接核实地址、营业时间和与饮食要求有关的问题。
+    sources:
+      - https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
+    fact_number: 5
+    aliases:
+      - q: 大众点评是什么？外国人能用吗？
+        fact_number: 1
+  - q: 怎样向司机说清目的地？
+    a: 加拿大旅行提示建议携带用中文写下的目的地、酒店名称和地址。向酒店索取中文地址，保存可离线出示的副本。
+    sources:
+      - https://travel.gc.ca/destinations/china
+    fact_number: 6
+  - q: 在上海从哪里找英文餐厅推荐？
+    a: 可用大众点评找餐馆。上海曾介绍一份“上海必吃榜”，提供中、英、韩三种语言的美食推荐。这一语言范围适用于该榜单。
+    sources:
+      - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+      - https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20250709/d2cee37808e448d5b3e5ac0a14f7ed6a.html
+    fact_number: 7
+    checked_at: 2026-11-20
+  - q: 在 iPhone 上从哪里下载 Dianping (大众点评)？
+    a: 在 App Store 搜索“Dianping (大众点评)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+    sources:
+      - https://apps.apple.com/us/app/dianping-discover-good-places/id351091731
+    fact_number: 8
+    checked_at: 2026-11-23
+  - q: 在哪里下载 Dianping (大众点评) 的 Android 应用？
+    a: 链接指向 Dianping 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+    sources:
+      - https://play.google.com/store/apps/details?id=com.dianping.v1
+    fact_number: 9
+    checked_at: 2026-11-20
+  - q: 怎么在大众点评找素食或清真餐厅？
+    a: 在大众点评中将“素食”或“清真”与街区名称一起搜索，并向工作人员确认实际菜品和制作方式。上海另有关于清真食品标识的说明，仅凭用户评价不能判断是否适合。
+    sources:
+      - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+      - https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
+    fact_number: 3
+    checked_at: 2026-11-20
+category: app
+reader_question_numbers:
+  需要下载大众点评应用吗？: 2
+  大众点评的星级评分代表什么？: 4
+lang: zh-CN
+source_en: apps/dianping
+source_hash: 4e2ead3ddaced004a03a751523d318f39f58eec4ec54e4d23eec1448a9046084
+source_last_verified: 2026-11-23
 ---
 
-# 大众点评（Dianping）
+# 用大众点评查找餐馆和商家
 
-大众点评（大众点评，字面意思是“公众评论”）是中国占主导地位的餐厅和生活方式评论平台——通常被描述为中国餐饮领域的 Yelp 或 TripAdvisor。它隶属于美团，深度融入美团生态。
+## 大众点评适合用来做什么？
 
-## 主要事实
+上海市政府网站介绍，大众点评用于查看顾客评价。可先根据评价选几处，再向商家直接核实地址、营业时间和与饮食要求有关的问题。
 
-| 属性 | 详情 |
-|-----------|--------|
-| 中文名 | 大众点评 |
-| 母公司 | 美团 |
-| 平台 | iOS、Android、Web、微信小程序 |
-| 无需 VPN 即可工作 | 是的 |
-| 语言 | 主要是华人；主要城市部分英语支持 |
-| 主要用途 | 餐厅发现、评论、评级 |
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html)
 
-## 为什么外国人使用它
+## 怎样向司机说清目的地？
 
-- **餐厅发现：** 星级、照片菜单、用户提交的美食照片无需阅读中文即可导航。
-- **与高德地图集成：** 搜索高德地图餐厅，大众点评点评和评分直接拉入地图结果。
-- **素食/清真搜索：** 搜索“素食”（素食）或“清真”（清真），找到满足饮食需求的餐厅。
-- **价格透明：** 列表显示人均消费（人均消费），有助于设定预算预期。
-- **排队与预订：** 部分餐厅支持通过大众点评排队或订座。
+加拿大旅行提示建议携带用中文写下的目的地、酒店名称和地址。向酒店索取中文地址，保存可离线出示的副本。
 
-## 如何访问
+[travel.gc.ca](https://travel.gc.ca/destinations/china)
 
-1. **微信小程序：** 微信搜索“大众点评”，无需单独下载。
-2. **独立应用程序：** 在App Store / Google Play中搜索“大众点评”或“大众点评”。
-3. **通过高德地图：** 在高德地图搜索美食时，餐厅结果直接链接到大众点评。
+## 在上海从哪里找英文餐厅推荐？
 
-## 给外国游客的实用建议
+可用大众点评找餐馆。上海曾介绍一份“上海必吃榜”，提供中、英、韩三种语言的美食推荐。这一语言范围适用于该榜单。
 
-- **照片菜单是你的朋友：** 即使不看中文，也可以浏览任何餐厅列表的照片部分，看看菜品是什么样的以及其他食客点了什么。
-- **评分系统：** 大众点评采用5星等级——4.0+为不错，4.5+为非常好，3.5以下的餐厅最好避免。
-- **“必点菜”列表（必点菜）：** 许多餐厅页面都有一个部分显示最受欢迎的菜肴 - 有助于决定尝试什么。
-- **翻译：** 使用微信内置翻译（按住文本）或截图并使用翻译应用程序阅读评论。
-- **基于位置：** 允许位置权限以获得准确的附近结果。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20250709/d2cee37808e448d5b3e5ac0a14f7ed6a.html)
 
-## 局限性
+## 旅行提示：选对餐厅分店
 
-- 界面主要是中文——需要基本的导航技能或翻译工具。
-- 创建帐户需要电话号码（可接受中文或外文）。
-- 评论是中文的——使用翻译工具来阅读。
-- 某些功能（优惠券、团购）需要中国支付方式。
+同时查看近期菜品照片和地址，保存想点菜品的中文名，方便给服务员看。步行前往前，先在地图上核对分店。
 
-## 另请参阅
+## 在 iPhone 上从哪里下载 Dianping (大众点评)？
 
-- [美食餐饮](/zh/guides/food-dining/)——餐厅发现、点餐、送餐
-- [城市指南](/zh/guides/city-guides/)——城市特色餐饮推荐
-- [美团点评](/zh/apps/meituan/)——母公司；送餐和酒店预订
-- [amap](/zh/apps/amap/) — 集成大众点评的导航应用
+在 App Store 搜索“Dianping (大众点评)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+
+[apps.apple.com](https://apps.apple.com/us/app/dianping-discover-good-places/id351091731)
+
+## 旅行提示：怎么看餐厅菜单
+
+保存喜欢的菜名或照片，然后问餐厅今天是否供应。直接向餐厅确认现价、营业时间、预约要求和用券限制。
+
+## 在哪里下载 Dianping (大众点评) 的 Android 应用？
+
+链接指向 Dianping 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+
+[play.google.com](https://play.google.com/store/apps/details?id=com.dianping.v1)
+
+## 怎么在大众点评找素食或清真餐厅？
+
+在大众点评中将“素食”或“清真”与街区名称一起搜索，并向工作人员确认实际菜品和制作方式。上海另有关于清真食品标识的说明，仅凭用户评价不能判断是否适合。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html)
+
+## 旅行提示：选定餐厅后怎样点菜
+
+打开具体分店，查看菜品照片和近期评价。如果当前版本显示“推荐菜”或“必点”，可以参考；也可以给服务员看照片，问“招牌菜是什么？”年度“必吃榜”是餐厅榜单，须核对上榜分店和年份。
+
+[美团大众点评餐厅榜单](https://www.meituan.com/news/NN260625162008376)
+
+## 旅行提示：找餐厅优惠券和套餐
+
+在大众点评打开计划前往的分店，查找“团购”“套餐”或“代金券”。购买前核对适用分店、有效日期、包含内容及是否需要预约。支付方式以结账页为准。
+
+[大众点评用户条款](https://rules-center.meituan.com/m/detail/guize/11?activeRule=1) · [美团和大众点评餐饮服务规则](https://rules-center.meituan.com/m/detail/guize/486?activeRule=1)
+
+## 旅行提示：参考餐厅页面选菜
+
+看到“必点菜”时，把照片与实际分店菜单对照。想尝的菜可保存照片和中文名给服务员看。单看评分很难判断辣度、分量或食材。
+
+## 旅客常见问题
+
+- 需要下载大众点评应用吗？ — 经常查看餐厅照片和评价时，使用应用较方便。只吃一顿饭的话，也可以请接待人给你看这家餐厅的页面。 [大众点评适合用来做什么？](#大众点评适合用来做什么) · [在 iPhone 上从哪里下载 Dianping (大众点评)？](#在-iphone-上从哪里下载-dianping-大众点评)
+- 大众点评的星级评分代表什么？ — 可先用评分筛选，再打开具体分店的近期评价、看菜品照片，确认菜单符合需要。 [大众点评适合用来做什么？](#大众点评适合用来做什么) · [旅行提示：选对餐厅分店](#旅行提示选对餐厅分店)

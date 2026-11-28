@@ -1,16 +1,16 @@
 ---
-title: 境外旅客使用美团：外卖与酒店优惠（2026）
-description: 在美团可以点外卖、订酒店和租单车，价格往往比国际在线旅行平台低 20% 至 30%。了解外国旅客如何注册、付款和下单。2026 年 5 月更新。
-lang: zh-CN
-source_en: apps/meituan
-source_last_verified: 2026-06-09
-source_hash: 34db752e6eb7d633d2ab049d446107bcec68837858f678149c80838db88c28bb
-date: 2026-05-06
-last_verified: 2026-06-09
-sources:
-  - raw/realchinaguide-food-dining-2026.md
+title: 用美团点外卖、订酒店和骑共享单车
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://www.meituan.com
+  - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+  - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+  - https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html
+  - https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029
+  - https://play.google.com/store/apps/details?id=com.sankuai.meituan
+  - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+sources: []
 related:
   - wiki/concepts/accommodation.md
   - wiki/concepts/mobile-payment.md
@@ -20,114 +20,172 @@ related:
   - wiki/entities/eleme.md
   - wiki/entities/dianping.md
 volatility: medium
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 查找餐馆、客房或共享单车，了解在上海点外卖的步骤。
 faqs:
-  - q: 美团是用来做什么的？
-    a: 美团是一款用于送餐、餐厅优惠、酒店和景点预订以及自行车租赁的超级应用程序。对于酒店来说，同样的房间在美团上的价格比在 Trip.com 或 Booking.com 等国际平台上便宜 20-30%。
-  - q: 外国人可以用美团吗？
-    a: 是的。使用美团之前先设置移动支付（支付宝或微信支付），因为美团无法可靠地直接接受外国卡，然后通过移动支付进行支付。如需送餐，请用中文输入您的地址——使用酒店预订中的地址或要求工作人员为您写下。
-  - q: 美团酒店比携程便宜吗？
-    a: 对于经济型和中档国内酒店来说通常是这样，同样的房间可以比 Trip.com 便宜 20-30%。问题是界面是中文的，而且一些较小的酒店无法处理持外国护照办理入住的手续，因此如果您想要全英文、适合外国人的预订，Trip.com 或 Booking.com 会更容易。
-  - q: 美团有英文版吗？
-    a: 不是一个完整的界面——界面主要是中文。在首次启动之前将手机的系统语言设置为英语以获得部分英语界面，并使用应用内翻译工具（···菜单，然后是翻译）获取菜单说明。
+  - q: 如何在美团开始点外卖？
+    a: 据上海指南，美团账号注册使用短信验证。请确保手机能收到验证码，下单前输入配送地址、核对联系信息。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+    fact_number: 5
+    aliases:
+      - q: 外国人可以使用美团吗？
+        fact_number: 2
+  - q: 在上海怎样点外卖？
+    a: 上海指南介绍了美团和淘宝闪购的下单方式。选择收货地址，核对订单和总价后付款，并向住宿方问清取餐地点。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+    fact_number: 6
+  - q: 美团外卖下单时要填写什么？
+    a: 上海指南展示的是用六位短信验证码注册的流程。请核对购物车和地址、选择是否需要餐具，再选择可用的付款方式。指南列有支付宝、微信支付和数字人民币钱包。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+    fact_number: 7
+  - q: 点击哪个按钮可以提交美团外卖订单？
+    a: 核对餐品、配送地址和总价后，点击“提交订单”。据上海指南，美团也会询问是否需要餐具。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+    fact_number: 8
+  - q: 下单后能跟踪美团外卖的配送进度吗？
+    a: 据上海指南，美团在下单后显示预计等待时间，并支持查看骑手的配送进度。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+    fact_number: 9
+  - q: 美团除了点外卖还能做什么？
+    a: 在上海，美团也是订住宿的渠道之一，还可使用其应用解锁黄色美团单车。以车身标明的运营方为准。订酒店时，按实际日期比较房价和取消条款。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+      - https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html
+    fact_number: 10
+    checked_at: 2026-11-20
+  - q: 怎样在美团应用中找餐厅？
+    a: 打开“外卖”，浏览附近餐厅或按名称搜索。进入餐厅页面选菜，核对购物车后再点“提交订单”。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+    fact_number: 11
+    checked_at: 2026-11-20
+  - q: 在 iPhone 上从哪里下载 Meituan (美团)？
+    a: 在 App Store 搜索“Meituan (美团)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+    sources:
+      - https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029
+    fact_number: 12
+    checked_at: 2026-11-23
+  - q: 在哪里下载 Meituan (美团) 的 Android 应用？
+    a: 链接指向 Meituan 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+    sources:
+      - https://play.google.com/store/apps/details?id=com.sankuai.meituan
+    fact_number: 13
+    checked_at: 2026-11-20
+  - q: 能在美团找景点或演出门票吗？
+    a: 上海展览演出指南列有美团应用和微信小程序“美团景点游玩”。具体演出或博物馆，请查场馆自己的订票渠道、入场要求和余票。
+    sources:
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 14
+    checked_at: 2026-11-20
+  - q: 美团有哪些用途？
+    a: 美团提供外卖服务。在上海，游客指南也列出用美团订酒店、解锁黄色共享单车和找景点门票等用途。请按具体酒店、车辆或场馆核实是否可用。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+      - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+      - https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 1
+    checked_at: 2026-11-20
+  - q: 用美团订酒店比 Trip.com 便宜吗？
+    a: 上海指南将美团和携程都列为订房渠道。按实际页面比较同一房型、日期、早餐及取消条款。所引指南没有证实存在固定差价。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+    fact_number: 3
+    checked_at: 2026-11-20
+category: app
+reader_question_numbers:
+  美团有英文版吗？: 4
+lang: zh-CN
+source_en: apps/meituan
+source_hash: f807415733c1e074aa8a7c675e5e72d27cf80ae658c4691f9790bddc15df99be
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客使用美团：外卖与酒店优惠（2026）
+# 用美团点外卖、订酒店和骑共享单车
 
-美团是中国最大的超级应用程序之一，涵盖送餐、酒店预订、餐厅发现、共享单车、电影票等。外国游客最常遇到的就是送餐和共享单车；可以预订酒店和餐厅，但偏向中文用户。
+## 如何在美团开始点外卖？
 
-## 如何下载并设置美团？
+据上海指南，美团账号注册使用短信验证。请确保手机能收到验证码，下单前输入配送地址、核对联系信息。
 
-- **iOS**：App Store→搜索“美团”或“美团”
-- **Android**：Google Play → 搜索“美团”
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html)
 
-**前提条件**：必须先设置移动支付（支付宝或微信支付）才能使用美团 - 该应用程序并不可靠地支持所有服务类别的直接境外银行卡支付。
+## 在上海怎样点外卖？
 
-## 美团外卖是如何运作的？
+上海指南介绍了美团和淘宝闪购的下单方式。选择收货地址，核对订单和总价后付款，并向住宿方问清取餐地点。
 
-美团是中国两大主要外卖平台之一（另一个是**淘宝闪购**，原饿了么/饿了么，归阿里巴巴所有 - 2025 年 12 月更名）。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html)
 
-### 如何订购
+## 美团外卖下单时要填写什么？
 
-1. 打开美团→点击外卖图标（外卖）。
-2. 该应用程序使用您的 GPS 位置来显示附近的餐馆。
-3. 选择餐厅 → 添加商品 → 继续结账。
-4. 用中文输入您的送货地址 - 使用酒店预订确认信中的地址，或要求酒店工作人员为您填写。
-5. 通过支付宝或微信支付。
-6. 在屏幕上跟踪订单；如果需要，骑手会通过电话与您联系（使用应用程序内的通话按钮，以便号码匿名）。
+上海指南展示的是用六位短信验证码注册的流程。请核对购物车和地址、选择是否需要餐具，再选择可用的付款方式。指南列有支付宝、微信支付和数字人民币钱包。
 
-### 给外国用户的提示
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html)
 
-- **首次启动前将手机语言设置为英文。** 美团在首次打开时会检测手机的系统语言，这决定了您看到的是部分英文界面还是全中文界面。
-- **先获取您的中文送货地址。** 请酒店前台写出具体的地址，包括酒店名称。对其进行屏幕截图或复制粘贴到地址字段中。
-- **按照片浏览，而不是文字。** 点击餐厅列表即可查看带有评分的菜肴照片。这通常比翻译文本菜单更有用。
-- **使用应用内翻译。** 点击···菜单，然后点击翻译（翻译）——支持18种语言的菜单说明。
-- **备用方案：** 如果美团支付失败或者餐厅未列出，可以尝试通过支付宝[淘宝闪购（原饿了么）](/zh/apps/eleme/)。有些餐厅是一个平台独有的。
-- **深夜用例：** 晚上 10 点到酒店房间订餐很常见，而且效果很好。在主要城市，送货通常会在 20-40 分钟内送达。
-- **使用美团作为视觉菜单参考。** 即使亲自去餐厅用餐，打开美团餐厅的页面即可查看菜肴的照片和评分，有助于在餐桌上点餐。
+## 点击哪个按钮可以提交美团外卖订单？
 
-### 界面语言
+核对餐品、配送地址和总价后，点击“提交订单”。据上海指南，美团也会询问是否需要餐具。
 
-美团应用程序主要是中文的。按键导航：
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html)
 
-- 外卖=送餐
-- 附近=附近
-- 搜索=搜索
-- 下单 = 下订单
-- 评价=评论
+## 下单后能跟踪美团外卖的配送进度吗？
 
-英文餐厅名称和美食（例如“Pizza”、“Burger”）可以用英文搜索。
+据上海指南，美团在下单后显示预计等待时间，并支持查看骑手的配送进度。
 
-## 可以在美团预订酒店吗？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html)
 
-美团列出了大量中国酒店、旅馆和宾馆的库存，通常为经济型和中档酒店提供具有竞争力的价格。
+## 美团除了点外卖还能做什么？
 
-**价格差距：** 美团上列出的同一房间可能比 Trip.com 或 Booking.com 便宜 20-30% - 差距出现在本地应用程序（美团）和面向国际的 OTA 之间，而不是同一 OTA 的中国和国际版本之间。对于有支付宝或微信支付且精打细算的旅行者来说，这一点值得了解。详见[住宿](/zh/guides/accommodation/)。
+在上海，美团也是订住宿的渠道之一，还可使用其应用解锁黄色美团单车。以车身标明的运营方为准。订酒店时，按实际日期比较房价和取消条款。
 
-**外国人实用注意事项**：界面为中文，部分规模较小的酒店无法正确办理持外国护照入住。对于大多数游客来说，**Trip.com**或**Booking.com**更简单且全英文——如果您习惯中文用户界面并希望获得较低的本地价格，请使用美团。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html)
 
-## 如何使用美团共享单车？
+## 怎样在美团应用中找餐厅？
 
-美团点评运营着中国最大的无桩共享单车车队之一（黄色自行车）。
+打开“外卖”，浏览附近餐厅或按名称搜索。进入餐厅页面选菜，核对购物车后再点“提交订单”。
 
-### 如何解锁
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html)
 
-1. 打开美团→点击自行车图标（单车），**或**使用支付宝内置自行车入口，**或**使用微信小程序搜索“美团单车”。
-2. 扫描自行车车把上的二维码。
-3. 通过支付宝或微信支付按次付费；存款通过您关联的支付账户自动处理。
+## 旅行提示：在酒店收外卖
 
-自行车有 GPS 追踪——停放在指定区域（白色区域）以避免附加费。
+从预订确认中复制酒店中文地址。向前台问清取餐入口、货架或取餐点，在配送备注中写明，并填写本人接得到的电话。
 
-## 餐厅评论和预订
+## 在 iPhone 上从哪里下载 Meituan (美团)？
 
-美团提供餐厅评论，对于某些场所，还提供餐桌预订。 **大众点评**（点评大众，也是美团母公司旗下）是专门的点评平台，更常被参考为点评；这两个应用程序共享基础数据。
+在 App Store 搜索“Meituan (美团)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
 
-## 电影票和娱乐
+[apps.apple.com](https://apps.apple.com/us/app/meituan-eat-better-live-better/id423084029)
 
-美团以具有竞争力的价格出售电影票、景点门票和活动通行证。如果您可以浏览中文界面，这很有用，否则景点官方网站或 Trip.com 会提供相同的库存并提供英语支持。
+## 在哪里下载 Meituan (美团) 的 Android 应用？
 
-## 美团和淘宝闪购：哪个更好？
+链接指向 Meituan 的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
 
-| 特点 | 美团 | 淘宝闪购（原饿了么） |
-|---------|---------|--------|
-| 市场份额 | ~65–70% | ~30–35% |
-| 覆盖范围 | 更广泛（更多城市、郊区） | 强势一线城市（2000+城市） |
-| 付款方式 | 支付宝、微信支付 | 首选支付宝（阿里巴巴旗下） |
-| 英语支持 | 最小 | 最小 |
-| 折扣 | 美团会员优惠 | 支付宝捆绑促销 |
+[play.google.com](https://play.google.com/store/apps/details?id=com.sankuai.meituan)
 
-这两个平台对外国游客的作用类似——选择您所在位置附近有更好餐厅选择的平台。
+## 能在美团找景点或演出门票吗？
 
-## 美团对外国人有哪些限制？
+上海展览演出指南列有美团应用和微信小程序“美团景点游玩”。具体演出或博物馆，请查场馆自己的订票渠道、入场要求和余票。
 
-- 该应用程序**中文较多**——大多数菜单和 UI 标签都没有翻译。
-- **必须先设置移动支付**——美团结账时不直接接受外国信用卡。
-- 酒店预订和预订功能在许多确认流程中均采用中国身份/地址。
-- 客户支持仅提供中文。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
 
-## 另请参阅
+## 美团有哪些用途？
 
-- [住宿](/zh/guides/accommodation/)——酒店预订选项和护照登记要求
-- [手机支付](/zh/guides/mobile-payment/)——境外旅客支付宝和微信支付设置
-- [支付宝](/zh/apps/alipay/)——支付宝设置（使用美团前需要）
-- [微信](/zh/apps/wechat/)——微信支付设置
+美团提供外卖服务。在上海，游客指南也列出用美团订酒店、解锁黄色共享单车和找景点门票等用途。请按具体酒店、车辆或场馆核实是否可用。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
+
+## 用美团订酒店比 Trip.com 便宜吗？
+
+上海指南将美团和携程都列为订房渠道。按实际页面比较同一房型、日期、早餐及取消条款。所引指南没有证实存在固定差价。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html)
+
+## 旅客常见问题
+
+- 美团有英文版吗？ — 以下示例列出中文按钮。请查看已安装版本提供哪些语言选项。 [点击哪个按钮可以提交美团外卖订单？](#点击哪个按钮可以提交美团外卖订单) · [怎样在美团应用中找餐厅？](#怎样在美团应用中找餐厅)

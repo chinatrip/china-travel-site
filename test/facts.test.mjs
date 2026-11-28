@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import matter from 'gray-matter';
 import {
   SITE,
   SCHEMA_VERSION,
@@ -13,6 +15,7 @@ import {
   buildPageModel,
   buildPagesIndex,
   buildFactDetail,
+  buildReaderGuidanceDetails,
   pageUrl,
   pageJsonUrl,
   pageMarkdownUrl,
@@ -80,6 +83,45 @@ test('contentHash is stable and changes with the body', () => {
   assert.match(a, /^sha256:[0-9a-f]{64}$/);
 });
 
+test('contentHash treats equivalent FAQ verification dates identically', () => {
+  const data = (checked_at) => ({ faqs: [{ q: 'Q?', a: 'A.', checked_at }] });
+  const hash = (checkedAt) => contentHash(data(checkedAt), 'body');
+  const expected = hash('2026-11-26');
+  assert.equal(expected, hash(new Date('2026-11-26T00:00:00Z')));
+  assert.equal(expected, hash('Thu Nov 26 2026 08:00:00 GMT+0800 (China Standard Time)'));
+  assert.notEqual(expected, hash('2026-11-27'));
+});
+
+for (const { lang, directory, collection, question, steps } of [
+  {
+    lang: 'en', directory: '', collection: 'guides',
+    question: 'What if I see a network error at checkout?',
+    steps: [/check.*internet connection/i, /payment history/i, /ask the shop/i, /only try.*once you know it did not go through/i],
+  },
+  {
+    lang: 'es', directory: 'es/', collection: 'guidesEs',
+    question: '¿Qué hago si aparece un error de conexión?',
+    steps: [/comprueba.*conexión a internet/i, /historial de pagos/i, /pídele al comercio que lo confirme/i, /solo cuando sepas que no se realizó/i],
+  },
+]) {
+  test(`${lang} payment-failures FAQ 3 keeps the network error question and safe retry steps`, () => {
+    const file = new URL(`../src/content/guides/${directory}payment-failures.md`, import.meta.url);
+    const { data, content } = matter(readFileSync(file, 'utf8'));
+    const model = buildPageModel({ id: 'payment-failures', data, body: content }, collection);
+    const guidance = buildReaderGuidanceDetails(model, content, data.reader_question_numbers);
+    const id = (lang === 'es' ? 'es.' : '') + 'payment-failures.faq.3';
+    const matches = [...model.facts, ...guidance.map(({ fact }) => fact)].filter((fact) => fact.id === id);
+    assert.equal(matches.length, 1);
+    const [fact] = matches;
+    assert.equal(fact.question, question);
+    for (const step of steps) assert.match(fact.claim, step);
+    const [anchor] = fact.sources.map((source) => new URL(source).hash);
+    assert.ok(anchor);
+    assert.ok(model.sections.some(({ heading }) => heading === (lang === 'en' ?
+      'Travel tip — When a checkout fails' : 'Consejo de viaje — Si el cobro parece pendiente')));
+  });
+}
+
 test('buildFacts promotes FAQs with stable ids and provenance', () => {
   const facts = buildFacts(makeEntry(), 'guides');
   assert.equal(facts.length, 2);
@@ -97,6 +139,20 @@ test('buildFacts tolerates malformed FAQ entries', () => {
   const facts = buildFacts(entry, 'guides');
   assert.equal(facts.length, 1);
   assert.equal(facts[0].id, 'sim-card.faq.1');
+});
+
+test('English and Spanish FAQ endpoints cannot overwrite each other', () => {
+  const english = buildPageModel(makeEntry(), 'guides');
+  const spanish = buildPageModel(makeEntry({
+    faqs: [{ q: '¿Necesito una VPN?', a: 'Normalmente no.' }],
+  }), 'guidesEs');
+  const allFacts = [...english.facts, ...spanish.facts];
+  assert.equal(new Set(allFacts.map(f => f.id)).size, allFacts.length);
+  assert.equal(english.facts[0].id, 'sim-card.faq.1');
+  assert.equal(spanish.facts[0].id, 'es.sim-card.faq.1');
+  assert.equal(buildFactDetail(english, 'sim-card.faq.1').fact.question, 'Do I need a VPN?');
+  assert.equal(buildFactDetail(spanish, 'es.sim-card.faq.1').fact.question, '¿Necesito una VPN?');
+  assert.equal(buildFactDetail(spanish, 'sim-card.faq.1'), null);
 });
 
 test('buildPageModel carries urls, dates, sections and facts', () => {
@@ -149,4 +205,18 @@ test('buildFactDetail returns one fact plus its page, null when unknown', () => 
   assert.equal(detail.page.slug, 'sim-card');
   assert.equal(detail.page.confidence, 'audited');
   assert.equal(buildFactDetail(model, 'nope'), null);
+});
+
+test('a historical reader question keeps its number and links to the visible guidance', async () => {
+  const { buildReaderGuidanceDetails } = await import('../src/lib/facts.mjs');
+  const model = { lang: 'es', slug: 'city-guides', url: 'https://chinaguide.ai/es/guides/city-guides/', title: 'Ciudades' };
+  const question = '¿Cuántos días necesito?';
+  const body = '- ' + question + ' — Prueba dos ciudades en una semana. [Ruta](#ruta)';
+  const [detail] = buildReaderGuidanceDetails(model, body, { [question]: 3 });
+  assert.equal(detail.fact.id, 'es.city-guides.faq.3');
+  assert.equal(detail.fact.type, 'reader_guidance');
+  assert.equal(detail.fact.claim, 'Prueba dos ciudades en una semana.');
+  assert.deepEqual(detail.fact.sources, [model.url + '#ruta']);
+  assert.equal(detail.fact.verified_at, null);
+  assert.throws(() => buildReaderGuidanceDetails(model, '', { [question]: 3 }), /Missing reader answer/);
 });

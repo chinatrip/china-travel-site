@@ -1,134 +1,196 @@
 ---
-title: 境外旅客如何在中国使用微信支付（2026）
-description: 在中国，聊天、付款和使用小程序都离不开微信。了解境外旅客如何开通微信支付、绑定境外银行卡，以及使用 2026 年接入的 PayPal 服务。
-lang: zh-CN
-source_en: apps/wechat
-source_last_verified: 2026-11-26
-source_hash: d24e09c34a8ee99590afa07e0cb7454f8ab53befd21b4332a91d0eb5ca13d39d
-date: 2026-04-30
+title: 微信支付与微信小程序
+date: 2026-11-19
 last_verified: 2026-11-26
-sources:
-  - raw/12306-guide-for-foreign-business-visitors-2025.md
-  - raw/wechat-paypal-integration-2026.md
-  - raw/realchinaguide-payment-guide-2026.md
 verified_against:
-  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
+  - https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+  - https://www.nia.gov.cn/n897453/c1806111/content.html
+  - https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm
+  - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
+  - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+  - https://apps.apple.com/us/app/wechat/id414478124
+  - https://play.google.com/store/apps/details?id=com.tencent.mm
+  - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+  - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
   - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
-  - https://www.wechat.com
-  - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
-  - https://www.dragontrail.com/resources/blog/how-to-get-a-wechat-account-from-overseas
-  - https://www.sinorbis.com/how-to-sign-up-for-a-wechat-personal-account
+sources: []
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/entities/alipay.md
   - wiki/entities/tenpaygo.md
   - wiki/entities/meituan.md
 volatility: medium
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 在中国用国际银行卡使用微信支付。了解 200 元手续费门槛、首次绑卡优惠，以及向商户付款失败时的处理方法。
 faqs:
-  - q: 来中国旅行需要微信吗？
-    a: 非常推荐。微信可以发消息、付款和使用众多小程序，许多商家和联系人也默认你会用微信。建议在抵达前完成设置。
-  - q: 外国旅客可以用境外银行卡使用微信支付吗？
-    a: 可以。绑定境外发行的 Visa、Mastercard 或 JCB 卡即可进行基本付款。有些地区完全不提供境外卡绑定功能。如果无法绑卡，可把支付宝作为主要付款方式，并备些现金，以防遇到只收微信的商家。
-  - q: 微信支付如何与 PayPal 互通？
-    a: 截至 2026 年 5 月，腾讯旗下 TenPay Global 已与 PayPal World 互通。来华的 PayPal 用户可用自己的 PayPal 账户在微信支付商户付款。这项服务最初面向美国用户，其他国家的开放时间尚待确认，费用和扫码流程也有待明确。打算依赖这项服务前请先核实。
-  - q: 支付宝和微信支付，该开通哪个？
-    a: 有条件的话两个都开通。微信经常调整界面，付款入口比支付宝难找，但在中国用微信联系他人、到只收微信的商家付款，或使用微信独有的小程序，都离不开它。
+  - q: 用绑定的境外银行卡付款如何收费？
+    a: 上海市政府指南指出，通过支付宝或微信支付绑定符合条件的境外银行卡，单笔不超过 200 元通常免平台手续费。超过 200 元时，可能按整笔金额收取 3%。例如单笔 201 元，未计优惠减免或发卡行另收费用时，手续费为 6.03 元。请核对结账时的金额。单凭手续费门槛无法判断银行拒付原因。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+    fact_number: 5
+    checked_at: 2026-11-26
+  - q: 在商家消费时怎么付款？
+    a: 商务部指南介绍了两种手机钱包付款方式：扫描商家收款码，或出示自己钱包内的付款码让商家扫码。授权前核对商家和金额。如果扫码后进入个人转账页面，请索取店铺的商家收款码。仅凭店铺规模无法判断其收款类型。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+    fact_number: 6
+    checked_at: 2026-11-26
+  - q: 在旅馆以外住宿，怎样办理登记？
+    a: 在旅馆以外住宿，本人或留宿人须在入住后 24 小时内办理住宿登记。自 2026 年 9 月 21 日起，全国可通过国家移民管理局政务服务网站、“移民局12367”应用以及国家移民管理局在微信或支付宝中的小程序办理。仍可现场办理。
+    sources:
+      - https://www.nia.gov.cn/n897453/c1806111/content.html
+    fact_number: 7
+    checked_at: 2026-11-23
+  - q: 从美国来的旅客能在参与活动的微信支付商户使用 PayPal 钱包吗？
+    a: 据 PayPal 2026 年 8 月公告，符合条件的美国 PayPal 账户持有人可在中国通过 PayPal World 扫描参与商户的微信支付收款码。资格取决于 PayPal 账户和参与商户，不能仅凭美国公民身份或航班出发地判断。使用前请在钱包中确认。
+    sources:
+      - https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm
+      - https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China
+    fact_number: 8
+    aliases:
+      - q: 微信支付与 PayPal 如何互通？
+        fact_number: 3
+    checked_at: 2026-11-23
+  - q: 在微信哪里添加国际银行卡？
+    a: 用手机号注册或登录后，打开“我 → 服务 → 钱包 → 银行卡”，按提示添加符合条件的卡。上海指南列出的微信支付支持卡种包括 Visa、Mastercard、美国运通、JCB、Discover 和大来国际（Diners Club International）。
+    sources:
+      - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
+    fact_number: 9
+    aliases:
+      - q: 外国人可以用境外银行卡使用微信支付吗？
+        fact_number: 2
+  - q: 旅行时可以用微信打电话和发消息吗？
+    a: 微信支持消息、语音通话及视频通话。若准备通过微信联系接站事宜，可先与接待人或同行者交换联系方式。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+    fact_number: 10
+    checked_at: 2026-11-20
+  - q: 在 iPhone 上从哪里下载微信？
+    a: 在 App Store 搜索“微信”（WeChat）。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。可用性请在本人 Apple 账户所属地区的商店查看。
+    sources:
+      - https://apps.apple.com/us/app/wechat/id414478124
+    fact_number: 11
+    checked_at: 2026-11-23
+  - q: 在哪里下载 Android 版微信？
+    a: 链接指向微信的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
+    sources:
+      - https://play.google.com/store/apps/details?id=com.tencent.mm
+    fact_number: 12
+    checked_at: 2026-11-20
+  - q: 在微信里怎么找票务小程序？
+    a: 在微信中搜索服务名称。上海指南列出的演出票务渠道有猫眼和大麦，游客订票渠道还包括美团景点游玩。
+    sources:
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 13
+    checked_at: 2026-11-20
+  - q: 在中国旅行必须用微信吗？
+    a: 微信可用于发消息、向商户付款和使用小程序。按用途选择应用的旅客，也可用支付宝向商户付款，用铁路 12306 订火车票。请确认接待人或场馆使用的渠道。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html
+    fact_number: 1
+    checked_at: 2026-11-20
+  - q: 微信支付首次绑卡手续费优惠怎么计算？
+    a: 据腾讯公告，首次在微信支付绑定国际银行卡的用户，从首笔交易起连续 90 个自然日，每天不超过人民币 1,000 元的符合条件的消费可享手续费减免。此优惠与常规的单笔 200 元手续费门槛分别计算。请查看钱包显示的优惠及实际收费。
+    sources:
+      - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
+    fact_number: 14
+    checked_at: 2026-11-26
+category: app
+reader_question_numbers:
+  支付宝和微信支付应该先设置哪个？: 4
+lang: zh-CN
+source_en: apps/wechat
+source_hash: 202841c22bad4d91fd4f04022f790b9a8273931511ff5cadf7d23b411a42481b
+source_last_verified: 2026-11-26
 ---
 
-# 境外旅客如何在中国使用微信支付（2026）
+# 微信支付与微信小程序
 
-微信（腾讯）是一款集消息、社交、支付、小程序于一体的超级应用。它是中国日常生活和商务沟通所必需的基础设施。
+## 用绑定的境外银行卡付款如何收费？
 
-**抵达前设置**——使用国外号码注册微信通常会触发联系人验证步骤，需要有合格的联系人可用。这在中国境内无法可靠地安排。
+上海市政府指南指出，通过支付宝或微信支付绑定符合条件的境外银行卡，单笔不超过 200 元通常免平台手续费。超过 200 元时，可能按整笔金额收取 3%。例如单笔 201 元，未计优惠减免或发卡行另收费用时，手续费为 6.03 元。请核对结账时的金额。单凭手续费门槛无法判断银行拒付原因。
 
-## 外国人如何设置微信支付？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
 
-1. 下载微信（App Store / Google Play）。
-2. 使用**国外手机号码**注册。微信可能会要求现有联系人扫描二维码来验证您的账户（风险控制措施，国外注册概率较高）。截至2026年6月，第三方注册指南报告，联系人（帮手）通常需要满足几个条件，具体取决于帮手的账户类型：该账户应已注册**6个月以上（中国大陆用户**）或**1个月以上（国际用户**）； **中国内地佣工还需开通微信支付**（国际佣工不适用，且无最短时长要求）；过去一个月内，该帮手不应协助注册另一个账户；并且在过去一个月内不应该被阻止。这些指南还规定每个助手每年最多可进行**3 次协助注册**次。微信并未正式发布这些阈值，因此请将它们视为指示性的，并检查当前的应用内要求。如果没有符合条件的联系人，微信应用内客户支持可以解锁帐户，但需要几天时间。
-3. 完成护照身份验证。
-4. **我→服务→钱包→银行卡→添加银行卡。** 绑定Visa、Mastercard或JCB。 AMEX 是可绑定的，但商户接受程度不一致——使用 Visa 或 Mastercard 作为主要卡。
-5. 验证后，扫描支付或被扫描。
+## 在商家消费时怎么付款？
 
-## 微信支付的费用和限额是多少？
+商务部指南介绍了两种手机钱包付款方式：扫描商家收款码，或出示自己钱包内的付款码让商家扫码。授权前核对商家和金额。如果扫码后进入个人转账页面，请索取店铺的商家收款码。仅凭店铺规模无法判断其收款类型。
 
-| 情况 | 费用 |
-|---|---|
-| 符合条件的境外卡商户支付金额不超过 200 元（含） | 免微信支付常规平台手续费 |
-| 符合条件的境外卡商户支付金额超过 200 元 | 常规平台手续费按整笔付款金额的 **3%** 计算 |
-| 发卡机构费用 | 可能会收取单独的费用，具体取决于您的卡 |
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-收费标准参见[商务部支付指南](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html)。如果您首次在微信支付绑定国际卡，则从首笔交易起连续 90 个自然日可享受手续费减免。每天最多有 1,000 元符合条件的消费可享受减免。具体优惠请以钱包内显示为准。 [腾讯公告](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+## 在旅馆以外住宿，怎样办理登记？
 
-中国人民银行监管上限：验证账户每笔交易约 36,000 元；每年约 360,000 元。在应用程序内查看您的实际限额：钱包→支付→设置→每日限额。
+在旅馆以外住宿，本人或留宿人须在入住后 24 小时内办理住宿登记。自 2026 年 9 月 21 日起，全国可通过国家移民管理局政务服务网站、“移民局12367”应用以及国家移民管理局在微信或支付宝中的小程序办理。仍可现场办理。
 
-## 使用微信支付可以做什么？
+[www.nia.gov.cn](https://www.nia.gov.cn/n897453/c1806111/content.html)
 
-- **扫码支付**：几乎所有商户都可以使用
-- **钱包充值**：接收中国联系人的人民币转账——存入您的微信钱包，不受境外银行卡限额
-- **小程序**：配送、酒店、门票等应用内服务
+## 从美国来的旅客能在参与活动的微信支付商户使用 PayPal 钱包吗？
 
-## 微信的消息功能有哪些？
+据 PayPal 2026 年 8 月公告，符合条件的美国 PayPal 账户持有人可在中国通过 PayPal World 扫描参与商户的微信支付收款码。资格取决于 PayPal 账户和参与商户，不能仅凭美国公民身份或航班出发地判断。使用前请在钱包中确认。
 
-- 文本/语音/视频通话（使用网络流量）
-- 群聊和朋友圈（社交源）
-- 国内联系人绝大多数使用微信——包括商务活动
+[en.gdfao.gov.cn](https://en.gdfao.gov.cn/2026-06/02/c_1187603.htm)
 
-## 注释
+[补充来源](https://newsroom.paypal-corp.com/2026-08-11-PayPal-World-Enables-US-Travelers-to-Pay-Like-a-Local-at-Weixin-Pay-Merchants-Across-China)
 
-- 该帐户与您的电话号码紧密绑定 - 如果号码发生变化，请立即更新。
-- 英文用户界面：设置→常规→语言。
-- 微信界面变化频繁，支付功能定位比支付宝更难。
-- 部分服务和专属小程序特别需要微信支付，不接受支付宝（来源：realchinaguide.com 2026）。
-- **地区限制**：部分地区完全屏蔽外卡链接功能。如无法绑卡，可尝试改用支付宝，并保留 200 元现金用于仅限微信的地方。
-- **仅提供更便捷的支付方式**：如果微信注册和好友辅助验证太麻烦，腾讯的新**TenPayGo**应用程序可以让外国游客仅用电子邮件和境外银行卡在同一个微信支付商家网络进行支付 - 无需中国大陆手机号或好友辅助验证。目前仍处于早期部署阶段；参见[TenPayGo](/zh/apps/tenpaygo/)。
+## 在微信哪里添加国际银行卡？
 
-## 什么是微信小程序？
+用手机号注册或登录后，打开“我 → 服务 → 钱包 → 银行卡”，按提示添加符合条件的卡。上海指南列出的微信支付支持卡种包括 Visa、Mastercard、美国运通、JCB、Discover 和大来国际（Diners Club International）。
 
-小程序是在微信内部运行的轻量级应用程序，无需单独下载或安装。它们的行为类似于本机应用程序，但可以从微信界面中立即启动。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html)
 
-### 如何访问
+## 旅行时可以用微信打电话和发消息吗？
 
-- **搜索**：点击微信顶部搜索图标→输入小程序名称→在“小程序”选项卡下选择结果。
-- **二维码**：扫描小程序二维码（餐厅餐桌、酒店柜台、景点入口处打印）——微信直接打开。
-- **最近使用**：在微信主屏幕向下滑动，查看您最近打开的小程序。
+微信支持消息、语音通话及视频通话。若准备通过微信联系接站事宜，可先与接待人或同行者交换联系方式。
 
-### 旅游相关小程序
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html)
 
-| 小程序 | 使用 |
-|---|---|
-| DiDi（滴滴出行） | 叫车服务——无需切换应用程序即可预订 |
-| 12306 | 官方火车票预订和选座 |
-| 连锁酒店应用程序（万豪、希尔顿、洲际酒店集团等） | 预订、入住状态、忠诚度积分 |
-| 景点票务 | 许多主要景点（故宫博物院、西湖等）仅通过小程序或微信出售定时门票 - 可能不存在实体门票排队 |
-| 餐厅点餐 | 餐厅餐桌扫描二维码→出现菜单→点餐付款，无需服务员；常见于连锁餐厅和快餐休闲餐厅 |
-| 机场/转机 | 实时航班动态、部分航空公司登机牌显示 |
-| Hellobike（哈啰单车） | 共享单车——扫描自行车上的二维码解锁，每次骑行1-2元 |
-| 美团外卖（美团） | 食品配送 — 搜索、订购、支付、实时查看骑手位置 |
-| 大麦 (Damai) | 活动/音乐会门票 — 凭二维码入场的电子票 |
-| 猫眼（猫眼） | 电影票和现场表演 |
-| 城市地铁应用 | 亿通行（北京）、Metro 大都会（上海）、广州地铁、深圳地铁、成都地铁 |
+## 旅行提示：与接待人取得联系
 
-### 为什么这对外国人很重要
+询问接待人使用哪个账号，抵达前先发一条简短消息测试。将其电话号码和集合地点另存一份，以防届时无法登录。
 
-中国的许多服务**没有**独立的英文网站或 iOS、Android 应用，主要通过微信小程序提供。如果当地人推荐“扫二维码”或者你在售票柜台看到二维码，几乎都会打开一个小程序。了解如何驾驭此流程可以防止混乱，并可以访问原本难以访问的服务。
+## 在 iPhone 上从哪里下载微信？
 
-小程序界面通常为中文；然而，主要的连锁酒店和一些交通服务都提供英语选项。
+在 App Store 搜索“微信”（WeChat）。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。可用性请在本人 Apple 账户所属地区的商店查看。
 
-### 小程序技术细节
+[apps.apple.com](https://apps.apple.com/us/app/wechat/id414478124)
 
-- 轻量级：10MB以下，1秒内启动
-- 自动继承您的微信支付付款方式 - 无需额外的卡设置
-- 外国 Visa/Mastercard 与微信支付关联即可使用
-- 最近打开的小程序会保留缓存并短暂离线工作，但二维码和支付需要互联网连接
-- 固定常用小程序以便即时访问
+## 在哪里下载 Android 版微信？
 
-（来源：realchinaguide.com 2026）
+链接指向微信的 Google Play 页面。请在自己的设备上查看该页面，确认能否下载。
 
-## 微信支付 PayPal 集成如何运作？
+[play.google.com](https://play.google.com/store/apps/details?id=com.tencent.mm)
 
-截至**2026年5月27日**，腾讯跨境平台**TenPay Global**与**PayPal World**实现互通。访问中国的 PayPal 用户可以使用其 PayPal 账户在数千万家微信支付商户处付款。最初向美国用户开放；向其他国家推出待定。腾讯金融科技副总裁洪丹毅在第20届深圳国际金融博览会上宣布。详情请参阅[移动支付](/zh/guides/mobile-payment/)，以及有关费用和扫描流程的未决问题。
+## 在微信里怎么找票务小程序？
 
-## 另请参阅
+在微信中搜索服务名称。上海指南列出的演出票务渠道有猫眼和大麦，游客订票渠道还包括美团景点游玩。
 
-- [移动支付](/zh/guides/mobile-payment/)——完整的微信支付设置指南、中国人民银行政策、费用表、辅助验证要求、常见故障模式、PayPal集成
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
+
+## 在中国旅行必须用微信吗？
+
+微信可用于发消息、向商户付款和使用小程序。按用途选择应用的旅客，也可用支付宝向商户付款，用铁路 12306 订火车票。请确认接待人或场馆使用的渠道。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TravelTips/20241217/91a38689417640cd823efb33c2f4f8db.html)
+
+## 旅客常见问题
+
+- 支付宝和微信支付应该先设置哪个？ — 先设置支持你的银行卡、也能办理行程中第一项所需服务的钱包。方便的话，再设置另一个备用。 [在微信哪里添加国际银行卡？](#在微信哪里添加国际银行卡) · [在中国旅行必须用微信吗？](#在中国旅行必须用微信吗)
+
+## 微信支付首次绑卡手续费优惠怎么计算？
+
+据腾讯公告，首次在微信支付绑定国际银行卡的用户，从首笔交易起连续 90 个自然日，每天不超过人民币 1,000 元的符合条件的消费可享手续费减免。此优惠与常规的单笔 200 元手续费门槛分别计算。请查看钱包显示的优惠及实际收费。
+
+[腾讯公告](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+
+[上海关于商户消费和个人转账的指南](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+
+如果扫码后进入个人转账页面，可问收银员：“请问有商家收款码吗？”如果收银员有扫码设备，也可打开钱包中的付款码让对方扫。发卡行拒付时，请查看银行应用或联系发卡行。状态不明确时，先查看交易记录，并与收银员核实后再重试。确认失败后，询问商家能否使用另一款钱包或现金。 [上海市支付指南](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)

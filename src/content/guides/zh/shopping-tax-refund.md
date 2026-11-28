@@ -1,203 +1,272 @@
 ---
-title: 境外旅客在中国购物与退税
-description: 了解游客增值税退税的同店同日 200 元起退点、店内即买即退服务、适用商店，以及离境时在机场办理退税的流程。2026 年 5 月更新。
-lang: zh-CN
-source_en: guides/shopping-tax-refund
-source_last_verified: 2026-09-20
-source_hash: c89f50151ad3107ec60b007fbc80f327bf22b73156660f0ede4b1380d884b0ae
-date: 2026-05-07
-last_verified: 2026-09-20
+title: 境外旅客在中国办理离境退税的条件与步骤
+date: 2026-11-19
+last_verified: 2026-11-20
 verified_against:
-  - https://www.china-briefing.com/news/chinas-new-instant-vat-refund-policy-boost-to-tourism-and-retail-amid-tariff-tensions/
-  - https://www.gov.cn/zhengce/jiedu/tujie/202504/content_7021304.htm
-  - https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/4eb5dc1c-f2ff-425f-b92f-a1c6df388d95.html
-  - https://www.chinavigators.com/china-vat-refund-guide/
-  - https://www.trip.com/guide/info/china-tax-refund.html
-  - http://english.customs.gov.cn/statics/88707c1e-aa4e-40ca-a968-bdbdbb565e4f.html
-  - https://en.people.cn/n3/2025/0508/c90000-20312163.html
+  - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5240071/content.html
+  - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+  - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html
+  - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
+  - https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html
+  - https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20240313/55aec996b80949bc818fb4486ea2f50f.html
+  - https://tianjin.chinatax.gov.cn/11200000000/0300/030004/03000418/20250428092052057.shtml
+  - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240901/content.html
+  - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240903/content.html
+  - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240906/content.html
+  - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+  - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+  - https://tradeinservices.mofcom.gov.cn/article/xwdt/dfdt/202608/200762.html
+  - https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html
+  - https://map.beijing.gov.cn/place?categoryId=ljtsfwd&placeId=6826b348f8f52a79c0ac67c7
+  - https://www.beijing.gov.cn/ywdt/gzdt/202504/t20250427_4075218.html
+  - https://taxfree.mofcom.gov.cn/taxfreeCnMp/zcwj/2025/7/5a4545e307d54ed4866627dea764a5d6542.html
+  - https://www.cq.gov.cn/ykbzt/yhyshj/zxdt/202601/t20260122_15343347.html
+  - https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html
+  - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line10/202206/t20220624_2750413.html
+  - https://english.shanghai.gov.cn/en-PlanANightOut/20231206/04f4626499ef46cab5a5862e577e3c68.html
+  - https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=20260109132651910
+  - https://fgk.chinatax.gov.cn/zcfgk/c100013/c5240079/content.html
+  - https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20261029/072dd12ff3b545dfb530a19fd8ecded5.html
+sources: []
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/foreign-exchange.md
   - wiki/concepts/cultural-etiquette.md
   - wiki/concepts/departure-customs.md
+  - wiki/concepts/emergency-safety.md
 volatility: medium
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 购物和离境前，了解退税资格、200 元起退点、实际退税额的计算方法和“即买即退”的适用条件。
 faqs:
-  - q: 外国游客在中国可以办理增值税退税吗？
-    a: 是的。境外旅客在退税商店购买符合条件的商品，每家商店每天消费满200元，且90天内携带出境，即可申请退税。
-  - q: 我如何申请退税？
-    a: 向商店索取退税单并保留收据，然后在出发时到机场海关/退税柜台办理退税。中国还在参与的商店推出了即时店内退款服务。
-  - q: 在中国购物能退多少税？
-    a: 实际上，大多数符合条件的商品在扣除手续费后都会返还购买价格的 9-11% 左右——1,000 元的购买通常可获得约 90-110 元。退款可以现金、银行卡、支付宝/微信支付方式支付。
-  - q: 哪些情况我不能申请退款？
-    a: 已使用的消耗品、低于 200 元门槛的购买商品以及未随身携带的商品通常不符合资格。保留未使用的物品并包装好，以备可能的海关检查。
-sources: []
+  - q: 中国离境退税最低购物金额是多少？
+    a: 同一旅客同一天在同一家退税商店购物金额达到 200 元。商品和旅客还须符合其他资格条件。
+    sources:
+      - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5240071/content.html
+      - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+    fact_number: 5
+  - q: 中国的离境退税能退多少钱？
+    a: 按所引上海标准，根据商品退税率，扣除 2% 手续费后，净退税比例为 9% 或 6%。发票金额为 1,000 元时，相应净退税额为 90 元或 60 元，以海关验核为准。
+    sources:
+      - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+      - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
+      - https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html
+    fact_number: 3
+  - q: 已经拿到即买即退款项，离境时还要办海关手续吗？
+    a: 即买即退属于以信用卡预授权担保的预付。离境时按海关系统提示办理，被列为免验的申请单无须交海关验核。仍须完成代理机构审核，并遵守约定期限及口岸条件。
+    sources:
+      - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html
+      - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
+      - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+    fact_number: 7
+  - q: 普通离境退税与即买即退的期限相同吗？
+    a: 普通退税须在购买之日起 90 天内离境；全国即买即退规定要求承诺 28 天内离境。请核对协议指定的口岸，以及当地代理机构是否支持跨区域办理。
+    sources:
+      - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+      - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html
+      - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
+      - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+    fact_number: 8
+  - q: 上海哪些机场航站楼设有离境退税柜台？
+    a: 上海公布的目录列有虹桥国际机场一号航站楼和浦东国际机场一、二号航站楼的退税代理机构。请查本人离境航站楼的具体位置，预留海关验核时间。
+    sources:
+      - https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20240313/55aec996b80949bc818fb4486ea2f50f.html
+    fact_number: 9
+  - q: 何时可以选择退现金？
+    a: 退税额不超过人民币 20,000 元，可选人民币现金或银行转账；超过 20,000 元须银行转账。门槛按退税款金额计算，不按商品售价计算。
+    sources:
+      - https://tianjin.chinatax.gov.cn/11200000000/0300/030004/03000418/20250428092052057.shtml
+    fact_number: 10
+  - q: 为购物办理离境退税要保留什么？
+    a: 适用对象为离境前在中国内地连续停留不超过 183 天、符合条件的境外旅客。向退税商店索取申请单和销售发票。商品须保持未启用，可供海关验核，并于购买后 90 天内随身携带或托运出境。请从设有退税代理机构的口岸离境。
+    sources:
+      - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240901/content.html
+      - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240903/content.html
+      - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240906/content.html
+    fact_number: 11
+  - q: 办理离境退税必须有纸质单据或接受实物验核吗？
+    a: 向退税商店索要销售发票和申请单。电子版可用，也可要求纸质件。自 2026 年 7 月 1 日起，单张申请单所列销售额不足 10,000 元的商品随机抽验；达到或超过 10,000 元的逐单验核。按口岸指引办妥前，请随时能出示身份证件和商品。系统提示免验的，直接前往代理机构。
+    sources:
+      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+      - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+    fact_number: 12
+  - q: 在广州白云机场，拟托运的退税商品应先送到哪里？
+    a: 广州海关将验核点设在行李值机区域，并在广州白云国际机场 T2 和 T3 航站楼增设指示牌。如商品须验核，请先带到验核点，再交付托运行李。
+    sources:
+      - https://tradeinservices.mofcom.gov.cn/article/xwdt/dfdt/202608/200762.html
+    fact_number: 13
+  - q: 在北京秀水街可以讲价吗？
+    a: 北京游客指南提到秀水街可以讲价，商品包括服装、鞋、纪念品和地毯，也提到店主会使用英语等语言。请与卖家确认商品及最终价格。
+    sources:
+      - https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html
+    fact_number: 14
+  - q: 哪些机场、陆路或水运离境口岸公布了退税服务？
+    a: 北京列有首都国际机场三号航站楼的退税柜台，也通报大兴国际机场可办理。深圳列出宝安国际机场、蛇口邮轮母港及指定陆路口岸。在深圳湾和文锦渡，所引通知说明退税点位于旅客查验通道内，不在车辆通道。
+    sources:
+      - https://map.beijing.gov.cn/place?categoryId=ljtsfwd&placeId=6826b348f8f52a79c0ac67c7
+      - https://www.beijing.gov.cn/ywdt/gzdt/202504/t20250427_4075218.html
+      - https://taxfree.mofcom.gov.cn/taxfreeCnMp/zcwj/2025/7/5a4545e307d54ed4866627dea764a5d6542.html
+    fact_number: 15
+  - q: 从成都或西安乘机出境，可以结算重庆的即买即退吗？
+    a: 在重庆参与即买即退的商店购买符合条件的商品，重庆公布可结算预付款的离境口岸包括成都天府国际机场及西安咸阳国际机场。签协议时请确认口岸和参与的代理机构。
+    sources:
+      - https://www.cq.gov.cn/ykbzt/yhyshj/zxdt/202601/t20260122_15343347.html
+      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+    fact_number: 16
+  - q: 哪里可以逛电子市场、古玩或地方工艺品？
+    a: 在深圳找电子产品可以去华强北，市方列有当地专业电子市场。在北京，潘家园旧货市场靠近地铁 10 号线潘家园站。上海豫园商城有工艺品和当地小吃。被列入指南不足以证明个别商品的真伪或出境资格。
+    sources:
+      - https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html
+      - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line10/202206/t20220624_2750413.html
+      - https://english.shanghai.gov.cn/en-PlanANightOut/20231206/04f4626499ef46cab5a5862e577e3c68.html
+    fact_number: 17
+  - q: 怎样判断上海一家商店是否支持离境退税？
+    a: 可查全国离境退税信息平台，或购物前问商店。据上海报告，截至 2025 年 11 月底，备案商店超过 1,700 家，淮海路环贸广场设有即买即退集中服务点。这些数字反映当时情况，请核实本次购物对应的商店和柜台。
+    sources:
+      - https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=20260109132651910
+      - https://fgk.chinatax.gov.cn/zcfgk/c100013/c5240079/content.html
+    fact_number: 18
+  - q: 上海哪些商场公布了面向参与商户的集中退税柜台？
+    a: 上海 2026 年 9 月目录列有世纪大道 8 号上海国金中心商场、南京西路恒隆广场，以及淮海中路 999 号环贸广场。柜台受理相应商场或区域内参与商户的申请。请向零售商确认本人购物能否办理。
+    sources:
+      - https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20261029/072dd12ff3b545dfb530a19fd8ecded5.html
+    fact_number: 19
+category: guide
+reader_question_numbers:
+  外国游客可以在中国申请增值税退税吗？: 1
+  离境退税怎么申请？: 2
+  哪些购买不能退税？: 4
+lang: zh-CN
+source_en: guides/shopping-tax-refund
+source_hash: 7b2017af2ca24cd16419506ef692ed03524173674d6ddc0f2bbc65637ba6774e
+source_last_verified: 2026-11-20
 ---
 
-# 境外旅客在中国购物与退税
+# 境外旅客在中国办理离境退税的条件与步骤
 
-## 游客在中国可以退增值税吗？
+离境退税适用于在退税商店购买的符合条件的商品。付款前，请核对商店是否参与、所购商品是否符合条件。
 
-中国对海外游客实施离境增值税退税计划。大幅扩张生效**2025年4月8日**：单店当天单张收据最低购买门槛从500 元降低至**200 元**，并在传统的机场出发索赔流程之外引入了新的**销售点即时退款**机制。
+## 哪些人可以申请？最低要买多少钱？
 
-### 资格
+全国性 **2025 年第 11 号** 公告将同一旅客同日同店购物的退税起点下调至 **人民币 200 元**。来源： [国家税务总局调整起退点的公告](https://fgk.chinatax.gov.cn/zcfgk/c100012/c5240071/content.html)。
 
-- 境外旅客在中国大陆停留**连续天数不超过183天**
-- 最低消费：**当天单家参与店铺消费满200元**（来源：中国政府网2025年4月政策通知；中国简报2025年4月）
-- 商品必须供个人使用，且未使用且以原包装带出该国
+[上海税务部门指南](https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html)要求商品未启用、未消费，由本人随身携带或托运出境，且须在 **购买之日起 90 天内**离境。旅客 **入境至离境不超过 183 天**。请凭有效身份证件索取销售发票和离境退税申请单。普通购物小票不能替代须提交的退税凭证。
 
-### 退款率
+## 我实际能退多少钱？
 
-退款计算公式为：**退款=（含增值税发票金额×退款率）−手续费**。
+按上述上海指南，发票金额乘以退税率（11% 或 8%）减去 2 个百分点手续费后的比例，得到的 **净退税率为 9% 或 6%**。发票金额 1,000 元，对应净退税 **90 元或 60 元**，以海关验核为准。请确认商品适用税率和当地代理机构手续费；公布的退税率与最终到账比例有别。来源： [上海关于计算及支付的规定](https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html). [上海市 2026 年 11 月 17 日办事指南](https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html)
 
-据 China Navigators 和 Trip.com 介绍，多数符合条件的商品可退金额约为**购买价的 9% 至 11%**，实际比例取决于商品适用的增值税税率。例如购买 1,000 元商品，扣除手续费后，退税金额通常约为 90 至 110 元。
+## 离境时如何申请退税？
 
-**不合格商品：** 服务（酒店、餐馆、交通）、食品和饮料、烟、酒以及在中国境内消费的物品。大多数实体零售商品——服装、电子产品、化妆品、手表、珠宝、箱包、体育用品——都符合资格。
+1. 离店前索取发票和 **退税申请单**.
+2. 查看海关对该申请的提示。交付托运行李前，将身份证件、电子或纸质单据，以及抽中需要验核的商品放在方便出示的位置。
+3. 系统提示免验，可直接前往退税代理机构；否则先按提示验核。代理机构可凭你的身份证件及电子单据办理退税。
 
-### 认可合格商店
+事先核对指定口岸柜台的位置和服务时间，预留余量。机场布局并不统一，也不能保证 45 分钟内办完。现行规定支持 [无纸化办理](https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html) 和 [按销售金额验核](https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html)。早期介绍纸质流程的地方指南： [上海离境退税流程](https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html)。
 
-参与零售商在入口或收银台处张贴 **“免税购物”或“离境退税”** 标志。覆盖范围已扩大（2025 年 4 月），包括主要商业区的商店、步行街、旅游景点、度假村、文化场馆、机场、港口和酒店。并非这些地区的所有商店都参与 - 请寻找标志。
+## 使用即买即退后，是否可以跳过海关手续？
 
-## 在中国如何办理退税？
+请按离境时的系统提示办理。 **即买即退** 是预付退税款：在参与商店签订协议，办理信用卡预授权。离境时按海关系统的验核或免验提示办理，并完成代理机构审核。如不符合条件，或未遵守约定期限、口岸要求，可能通过信用卡预授权追回预付款。全国推广文件为 **2025 年 4 月 4 日发布的 2025 年第 9 号公告**，与调整起退点的公告是两份文件。来源： [全国即买即退规定](https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html)。
 
-### 路径 1：销售点即时退款（新 — 自 2025 年 4 月起）
+接受预付款前请阅读协议。常规退税的购物后 90 天期限不能直接当作即买即退期限。
 
-在指定免税零售商（主要在大城市和机场）：
+## 上海另有哪些具体条件？
 
-1. 结帐时出示您的护照并要求退还增值税。
-2. 商店立即处理退款——您签署协议，商店立即以人民币提供退款金额。
-3. 信用卡预授权保留在您提供的卡上作为押金。
-4. **出发时**，在海关柜台出示您的货物、发票和身份证件以供核实。如果符合要求，保留将被取消并完成退款。
+上海 2026 年 8 月问答列出的即买即退购物金额范围为 **人民币 200 至 222,200 元**，须满足商品未启用、具备规定的发票和申请单、持支持预授权的信用卡，并承诺自开票之日起 **28 天内** 从上海离境，且入境至离境仍不超过 183 天。问答还介绍了 **自 2026 年 9 月 1 日起有条件跨区域办理**，取决于代理机构间是否有符合规定的安排。请让代理机构核对本人行程能否办理，并非任意口岸都可通办。来源： [上海税务部门问答](https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html)。
 
-截至2025年11月，上海已有**1700多家注册退税店**（当年新增1000多家），并通过9个全市退税点、17个集中退税点和门店级退税点实现全市“即买即退”（来源：上海市政府，shio.gov.cn，2025年12月）。
+## 退税款怎样支付？
 
-### 路径 2：机场出发索赔（传统）
+按上海指南，退税额不超过 **人民币 20,000 元（含）**，可选现金或银行转账；超过该金额须转账。后续问答还列出 **支付宝** 作为首批第三方支付选项。可用方式及到账时间请向实际代理机构确认，银行卡或钱包均无统一到账时限。来源： [支付限额](https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html), [上海退税支付方式](https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html)。
 
-对于不提供即时退款的商店，或者如果您更愿意在机场领取：
+## 购买前还应核实什么？
 
-1. **在商店：** 索取增值税退税单（退税申请单）。商店工作人员使用您的护照详细信息完成填写。将表格、收据和货物放在一起。
-2. **办理登机手续时：** 照常托运行李，但退税物品请妥善保管以供海关检查。
-3. **护照检查前：** 前往**海关申报**窗口。出示未使用的商品、填妥的表格和收据。海关官员会在您的表格上盖章以进行验证。 *在起飞前至少留出 45 分钟的时间来执行此步骤 - 可能会形成队列，尤其是在繁忙的机场。*
-4. **护照检查后：** 在出发厅找到**退税处**。出示您盖章的表格、护照和收据。
+确认商品真伪、保修、发票信息、退税资格和最终价格。保持商品未启用，并放在方便查验的位置。离境退增值税与下一目的地的进口关税和限制另行适用，后者请咨询目的地海关。过去针对入境烟酒的限量不能列作中国出境额度。
 
-### 设有退税柜台的机场和出境港口
+日常消费参阅 [[wiki/concepts/mobile-payment.md|移动支付]]。离境准备参阅 [[wiki/concepts/departure-customs.md|离境及海关]]。
 
-所有主要国际机场均设有退款柜台（来源：chinavigators.com；trip.com）：
+## 上海哪些机场航站楼设有离境退税柜台？
 
-| 机场 | 国际航空运输协会 | 注释 |
-|---|---|---|
-| 北京首都 | 聚醚酮 | 2 号和 3 号航站楼 |
-| 北京大兴 | PKX | — |
-| 上海浦东 | PVG | 1 号和 2 号航站楼 |
-| 上海虹桥 | SHA | — |
-| 广州白云 | CAN | 1 号和 2 号航站楼 |
-| 成都天府 | TFU | — |
-| 西安咸阳 | 西安 | — |
-| 深圳宝安 | 深之心 | — |
+上海公布的目录列有虹桥国际机场一号航站楼和浦东国际机场一、二号航站楼的退税代理机构。请查本人离境航站楼的具体位置，预留海关验核时间。
 
-陆路边境口岸和渡轮港口也处理退款——检查特定出口点的标牌。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20240313/55aec996b80949bc818fb4486ea2f50f.html)
 
-### 退款付款方式
+## 何时可以选择退现金？
 
-| 方法 | 速度 | 限制 | 注释 |
-|---|---|---|---|
-| **现金（人民币）** | 立即 | 每次索赔20,000 元（来源：china-briefing.com） | 有些柜台还支付美元或欧元 — 询问 |
-| **银行卡（信用卡/借记卡）** | 14–22 天 | 现金限额需在 20,000 元以上 | 处理回您出示的卡 |
-| **支付宝/微信支付** | 3–5 天 | 最高 10,000 元（来源：trip.com — 在柜台核实；限额可能已提高） | 扫描退票处二维码 |
+退税额不超过人民币 20,000 元，可选人民币现金或银行转账；超过 20,000 元须银行转账。门槛按退税款金额计算，不按商品售价计算。
 
-**实用说明：** 现金对于小额索赔来说是最简单的。对于大额购买（奢侈品），卡退款可以避免携带大量现金通过机场。出发前设置支付宝——参见[手机支付](/zh/guides/mobile-payment/)。
+[tianjin.chinatax.gov.cn](https://tianjin.chinatax.gov.cn/11200000000/0300/030004/03000418/20250428092052057.shtml)
 
-### 主要规则和截止日期
+## 为购物办理离境退税要保留什么？
 
-- 购买后 90 天内**在海关验证您的退款表格**
-- 海关验证后 30 天内到柜台**申请退款**
-- 海关检查时，商品必须**未使用且处于原包装**——离开中国前请勿打开包装或佩戴购买的商品
+适用对象为离境前在中国内地连续停留不超过 183 天、符合条件的境外旅客。向退税商店索取申请单和销售发票。商品须保持未启用，可供海关验核，并于购买后 90 天内随身携带或托运出境。请从设有退税代理机构的口岸离境。
 
-## 离开中国时的关税限额是多少？
+[www.chinatax.gov.cn](https://www.chinatax.gov.cn/eng/c101276/c102444/c5240901/content.html) · [www.chinatax.gov.cn](https://www.chinatax.gov.cn/eng/c101276/c102444/c5240903/content.html) · [www.chinatax.gov.cn](https://www.chinatax.gov.cn/eng/c101276/c102444/c5240906/content.html)
 
-以下是**离开中国**时的限制（目的地的外国海关的规定是单独的，并且因国家/地区而异）：
+## 办理离境退税必须有纸质单据或接受实物验核吗？
 
-| 项目 | 中国出境免税限额 |
-|---|---|
-| **入境个人物品**（以下阈值的背景） | 红色通道：对于中国居民，**5,000 元或以上**，非居民**2,000 元或以上**，在中国境内的物品。超出部分需缴税 |
-| **一般个人物品** | 合理的个人自用数量免征出境关税——中国的关税限额适用于*进口*货物；你买什么、带什么，是你祖国关心的事 |
-| **人民币现金** | 出境每人2万元（来源：海关网） |
-| **外币** | 出境时以**等值5,000美元或以上**申报（GACC）。进一步声称较大金额需要中国授权银行的许可是**外汇规则，而不是海关规则**——海关总署旅客指南没有提及，因此在此未经证实；与您的银行确认 |
-| **烟草** | **申报门槛，不是免税额。** 海关总署要求入境时携带**400支香烟或以上**、**100支雪茄或以上**、或**500克或以上烟草**进入红色通道。以下您可以使用绿色通道，货物作为个人物品免税放行——但这是“在海关规定的限度内”，并受到合理数量判断的影响，而不是一种权利。出境限制是您目的地国家/地区关心的问题 |
-| **酒精** | 相同形状：**1,500毫升或以上**12%+ ABV的饮料需要红色通道。在其下方，在相同合理数量的警告下作为个人物品释放 |
-| **中药材** | 出国携带不超过300 元 |
+向退税商店索要销售发票和申请单。电子版可用，也可要求纸质件。自 2026 年 7 月 1 日起，单张申请单所列销售额不足 10,000 元的商品随机抽验；达到或超过 10,000 元的逐单验核。按口岸指引办妥前，请随时能出示身份证件和商品。系统提示免验的，直接前往代理机构。
 
-**关于假冒商品的注意事项：** 在中国购买假冒品牌商品存在法律风险，许多国家（欧盟、美国、英国、澳大利亚）会对进口假冒品牌商品在边境处以罚款或没收。假冒商品也被排除在增值税退税资格之外。市场购物小贴士请参阅[紧急安全](/zh/guides/emergency-safety/)中的防骗部分。
+[shanghai.chinatax.gov.cn](https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html) · [www.mofcom.gov.cn](https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html)
 
-## 外国人在中国应该去哪里购物？
+## 在广州白云机场，拟托运的退税商品应先送到哪里？
 
-### 豪华购物中心
+广州海关将验核点设在行李值机区域，并在广州白云国际机场 T2 和 T3 航站楼增设指示牌。如商品须验核，请先带到验核点，再交付托运行李。
 
-| 城市 | 商城 | 注释 |
-|---|---|---|
-| 北京 | **SKP** (世贸天阶) | 中国营业额最高的豪华购物中心；所有主要国际品牌 |
-| 北京 | **国贸商城**（国贸商城） | 与各大酒店相连；可靠的讲英语的员工 |
-| 上海 | **IFC商场**（国金中心） | 陆家嘴；设有多家退税商店 |
-| 上海 | **Plaza 66** (恒隆广场) | 南京西路；高端国际品牌 |
-| 上海 | **IAPM** | 晚上为主；适合餐饮和中高端品牌 |
-| 广州 | **太古汇** (太古汇) | 尊贵豪华购物中心 |
-| 成都 | **国金中心 / 太古里** | 高档零售和餐饮中心 |
+[tradeinservices.mofcom.gov.cn](https://tradeinservices.mofcom.gov.cn/article/xwdt/dfdt/202608/200762.html)
 
-**重要提示：** 由于进口关税和消费税的影响，国际奢侈品牌在中国商场的价格通常比欧洲**高出10-30%**。出于增值税退税目的，退税适用于增值税部分——即使在退税后，相对于欧洲的价差也可能无法完全消除。
+## 在北京秀水街可以讲价吗？
 
-### 电子市场
+北京游客指南提到秀水街可以讲价，商品包括服装、鞋、纪念品和地毯，也提到店主会使用英语等语言。请与卖家确认商品及最终价格。
 
-| 地点 | 城市 | 买什么 |
-|---|---|---|
-| **中关村** | 北京 | 笔记本电脑、组件、软件、配件——中国的“硅谷”区 |
-| **华强北** | 深圳 | 消费类电子产品、电话组件、配件；非常有竞争力的价格；一些灰色市场商品——验证真伪 |
+[english.beijing.gov.cn](https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html)
 
-**华强北**是全球最大的电子市场区。价格具有竞争力，但灰色市场或克隆产品的存在也具有竞争力。从已建成的多层建筑而不是街边摊位购买。索取收据（发票）——增值税退税和保修索赔所需。
+## 哪些机场、陆路或水运离境口岸公布了退税服务？
 
-### 丝绸、织物和工艺品市场
+北京列有首都国际机场三号航站楼的退税柜台，也通报大兴国际机场可办理。深圳列出宝安国际机场、蛇口邮轮母港及指定陆路口岸。在深圳湾和文锦渡，所引通知说明退税点位于旅客查验通道内，不在车辆通道。
 
-- **北京秀水街** — 旅游区；讲英语的供应商；位置便利，靠近大使馆；价格高于当地市场，但预计还价
-- **杭州、苏州**——丝绸源地；专业面料市场提供更好的质量和更正宗的产品
-- **北京潘家园古玩市场** — 周末跳蚤市场；真正的古董、复制品和工艺品的组合；讨价还价必不可少
-- **上海豫园商场**——传统工艺品、茶叶、玉器；以游客为导向；价格可以商量
+[map.beijing.gov.cn](https://map.beijing.gov.cn/place?categoryId=ljtsfwd&placeId=6826b348f8f52a79c0ac67c7) · [www.beijing.gov.cn](https://www.beijing.gov.cn/ywdt/gzdt/202504/t20250427_4075218.html) · [taxfree.mofcom.gov.cn](https://taxfree.mofcom.gov.cn/taxfreeCnMp/zcwj/2025/7/5a4545e307d54ed4866627dea764a5d6542.html)
 
-### 夜市和街头购物
+## 从成都或西安乘机出境，可以结算重庆的即买即退吗？
 
-常见于成都（锦里街）、西安（回民区）、重庆和较小的城市。夜市主要以美食为主；有些摊位出售工艺品和纪念品。现金为标准；部分摊位现已接受支付宝/微信支付二维码。非食品摊位预计会进行讨价还价。
+在重庆参与即买即退的商店购买符合条件的商品，重庆公布可结算预付款的离境口岸包括成都天府国际机场及西安咸阳国际机场。签协议时请确认口岸和参与的代理机构。
 
-## 在中国购物需要讨价还价吗？
+[www.cq.gov.cn](https://www.cq.gov.cn/ykbzt/yhyshj/zxdt/202601/t20260122_15343347.html) · [shanghai.chinatax.gov.cn](https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html)
 
-在**市场、街头摊位和无证小店**讨价还价是可以接受的。这是**而不是**在固定价格商店（百货公司、连锁店、超市、品牌精品店）实行的做法。
+## 哪里可以逛电子市场、古玩或地方工艺品？
 
-**如何议价：**
-- 从要价的 20-40% 开始，然后向上谈判。卖家特意高价以允许议价。
-- 如果价格不可接受，请慢慢走开——供应商通常会以更低的报价给您回电话。
-- 一旦您同意价格，您就应该购买。同意然后拒绝被认为是粗鲁的。
-- 有用的短语：*Tài guì le*（太贵了）——“太贵了！” | *Zuì dī duōshǎo?* (最低多少钱?) — “你们的最低价格是多少？”
+在深圳找电子产品可以去华强北，市方列有当地专业电子市场。在北京，潘家园旧货市场靠近地铁 10 号线潘家园站。上海豫园商城有工艺品和当地小吃。被列入指南不足以证明个别商品的真伪或出境资格。
 
-**要避免的诈骗：** 一些供应商向您展示高质量的商品，然后在包装您购买的商品时将其换成较低质量的版本。离开摊位前检查物品。
+[www.sz.gov.cn](https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line10/202206/t20220624_2750413.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-PlanANightOut/20231206/04f4626499ef46cab5a5862e577e3c68.html)
 
-## 在中国购物时如何付款？
+## 怎样判断上海一家商店是否支持离境退税？
 
-| 场地类型 | 接受付款 | 注释 |
-|---|---|---|
-| **百货公司/商场** | 支付宝、微信支付、银联、外国 Visa/MC（根据中国人民银行 2024 年标准，三星级以上场所） | 大多数符合退税资格的商店都属于这一类 |
-| **市场和摊位** | 支付宝、微信支付、现金 | 境外银行卡几乎从不被接受；移动支付二维码小摊位通用 |
-| **街头小贩** | 现金，有时支付宝/微信支付 | 随身携带 50-100 元的小额钞票作为备用 |
+可查全国离境退税信息平台，或购物前问商店。据上海报告，截至 2025 年 11 月底，备案商店超过 1,700 家，淮海路环贸广场设有即买即退集中服务点。这些数字反映当时情况，请核实本次购物对应的商店和柜台。
 
-境外卡支付宝/微信支付设置请参见[手机支付](/zh/guides/mobile-payment/)。提取现金参见[外汇](/zh/guides/foreign-exchange/)。
+[touch.shio.gov.cn](https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=20260109132651910) · [fgk.chinatax.gov.cn](https://fgk.chinatax.gov.cn/zcfgk/c100013/c5240079/content.html)
 
-## 快速实用技巧
+## 上海哪些商场公布了面向参与商户的集中退税柜台？
 
-- **保留所有收据**——您在海关时需要原始收据和增值税退税单。失去任何一个都意味着失去退款。
-- **在机场预留 45 分钟的额外时间**出发当天办理海关盖章和退税柜台手续。
-- **在出发时清关之前，请勿打开所购商品的包装**。
-- **在包装前拍摄您购买的物品**与收据和税表一起 - 如果出现任何问题，这很有用。
-- **购买大件奢侈品**购买前请确认该商店已加入免税计划——明确索取退税单（退款单）；如果他们无法提供，则不会被注册。
-- **即时退款与机场退款：** 如果商店提供在销售点即时退款，则更方便 - 但您仍然需要在出发时清关才能完成。请勿跳过海关步骤，否则预授权费用将从您的卡中扣除。
+上海 2026 年 9 月目录列有世纪大道 8 号上海国金中心商场、南京西路恒隆广场，以及淮海中路 999 号环贸广场。柜台受理相应商场或区域内参与商户的申请。请向零售商确认本人购物能否办理。
 
-## 另请参阅
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20261029/072dd12ff3b545dfb530a19fd8ecded5.html)
 
-- [手机支付](/zh/guides/mobile-payment/)——支付宝/微信支付日常支付设置
-- [外汇](/zh/guides/foreign-exchange/)——现金、ATM、外卡POS使用
-- [紧急安全](/zh/guides/emergency-safety/)——防骗、假货风险
+## 旅行提示：整理单据和商品
+
+把购物收据和退税材料放在一起，事先计划如何带商品到验核柜台。若购物品在托运行李中，交运行李前请查看离境航站楼的说明。
+
+## 旅行提示：在柜台核对
+
+离店前检查商品。索取发票以及本次购买所需的退税材料。在离境口岸预留寻找退税和验核柜台的时间。
+
+## 旅行提示：打包前做好购物记录
+
+打包前拍下商品及对应收据，记下放入哪件行李。将所需单据原件放在方便取出的地方，托运前确认验核地点。照片方便被问到时找到商品，办理时仍应按主管机关要求出示材料。
+
+## 旅客常见问题
+
+- 外国游客可以在中国申请增值税退税吗？ — 符合条件的境外旅客可就合格购物申请退税。请核对商店、购物日期、离境点及本人所需单据。 [哪些人可以申请？最低要买多少钱？](#哪些人可以申请最低要买多少钱)
+- 离境退税怎么申请？ — 向参与商店索取发票和退税材料，确保商品可供验核，然后按离境口岸流程办理。 [离境时如何申请退税？](#离境时如何申请退税) · [使用即买即退后，是否可以跳过海关手续？](#使用即买即退后是否可以跳过海关手续)
+- 哪些购买不能退税？ — 把退税计入预算前，核查商品、商店、购买日和离境日是否合格，保留商品、材料备查。 [哪些人可以申请？最低要买多少钱？](#哪些人可以申请最低要买多少钱) · [购买前还应核实什么？](#购买前还应核实什么)

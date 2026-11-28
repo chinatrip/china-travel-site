@@ -1,20 +1,54 @@
 ---
-title: 中国交通出行指南
-description: 在中国如何出行：用英文版 12306 订火车票、购买地铁多日票（北京亿通行三日票 20 元）、用境外银行卡感应乘车，以及使用滴滴和高德地图。2026 年 6 月更新。
-lang: zh-CN
-source_en: guides/transportation
-source_last_verified: 2026-06-09
-source_hash: 6c70c8349ff2a42ee3b76aa8ab4e8990ebf3256c718b6befa120eddeef965a67
-date: 2026-04-30
-last_verified: 2026-06-09
-sources:
-  - raw/12306-guide-for-foreign-business-visitors-2025.md
-  - raw/realchinaguide-transport-guide-2026.md
+title: 中国的火车、网约车和公共交通票券
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
-  - https://www.12306.cn
+  - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
+  - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
   - https://www.12306.cn/en/faq.html
-  - https://wb.beijing.gov.cn/en/express/202508/t20250828_4186027.html
+  - https://japanese.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202206/t20220627_2752881.html
+  - https://www.mtr.bj.cn/page/instructions.html
+  - https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202205/t20220527_326566.shtml
+  - https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html
+  - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250627/d8f21f2e7d3b45a5b03757e35039b806.html
+  - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html
+  - https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html
+  - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+  - https://english.shanghai.gov.cn/en-LocalRules/20241203/5bd9be9cc4594179ba19ef672097b311.html
+  - https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/661b027b052244508987d8d118cd3408.html
+  - https://zt.www.jiyuan.gov.cn/zsyz/wstz_zsyz/syzy/P020250714557071539642.pdf
+  - https://english.shanghai.gov.cn/en-Transportation/20241118/a72c77de6da34184a6b111f8ca706bf8.html
+  - https://sw.gz.gov.cn/xxgk/jyta/content/post_9800510.html
+  - https://english.shanghai.gov.cn/en-Transportation/20250919/5dd5b4725b7344cab776d3ddcbce224d.html
+  - https://sdcourt.gov.cn/lyjnfy/396916/396901/44539815/index.html
+  - https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=REPORT_NDOC_007926
+  - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/publicservices/publicservices/202206/t20220623_2749478.html?v=jt
+  - https://english.beijing.gov.cn/latest/news/202105/t20210513_2388917.html
+  - https://english.shanghai.gov.cn/en-Transportation/20241212/bd0bcbb71e234bf1807d808490a5fa4a.html
+  - https://english.beijing.gov.cn/latest/news/202403/P020240311342963898718.pdf
+  - https://tr.china-embassy.gov.cn/tur/sgxw/202508/P020250812770217257636.pdf
+  - https://zdzqgw.beijing.gov.cn/zqfw/cxzn/202608/t20260810_4815721.html
+  - https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/TZTG/202403/P020240308546143854934.pdf
+  - https://www.gz.gov.cn/attachment/7/7792/7792262/10198954.pdf
+  - https://gothenburg.china-consulate.gov.cn/chn/zytz/202505/P020250506826658303527.pdf
+  - https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217597.html
+  - https://www.shanghai.gov.cn/202513bmgfxwj/20250807/1b6f7476a4234b2c91efe929072c4f42.html
+  - https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/
+  - https://kjj.gz.gov.cn/attachment/7/7513/7513640/9346539.pdf
+  - https://jtj.gz.gov.cn/gkmlpt/content/10/10986/post_10986461.html
+  - https://english.shanghai.gov.cn/en-CIIE2025Service-Transport/20251017/c6c5ca124ee74e92a37244280c0983b9.html
+  - https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html
+  - https://www.hyd.gov.hk/sc/road_and_railway/railway_network/er/index.html
+  - https://ka.sz.gov.cn/bmfw/katgfw/ftkazt/
+  - https://www.panda.org.cn/en/service/transit/
+  - https://www.mee.gov.cn/hjzl/sthjzk/hjzywr/202307/W020230728374728553582.pdf
+  - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+  - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
+  - https://jtj.gz.gov.cn/gkmlpt/content/10/10337/post_10337069.html
+  - https://apps.apple.com/us/app/id1303414976
+sources:
+  - raw/realchinaguide-transport-guide-2026.md
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/entities/12306.md
@@ -25,228 +59,473 @@ related:
   - wiki/concepts/mini-programs.md
   - wiki/entities/trip-com.md
 volatility: medium
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 核对持护照购票的要求、北京交通票券价格，以及乘火车和国内航班时携带电池的规定。
 faqs:
-  - q: 外国人在中国如何购买高铁票？
-    a: 通过官方渠道 12306 预订——网站有英文版，应用程序有英文用户界面，接受外国手机号码——或者用护照在车站售票柜台或自助服务亭购买。购票实名制：您的护照必须与机票上的姓名一致，并且可能在登机口被扫描，因此请携带原件。支付方式可支持支付宝、微信支付、银联卡（柜台仅限人民币现金）； 12306 是否接受 Visa/Mastercard 会因发卡银行和卡类型而异，因此，如果您的卡被拒绝，请改用支付宝或微信支付。如果 12306 多次拒绝您的外国护照号码，请通过 Trip.com 预订 - 服务费约为 50 元，但有全英文界面和外国卡支持。在车站，安检和登机至少需要 30 分钟，而在北京西站和上海虹桥等主要枢纽站则需要 45 至 60 分钟。
-  - q: 在中国如何支付地铁费用？
-    a: 大多数大城市地铁都接受在闸机上扫描支付宝或微信支付二维码，自助服务机出售人民币现金单程车票（部分城市还接受外国银行卡）。请注意，每个城市都有自己的地铁应用程序或小程序——北京的一通行在上海不起作用，在上海，你可以在微信或支付宝中使用地铁大都会——设置本地的应用程序或小程序大约需要 3-5 分钟。北京对游客来说是最方便的：截至 2026 年 6 月，其完整网络（所有约 29 条线路以及郊区 S2 线）支持外国银联卡、万事达卡、Visa、JCB 和美国运通卡的一触即用 — 只需在门口轻触即可，无需应用程序。上海还允许 Apple Pay 和非接触式外国卡在门口刷卡。乘车费用约为 3-10 元。如果二维码扫描失败，请将屏幕亮度调到最大并重新生成，或者使用蓝色标志的护照通道，那里的工作人员接受过帮助外国人的培训。
-  - q: 中国最适合外国人的叫车应用程序是什么？
-    a: 滴滴出行——中国占主导地位的网约车平台。它接受外国手机号码，提供英文用户界面，并接受支付宝、微信支付或直接绑定的外国 Visa/Mastercard——截至 2026 年，这三种卡都已可靠接受。该应用程序还可以预订计程出租车和私家车选项，并通过二维码扫描解锁滴滴品牌的共享单车。在机场，按照应用程序内的指导前往指定的滴滴接送区域，而不是在一般到达出口等待。当滴滴出行繁忙或价格上涨时，高德地图和百度地图都会在导航的同时聚合打车服务，高德地图还内置出租车预订作为备份。从成本角度来看，白天城市出行最好选择地铁（3-6 元，不堵车）；机场接送、地铁晚上 11:30 左右关闭后的深夜、行李重的日子、雨天以及 3 人以上的团体（在这些情况下分摊票价）可以节省滴滴的费用。
-  - q: 没有谷歌地图如何导航中国？
-    a: 使用高德地图或百度地图 — Google 地图在中国大陆被屏蔽，因此请在抵达前下载其中之一。两者都有英文用户界面和准确的实时交通路线，这一点很重要，因为地铁是主要城市的默认交通方式。它们的功能还不仅仅是导航：两者都在地图的同时提供叫车服务，高德地图还内置了出租车预订功能——当滴滴繁忙或价格飙升时，这是一个有用的备份。对于最后一英里的短距离，地图应用程序显示，例如两个相距 1 至 2 公里的地铁站，共享单车（哈罗单车、美团单车）可以填补这一距离，每次行程约 1.5 元：用支付宝扫描二维码，骑行并锁定目的地。
-  - q: 中国有游客地铁多日通票吗？
-    a: 一些城市提供这种服务——北京的亿通行有一张20元/3天的无限通行证，可以实体卡（20元押金）或应用内二维码的形式购买。可用性因城市而异，因此请查看当地的地铁应用程序；如果没有通行证，请通过二维码或外国卡刷卡按次付费。
+  - q: 我能用护照买火车票吗？
+    a: 铁路 12306 英文网站和应用支持持护照购票。线上核验如需人工审核，可按提示上传护照资料页，或携带有效护照到车站窗口办理。乘车时携带购票使用的证件原件。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://www.12306.cn/en/faq.html
+    fact_number: 6
+    aliases:
+      - q: 外国人在中国怎样购买高铁票？
+        fact_number: 1
+  - q: 可以怎样叫车？
+    a: 商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 7
+  - q: 北京轨道交通定期票多少钱？
+    a: 北京市指南列出电子一日票 20 元、三日票 40 元。去机场前，先核对通票包含的线路和票种。
+    sources:
+      - https://japanese.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202206/t20220627_2752881.html
+      - https://www.mtr.bj.cn/page/instructions.html
+    fact_number: 8
+  - q: 可以带充电宝上火车吗？
+    a: 铁路清单允许携带标识清晰、每个额定能量不超过 100 Wh 的充电宝。请查看机身上的 Wh 标识。
+    sources:
+      - https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202205/t20220527_326566.shtml
+      - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+      - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
+    fact_number: 9
+    checked_at: 2026-11-23
+  - q: 中国境内航班禁止携带哪些充电宝？
+    a: 中国民航局禁止在境内航班携带无清晰 3C 标识的充电宝，以及已召回型号或批次的产品。请核对标识、召回情况及航司其他电池规定。国际民航组织自 2026 年 3 月 27 日起的新规限制每人最多两个充电宝，飞行中不得给充电宝充电。国航要求随身携带，100 Wh 及以下无须批准，超过 100 Wh 至 160 Wh 须获批准，超过 160 Wh 不得携带。国航也禁止在飞行中用充电宝给设备供电或将其放在头顶行李架内。
+    sources:
+      - https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html
+      - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+      - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
+    fact_number: 10
+    checked_at: 2026-11-23
+  - q: 在哪里购买地铁单程票？
+    a: 商务部列出的渠道包括车站售票窗口及自助售票机。请看站内标识，或问工作人员该站接受哪些付款方式。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+    fact_number: 11
+    aliases:
+      - q: 在中国乘地铁怎样付款？
+        fact_number: 2
+  - q: 在上海可用境外银行卡直接刷地铁闸机吗？
+    a: 上海地铁全网支持符合条件的非接触式银行卡刷卡进出站。须开通小额免密支付，并核对可用余额或额度。具体看芯片和卡组织规定，部分 JCB 卡有所限制。闸机拒绝时可到车站服务中心询问。
+    sources:
+      - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250627/d8f21f2e7d3b45a5b03757e35039b806.html
+    fact_number: 12
+  - q: 北京地铁坐一次多少钱？
+    a: 北京普通轨道交通 6 公里以内起价 3 元，机场线路单独计费。首都机场线单程固定 25 元，大兴机场线另有票价表。
+    sources:
+      - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html
+    fact_number: 13
+  - q: 从浦东机场坐磁悬浮到哪里换乘上海地铁？
+    a: 上海浦东国际机场的磁悬浮列车到龙阳路，可换乘地铁 2 号线。也可从浦东机场直接坐 2 号线前往人民广场方向。
+    sources:
+      - https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html
+    fact_number: 14
+  - q: 外国旅客租车要准备哪些证件？
+    a: 商务部指南列有护照或外国人永久居留身份证、有效中国驾驶证，以及境内或国际信用卡。首次租车者应至少提前一个工作日办理身份信息验证。取车前请与租车门店核实条款。
+    sources:
+      - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+    fact_number: 15
+  - q: 在上海乘坐打表出租车要核对什么？
+    a: 上海出租车规定要求司机按规定使用计价器。行程结束请索取发票，上面有车费和行程信息，方便查询费用或遗失物品。
+    sources:
+      - https://english.shanghai.gov.cn/en-LocalRules/20241203/5bd9be9cc4594179ba19ef672097b311.html
+      - https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/661b027b052244508987d8d118cd3408.html
+    fact_number: 16
+  - q: 北京首都机场线票价多少？
+    a: 北京公布的首都机场线固定票价为 25 元。市区地铁按里程计费的票价表不适用于首都机场线和大兴机场线。
+    sources:
+      - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html
+    fact_number: 17
+  - q: 怎样解锁和归还共享单车？
+    a: 支持的单车可用支付宝或微信扫描车身二维码，按提示解锁。到达后按该车还车说明停在允许区域，并确认行程已经结束。
+    sources:
+      - https://zt.www.jiyuan.gov.cn/zsyz/wstz_zsyz/syzy/P020250714557071539642.pdf
+    fact_number: 18
+  - q: 在上海坐公交、轮渡和地铁可以用同一个交通乘车码吗？
+    a: 上海公共交通乘车码可通过上海公共交通卡应用、支付宝及官方微信小程序等渠道获取，可用于公交、轮渡和地铁。也可使用实体上海交通卡。
+    sources:
+      - https://english.shanghai.gov.cn/en-Transportation/20241118/a72c77de6da34184a6b111f8ca706bf8.html
+    fact_number: 19
+  - q: 广州公交、地铁用哪些语言报站？
+    a: 广州公交和地铁使用普通话、粤语和英语报站。市政府也介绍公交站牌和地铁站标有英文站名。
+    sources:
+      - https://sw.gz.gov.cn/xxgk/jyta/content/post_9800510.html
+    fact_number: 20
+  - q: 在上海必须用应用才能叫出租车吗？
+    a: 可以在街边扬招出租车。选择司机能合法停车的地点。上海市指南建议不要在路口招车，因为司机不得在距交叉路口 50 米以内停车揽客。
+    sources:
+      - https://english.shanghai.gov.cn/en-Transportation/20250919/5dd5b4725b7344cab776d3ddcbce224d.html
+    fact_number: 21
+  - q: 铁路 12306 订票页面上的“静”是什么意思？
+    a: 12306 的“静”标识表示该列车设静音车厢。选择该车厢即同意将电子设备调至静音或使用耳机，接打电话、交谈时离开车厢。
+    sources:
+      - https://www.mee.gov.cn/hjzl/sthjzk/hjzywr/202307/W020230728374728553582.pdf
+      - https://sdcourt.gov.cn/lyjnfy/396916/396901/44539815/index.html
+    fact_number: 22
+  - q: 在上海公交车上投现金可以找零吗？
+    a: 乘上海无人售票公交车用现金时，请备好正好金额。当地乘车规则说明，此类车辆不找零。
+    sources:
+      - https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=REPORT_NDOC_007926
+    fact_number: 23
+  - q: 可以在亿通行应用中购买北京地铁票吗？
+    a: 可以。北京地铁指南列有通过亿通行购票的方式，数字人民币是其中一种付款选项。
+    sources:
+      - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/publicservices/publicservices/202206/t20220623_2749478.html?v=jt
+      - https://english.beijing.gov.cn/latest/news/202105/t20210513_2388917.html
+    fact_number: 24
+  - q: 中国临时机动车驾驶许可的有效期是多久？
+    a: 已公布的指南说明，短期停留可取得三个月有效的临时驾驶许可。停留超过三个月的，有效期可延至一年。申请时带上有效境外驾驶证，并核对许可准驾车型。
+    sources:
+      - https://english.shanghai.gov.cn/en-Transportation/20241212/bd0bcbb71e234bf1807d808490a5fa4a.html
+      - https://english.beijing.gov.cn/latest/news/202403/P020240311342963898718.pdf
+    fact_number: 25
+  - q: 商务部指南说哪里可以租车？
+    a: 商务部指南列出国际机场和市中心的租车门店，供外国旅客选择。取车前核实门店对驾驶证和其他证件的要求。
+    sources:
+      - https://tr.china-embassy.gov.cn/tur/sgxw/202508/P020250812770217257636.pdf
+    fact_number: 26
+  - q: 北京站附近在哪里寄存行李？
+    a: 据北京站区管理部门介绍，自助寄存柜位于北京站西侧人行天桥西北方向，沿 103 路和 104 路公交站北侧台阶上去即可找到。
+    sources:
+      - https://zdzqgw.beijing.gov.cn/zqfw/cxzn/202608/t20260810_4815721.html
+    fact_number: 27
+  - q: 法国、塞尔维亚、比利时及阿联酋是否与中国有驾驶证协定？
+    a: 中国官方指南列有上述四国。可直接驾驶还是免试换证，取决于有关驾驶证的具体协定。驾车前请核实准驾车型和协定条件。
+    sources:
+      - https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/TZTG/202403/P020240308546143854934.pdf
+    fact_number: 28
+  - q: 在广州可以用羊城通同时乘地铁和公交吗？
+    a: 可以。广州票务指南将地铁和公交票价都纳入普通羊城通卡方案。
+    sources:
+      - https://www.gz.gov.cn/attachment/7/7792/7792262/10198954.pdf
+    fact_number: 29
+  - q: 在中国预订国内航班可以怎样付款？
+    a: 面向外籍商务人士的官方指南列有在航司网站、应用及销售平台使用支付宝、微信支付和银联银行卡的方式，也提到机票销售平台及经营国际航线的航空公司受理境外银行卡。确认前请核对本人选择的支付渠道。
+    sources:
+      - https://gothenburg.china-consulate.gov.cn/chn/zytz/202505/P020250506826658303527.pdf
+    fact_number: 30
+  - q: 在中国坐飞机，能带打火机或火柴吗？
+    a: 不能。中国民航主管部门禁止随身携带或托运打火机和火柴。
+    sources:
+      - https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217597.html
+    fact_number: 31
+  - q: 进上海地铁站要过安检吗？
+    a: 需要。上海规定对进站乘客及随身物品进行安全检查，请按入口工作人员指引通行。
+    sources:
+      - https://www.shanghai.gov.cn/202513bmgfxwj/20250807/1b6f7476a4234b2c91efe929072c4f42.html
+    fact_number: 32
+  - q: 在中国乘国内航班，能直接按国际航班液体袋规则准备吗？
+    a: 国内航班须单独核对。少量旅行自用化妆品，中国民航局允许每种携带一件、容器容积不超过 100 毫升。请单独包装，并准备按要求开瓶查验。
+    sources:
+      - https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/
+    fact_number: 33
+  - q: 广州白云机场二号航站楼到哪个地铁站？
+    a: 白云机场二号航站楼对应地铁 3 号线机场北站。规划路线时请核对机票上的航站楼。
+    sources:
+      - https://kjj.gz.gov.cn/attachment/7/7513/7513640/9346539.pdf
+      - https://jtj.gz.gov.cn/gkmlpt/content/10/10986/post_10986461.html
+    fact_number: 34
+  - q: 上海 Metro 大都会应用可用支付宝或微信支付吗？
+    a: 可以。上海地铁指南列出 Metro 大都会支持支付宝、微信支付和国际银行卡。
+    sources:
+      - https://english.shanghai.gov.cn/en-CIIE2025Service-Transport/20251017/c6c5ca124ee74e92a37244280c0983b9.html
+    fact_number: 35
+  - q: 充电宝应该随身携带还是托运？
+    a: 中国民航主管部门要求自用充电宝带入客舱，不得托运。搭乘境内航班还要核实 3C 标识和型号或批次是否召回。国际民航组织自 2026 年 3 月 27 日起限制每人最多两个充电宝，机上不得给充电宝充电。国航要求随身携带，100 Wh 及以下无须批准，超过 100 Wh 至 160 Wh 须获批准，超过 160 Wh 不得携带；飞行中不得用充电宝给设备供电，也不得将其放在头顶行李架内。
+    sources:
+      - https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/
+      - https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html
+      - https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation
+      - https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml
+    fact_number: 36
+    checked_at: 2026-11-23
+  - q: 在上海，不同颜色的共享单车分别用哪个应用开锁？
+    a: 蓝色哈啰单车可用哈啰应用或其支付宝小程序，黄色美团单车用美团，绿色青桔单车用滴滴青桔或滴滴。这是上海常见的车身配色。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html
+    fact_number: 37
+  - q: 深圳福田、罗湖口岸怎样接驳香港铁路？
+    a: 香港东铁线设罗湖站和落马洲站。从落马洲步行过桥可到深圳福田口岸。跨境时仍须办理出入境手续。
+    sources:
+      - https://www.hyd.gov.hk/sc/road_and_railway/railway_network/er/index.html
+      - https://ka.sz.gov.cn/bmfw/katgfw/ftkazt/
+    fact_number: 38
+  - q: 到成都大熊猫繁育研究基地南门接驳车，在哪一站下地铁？
+    a: 乘成都地铁 3 号线到熊猫大道站，从 A 口出站，换乘 408 路接驳公交到南门。前往西门另有路线，请查基地说明。
+    sources:
+      - https://www.panda.org.cn/en/service/transit/
+    fact_number: 39
+  - q: 不用 Google 地图，怎样在中国导航？
+    a: 高德地图可规划步行、公共交通、骑行和驾车路线。出发前保存目的地及具体分店或入口。上海指南也列有百度地图。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
+    fact_number: 4
+    checked_at: 2026-11-20
+category: guide
+reader_question_numbers:
+  外国人在中国用哪个叫车应用比较方便？: 3
+  中国城市的地铁有游客用多日票吗？: 5
+lang: zh-CN
+source_en: guides/transportation
+source_hash: 9b4007ff43b9d0b64cc1fd8bcea60f07f1eabba29edd6c4a2756cd601f1eb267
+source_last_verified: 2026-11-23
 ---
 
-# 中国交通出行指南
+# 中国的火车、网约车和公共交通票券
 
-## 如何从机场到中国城市？
+## 我能用护照买火车票吗？
 
-从机场前往市中心通常是抵达后的首要交通任务。
+铁路 12306 英文网站和应用支持持护照购票。线上核验如需人工审核，可按提示上传护照资料页，或携带有效护照到车站窗口办理。乘车时携带购票使用的证件原件。
 
-| 选项 | 速度 | 成本 | 注释 |
-|---|---|---|---|
-| **机场快线** | 最快（主要机场 15-30 分钟） | 25–55 元（因城市和线路而异 — 上海浦东磁悬浮列车 50 元；标准快车 25–35 元） | PEK（北京首都T3→市区）、PKX（北京大兴）、PVG/SHA（上海—磁悬浮或地铁2号线）、CAN（广州）、CTU（成都）。在车站用现金、银行卡或手机支付方式购票。 |
-| **地铁线**（普通地铁） | 中等（40–60 分钟） | ¥4–10 | 大多数主要机场都连接到城市地铁网络 - 请查看机场的官方网站了解线路号码。与城市地铁相同的二维码/交通卡支付。 |
-| **机场巴士** | 较慢（60–90 分钟，取决于交通状况） | ¥20–40 | 多条线路直达城市副中心；如果不靠近地铁站的话很有用。在巴士上或班车柜台购买。 |
-| **出租车/滴滴** | 方便但多变 | ¥80–200+ 取决于城市和距离 | 滴滴接送点已指定 - 请遵循指示牌。到达出口处有计程出租车排队等候。避免在航站楼内进行无证兜售。 |
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
 
-## 在中国如何乘坐高铁？
+## 可以怎样叫车？
 
-中国高铁网络几乎覆盖所有主要城市，是中长途出行的首选。
+商务部列出的叫车渠道包括支付宝、微信和滴滴。设置上车点及目的地，核对行程中显示的车辆和费用。
 
-**预订渠道：**
-- **12306官网**（英文版）：https://www.12306.cn
-- **12306 App**（英文界面，支持国外手机号码）
-- 车站售票柜台（需出示护照）
-- 车站自助服务亭（护照+预订号码）
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-**付款方式：** 支付宝、微信支付、银联卡、人民币现金（仅限柜台）。 12306 是否接受 Visa/Mastercard 取决于发卡银行和卡类型——如果您的卡被拒绝，请通过支付宝或微信支付（均接受境外银行卡；参见[移动支付](/zh/guides/mobile-payment/)）。
+## 北京轨道交通定期票多少钱？
 
-**变更与退款：**
-- 补发：出发前可通过应用程序/网站/柜台允许；通常每张机票可重新签发一次。
-- 退款：离出发时间越近，服务费就会越高。以下时间表遵循 12306 官方英文退票政策（12306.cn/en/faq.html，截至 2026 年 6 月），适用于一般机票退款 — 请在 12306.cn 上确认您的具体列车和任何旺季规则（例如春节退票可能会收取统一的 20%）：
+北京市指南列出电子一日票 20 元、三日票 40 元。去机场前，先核对通票包含的线路和票种。
 
-| 出发前时间 | 退款费用 |
-|---|---|
-| ≥8天 | 0%（无费用） |
-| > 48 小时（且 < 8 天） | 5% |
-| 24 – 48 小时 | 10% |
-| < 24 小时 | 20% |
+[japanese.beijing.gov.cn](https://japanese.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202206/t20220627_2752881.html) · [www.mtr.bj.cn](https://www.mtr.bj.cn/page/instructions.html)
 
-退款必须在火车出发前办理（仅在有限的经批准的情况下才可以进行出发后退款）。注意：这比许多导游声称的要贵——旅行前最后一周内没有完全免费的退款窗口。
+## 可以带充电宝上火车吗？
 
-## 在中国如何乘坐地铁？
+铁路清单允许携带标识清晰、每个额定能量不超过 100 Wh 的充电宝。请查看机身上的 Wh 标识。
 
-北京、上海、广州、深圳等主要城市都拥有广泛的地铁网络。
+[source.nra.gov.cn](https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202205/t20220527_326566.shtml)
 
-- 大多数城市支持支付宝/微信支付二维码输入。
-- 自助取票机可接受人民币现金；一些城市接受外国银行卡。
-- 一些城市（例如上海）允许在门口使用 Apple Pay/非接触式境外银行卡刷卡。
-- **导航：** 谷歌地图在中国大陆被屏蔽。使用**高德地图**或**百度地图**——都有英文界面和准确的实时公交路线。抵达前下载一份。
+[补充来源](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [补充来源](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)
 
-### 各个城市的地铁应用程序
+## 中国境内航班禁止携带哪些充电宝？
 
-**每个城市都有自己的地铁APP或小程序。** 北京的APP在上海、广州不可用。当您到达每个新城市时，设置本地应用程序（约 3-5 分钟）。
+中国民航局禁止在境内航班携带无清晰 3C 标识的充电宝，以及已召回型号或批次的产品。请核对标识、召回情况及航司其他电池规定。国际民航组织自 2026 年 3 月 27 日起的新规限制每人最多两个充电宝，飞行中不得给充电宝充电。国航要求随身携带，100 Wh 及以下无须批准，超过 100 Wh 至 160 Wh 须获批准，超过 160 Wh 不得携带。国航也禁止在飞行中用充电宝给设备供电或将其放在头顶行李架内。
 
-| 城市 | 应用程序/小程序 | 线路 | 注释 |
-|---|---|---|---|
-| **北京** | 亿通行 | 约 29 条线路，约 523 个车站 | 实体卡（押金 20 元）或应用程序二维码。多日通票：20 元/3天。支付宝/微信通过应用程序二维码工作，而不是直接在门口扫描。 **对游客来说最方便：** 截至 2026 年 6 月，北京全线网络（全部约 29 条线路以及郊区 S2 线）支持外国银联卡、万事达卡、Visa、JCB 和美国运通卡一触即用 — 只需在门口刷卡即可，无需任何应用程序。 |
-| **上海** | 地铁站 大都汇 (大都会) | 16 条以上线路（世界上最长的系统） | 微信/支付宝搜索“大都会”。支付宝/微信支付直接使用。 |
-| **广州** | 广州地铁小程序 | 15条以上线路 | 公告以粤语、普通话和英语进行。地铁直达白云机场。羊城通卡可乘坐地铁、公交车和轮渡。 |
-| **深圳** | 深圳通小程序 | 12行 | 在罗湖和福田口岸连接香港地铁。 |
-| **成都** | 成都地铁小程序 | 13行 | 3号线 → 熊猫大道站（近大熊猫研究基地）。 |
+[www.caac.gov.cn](https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html)
 
-**二维码故障排除：** 在十字转门处寻找**护照通道**（蓝色标志）——那里的工作人员经过培训可以帮助外国人。如果扫描失败，请将屏幕亮度调到最大并重新生成二维码。
+[补充来源](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [补充来源](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)
 
-### 地铁实用技巧
+## 在哪里购买地铁单程票？
 
-- **要避开的高峰时间：** 上午7点至9点和下午5点至7点（主要线路上拥挤的人群）。
-- **大部分城市地铁晚上11:30左右关闭；** 大部分城市地铁关闭；使用滴滴出行进行深夜出行。
-- **费用：** 每次乘车3-10 元——同等距离比滴滴便宜大约10-15倍。
-- **多日通行证**（如有）为游客提供超值优惠 — 北京的 20 元/3 天通行证可无限次乘坐。
-- **结合地铁+共享单车**实现最后一英里连接（通过哈罗单车、美团单车等单车骑行每趟约 1.5 元）。
+商务部列出的渠道包括车站售票窗口及自助售票机。请看站内标识，或问工作人员该站接受哪些付款方式。
 
-## 中国交通工具的安全检查有哪些？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html)
 
-中国每个地铁站和长途火车站都设有安检。相应地预算额外的时间。
+## 在上海可用境外银行卡直接刷地铁闸机吗？
 
-### 地铁站
+上海地铁全网支持符合条件的非接触式银行卡刷卡进出站。须开通小额免密支付，并核对可用余额或额度。具体看芯片和卡组织规定，部分 JCB 卡有所限制。闸机拒绝时可到车站服务中心询问。
 
-所有地铁站都要求对行李进行检查——无一例外。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250627/d8f21f2e7d3b45a5b03757e35039b806.html)
 
-**流程：**
-1. 将袋子和大件物品放在 X 射线传送带上
-2. 通过金属探测器（某些车站设有人体扫描仪）
-3. 保安人员可以使用便携式探测器进行二次手部扫描
-4. 取回行李并前往检票口
+## 北京地铁坐一次多少钱？
 
-**时间：** 正常20-60秒；高峰时段，在繁忙的市中心车站仅需 2 至 5 分钟即可到达。
+北京普通轨道交通 6 公里以内起价 3 元，机场线路单独计费。首都机场线单程固定 25 元，大兴机场线另有票价表。
 
-**不需要脱掉的物品：** 鞋子、皮带、笔记本电脑或液体（地铁安检不适用航空公司 100 毫升规定）。
+[english.beijing.gov.cn](https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html)
 
-**无需身份证件：** 您的支付宝/微信二维码或交通卡就足够了——进入地铁不需要护照。
+## 从浦东机场坐磁悬浮到哪里换乘上海地铁？
 
-**违禁物品：** 枪支、爆炸物、汽油、20毫升以上指甲油、菜刀和刀片。
+上海浦东国际机场的磁悬浮列车到龙阳路，可换乘地铁 2 号线。也可从浦东机场直接坐 2 号线前往人民广场方向。
 
-高峰时段在大型换乘站（如北京西直门、上海虹桥）多加**10分钟**。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html)
 
-### 高铁和长途火车站
+## 外国旅客租车要准备哪些证件？
 
-火车站的安全比地铁更严格：
-- 车站入口处设有单独的行李 X 光机
-- 实名购票：护照上的姓名必须与机票上的姓名一致；护照可以在登机口扫描
-- 至少在起飞前**30分钟**进行安检+登机；各大枢纽站（北京西、上海虹桥）推荐**45-60分钟**
+商务部指南列有护照或外国人永久居留身份证、有效中国驾驶证，以及境内或国际信用卡。首次租车者应至少提前一个工作日办理身份信息验证。取车前请与租车门店核实条款。
 
-### 机场
+[english.www.gov.cn](https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf)
 
-适用标准国际航空安全。其他针对中国的说明：
-- 一些国内航站楼在登机口进行第二次安全检查——考虑到转机时间
-- 移动电源：仅限随身携带；不允许使用超过 160 Wh 的移动电源
-- 打火机：每人一个打火机（不可放在托运行李中）
+## 在上海乘坐打表出租车要核对什么？
 
-## 网约车在中国的运营情况如何？
+上海出租车规定要求司机按规定使用计价器。行程结束请索取发票，上面有车费和行程信息，方便查询费用或遗失物品。
 
-**滴滴**是主导平台——参见[滴滴](/zh/apps/didi/)：
-- 接受外国手机号码；提供英文用户界面。
-- 从同一个应用程序预订乘车和**出租车**——滴滴应用程序除了私家车选项之外还包括出租车预订模式。
-- 通过支付宝、微信支付或**直接绑定的外国 Visa/Mastercard**支付——截至 2026 年，滴滴应用程序已可靠地接受这三种支付方式。
-- **滴滴还提供共享单车服务**——打开滴滴应用，扫描任何滴滴品牌自行车上的二维码即可解锁。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LocalRules/20241203/5bd9be9cc4594179ba19ef672097b311.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/661b027b052244508987d8d118cd3408.html)
 
-**高德地图**和**百度地图**在导航的同时还提供网约车聚合功能，推荐给游客。
+## 北京首都机场线票价多少？
 
-## 如何预订中国国内航班？
+北京公布的首都机场线固定票价为 25 元。市区地铁按里程计费的票价表不适用于首都机场线和大兴机场线。
 
-在接受境外银行卡的平台预订国内航班：
-- **Trip.com / Ctrip**：国际化UI，强大的英文支持
-- **飞猪**（阿里巴巴）：支付宝支付
+[english.beijing.gov.cn](https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html)
 
-**外国游客实用注意事项：**
-- 办理登机手续和安检时需要出示护照——您的护照就是您的登机证件；不接受复印件。
-- 国内航班至少在起飞前**90 分钟**到达（国际航站楼需 2 小时，部分国内转国际航班使用该航站楼）。
-- 大多数中国航空公司的标准托运行李限额：**20公斤**经济舱。随身行李限额因航空公司和票价等级而异，许多主要航空公司（例如国航、东航、南航）将经济舱随身行李限额限制为**5公斤**；打包前请务必检查您的预订确认信中的确切数字。
-- 中国安检的液体规定遵循标准 100 毫升/1 升袋规定。
+## 怎样解锁和归还共享单车？
 
-## 外国人可以在中国使用共享单车吗？
+支持的单车可用支付宝或微信扫描车身二维码，按提示解锁。到达后按该车还车说明停在允许区域，并确认行程已经结束。
 
-三大平台广泛使用：**美团单车**、**哈喽单车**、**滴滴单车**：
-- 通过微信或支付宝扫描车上二维码解锁——美团、Hello Bike；滴滴单车通过滴滴应用
-- 可能需要支付押金（某些平台对经过验证的用户免收押金）
+[zt.www.jiyuan.gov.cn](https://zt.www.jiyuan.gov.cn/zsyz/wstz_zsyz/syzy/P020250714557071539642.pdf)
 
-## 在中国如何乘坐公共汽车？
+## 在上海坐公交、轮渡和地铁可以用同一个交通乘车码吗？
 
-城市公交系统支持：
-- 支付宝/微信支付二维码
-- 当地交通卡
-- 人民币硬币/小额钞票（通常需要准确找零；不找零）
+上海公共交通乘车码可通过上海公共交通卡应用、支付宝及官方微信小程序等渠道获取，可用于公交、轮渡和地铁。也可使用实体上海交通卡。
 
-**办理当地交通卡：** 持护照到地铁站服务中心办理；需支付可退还押金（通常为 20-50 元，因城市而异）。卡可以在地铁服务台、便利店或通过支付宝/微信支付小程序充值。大多数交通卡都是针对特定城市的；然而，参与全国**交通联合**互操作计划的城市（例如上海、苏州、杭州等）接受彼此的卡 - 请检查您的卡的发卡城市是否在该计划内，然后再在其他地方使用。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Transportation/20241118/a72c77de6da34184a6b111f8ca706bf8.html)
 
-## 外国人可以在中国租车吗？
+## 广州公交、地铁用哪些语言报站？
 
-大多数国际机场和主要市中心商店均可通过汽车租赁应用程序或支付宝/微信小程序提供汽车租赁服务。
+广州公交和地铁使用普通话、粤语和英语报站。市政府也介绍公交站牌和地铁站标有英文站名。
 
-**首次租房者需要：**
-- 护照（或外国永久居民身份证）
-- 有效的中国驾驶执照（见下文）
-- 国际或国内信用卡
+[sw.gz.gov.cn](https://sw.gz.gov.cn/xxgk/jyta/content/post_9800510.html)
 
-身份验证必须在**取件前至少 1 个工作日完成**——在抵达前完成应用内 ID 检查。
+## 在上海必须用应用才能叫出租车吗？
 
-### 取得中国驾驶执照
+可以在街边扬招出租车。选择司机能合法停车的地点。上海市指南建议不要在路口招车，因为司机不得在距交叉路口 50 米以内停车揽客。
 
-外国游客不能仅凭海外驾照在中国开车。两条路：
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Transportation/20250919/5dd5b4725b7344cab776d3ddcbce224d.html)
 
-| 路径 | 持续时间 | 工艺流程 |
-|---|---|---|
-| **临时驾驶许可证** | 3个月（可延长至1年） | 到当地交通管理局申请：护照、海外驾照+经过认证的中文翻译件、护照照片 |
-| **转换中国驾照** | 永久（直至到期） | 需要通过理论测试（提供英语）；一般由长期居民使用 |
+## 铁路 12306 订票页面上的“静”是什么意思？
 
-**驾照互认：** 中国承认**法国、塞尔维亚、比利时和阿联酋的驾驶执照**——持有者无需经过标准理论考试即可申请中国驾照（请在当地交通局核实当前流程，程序更新）。
+12306 的“静”标识表示该列车设静音车厢。选择该车厢即同意将电子设备调至静音或使用耳机，接打电话、交谈时离开车厢。
 
----
+[生态环境部关于静音车厢的说明](https://www.mee.gov.cn/hjzl/sthjzk/hjzywr/202307/W020230728374728553582.pdf) · [2026 年铁路服务公告](https://sdcourt.gov.cn/lyjnfy/396916/396901/44539815/index.html)
 
-## 出租车在中国如何运营？
+## 在上海公交车上投现金可以找零吗？
 
-计程出租车（黄色/绿色出租车）可以在街上叫到，在较小的城市和机场仍然很常见：
-- 可用降旗；无需应用程序。
-- 计价器是强制性的——坚持要求司机使用计价器；如果拒绝，请乘坐其他出租车。
-- 付款方式：人民币现金（始终接受）、支付宝/微信支付（大多数出租车）、刷卡（很少）。
-- 较旧的街头叫车出租车可能没有有效的二维码标牌——请保留 50 至 100 元的现金作为备用。
+乘上海无人售票公交车用现金时，请备好正好金额。当地乘车规则说明，此类车辆不找零。
 
-## 滴滴或地铁：在中国我应该使用哪个？
+[service.shanghai.gov.cn](https://service.shanghai.gov.cn/XingZhengWenDangKuJyh/XZGFDetails.aspx?docid=REPORT_NDOC_007926)
 
-| 情况 | 最佳选择 | 为什么 |
-|---|---|---|
-| 白天城市观光 | 地铁 | 便宜（3-6元），不堵车，速度快 |
-| 机场接送 | 滴滴或机场快线 | 直接，处理行李 |
-| 晚上 11:30 之后 | 滴滴 | 地铁已关闭 |
-| 3人以上团体 | 滴滴 | 分摊成本使其与地铁竞争 |
-| 高峰时间（上午 7 点至 9 点，下午 5 点至 7 点） | 地铁 | 滴滴陷入交通堵塞；地铁在地下运行 |
-| 雨天/行李重 | 滴滴 | 门对门，无楼梯 |
+<span id="city-by-city-metro-apps"></span>
 
-**预算示例（北京，6天）：** 20元地铁三日通票+5次滴滴出行，合计约110元。全滴滴费用300 多元。
+<span id="metro-apps"></span>
 
-## 机场到城市：其他提示
+## 可以在亿通行应用中购买北京地铁票吗？
 
-- **上海浦东：** 磁浮列车连接机场至龙阳路地铁枢纽，车程约8分钟（标准单程50元；在售票窗口出示当日航班登机牌40元）。
-- **机场ATM机**通常比在国内银行预先兑换现金提供更好的汇率。抵达时提取 300 元至 500 元作为备用现金。
-- **滴滴在机场：** 按照应用程序内的指导前往指定的接载区域 - 不要在一般到达出口等待。
-- **抵达后第一小时检查清单：** 连接机场WiFi→激活VPN→小额购买测试支付宝→设置滴滴→测试地铁二维码→截图中文酒店地址。
+可以。北京地铁指南列有通过亿通行购票的方式，数字人民币是其中一种付款选项。
 
-## 外国人在中国如何订火车票？
+[english.beijing.gov.cn](https://english.beijing.gov.cn/specials/beijinglifeonthesubway/publicservices/publicservices/202206/t20220623_2749478.html?v=jt) · [english.beijing.gov.cn](https://english.beijing.gov.cn/latest/news/202105/t20210513_2388917.html)
 
-- **12306护照格式问题：** 官方网站有时会拒绝外国护照号码。如果您的护照多次被拒，请使用**携程网**（约 50 元服务费，但全英文界面并支持境外银行卡）。
-- **同一路线的上午火车通常比下午出发的火车更便宜**。
-- **选座：** 仅适用于12306 APP中文版。英文版随机分配座位。
-- **车上设施：** 全车免费提供热水饮水机（自带水杯）；允许吃零食和正餐；大多数 G/D 列车均设有餐车。
-- **火车上的充电宝：** 无需CCC认证（与国内航班不同）。容量限制：100 Wh (27,000 mAh)，带有清晰标签。
-- **选择合适的车站：** 主要城市有多个车站（例如北京西、北京南）。检查您的火车从哪个车站出发 - 相距可能超过 30 分钟。
+## 中国临时机动车驾驶许可的有效期是多久？
 
-## 实用技巧
+已公布的指南说明，短期停留可取得三个月有效的临时驾驶许可。停留超过三个月的，有效期可延至一年。申请时带上有效境外驾驶证，并核对许可准驾车型。
 
-- 高铁站和机场都有清晰的英文标识。
-- 主要车站均提供行李寄存服务（有人值守的柜台或自助储物柜）。
-- **高德地图内置出租车预订**——当滴滴繁忙或价格飙升时，可以作为备用。
-- **共享单车填补地铁空白：** 两站相距1-2公里时，抢一辆共享单车（哈罗单车、美团单车）——支付宝扫码、骑行、锁定目的地。每次约 1.5 元。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Transportation/20241212/bd0bcbb71e234bf1807d808490a5fa4a.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/latest/news/202403/P020240311342963898718.pdf)
+
+## 商务部指南说哪里可以租车？
+
+商务部指南列出国际机场和市中心的租车门店，供外国旅客选择。取车前核实门店对驾驶证和其他证件的要求。
+
+[tr.china-embassy.gov.cn](https://tr.china-embassy.gov.cn/tur/sgxw/202508/P020250812770217257636.pdf)
+
+## 北京站附近在哪里寄存行李？
+
+据北京站区管理部门介绍，自助寄存柜位于北京站西侧人行天桥西北方向，沿 103 路和 104 路公交站北侧台阶上去即可找到。
+
+[zdzqgw.beijing.gov.cn](https://zdzqgw.beijing.gov.cn/zqfw/cxzn/202608/t20260810_4815721.html)
+
+## 法国、塞尔维亚、比利时及阿联酋是否与中国有驾驶证协定？
+
+中国官方指南列有上述四国。可直接驾驶还是免试换证，取决于有关驾驶证的具体协定。驾车前请核实准驾车型和协定条件。
+
+[www.caac.gov.cn](https://www.caac.gov.cn/PHONE/XXGK_17/XXGK/TZTG/202403/P020240308546143854934.pdf)
+
+## 在广州可以用羊城通同时乘地铁和公交吗？
+
+可以。广州票务指南将地铁和公交票价都纳入普通羊城通卡方案。
+
+[www.gz.gov.cn](https://www.gz.gov.cn/attachment/7/7792/7792262/10198954.pdf)
+
+## 在中国预订国内航班可以怎样付款？
+
+面向外籍商务人士的官方指南列有在航司网站、应用及销售平台使用支付宝、微信支付和银联银行卡的方式，也提到机票销售平台及经营国际航线的航空公司受理境外银行卡。确认前请核对本人选择的支付渠道。
+
+[gothenburg.china-consulate.gov.cn](https://gothenburg.china-consulate.gov.cn/chn/zytz/202505/P020250506826658303527.pdf)
+
+## 在中国坐飞机，能带打火机或火柴吗？
+
+不能。中国民航主管部门禁止随身携带或托运打火机和火柴。
+
+[www.caac.gov.cn](https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217597.html)
+
+## 进上海地铁站要过安检吗？
+
+需要。上海规定对进站乘客及随身物品进行安全检查，请按入口工作人员指引通行。
+
+[www.shanghai.gov.cn](https://www.shanghai.gov.cn/202513bmgfxwj/20250807/1b6f7476a4234b2c91efe929072c4f42.html)
+
+## 在中国乘国内航班，能直接按国际航班液体袋规则准备吗？
+
+国内航班须单独核对。少量旅行自用化妆品，中国民航局允许每种携带一件、容器容积不超过 100 毫升。请单独包装，并准备按要求开瓶查验。
+
+[www.caac.gov.cn](https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/)
+
+## 广州白云机场二号航站楼到哪个地铁站？
+
+白云机场二号航站楼对应地铁 3 号线机场北站。规划路线时请核对机票上的航站楼。
+
+[kjj.gz.gov.cn](https://kjj.gz.gov.cn/attachment/7/7513/7513640/9346539.pdf) · [jtj.gz.gov.cn](https://jtj.gz.gov.cn/gkmlpt/content/10/10986/post_10986461.html)
+
+## 上海 Metro 大都会应用可用支付宝或微信支付吗？
+
+可以。上海地铁指南列出 Metro 大都会支持支付宝、微信支付和国际银行卡。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-CIIE2025Service-Transport/20251017/c6c5ca124ee74e92a37244280c0983b9.html)
+
+## 充电宝应该随身携带还是托运？
+
+中国民航主管部门要求自用充电宝带入客舱，不得托运。搭乘境内航班还要核实 3C 标识和型号或批次是否召回。国际民航组织自 2026 年 3 月 27 日起限制每人最多两个充电宝，机上不得给充电宝充电。国航要求随身携带，100 Wh 及以下无须批准，超过 100 Wh 至 160 Wh 须获批准，超过 160 Wh 不得携带；飞行中不得用充电宝给设备供电，也不得将其放在头顶行李架内。
+
+[www.caac.gov.cn](https://www.caac.gov.cn/PHONE/SY/HLFW/GLZN/KP/) · [www.caac.gov.cn](https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html)
+
+[补充来源](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [补充来源](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)
+
+## 在上海，不同颜色的共享单车分别用哪个应用开锁？
+
+蓝色哈啰单车可用哈啰应用或其支付宝小程序，黄色美团单车用美团，绿色青桔单车用滴滴青桔或滴滴。这是上海常见的车身配色。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-Transportation-Rideabike/20260813/3b4e059a25004d5a97814d4af9f283a2.html)
+
+## 深圳福田、罗湖口岸怎样接驳香港铁路？
+
+香港东铁线设罗湖站和落马洲站。从落马洲步行过桥可到深圳福田口岸。跨境时仍须办理出入境手续。
+
+[www.hyd.gov.hk](https://www.hyd.gov.hk/sc/road_and_railway/railway_network/er/index.html) · [ka.sz.gov.cn](https://ka.sz.gov.cn/bmfw/katgfw/ftkazt/)
+
+## 到成都大熊猫繁育研究基地南门接驳车，在哪一站下地铁？
+
+乘成都地铁 3 号线到熊猫大道站，从 A 口出站，换乘 408 路接驳公交到南门。前往西门另有路线，请查基地说明。
+
+[www.panda.org.cn](https://www.panda.org.cn/en/service/transit/)
+
+## 旅行提示：比较地铁、出租车和网约车
+
+按从航站楼到目的地门口的全程比较，计入步行、行李、换乘及末班车。晚到时保存备用路线，告诉司机具体入口或发送定位，不只报楼名。
+
+## 旅行提示：航班、单车和车站换乘
+
+核实所购票价的行李条件及航站楼。骑共享单车前检查刹车、计费和允许还车的区域，骑完在应用中确认订单结束。
+
+## 不用 Google 地图，怎样在中国导航？
+
+高德地图可规划步行、公共交通、骑行和驾车路线。出发前保存目的地及具体分店或入口。上海指南也列有百度地图。
+
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html)
+
+## 旅行提示：赶不上末班车时
+
+查清末班车时间及具体进站口，另存夜间出租车或网约车上客点。打包前按本人票价核对航空公司的行李额度。
+
+## 旅行提示：第一次在大型车站换乘
+
+首次换乘请多留时间，尤其带着行李或儿童时。提前查好站名和出口。如需寄存，先问车站服务时间及尺寸限制，再选择返程列车。
+
+## 旅行提示：两班火车之间寄存行李
+
+退房后离开车还有较久，可向服务台询问“行李寄存”。确认是否有空位、何时关门、怎样取回。车票、旅行证件及车上要用的物品请随身携带。
+
+## 旅行提示：在广州、成都找地铁应用及小程序
+
+在广州，可在微信搜“广州地铁乘车码”，或找单独的“广州地铁”应用。在成都，可用地铁运营方发布的“成都地铁”规划路线、查询车站信息。本人可以怎样购票付款，请在账户内或到站核对。
+
+[广州市交通运输部门关于地铁信息渠道的说明](https://jtj.gz.gov.cn/gkmlpt/content/10/10337/post_10337069.html) · [成都地铁运营方的应用页面](https://apps.apple.com/us/app/id1303414976)
+
+## 旅客常见问题
+
+- 外国人在中国用哪个叫车应用比较方便？ — 可试用滴滴或已有钱包内支持的叫车服务，比较上车点、车型及所示车费。 [可以怎样叫车？](#可以怎样叫车) · [旅行提示：比较地铁、出租车和网约车](#旅行提示比较地铁出租车和网约车)
+- 中国城市的地铁有游客用多日票吗？ — 部分城市有多日票，例如北京公布的通票。请将当地票价与自己的计划乘次比较。 [北京轨道交通定期票多少钱？](#北京轨道交通定期票多少钱)
+
+[国际民航组织自 2026 年 3 月 27 日生效的充电宝新规](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation) · [中国国际航空公司客舱电池规定](https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-04/30035.shtml)

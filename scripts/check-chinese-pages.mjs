@@ -1,10 +1,12 @@
 // Run after the production build. Compare the actual reader-visible FAQ with
 // the structured data and the addressable facts, including legacy lookup URLs.
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'parse5';
 import { alternatesFor } from '../src/lib/i18n.mjs';
+import { checkTerminology } from '../src/lib/chinese-terminology.mjs';
+import { itemsForChecklist } from '../src/lib/checklist-items.mjs';
 
 const site = 'https://chinaguide.ai';
 const dist = 'dist';
@@ -52,7 +54,8 @@ function linkTarget(node, route) {
 
 function compareTranslation(route, article) {
   const original = route.slice(3) || '/';
-  function structure(path) {
+  const readerText = new Set(['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'li', 'th', 'td', 'a', 'label', 'option', 'button']);
+  function units(path) {
     const root = elements(path).find(n => article
       ? attr(n, 'class')?.split(/\s+/).includes('prose')
       : n.tagName === 'main');
@@ -61,12 +64,19 @@ function compareTranslation(route, article) {
     const blocks = entries.filter(n => article
       ? articleBlocks.has(n.tagName)
       : !['script', 'style'].includes(n.tagName));
-    return {
-      blocks: blocks.map(n => article ? n.tagName : [n.tagName, attr(n, 'class'), attr(n, 'type'), attr(n, 'value')]),
-      links: entries.filter(n => n.tagName === 'a').map(n => linkTarget(n, path)),
+    const structure = {
+      blocks: blocks.map(n => article ? n.tagName : [n.tagName, attr(n, "class"), attr(n, "type"), attr(n, "value")]),
+      links: entries.filter(n => n.tagName === "a").map(n => linkTarget(n, path)),
     };
+    return { structure, copy: entries.filter(n => readerText.has(n.tagName)) };
   }
-  assert.deepEqual(structure(route), structure(original), 'English/Chinese page structure or links: ' + route);
+  const english = units(original);
+  const chinese = units(route);
+  assert.deepEqual(chinese.structure, english.structure, "English/Chinese page structure or links: " + route);
+  assert.equal(chinese.copy.length, english.copy.length, route + " text block count");
+  chinese.copy.forEach((node, i) => {
+    checkTerminology(text(english.copy[i]), text(node), route + " " + node.tagName + "[" + i + "]");
+  });
 }
 
 const indexed = json('api/v1/pages.json').pages;
@@ -107,6 +117,7 @@ for (const page of chinese) {
   const model = json(new URL(page.json_url).pathname);
   const html = elements(route);
   const source = json(new URL(page.json_url.replace('/zh/', '/')).pathname);
+  for (const field of ['title', 'tldr']) checkTerminology(source[field], model[field], route + ' ' + field);
   const prose = html.find(n => attr(n, 'class')?.split(/\s+/).includes('prose'));
   assert.ok(prose, route);
   assert.doesNotMatch(text(prose), /\*\*/, route + ' contains an unrendered bold delimiter');
@@ -116,18 +127,65 @@ for (const page of chinese) {
   assert.deepEqual(model.sources, source.sources, route + ' sources');
   const schema = html.filter(n => n.tagName === 'script' && attr(n, 'type') === 'application/ld+json')
     .map(n => JSON.parse(text(n))).find(s => s['@type'] === 'FAQPage');
-  const qa = html.filter(n => n.tagName === 'dt' || n.tagName === 'dd').map(n => text(n).trim());
+  const qa = html.filter(n => n.tagName === 'dt' || n.tagName === 'dd').map(n =>
+    n.childNodes.filter(child => child.tagName !== 'span').map(text).join('').trim());
+  const answerSources = html.filter(n => n.tagName === 'dd').map(n =>
+    descendants(n).filter(child => child.tagName === 'a').map(child => attr(child, 'href')));
   assert.deepEqual(qa, model.facts.flatMap(f => [f.question, f.claim]), route);
   assert.deepEqual(schema?.mainEntity.map(f => [f.name, f.acceptedAnswer.text]) ?? [],
     model.facts.map(f => [f.question, f.claim]), route);
   for (const [i, fact] of model.facts.entries()) {
-    assert.equal(fact.id, ['zh-CN', route.split('/')[2], model.slug, 'faq', i + 1].join('.'));
+    checkTerminology(source.facts[i].question, fact.question, fact.id + ' question');
+    checkTerminology(source.facts[i].claim, fact.claim, fact.id + ' answer');
+    assert.equal(fact.id, 'zh-CN.' + route.split('/')[2] + '.' + source.facts[i].id);
+    assert.deepEqual(fact.sources, source.facts[i].sources, fact.id);
+    const sourceAnswer = elements(route.slice(3)).filter(n => n.tagName === 'dd')[i];
+    assert.deepEqual(answerSources[i], descendants(sourceAnswer).filter(n => n.tagName === 'a').map(n => attr(n, 'href')), fact.id);
+    assert.equal(fact.verified_at, source.facts[i].verified_at, fact.id);
     const detail = json('api/v1/facts/' + fact.id + '.json');
     assert.equal(detail.page.url, page.url);
     assert.deepEqual(detail.fact, fact);
     facts++;
   }
 }
-assert.equal(json('api/v1/facts/visa-types.faq.1.json').page.collection, 'guidesEs');
+const englishItems = new Map(itemsForChecklist(false).map(item => [item.id, item]));
+for (const item of itemsForChecklist(true)) {
+  const source = englishItems.get(item.id);
+  for (const field of ['title', 'description']) checkTerminology(source[field], item[field], 'checklist/' + item.id + ' ' + field);
+}
+// Alias questions and older answers retained as reader guidance are addressable
+// even though they are deliberately absent from the page's verified FAQ array.
+const translatedRoutes = new Set(chinese.map(p => new URL(p.url).pathname));
+let historical = 0;
+for (const file of readdirSync(join(dist, 'api/v1/facts'))) {
+  if (!file.endsWith('.json') || file.startsWith('es.') || file.startsWith('zh-CN.')) continue;
+  const en = json('api/v1/facts/' + file);
+  if (!en.fact.canonical_id && en.fact.type !== 'reader_guidance') continue;
+  const route = '/zh' + new URL(en.page.url).pathname;
+  if (!translatedRoutes.has(route)) continue;
+  const prefix = 'zh-CN.' + en.page.collection + '.';
+  const zh = json('api/v1/facts/' + prefix + file);
+  assert.equal(zh.page.url, site + route);
+  assert.equal(zh.fact.id, prefix + en.fact.id);
+  assert.equal(zh.fact.type, en.fact.type);
+  checkTerminology(en.fact.question, zh.fact.question, zh.fact.id);
+  checkTerminology(en.fact.claim, zh.fact.claim, zh.fact.id);
+  if (en.fact.canonical_id) {
+    assert.equal(zh.fact.canonical_id, prefix + en.fact.canonical_id);
+    assert.equal(zh.fact.claim, json('api/v1/facts/' + zh.fact.canonical_id + '.json').fact.claim);
+  } else {
+    assert.equal(zh.fact.verified_at, null);
+    assert.equal(zh.fact.sources.length, en.fact.sources.length);
+    for (const reference of zh.fact.sources) {
+      const url = new URL(reference);
+      assert.equal(url.origin + url.pathname, zh.page.url);
+      assert.ok(elements(route).some(n => attr(n, 'id') === decodeURIComponent(url.hash.slice(1))), reference);
+    }
+  }
+  historical++;
+}
+for (const [prefix, collection] of [['', 'guides'], ['es.', 'guidesEs'], ['zh-CN.guides.', 'guidesZh']]) {
+  assert.equal(json('api/v1/facts/' + prefix + 'visa-types.faq.1.json').page.collection, collection);
+}
 assert.match(attr(elements(searchPath).find(n => attr(n, 'name') === 'robots'), 'content'), /noindex/);
-console.log(`Verified ${routes.length} Chinese routes, ${chinese.length} translated articles and ${facts} addressable FAQ answers.`);
+console.log(`Verified ${routes.length} Chinese routes, ${chinese.length} translated articles, ${facts} FAQ answers and ${historical} historical question URLs.`);

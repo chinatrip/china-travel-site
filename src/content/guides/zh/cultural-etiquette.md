@@ -1,136 +1,160 @@
 ---
-title: 境外旅客来华礼仪指南
-description: 在中国通常无须给小费。了解排队、用餐和送礼的习惯，以及如何避免常见的礼仪误会。2026 年 5 月更新。
-lang: zh-CN
-source_en: guides/cultural-etiquette
-source_last_verified: 2026-06-12
-source_hash: 9e6c349fddf43c6ad17c4e8ed65492b474199e3b994472818b1c6da43aca763a
-date: 2026-06-12
-last_verified: 2026-06-12
-sources:
-  - raw/china-practical-guide-2026.md
-  - raw/realchinaguide-cultural-differences-2026.md
+title: 在华旅行应了解的当地规定
+date: 2026-11-19
+last_verified: 2026-11-23
 verified_against:
-  - https://govt.chinadaily.com.cn/topics/travelandtourism/practicalinfo/page_3.html
-  - https://www.chinadaily.com.cn/a/201811/22/WS5bf622b0a310eff30328a681_2.html
-  - https://www.chinastory.cn/ywdbk/english/v1/detail/20190720/1012700000042741563622374424635323_1.html
-  - https://www.who.int/news-room/feature-stories/detail/creating-a-smoke-free-city-beijing-china
-  - https://commisceo-global.com/country-guides/china-guide/
-  - https://www.ef.edu/epi/regions/asia/china/
-  - https://www.travelchinaguide.com/essential/tipping.htm
-  - https://www.travelchinaguide.com/essential/bargaining.htm
-  - https://www.chinahighlights.com/travelguide/guidebook/etiquette.htm
-  - https://therealtraveler.com/china/china-travel-tips
-  - https://nessahuangg.com/culture-shock-in-china
+  - https://travel.gc.ca/destinations/china
+  - https://www.beijing.gov.cn/zhengce/dfxfg/202111/t20211103_2528426.html
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://www.12306.cn/en/faq.html
+  - https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-DailyLife/20261010/e9b9ae3c71bb4d12ae0c366cfce1ab12.html
+  - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+  - https://english.shanghai.gov.cn/en-LearnChinese/20240308/d0979306259d4239bd63ea8e55e13035.html
+  - https://www.trade.gov/country-commercial-guides/china-business-travel
+sources: []
 related:
   - wiki/concepts/food-dining.md
   - wiki/concepts/trip-planning.md
   - wiki/concepts/shopping-tax-refund.md
   - wiki/concepts/language-barrier.md
 volatility: low
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 了解北京室内控烟规定和有关拍照的官方提示。
 faqs:
-  - q: 在中国需要给小费吗？
-    a: 不需要。在中国没有给小费的习惯，在餐馆、出租车或酒店也不需要给小费。什么都不留下是完全正常的。
-  - q: 在中国要避免哪些常见的文化失礼？
-    a: 避免将筷子直插在米饭中，准备好直接排队，不要期望家庭个人空间规范，并用双手接受卡片或礼物以示尊重。
-  - q: 在中国买东西可以讨价还价吗？
-    a: 可以在旅游市场和小型独立摊位讨价还价，但不能在有固定价格的商场、连锁店、超市或餐馆讨价还价。
-  - q: 为什么在中国人们会盯着我看或要求与我合影？
-    a: 具有独特外表的外国人会引起注意，尤其是在小城市和农村地区——这是好奇，而不是敌意。旅行者还经常被要求摆姿势拍照，通常是儿童和老人。为了礼貌地拒绝，微笑和轻轻挥手是普遍理解的。
+  - q: 北京哪些地方禁止吸烟？
+    a: 北京禁止在公共场所和工作场所的室内区域以及公共交通工具上吸烟。前往其他城市请核对当地规定。
+    sources:
+      - https://www.beijing.gov.cn/zhengce/dfxfg/202111/t20211103_2528426.html
+    fact_number: 5
+  - q: 可以拍摄军事设施吗？
+    a: 加拿大赴华旅行提示提醒，禁止拍摄军事设施或政府建筑。在所到场所，请遵守现场标识和工作人员指示。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://www.12306.cn/en/faq.html
+      - https://travel.gc.ca/destinations/china
+    fact_number: 6
+    checked_at: 2026-11-23
+  - q: 上海的餐厅、酒店通常需要给小费吗？
+    a: 据上海市指南，多数当地餐厅和酒店通常不期待小费。如想知道某一场所是否已加收服务费，请查看账单。
+    sources:
+      - https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-DailyLife/20261010/e9b9ae3c71bb4d12ae0c366cfce1ab12.html
+    fact_number: 7
+  - q: 从合菜中夹菜时应使用哪双筷子？
+    a: 提供公筷时，请用公筷夹取共享菜品，用自己的筷子进食。用餐指南也建议不要把筷子直立插在食物中。
+    sources:
+      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+    fact_number: 8
+  - q: 开会时怎样递名片？
+    a: 用双手递名片。如有一面印有中文，将中文面朝上。接收他人名片时也用双手，并花一点时间阅读。
+    sources:
+      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+      - https://www.trade.gov/country-commercial-guides/china-business-travel
+    fact_number: 9
+  - q: 敬酒时说“干杯”是什么意思？
+    a: “干杯”（gānbēi）相当于英语的 cheers 或 bottoms up，字面意思是把杯子喝干。
+    sources:
+      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+    fact_number: 10
+  - q: 别人倒茶时，怎样在不打断交谈的情况下致谢？
+    a: 上海礼仪指南介绍，可用食指和中指轻叩桌面，向斟饮料的人致意。
+    sources:
+      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+    fact_number: 11
+    checked_at: 2026-11-23
+  - q: 用筷子敲碗合适吗？
+    a: 上海指南建议不要用筷子敲碗边，并提到这一举动在过去与乞讨有关。
+    sources:
+      - https://english.shanghai.gov.cn/en-LearnChinese/20240308/d0979306259d4239bd63ea8e55e13035.html
+    fact_number: 12
+category: guide
+reader_question_numbers:
+  在中国需要给小费吗？: 1
+  在中国旅行应留意哪些常见礼仪？: 2
+  在中国购物一般要讲价吗？: 3
+  在中国有人注视我或想和我合影，怎么办？: 4
+lang: zh-CN
+source_en: guides/cultural-etiquette
+source_hash: 9c182b17f75163e0b87546ed21240dcc2b483304b1e2f2cf9f9828903bfe523d
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客来华礼仪指南
+# 在华旅行应了解的当地规定
 
-本页介绍的行为规范通常会让初次到访中国的游客感到惊讶。这些行为都不是敌对的——它们反映了不同的文化默认。
+## 北京哪些地方禁止吸烟？
 
-## 在中国排队是怎样进行的？
+北京禁止在公共场所和工作场所的室内区域以及公共交通工具上吸烟。前往其他城市请核对当地规定。
 
-排队规则因城市级别和人口结构而异。在主要一线城市（尤其是上海），地铁站、售票处、商店普遍出现排队现象。在较小的城市和老年人群中，插队很常见——工作人员可能会为先走近的人服务。
+[www.beijing.gov.cn](https://www.beijing.gov.cn/zhengce/dfxfg/202111/t20211103_2528426.html)
 
-**策略：** 明确自己的位置在最前面，不留空隙。直接、可见的方法是正常的。
+## 可以拍摄军事设施吗？
 
-## 为什么在中国人们会盯着看或索要照片？
+加拿大赴华旅行提示提醒，禁止拍摄军事设施或政府建筑。在所到场所，请遵守现场标识和工作人员指示。
 
-具有独特外表（金发、很高、非东亚特征）的外国人会引起人们的注意，尤其是在较小的城市和农村地区。这是好奇，而不是敌意。旅行者还经常报告被要求摆姿势拍照——尤其是儿童和老年人——或者直接被拍照。
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [www.12306.cn](https://www.12306.cn/en/faq.html)
 
-礼貌地拒绝：微笑和温柔的挥手（表示“不”）是普遍理解的。
+## 上海的餐厅、酒店通常需要给小费吗？
 
-## 在中国，人们在公共场合大声喧哗正常吗？
+据上海市指南，多数当地餐厅和酒店通常不期待小费。如想知道某一场所是否已加收服务费，请查看账单。
 
-在封闭空间（火车、电梯、候诊室）中进行的对话、电话和视频通话的数量比西方游客通常预期的要高。这是一种社会规范，而不是粗鲁。降噪耳机是长途旅行时的实用解决方案。
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-DailyLife/20261010/e9b9ae3c71bb4d12ae0c366cfce1ab12.html)
 
-## 为什么在中国沟通如此直接？
+## 从合菜中夹菜时应使用哪双筷子？
 
-闲聊和寒暄并不是标准的开场白。问题是直接、立即提出的。熟人之间常见的破冰行为：
+提供公筷时，请用公筷夹取共享菜品，用自己的筷子进食。用餐指南也建议不要把筷子直立插在食物中。
 
-- “你是哪里人？”
-- “你结婚了吗？”
-- “你挣多少钱？”
-- “你今年多大？”
-- “你体重增加/减轻了”
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html)
 
-关于工资、年龄和婚姻状况的问题是正常的谈话开头——不被认为是侵入性的。年龄问题在一定程度上是实际的：年龄和资历决定了人们如何称呼彼此（长辈首先受到欢迎并被授予正式头衔）。根据许多旅行者的经验，此类问题通常来自老年人。年轻的城市中国人往往要求较少。您没有义务回答；笑声和偏转（“太复杂了！”）效果很好。
+## 开会时怎样递名片？
 
-注意不对称性：个人的*问题*是直接的，但*不同意*通常是间接表达的。公开批评、直率拒绝或在公共场合发脾气都会导致双方都丢**面子（面子，miànzi）**，并且会让互动变得更困难，而不是更容易。保持冷静，给人们一条优雅的出路。与一群人见面时，首先向最年长或资历最高的人打招呼。
+用双手递名片。如有一面印有中文，将中文面朝上。接收他人名片时也用双手，并花一点时间阅读。
 
-## 中国的吸烟标准是怎样的？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html) · [www.trade.gov](https://www.trade.gov/country-commercial-guides/china-business-travel)
 
-许多室内公共场所均依法禁止吸烟。据世界卫生组织称，北京2015年颁布的《控烟条例》是全国最严格的，要求所有室内公共场所（以及许多室外公共场所，包括公共交通）100%无烟；其他地方的规则通常较为宽松。即使在北京，执法力度也不平衡：世界卫生组织报告称，2015 年至 2018 年间，居民通过该市的微信举报系统记录了近 25,000 起违法行为。尽管有禁令，但酒店房间、小餐馆和一些过境区确实存在吸烟现象，尤其是在一线城市之外。
+## 敬酒时说“干杯”是什么意思？
 
-**实用：** 预订时明确要求无烟房；根据旅行者的经验，连锁酒店往往比经济型宾馆更一致地执行该规则。
+“干杯”（gānbēi）相当于英语的 cheers 或 bottoms up，字面意思是把杯子喝干。
 
-## 为什么销售人员在中国商店里跟着你？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html)
 
-在服装店、电子产品商店和纪念品市场，工作人员可能会密切关注您，并在您拒绝后继续提供建议。这是积极主动的服务文化，而不是压力（尽管市场确实涉及真正的讨价还价——见下文）。
+## 别人倒茶时，怎样在不打断交谈的情况下致谢？
 
-清晰、重复的 **“不用了”**（bù yòng le，“我很好，谢谢”）表示您想独自浏览。
+上海礼仪指南介绍，可用食指和中指轻叩桌面，向斟饮料的人致意。
 
-## 在中国购物可以讨价还价吗？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html)
 
-市场、纪念品摊位和小型独立商店**预计会**讨价还价。 **预计超市、购物中心、连锁店或餐馆不会出现这种情况**——这些场所都有固定的印刷价格，工作人员无法给予折扣。
+## 用筷子敲碗合适吗？
 
-**多低反击：**
-- 在普通市场，一个常见的经验法则是以**一半左右的要价**进行还价，并从那里进行谈判
-- 在游客众多的纪念品市场，开盘报价往往会上涨数倍，因此柜台价格低于一半，并做好走开的准备——最终价格因市场、城市和商品而异
-- 不要对你想要的东西表现出热情；随意的冷漠使价格下降
-- 同意价格会产生购买的期望——口头接受后走开通常被认为是不好的行为
+上海指南建议不要用筷子敲碗边，并提到这一举动在过去与乞讨有关。
 
-## 在中国需要给小费吗？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-LearnChinese/20240308/d0979306259d4239bd63ea8e55e13035.html)
 
-在中国，**不实行小费**——在餐馆、出租车或日常服务中。留在餐馆餐桌上的现金可能会简单地退还给您。一些餐厅（通常是高端餐厅和酒店餐饮）不提供小费，而是直接在账单中添加服务费，因此在添加任何内容之前请先检查一下。
+## 旅行提示：拍照、排队和交谈
 
-接受小费的例外情况（非必需）：酒店服务生（10-30 元），以及有组织的私人旅游的导游和司机，在旅游结束时给小费已成为入境旅游业的常见做法。无需在机场或火车站给行李搬运工小费。
+拍他人前先征求同意。要谢绝合照、推销或私人问题时，可说“不了，谢谢”。队尾不清楚时，直接问谁是最后一位。
 
-## 中国的用餐礼仪习俗有哪些？
+## 旅行提示：购物和聚餐
 
-- 点菜同桌，**共享**；传统中餐中，单独份量并不常见
-- 先给邻居倒茶或饮料，再给自己倒茶或饮料，这被认为是有礼貌的行为；当有人给你倒茶时，用两根手指轻轻敲击桌子是一种广泛理解的“谢谢”
-- 留下少量食物是可以接受的——如果你吃不完，礼貌地说一声“谢谢”然后把它放在那里就可以了。 （旧的惯例是，桌子被清空意味着主机供应不足，这种惯例正在逐渐消失；规范因地区和世代而异）
-- **筷子礼仪：** 千万不要将筷子竖立在米饭上——这就像给死人上香；不要用筷子敲碗（与乞讨有关）；如果提供共用菜肴，请使用公筷。详细信息因地区而异——没有统一的国家标准
-- **敬酒（干杯，gānbēi）：** 有酒的饭局一般由主人先向全桌敬酒，之后再单独敬酒。和长辈或上级碰杯时，杯沿略低于对方，以示尊重。圆桌太大够不到时，也可用杯底轻碰桌面或玻璃转盘。“干杯”字面意思是把杯里的酒喝干；晚辈通常一饮而尽，长辈则可能只抿一口。
+答应购买前先问价。若可议价，想好自己愿付的金额，不合适就礼貌谢绝。聚餐时可参照主人的做法，或直接询问不熟悉的习惯。
 
-## 礼品和名片
+## 旅行提示：谢绝饮酒或邀请
 
-- 赠送和接受礼物、名片以及任何正式交给您的物品**用双手**——这表示尊重
-- 如果礼物被放在一边而不是在您面前打开，请不要感到惊讶；立即打开礼物并不符合惯例
-- 收到名片了吗？在把它收起来之前先看一会儿——未读就将其装进口袋是不屑一顾的行为
-- 避免赠送时钟，并避免四个一组（数字“四”在汉语中听起来像“死”）；跳过与葬礼相关的白色或黑色礼品包装
+可友好地说“谢谢，不用了”。如不喝酒，可选不含酒精的饮料，或询问怎样一起举杯致意。
 
-## 有用的短语
+## 旅行提示：遇到不熟悉的习惯
 
-| 英文表达 | 中文说法 | 拼音 |
-|---|---|---|
-| I'm just browsing | 我随便看看 | Wǒ suíbiàn kànkan |
-| No thanks | 不用了 | Bù yòng le |
-| How much? | 多少钱？ | Duōshǎo qián? |
-| Too expensive | 太贵了 | Tài guì le |
-| Can you go lower? | 能便宜点吗？ | Néng piányí diǎn ma? |
-| Cheers! | 干杯 | Gānbēi |
+有公筷就使用公筷。拿不准时，可问主人或参考其做法。想表示感谢，一句“谢谢”就够了。
 
-## 另请参阅
+## 旅行提示：吃饱后怎么说
 
-- [美食餐饮](/zh/guides/food-dining/) — 点餐、饮食限制、地方美食、有用的用餐短语
-- [旅行计划](/zh/guides/trip-planning/)——旅行时间、预算和计划背景
-- [购物退税](/zh/guides/shopping-tax-refund/)——购物、增值税退税、议价规范
-- [语言障碍](/zh/guides/language-barrier/)——英语水平期望、翻译应用、生存短语
+主人又要添菜时可说“谢谢，我吃饱了”。如有剩菜想带走，可向主人或餐厅致谢后问“可以打包吗？”按场合和自己的食量决定即可。
+
+## 旅客常见问题
+
+- 在中国需要给小费吗？ — 据上海游客指南，当地餐厅和酒店普遍不期待小费。参加旅行团或在其他地方使用服务时，请按具体场合了解。 [上海的餐厅、酒店通常需要给小费吗？](#上海的餐厅酒店通常需要给小费吗)
+- 在中国旅行应留意哪些常见礼仪？ — 给人拍照前先问，按顺序排队，有公筷时使用公筷。用餐时不确定的习惯可问主人。 [旅行提示：拍照、排队和交谈](#旅行提示拍照排队和交谈) · [旅行提示：购物和聚餐](#旅行提示购物和聚餐)
+- 在中国购物一般要讲价吗？ — 在市场先询问能否议价，再提自己的价格。明码标价的店铺按标价购买，或礼貌谢绝。 [旅行提示：购物和聚餐](#旅行提示购物和聚餐)
+- 在中国有人注视我或想和我合影，怎么办？ — 可询问对方的意思，再自己决定是否合影。 [旅行提示：拍照、排队和交谈](#旅行提示拍照排队和交谈) · [旅行提示：谢绝饮酒或邀请](#旅行提示谢绝饮酒或邀请)
+
+[参考资料：可以拍摄军事设施吗？](https://travel.gc.ca/destinations/china)

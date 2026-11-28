@@ -1,109 +1,129 @@
 ---
-title: 我在中国付款为什么会失败？
-description: 已在支付宝或微信支付绑定境外银行卡，扫码却付不了？了解如何识别个人转账、用中文索要商户收款码，以及查询银行拒付的原因。
-lang: zh-CN
-source_en: guides/payment-failures
-source_last_verified: 2026-11-26
-source_hash: f0afa355d7863eb9175766176552b1bd7a3ef9daebf993c4c2fc227d34f73086
-date: 2026-06-15
+title: 支付宝和微信支付绑定境外卡后付款失败怎么办
+date: 2026-11-19
 last_verified: 2026-11-26
-sources:
-  - raw_posts/2026-W18/travelchina.json
-  - raw/shuimu-foreign-card-payment-guide-2026.md
 verified_against:
+  - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+  - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+  - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
   - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
-  - https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html
   - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
-  - https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html
-  - https://english.beijing.gov.cn/specials/paymentservices/news/202505/t20250528_4100629.html
-  - https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html
-  - https://wise.com/sg/blog/link-wise-card-alipay-wechat-china
-  - https://m.unionpayintl.com/ZT/en/NHCAPP/
-  - https://www.unionpayintl.com/cn/mediaCenter/newsCenter/companyNews/3016318.shtml
-  - https://www.chinavigators.com/wechat-pay-foreigners-guide/
-  - https://wise.com/us/blog/alipay-limit
-  - https://wise.com/en-cn/blog/alipay-fee-international-cards
-  - https://www.chinasurvival.com/en/blog/why-wechat-and-alipay-fail-with-foreign-numbers-and-how-to-fix-it
+sources:
+  - raw/shuimu-foreign-card-payment-guide-2026.md
 related:
   - wiki/concepts/mobile-payment.md
   - wiki/concepts/foreign-exchange.md
   - wiki/concepts/internet-connectivity.md
 volatility: high
-category: guide
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 绑了境外卡，扫码仍付不了？核对交易状态，了解如何用中文索要商户收款码，以及银行拒付后怎样跟进。
 faqs:
-  - q: 为什么我在中国用支付宝或微信支付总是失败？
-    a: 绑定的境外银行卡可用于符合条件的商户消费。如果扫码后出现个人转账，请商家出示商户收款码。如果是银行拒付，请查看银行通知。交易状态不明时，先查看交易记录并与收银员确认，再决定是否重试。
-  - q: 为什么我不能向小摊贩付款或给朋友还钱？
-    a: 绑定的境外银行卡可在参与服务的商户消费，给个人转账需要其他资金来源。请商家出示商户收款码，或请收银员扫你的付款码。无法使用银行卡时，可询问能否付现金。
-  - q: 结账时提示网络错误怎么办？
-    a: 先检查网络连接和交易记录。付款状态不明时，先向商家确认，再决定是否重试。按应用内显示的错误提示处理。
-  - q: 我的卡是因为这笔付款恰好 200 元才被拒付的吗？
-    a: 用境外银行卡向符合条件的商户付款，单笔恰好 200 元免常规平台手续费；超过 200 元则按整笔金额收取 3%。符合条件的优惠可减免费用。请核对应用内的总额及发卡行另行收取的费用。仅凭交易金额无法判断拒付原因。
-  - q: 我的卡之前能用，为什么突然付不了了？
-    a: 查看钱包是否提示已达到消费限额或需要核验身份。银行拒付时请查看银行通知。状态不明时，先与收银员确认并查看交易记录，再决定是否重试。确认交易失败后，可问商家是否接受其他钱包或现金。
+  - q: 支付宝或微信支付无法验证我的境外银行卡怎么办？
+    a: 绑定境外银行卡需要发卡行验证。验证失败时，联系发卡行或钱包客服。各钱包支持的卡种、限额及费用不同，以本次交易显示的信息为准。如果扫码后进入个人转账页面，请索取商家收款码，或询问收银员能否扫你的付款码。银行拒付时按发卡行提示处理。状态不明确时，先查交易记录并与收银员核实，再重试。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+    fact_number: 6
+    checked_at: 2026-11-26
+  - q: 用绑定的境外银行卡付款如何收费？
+    a: 上海市政府指南指出，通过支付宝或微信支付绑定符合条件的境外银行卡，单笔不超过 200 元通常免平台手续费。超过 200 元时，可能按整笔金额收取 3%。例如单笔 201 元，未计优惠减免或发卡行另收费用时，手续费为 6.03 元。请核对结账时的金额。单凭手续费门槛无法判断银行拒付原因。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+    fact_number: 7
+    checked_at: 2026-11-26
+  - q: 在哪里可以取得人民币现金？
+    a: 商务部指南列出的渠道包括商业银行、获准经营兑换业务的机构及自助兑换机，可留意货币兑换标识。也可使用支持本人国际银行卡的自动取款机。
+    sources:
+      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+    fact_number: 8
+    checked_at: 2026-11-23
+  - q: 为什么同一张卡能在商店消费，却不能给朋友转账？
+    a: 据上海指南，微信支付绑定的境外信用卡不能用于个人转账或发红包。支付宝部分也明确排除了转账。符合条件的商户消费属于另一种用途，在店内付款成功不代表可以用同一张卡给个人付款。小商户使用的也不一定是个人收款码。
+    sources:
+      - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+    fact_number: 9
+    checked_at: 2026-11-23
+  - q: 微信支付首次绑卡手续费优惠怎么计算？
+    a: 据腾讯公告，首次在微信支付绑定国际银行卡的用户，从首笔交易起连续 90 个自然日，每天不超过人民币 1,000 元的符合条件的消费可享手续费减免。此优惠与常规的单笔 200 元手续费门槛分别计算。请查看钱包显示的优惠及实际收费。
+    sources:
+      - https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/
+    fact_number: 10
+    checked_at: 2026-11-26
+category: guide
+reader_question_numbers:
+  为什么在中国用支付宝或微信支付总是付款失败？: 1
+  为什么不能向小摊贩付款或还钱给朋友？: 2
+  结账时出现网络错误怎么办？: 3
+  为什么满 200 元的付款会被拒？: 4
+  银行卡原来能用，为什么突然不能用了？: 5
+lang: zh-CN
+source_en: guides/payment-failures
+source_hash: 983a81bab412c8b2ffa1169eec24ce241d148027d8b1ea1cc05abeb77114d566
+source_last_verified: 2026-11-26
 ---
 
-# 我在中国付款为什么会失败？境外旅客付款排障指南
+# 支付宝和微信支付绑定境外卡后付款失败怎么办
 
-**卡已关联，但一次二维码支付失败？** 看下一个屏幕。如果要求您向某人转账，请向商店询问其商户收款码。如果商店有扫描仪，请打开您的付款码并让收银员扫描。关联的海外卡可以为符合条件的购买提供资金。个人转账有不同的资金要求。 [上海支付指南](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+## 支付宝或微信支付无法验证我的境外银行卡怎么办？
 
-**向收银员出示：** 请问有商户收款码吗？（*您有商户收款码吗？*）如果商户无法通过这两种方式刷卡，请询问您是否可以用现金支付。卡设置参见[移动支付](/zh/guides/mobile-payment/)。
+绑定境外银行卡需要发卡行验证。验证失败时，联系发卡行或钱包客服。各钱包支持的卡种、限额及费用不同，以本次交易显示的信息为准。如果扫码后进入个人转账页面，请索取商家收款码，或询问收银员能否扫你的付款码。银行拒付时按发卡行提示处理。状态不明确时，先查交易记录并与收银员核实，再重试。
 
-## 为什么我的支付宝或微信支付失败？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-找到你的症状：
+## 用绑定的境外银行卡付款如何收费？
 
-| 症状 | 可能的原因 | 修复 |
-|---|---|---|
-| 一店二维码开通个人转账 | 卡已关联，但此交易是转账 | 询问商户收款码或让收银员扫描您的付款码 |
-| 网络错误或未知付款状态 | 连接可能已断开 | 检查交易记录并与收银员确认后再重试 |
-| 银行拒绝商户付款 | 原因取决于发行人 | 检查最终总额和任何银行批准请求。如果仍然失败，请向您的发卡行询问该交易的情况 |
-| 快速达到限制/提前阻止 | 账户**未经过护照验证**（未经验证的外国账户每笔交易上限约为 500 美元，每年上限约为 2,000 美元；验证会提高这一点 — Wise） | 在应用内完成身份验证 |
-| 之前可用的卡变得不可用 | 检查钱包是否报告限额或要求验证 | 按照钱包或发卡机构的提示，询问有关交易的支持，或使用其他付款方式 |
-| 卡绑定在设置时被拒绝 | 你的**归属银行将其**视为海外诈骗（“你的归属银行可能将其视为海外诈骗”——中国生存宝典）；有时涉及 3D 安全批准步骤（旅行者报告，未经独立验证） | 致电您的银行；首先通知他们中国旅行 |
-| 短信验证码始终收不到 | 您的运营商将中国短信服务器标记为垃圾邮件并阻止文本（“短信黑洞”——中国生存工具包） | 重新发送；如果持续存在，请在抵达前注册外国航空公司 |
-| 付款方式列表中缺少卡 | 此结帐可能会排除该卡 | 询问收银员是否可以直接接受商户付款或使用现金 |
-| 第三方应用重定向到支付宝/微信但只出现国内卡 | 重定向流会通过一个排除境外银行卡的过滤器，即使已经绑定了钱包（旅行者报告，未经独立验证 - 水木 BBS 2026-05-11） | 直接打开支付宝/微信并从那里完成支付 |
-| 微信注册卡在“请朋友扫一扫” | 据报道，外国号码注册经常触发联系验证步骤（旅行者报告，未经独立验证） | 在抵达前找到合格的联系人；据报道，微信应用内支持可以解锁，但可能需要几天时间（旅行者报告）——请参阅[移动支付](/zh/guides/mobile-payment/)了解凭证条件 |
-| 退款尚未到账 | 跨境退款必须通过货币兑换和合规检查，因此可能会运行缓慢（特定的多周窗口是由旅行者报告的，未经独立验证） | 首先通过商户提出争议，其次通过应用程序，第三通过发卡机构提出争议 |
+上海市政府指南指出，通过支付宝或微信支付绑定符合条件的境外银行卡，单笔不超过 200 元通常免平台手续费。超过 200 元时，可能按整笔金额收取 3%。例如单笔 201 元，未计优惠减免或发卡行另收费用时，手续费为 6.03 元。请核对结账时的金额。单凭手续费门槛无法判断银行拒付原因。
 
-## 为什么小商家收款或给朋友转账时不能用卡？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html)
 
-对于支付宝和微信支付，关联的海外卡支持符合条件的商户购买。上海市政府将个人转账列为外国信用卡无法提供的功能之一。扫描后的屏幕为您提供比商店贴纸或尺寸更多的信息。 [上海二维码支付说明](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
+## 在哪里可以取得人民币现金？
 
-购买时请索取**商户收款码**。在支付宝中，您还可以打开**收付款**并向收银员（如果有扫描仪）出示您的付款码。如果要把钱还给朋友，现金是一个简单的选择。
+商务部指南列出的渠道包括商业银行、获准经营兑换业务的机构及自助兑换机，可留意货币兑换标识。也可使用支持本人国际银行卡的自动取款机。
 
-## 如果我在结帐时看到网络错误怎么办？
+[www.mofcom.gov.cn](https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html) · [english.beijing.gov.cn](https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html)
 
-检查您的连接，然后查看交易记录并询问商店是否收到付款。如果状态不清楚，请先确认后再重试。如果应用程序报告发卡机构拒绝，请检查您的银行应用程序或拨打卡上的号码。
+## 旅行提示：结账失败时怎么处理
 
-## 我的卡是否因为付款金额为 200 元而被拒绝？
+阅读错误提示，询问商家是否接受其他付款方式。若显示扣款处理中，先查看钱包或银行卡记录再重试。为联系客服保留收据或订单编号；截图时遮住付款码和个人信息。
 
-绑定境外银行卡向符合条件的商户付款，**单笔不超过 200 元（含）免平台手续费**；超过 200 元，按整笔付款金额收取 3%。例如付款 201 元，未计优惠或发卡行另行收费时，常规平台手续费为 **6.03 元**。仅凭金额无法判断拒付原因。 [商务部支付指南](https://milan.mofcom.gov.cn/AboutChina/art/2024/art_681610bb1a2b4fc3af11589ac0ca098d.html)
+## 为什么同一张卡能在商店消费，却不能给朋友转账？
 
-如果您首次在微信支付绑定国际卡，则从首笔交易起连续 90 个自然日可享受手续费减免。每天最多有 1,000 元符合条件的消费可享受减免。具体优惠请以钱包内显示为准。 [腾讯公告](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+据上海指南，微信支付绑定的境外信用卡不能用于个人转账或发红包。支付宝部分也明确排除了转账。符合条件的商户消费属于另一种用途，在店内付款成功不代表可以用同一张卡给个人付款。小商户使用的也不一定是个人收款码。
 
-## 之前能用的卡突然无法付款，怎么办？
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
-检查钱包的消息以了解支出限额、身份验证或卡批准。如果应用程序报告银行拒绝，请检查您的银行应用程序或向您的发卡机构询问具体交易。当付款状态不清楚时，请检查交易记录并与商店确认后再尝试。
+## 旅行提示：核对商家收款码和账户限额
 
-- 若支付失败，请询问商户是否接受**其他钱包**、现金或实体卡。
-- 如果该卡在没有任何解释的情况下仍然不可用，请在删除并再次添加之前联系钱包支持人员。
-- 确保您的**护照身份验证**已完成。未经验证的外国账户的上限很低——Wise 报告大约**每笔交易 500 美元/每年 2,000 美元**。经核实的上限并非第三方估算，而是监管限额，于2024年4月提出，并在`english.www.gov.cn`上逐字表述：“境外游客在支付平台使用移动支付的单笔交易限额现已从1000美元提高到**5000美元**。年度累计交易上限从10000美元提高到**50000美元**。”验证不仅仅“也许能够”提高你的极限——它会让你达到公布的上限。
-- 改用**现金**或者在覆盖场所（三星级以上酒店、4A/5A级景点、国家/省级旅游度假区）**外卡POS刷卡**。
+询问收银员应扫哪个商家收款码，或是否有其他支付方式。大额消费前，核对本人钱包显示的限额，并向银行查询银行卡费用及境外交易费。
 
-## 扫码和刷卡都失败时还有哪些付款方式？
+如果扫码后进入个人转账页面，可问收银员：“请问有商家收款码吗？”如果收银员有扫码设备，也可打开钱包中的付款码让对方扫。发卡行拒付时，请查看银行应用或联系发卡行。状态不明确时，先查看交易记录，并与收银员核实后再重试。确认失败后，询问商家能否使用另一款钱包或现金。 [上海市支付指南](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
-大致顺序：
+## 旅行提示：联系银行或钱包客服时提供什么信息
 
-1. **另一个钱包**——切换前询问商家是否接受支付宝或微信支付。
-2. **现金**——保留200-500元的小额钞票； 2/3线城市、出租车、路边摊必备。
-3. **境外卡POS刷卡**——根据2024年4月中国人民银行的通知，所有三星级及以上旅游饭店、4A/5A级国家旅游景区、国家/省级旅游度假区必须在POS上接受境外银行卡（来源：english.[www.gov.cn](http://www.gov.cn)，2024 年 4 月）；如果属于上述范围的商家拒绝，请询问经理。
-4. **本地收款**——中国朋友可以向您的钱包余额发送人民币（chinavigators确认境外银行卡账户可以接收，但不能发送）；余额直接以人民币消费，不收取外卡附加费（明智的是：3%的手续费是“只对信用卡支付的金额收取”，而不是对支付宝账户余额收取）。
-5. **银联“你好中国”**——银联官方出境APP（2025年12月19日上线，支持国际Visa/Mastercard/银联卡充值——来源：银联国际，2026年6月12日访问）；视为备用，而不是主要。
+保留失败提示的原文和交易时间、金额及商户名称。换卡前确认交易是否仍在处理中。趁还能找到这笔消费记录时向服务方查询。
 
-## 另请参阅
+## 旅行提示：刷卡终端或餐厅收款码无法使用
 
-- [移动支付](/zh/guides/mobile-payment/)——完整的支付宝/微信设置、费用、限额
-- [外汇](/zh/guides/foreign-exchange/)——ATM机、现金限额、刷卡的地方
-- [互联网连接](/zh/guides/internet-connectivity/)——移动数据和 eSIM 选项
+刷卡终端故障时，询问收银员该收银台接受哪些付款方式。重试前查看银行或钱包的记录。商家和应用显示的结果不一致时，保留收据或订单号。可以问：“可以换一种付款方式吗？”
+
+## 旅客常见问题
+
+- 为什么在中国用支付宝或微信支付总是付款失败？ — 核对交易记录、商家收款码，以及钱包或发卡行的提示。显示处理中时，确认交易状态后再重试。 [支付宝或微信支付无法验证我的境外银行卡怎么办？](#支付宝或微信支付无法验证我的境外银行卡怎么办) · [旅行提示：结账失败时怎么处理](#旅行提示结账失败时怎么处理)
+- 为什么不能向小摊贩付款或还钱给朋友？ — 询问所扫的码用于商户消费还是个人转账。绑定的境外信用卡可能支持商户消费，而个人转账需要使用其他资金来源。 [为什么同一张卡能在商店消费，却不能给朋友转账？](#为什么同一张卡能在商店消费却不能给朋友转账)
+- 结账时出现网络错误怎么办？ — 检查网络连接和支付记录。如果不确定是否已扣款，请商家核实。确认付款未成功后再重试。 [旅行提示：结账失败时怎么处理](#旅行提示结账失败时怎么处理)
+- 为什么满 200 元的付款会被拒？ — 符合条件的商户消费，单笔恰好 200 元免收常规钱包手续费。单笔 201 元时，未计优惠或银行另行收费，常规手续费为 6.03 元。仅凭金额无法判断拒付原因。 [用绑定的境外银行卡付款如何收费？](#用绑定的境外银行卡付款如何收费) · [旅行提示：结账失败时怎么处理](#旅行提示结账失败时怎么处理)
+- 银行卡原来能用，为什么突然不能用了？ — 先核对付款记录再重试，并向服务方查询这笔交易。 [支付宝或微信支付无法验证我的境外银行卡怎么办？](#支付宝或微信支付无法验证我的境外银行卡怎么办) · [旅行提示：结账失败时怎么处理](#旅行提示结账失败时怎么处理)
+
+## 微信支付首次绑卡手续费优惠怎么计算？
+
+据腾讯公告，首次在微信支付绑定国际银行卡的用户，从首笔交易起连续 90 个自然日，每天不超过人民币 1,000 元的符合条件的消费可享手续费减免。此优惠与常规的单笔 200 元手续费门槛分别计算。请查看钱包显示的优惠及实际收费。
+
+[腾讯公告](https://www.tencent.com/tencent-announces-three-initiatives-to-make-inbound-payments-for-international-visitors-easier-than-ever-during-apec-2026/)
+
+## 旅行提示：更换付款方式
+
+确认付款失败后，询问商家是否接受另一款钱包、现金或实体银行卡。设置两个钱包可以多一种选择，但每次能否支付成功仍以实际情况为准。

@@ -1,120 +1,105 @@
 ---
-title: 境外旅客使用饿了么（淘宝闪购）指南（2026）
-description: 淘宝闪购（原饿了么）是中国主要的外卖应用之一。了解境外旅客下单步骤、应用内翻译、用支付宝付款和填写地址的技巧。
-lang: zh-CN
-source_en: apps/eleme
-source_last_verified: 2026-06-09
-source_hash: e1f9bc5516e45ec3d4c31eb139ed7725fd36c6a3a9d8cc679237cad32731e52e
-date: 2026-06-01
-last_verified: 2026-06-09
-sources:
-  - raw/realchinaguide-food-dining-2026.md
-  - https://www.ele.me (verified 2026-06-01, meta description confirms rebrand)
-verified_against:
-  - raw/realchinaguide-food-dining-2026.md
-  - https://www.ele.me
+title: 在上海用淘宝闪购点外卖
+date: 2026-11-19
+sources: []
 related:
   - wiki/concepts/food-dining.md
   - wiki/concepts/mobile-payment.md
   - wiki/entities/meituan.md
   - wiki/entities/alipay.md
+last_verified: 2026-11-23
+verified_against:
+  - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+  - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+  - https://www.samr.gov.cn/xw/zj/art/2026/art_9714ee2bef9244819134ef4ffdd14017.html
+  - https://apps.apple.com/us/app/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD-%E7%82%B9%E5%A4%96%E5%8D%96%E6%9B%B4%E4%BC%98%E6%83%A0/id507161324
+  - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
 volatility: medium
-category: app
+review:
+  status: audited
+  notes: 按英文来源逐段核对中文译文。引文和事实核验日期沿用英文页。
+description: 了解上海旅行指南列出的下单渠道，并与住宿方商量如何收餐。
 faqs:
-  - q: 什么是淘宝闪购/饿了么？
-    a: 它是中国两大外卖平台之一（2025 年末从饿了么更名），隶属于阿里巴巴，并与支付宝整合。
-  - q: 外国人可以在饿了么/淘宝闪购上下单吗？
-    a: 可以，如果您可以注册（某些功能需要中国电话号码）并使用支付宝付款。您需要一个中文的送货地址；该应用程序显示照片并提供应用内翻译。
-  - q: 饿了么和美团——我该用哪个？
-    a: 两者是相似的；美团拥有更庞大的全国商户网络，而饿了么/淘宝闪购则与支付宝紧密联系。尝试选择您所居住的地方覆盖范围更好的那个。
-  - q: 如何翻译饿了么应用程序？
-    a: 点击·菜单并选择翻译以获取多语言菜肴描述，或使用手机屏幕翻译。
+  - q: 在上海怎样点外卖？
+    a: 上海指南介绍了美团和淘宝闪购的下单方式。选择收货地址，核对订单和总价后付款，并向住宿方问清取餐地点。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+    fact_number: 5
+    aliases:
+      - q: 外国人能用饿了么或淘宝闪购下单吗？
+        fact_number: 2
+  - q: 在淘宝闪购可以填写哪些配送信息？
+    a: 输入收件人姓名、电话和配送地址，包括道路、楼栋、楼层或门牌号。可在“订单备注”中给商家或骑手留言。
+    sources:
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+    fact_number: 6
+  - q: 搜索“饿了么”时，为什么看到“淘宝闪购”？
+    a: 中国市场监管部门将原名“饿了么”的配送平台称为“淘宝闪购”。上海也以新名称发布下单指南。
+    sources:
+      - https://www.samr.gov.cn/xw/zj/art/2026/art_9714ee2bef9244819134ef4ffdd14017.html
+      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html
+    fact_number: 7
+    aliases:
+      - q: 淘宝闪购（原饿了么）是什么？
+        fact_number: 1
+  - q: 在 iPhone 上从哪里下载 淘宝闪购 (Taobao Flash Shopping)？
+    a: 在 App Store 搜索“淘宝闪购 (Taobao Flash Shopping)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
+    sources:
+      - https://apps.apple.com/us/app/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD-%E7%82%B9%E5%A4%96%E5%8D%96%E6%9B%B4%E4%BC%98%E6%83%A0/id507161324
+    fact_number: 8
+    checked_at: 2026-11-23
+  - q: 饿了么和美团该用哪个？
+    a: 上海指南将美团和淘宝闪购（原饿了么）都列为外卖渠道。输入相同地址，比较可选餐厅、配送费及总价，无须按市场份额排名选择。
+    sources:
+      - https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html
+      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+    fact_number: 3
+    checked_at: 2026-11-20
+category: app
+reader_question_numbers:
+  怎样翻译饿了么的界面？: 4
+lang: zh-CN
+source_en: apps/eleme
+source_hash: f313f3479bdac5a78e5025c36b6416e441f753d216d40f8ccb20ac0d9d2be445
+source_last_verified: 2026-11-23
 ---
 
-# 境外旅客使用饿了么（淘宝闪购）指南（2026）
+# 在上海用淘宝闪购点外卖
 
-> **品牌更新（2025年12月）：**“饿了么”（饿了么）正式更名为“淘宝闪购”（淘宝闪购）。域 ele.me 仍然有效并重定向。较旧的指南和一些应用内参考可能仍使用“饿了么”这个名称。
+## 在上海怎样点外卖？
 
-淘宝闪购（原饿了么）是中国第二大即时配送平台，隶属于阿里巴巴。它与支付宝和淘宝生态系统原生集成，对于外国人订购外卖和其他按需服务来说，可以作为[美团](/zh/apps/meituan/)的实用替代（或备份）。
+上海指南介绍了美团和淘宝闪购的下单方式。选择收货地址，核对订单和总价后付款，并向住宿方问清取餐地点。
 
-## 主要事实
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html)
 
-| 属性 | 详情 |
-|-----------|--------|
-| 业主 | 阿里巴巴集团 |
-| 现名 | 淘宝闪购（淘宝闪购） |
-| 曾用名 | 饿了么（饿了么，使用至2025年12月） |
-| 定位 | 即时电商平台（即时电商平台） |
-| 市场份额 | ~30-35%（美团持股~65-70%） |
-| 付款方式 | 支付宝（主要）；还支持微信支付 |
-| 最佳访问方式 | 支付宝小程序或淘宝APP（无需单独下载） |
-| 英语支持 | 极简——类似于美团 |
-| 覆盖范围 | 2000+城市，4亿+用户 |
+## 在淘宝闪购可以填写哪些配送信息？
 
-## 如何访问淘宝闪购（饿了么）？
+输入收件人姓名、电话和配送地址，包括道路、楼栋、楼层或门牌号。可在“订单备注”中给商家或骑手留言。
 
-### 方案一：支付宝小程序（推荐外国人使用）
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html)
 
-1. 打开支付宝。
-2. 在搜索栏中搜索“淘宝闪购”或“饿了么”（旧名仍然有效）。
-3. 小程序直接打开，无需单独下载。
-4. 允许附近餐厅结果的位置权限。
+## 搜索“饿了么”时，为什么看到“淘宝闪购”？
 
-### 选项二：淘宝App
+中国市场监管部门将原名“饿了么”的配送平台称为“淘宝闪购”。上海也以新名称发布下单指南。
 
-该服务现已集成到淘宝应用程序中。如果您安装了淘宝，请在首页查找“闪购”条目。
+[www.samr.gov.cn](https://www.samr.gov.cn/xw/zj/art/2026/art_9714ee2bef9244819134ef4ffdd14017.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/bcc05ccb6de7460e89dc3294b5fbb755.html)
 
-### 选项 3：独立应用程序（旧版）
+## 旅行提示：确认配送无误
 
-- **iOS**：App Store→搜索“饿了么”或“淘宝闪购”
-- **Android**：Google Play → 搜索“饿了么”
+付款前核对地图定位、楼栋、单元和联系电话。如果两个应用都有相同餐品，比较含包装费和配送费的总价。
 
-注意：过渡期间，该应用在部分应用商店中可能仍显示为“饿了么”。
+## 在 iPhone 上从哪里下载 淘宝闪购 (Taobao Flash Shopping)？
 
-首选支付宝小程序路线，因为它会自动继承您的支付宝支付方式。
+在 App Store 搜索“淘宝闪购 (Taobao Flash Shopping)”。截至 2026 年 11 月 23 日，美国区页面显示免费下载，应用内服务费和消费另计。请在本人 Apple 账户所属地区的商店核实能否下载。
 
-## 外国人如何在饿了么上点餐？
+[apps.apple.com](https://apps.apple.com/us/app/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD-%E7%82%B9%E5%A4%96%E5%8D%96%E6%9B%B4%E4%BC%98%E6%83%A0/id507161324)
 
-1. 打开淘宝闪购（通过支付宝小程序、淘宝或独立应用程序）。
-2. 按类别、评级或送餐时间浏览餐厅。
-3. 将商品添加到购物车 — 菜肴照片和评级可见。
-4. 设置中文收货地址（同美团：前台粘贴酒店地址）。
-5. 使用支付宝结账并付款。
-6. 在应用程序内实时跟踪交付情况。
-7. 数字确认/收据出现在您的订单 (Order) 中。
+## 饿了么和美团该用哪个？
 
-一旦建立，订购流程与美团几乎相同。
+上海指南将美团和淘宝闪购（原饿了么）都列为外卖渠道。输入相同地址，比较可选餐厅、配送费及总价，无须按市场份额排名选择。
 
-## 给外国人的小贴士
+[english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20231214/3cac2d8cc7f847da92a72252bae06705.html) · [english.shanghai.gov.cn](https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html)
 
-- **作为美团备份。** 部分餐厅为一个平台独享。如果您在美团上找不到餐厅，请查看淘宝闪购。
-- **支付回退。** 如果美团支付失败，通过支付宝的淘宝闪购通常可以发挥作用，因为它直接使用支付宝的支付基础设施。
-- **相同的地址设置。** 粘贴您在美团使用的相同的中国酒店地址。
-- **应用内翻译。** 点击···菜单，然后点击翻译即可获得多语言菜肴描述。
-- **支付宝/淘宝捆绑促销。** 经常为支付宝/淘宝用户提供折扣（优惠券出现在支付宝首页）。
-- **搜索提示：** 支付宝/微信搜索时，“饿了么”和“淘宝闪购”都可以。使用出现的任何一个。
+## 旅客常见问题
 
-## 我应该使用淘宝闪购还是美团？
-
-| 场景 | 推荐 |
-|----------|---------------|
-| 默认送餐 | 美团（选择更多、覆盖更广） |
-| 餐厅仅在一个平台上 | 检查两者；有些是独家的 |
-| 美团支付问题 | 使用支付宝淘宝闪购作为备份 |
-| 已经在支付宝/淘宝 | 淘宝闪购小程序方便（无需切换应用） |
-| 支付宝/淘宝有优惠 | 淘宝闪购有优惠券可能更便宜 |
-
-## 饿了么对外国人有什么限制？
-
-- 界面主要是中文——与美团同样面临挑战。
-- 需要支付宝或微信支付（不能直接用境外银行卡支付）。
-- 客户支持仅提供中文。
-- 较小城市的覆盖范围弱于美团（尽管覆盖了 2000 多个城市）。
-- 名称转换可能会引起混乱——一些搜索/参考仍然使用“饿了么”。
-
-## 另请参阅
-
-- [美食](/zh/guides/food-dining/)——外国人完整美食餐饮指南
-- [美团](/zh/apps/meituan/)——主要外卖替代方案
-- [支付宝](/zh/apps/alipay/) — 所需支付方式（支付宝设置）
-- [移动支付](/zh/guides/mobile-payment/)——支付设置概述
+- 怎样翻译饿了么的界面？ — 看不懂界面时，可以在提交订单前试着翻译截图。 [旅行提示：确认配送无误](#旅行提示确认配送无误)
