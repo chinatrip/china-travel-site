@@ -82,6 +82,31 @@ cookies, or required headers. Cache responses for at most 5 minutes.
   to skip re-fetching unchanged pages.
 - `facts[].id` — stable id. Safe to cite (`chinaguide.ai fact sim-card.faq.1`).
 
+## Policy rules on visa FAQ 5
+
+The English, Spanish and Chinese visa waiver FAQ (canonical fact number 5)
+includes an optional `fact.rules` list in the [fact response](https://chinaguide.ai/api/v1/facts/visa-types.faq.5.json)
+and the page JSON. Rule IDs and values are shared across languages. Existing
+clients can still read the original claim and page-level `applies_to` label.
+
+Match a rule's `scheme` and `applies_to` conditions to the traveller: destination,
+passport country (ISO 3166-1 alpha-2), passport type, trip purpose, and intended
+length of stay. Ask for missing conditions. The Singapore rule describes a
+separate bilateral agreement and excludes activities requiring prior approval.
+
+Compare the intended **entry date in China** with `effective_from` and
+`effective_until` (both inclusive, dates for this version of the rule).
+`max_stay_days` limits the individual visit. `verified_at` on the rule records
+when its sources were checked. The fact's `stale_after` schedules editorial
+review and supplies no evidence of coverage on a travel date.
+
+For example, the cited French ordinary-passport tourism rule covers entry on
+2026-12-31. For 2027-01-01, a client should say the cited notice does not cover
+the requested date and check for an updated official notice. A null boundary
+cannot establish historical or future eligibility: `no_fixed_end` means the
+source explicitly sets no fixed end, while `not_stated` means the cited text
+does not specify one. Recheck the rule's own `sources` for future travel.
+
 ## Change feed
 
 `/api/v1/changes.json` lists recent content commits (180-day window) with

@@ -109,6 +109,7 @@ export function contentHash(data, body) {
       faq?.checked_at === undefined ? faq : { ...faq, checked_at: normalizeDate(faq.checked_at) }
     )),
     sources: data?.verified_against ?? [],
+    policy_rules: data?.policy_rules,
   });
   return `sha256:${createHash('sha256').update(canonical).digest('hex')}`;
 }
@@ -140,6 +141,9 @@ export function buildFacts(entry, collection) {
       question: faq.q,
       claim: faq.a,
       applies_to: data.title ?? null,
+      ...(faq.fact_number && data.policy_rules?.[faq.fact_number]
+        ? { rules: data.policy_rules[faq.fact_number] }
+        : {}),
       sources: faq.sources ?? sources,
       verified_at: normalizeDate(faq.checked_at) ?? verifiedAt,
       stale_after: staleAfter(normalizeDate(faq.checked_at) ?? verifiedAt, volatility),

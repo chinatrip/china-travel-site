@@ -184,8 +184,14 @@ for (const file of readdirSync(join(dist, 'api/v1/facts'))) {
   }
   historical++;
 }
+const visaRules = json('api/v1/facts/visa-types.faq.5.json').fact.rules;
+assert.ok(visaRules?.length, 'Visa waiver FAQ must publish its rules');
 for (const [prefix, collection] of [['', 'guides'], ['es.', 'guidesEs'], ['zh-CN.guides.', 'guidesZh']]) {
   assert.equal(json('api/v1/facts/' + prefix + 'visa-types.faq.1.json').page.collection, collection);
+  const detail = json('api/v1/facts/' + prefix + 'visa-types.faq.5.json');
+  const page = json(new URL(detail.page.json_url).pathname);
+  assert.deepEqual(detail.fact.rules, visaRules, detail.fact.id + ' must publish the Wiki rules');
+  assert.deepEqual(page.facts.find(fact => fact.id === detail.fact.id), detail.fact);
 }
 assert.match(attr(elements(searchPath).find(n => attr(n, 'name') === 'robots'), 'content'), /noindex/);
 console.log(`Verified ${routes.length} Chinese routes, ${chinese.length} translated articles, ${facts} FAQ answers and ${historical} historical question URLs.`);
