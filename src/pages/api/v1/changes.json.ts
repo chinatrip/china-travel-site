@@ -8,15 +8,19 @@ import { contentChanges, snapshotChanges } from '../../../lib/git-changes.mjs';
 // feed degrades to a verified-date snapshot, explicitly labelled as such so an
 // agent never mistakes it for a real changelog.
 export const GET: APIRoute = async () => {
-  const [guides, apps, guidesEs] = await Promise.all([
+  const [guides, apps, guidesEs, guidesZh, appsZh] = await Promise.all([
     getCollection('guides', ({ data }) => data.status === 'audited'),
     getCollection('apps', ({ data }) => data.status === 'audited'),
     getCollection('guidesEs', ({ data }) => data.status === 'audited'),
+    getCollection('guidesZh', ({ data }) => data.status === 'audited'),
+    getCollection('appsZh', ({ data }) => data.status === 'audited'),
   ]);
   const models = [
     ...guides.map((entry) => buildPageModel(entry, 'guides')),
     ...apps.map((entry) => buildPageModel(entry, 'apps')),
     ...guidesEs.map((entry) => buildPageModel(entry, 'guidesEs')),
+    ...guidesZh.map((entry) => buildPageModel(entry, 'guidesZh')),
+    ...appsZh.map((entry) => buildPageModel(entry, 'appsZh')),
   ];
 
   const { source, entries } = contentChanges();

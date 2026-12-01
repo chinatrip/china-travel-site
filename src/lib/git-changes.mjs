@@ -17,6 +17,8 @@ const MAX_ENTRIES = 200;
 
 /** @param {string} path repo-relative content path */
 export function collectionOf(path) {
+  if (path.startsWith('src/content/guides/zh/')) return 'guidesZh';
+  if (path.startsWith('src/content/apps/zh/')) return 'appsZh';
   if (path.startsWith('src/content/guides/es/')) return 'guidesEs';
   if (path.startsWith('src/content/guides/')) return 'guides';
   return 'apps';
@@ -68,6 +70,7 @@ export function contentChanges({ cwd, sinceDays = 180 } = {}) {
         'log',
         `--since=${sinceDays} days ago`,
         `--format=${FORMAT}`,
+        '--diff-merges=combined',
         '--name-only',
         '--',
         ...CONTENT_PATHS,

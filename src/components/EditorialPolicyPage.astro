@@ -1,0 +1,99 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { localizedEntries } from '../lib/localized-entries';
+import { resolveRecentlyVerified } from '../lib/recent-verified.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? '了解 ChinaGuide.ai 的来源与核验标准，包括优先采用官方资料、标明复核日期、提供纠错渠道及披露 AI 的使用。'
+  : 'How ChinaGuide.ai sources and verifies its guides: official sources first, dated re-verification, a corrections channel, and AI-assistance disclosure.';
+
+// The freshest slice of the public verification record, to make the "dated
+// verification" promise concrete on the policy page itself. Full list at /updates/.
+const [guides, apps] = await Promise.all([
+  localizedEntries('guides', zh),
+  localizedEntries('apps', zh),
+]);
+const recentlyVerified = resolveRecentlyVerified([...guides, ...apps], { limit: 8, locale: zh ? 'zh-CN' : 'en-US' });
+---
+
+<BaseLayout title={zh ? "编辑政策" : "Editorial Policy"} description={description}>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+    <header class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-bold text-secondary mb-2"><TranslatedText zh="编辑政策">Editorial Policy</TranslatedText></h1>
+      <p class="text-muted text-lg">
+        <TranslatedText zh="ChinaGuide.ai 的每个已发布页面都遵循以下标准。">The standards every published page on ChinaGuide.ai is held to.</TranslatedText>
+      </p>
+    </header>
+
+    <section class="prose prose-gray max-w-none">
+      <p>
+        <TranslatedText zh="简而言之，我们优先采用官方资料，注明核验日期，及时纠错，并如实说明内容的制作方式。">The short version: official sources first, dated verification, fast corrections, and
+        honest disclosure about how the content is made.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="来源标准">Sourcing standards</TranslatedText></h2>
+      <p><TranslatedText zh="我们向负责该事项的政府部门核实旅行规定。交通运营商公布的规则适用于其自身服务。每篇指南均列出与所述地点、日期及旅客身份相符的依据。我们保留实用的出行建议，发现具体表述有误就予以更正。路线建议可以说明何时出发、停留多久。引用旅客经历或预算时，我们尽可能注明来源、地点与日期，并区分实际花费与估算。出行技巧不能作为签证规定、费用、服务承诺或医疗要求的依据。">Travel rules are checked against the responsible government authority. A transport operator’s published rules apply to its own service. Each guide links the evidence for the location, date and traveller it describes. We keep useful travel advice and correct the specific wording when it proves wrong. A route can suggest when to go and how long to stay. For a traveller’s account or budget, we name the source, place and date where available and distinguish the amount paid from an estimate. A tip does not establish a visa rule, fee, service guarantee or medical requirement.</TranslatedText></p>
+
+      <h2><TranslatedText zh="更新">Updates</TranslatedText></h2>
+      <ul>
+        <li>
+          <TranslatedText zh="每篇指南都显示">Every guide shows a</TranslatedText> <strong><TranslatedText zh="最近核验日期">"Last verified" date</TranslatedText></strong><TranslatedText zh="。只有实际对照来源重新核验时才会更新日期，排版改动不影响它。">. That date moves only when the
+          page has actually been re-checked against its sources — not when we touch formatting.</TranslatedText>
+        </li>
+        <li>
+          <TranslatedText zh="每篇指南的时效性标签说明主题变化的快慢。已发布的事实记录据此计算下次核验来源的时间。">A guide’s volatility label indicates how quickly its subject can change. The published
+          fact records use that classification to calculate when a source check is due.</TranslatedText>
+        </li>
+        <li>
+          <TranslatedText zh="规则或流程发生变化时，我们会更新现有指南，以免旧建议与新文章并存。">When a rule or process changes, we update the existing guide rather than leaving
+          outdated advice up alongside a new post.</TranslatedText>
+        </li>
+      </ul>
+
+      <h3><TranslatedText zh="最近核验">Recently verified</TranslatedText></h3>
+      <p><TranslatedText zh="以下是最近对照来源复查的页面，日期与各页标注的一致。">The most recent re-checks against sources — the same dates shown on each page:</TranslatedText></p>
+      <ul>
+        {recentlyVerified.map((rec) => (
+          <li>
+            <a href={rec.url}>{rec.title}</a> — {zh ? '核验于' : 'verified'} {rec.displayDate}
+          </li>
+        ))}
+      </ul>
+      <p>
+        <a href={prefix + "/updates/"}><TranslatedText zh="查看完整核验记录 →">See the full verification record &rarr;</TranslatedText></a>
+      </p>
+
+      <h2><TranslatedText zh="纠错">Corrections</TranslatedText></h2>
+      <p>
+        <TranslatedText zh="发现错误？请发邮件至">Found an error? Email</TranslatedText> <a href="mailto:support@chinaguide.ai">support@chinaguide.ai</a><TranslatedText zh="。纠错优先于其他编辑工作。我们会根据最新来源重新核验页面、更正错误并更新核验日期。">.
+        Corrections are prioritized over other content work: the page is re-checked against
+        current sources, fixed, and its verification date updated.</TranslatedText>
+      </p>
+
+      <h2><TranslatedText zh="AI 辅助说明">AI assistance, disclosed</TranslatedText></h2>
+      <p><TranslatedText zh="我们使用 AI 辅助起草、研究和审阅内容，并通过以下三项措施保证流程透明。">We use AI tools to help draft, research, and review content. Three things keep that honest:</TranslatedText></p>
+      <ol>
+        <li><TranslatedText zh="标准由人制定，最终发布决定也由人作出。">The standards and final publication decisions are made by people, not models.</TranslatedText></li>
+        <li>
+          <TranslatedText zh="每个页面都须通过审阅并标记为已审核才能上线，草稿不会发布。">Nothing is published until it passes a review gate — every page is marked as audited
+          before it goes live, and drafts never ship.</TranslatedText>
+        </li>
+        <li>
+          <TranslatedText zh="内容提交审核时，AI 辅助检查会标记页面正文缺乏依据的问答。编辑会查阅原始资料，判断相关陈述是否准确。">For content pull requests, an AI-assisted check can flag an FAQ answer that its page does not support. Editors use the original publications to assess factual accuracy.</TranslatedText>
+        </li>
+      </ol>
+      <p>
+        <TranslatedText zh="我们希望如实说明这个过程。无论起草时使用哪种工具，核验标准都同样适用。">We would rather tell you exactly how this works than pretend otherwise. What matters is
+        the verification standard, and it is enforced regardless of which tools produce a draft.</TranslatedText>
+      </p>
+
+      <p>
+        <TranslatedText zh="对这项政策有疑问，请联系">Questions about this policy:</TranslatedText> <a href="mailto:support@chinaguide.ai">support@chinaguide.ai</a><TranslatedText zh="。进一步了解我们的团队，请阅读">.
+        More about who we are:</TranslatedText> <a href={prefix + "/about/"}><TranslatedText zh="关于 ChinaGuide.ai">About ChinaGuide.ai</TranslatedText></a><TranslatedText zh="。">.</TranslatedText>
+      </p>
+    </section>
+  </div>
+</BaseLayout>

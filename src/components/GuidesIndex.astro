@@ -1,0 +1,62 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GuideCard from './GuideCard.astro';
+import { localizedEntries } from '../lib/localized-entries';
+import { buildCollectionPage, buildBreadcrumbList } from '../lib/item-list.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? '为来华境外旅客提供经来源核验的旅行指南，涵盖免签入境、移动支付、SIM 卡与 VPN、火车、酒店和安全。'
+  : 'Source-verified China travel guides for foreigners: visa-free entry, mobile payments, SIM cards and VPNs, trains, hotels, and safety.';
+
+const guides = await localizedEntries('guides', zh);
+
+const collectionSchema = buildCollectionPage({
+  name: zh ? '中国旅行指南' : 'China Travel Guides',
+  description,
+  ...(zh && { lang: 'zh-CN' }),
+  route: prefix + '/guides/',
+  items: guides.map((guide) => ({ name: guide.data.title, route: guide.href })),
+});
+
+const breadcrumbSchema = buildBreadcrumbList([
+  { name: zh ? '首页' : 'Home', route: prefix + '/' },
+  { name: zh ? '旅行指南' : 'Travel Guides', route: prefix + '/guides/' },
+]);
+---
+
+<BaseLayout title={zh ? "旅行指南" : "Travel Guides"} description={description}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-sm text-muted mb-6">
+      <a href={prefix + "/"} class="hover:text-primary transition-colors"><TranslatedText zh="首页">Home</TranslatedText></a>
+      <span class="mx-2">/</span>
+      <span class="text-gray-900"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></span>
+    </nav>
+
+    <header class="mb-8">
+      <h1 class="text-3xl font-bold text-secondary mb-2"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></h1>
+      <p class="text-muted text-lg"><TranslatedText zh="来中国旅行前和旅途中需要了解的实用信息。">Everything you need to know before and during your trip to China.</TranslatedText></p>
+    </header>
+
+    <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+    <section class="prose prose-gray max-w-none mb-10">
+      <h2><TranslatedText zh="从哪里开始">Where to start</TranslatedText></h2>
+      <p><TranslatedText zh="使用">Use the</TranslatedText> <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-departure checklist</TranslatedText></a> <TranslatedText zh="规划行程。先通过">to plan your trip. Check your route in the</TranslatedText> <a href={prefix + "/guides/visa-types/"}><TranslatedText zh="签证与入境指南">visa and entry guide</TranslatedText></a><TranslatedText zh="核对路线，再了解">, review</TranslatedText> <a href={prefix + "/guides/mobile-payment/"}><TranslatedText zh="移动支付方式">mobile payment options</TranslatedText></a><TranslatedText zh="，并查看">, and check</TranslatedText> <a href={prefix + "/guides/residence-registration/"}><TranslatedText zh="住宿登记要求">accommodation registration</TranslatedText></a><TranslatedText zh="。抵达前先保存">. Before arrival, save a</TranslatedText> <a href={prefix + "/guides/transportation/"}><TranslatedText zh="交通方案">transport option</TranslatedText></a> <TranslatedText zh="，并选好">and choose</TranslatedText> <a href={prefix + "/guides/app-footprint/"}><TranslatedText zh="旅途中要用的应用">apps for your trip</TranslatedText></a><TranslatedText zh="。在华期间，也可查阅指南了解">. During your stay, use the guides to</TranslatedText> <a href={prefix + "/guides/food-dining/"}><TranslatedText zh="如何找餐馆">finding meals</TranslatedText></a><TranslatedText zh="、">,</TranslatedText> <a href={prefix + "/guides/language-barrier/"}><TranslatedText zh="如何沟通">communication</TranslatedText></a> <TranslatedText zh="和">and</TranslatedText> <a href={prefix + "/guides/health-medical/"}><TranslatedText zh="如何就医">medical care</TranslatedText></a><TranslatedText zh="。">.</TranslatedText></p>
+    </section>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {guides.map((guide) => (
+        <GuideCard
+          title={guide.data.title}
+          href={guide.href}
+          description={guide.data.description}
+          lastVerified={guide.data.last_verified}
+        />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

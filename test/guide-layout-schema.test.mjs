@@ -131,8 +131,8 @@ test('every built Article declares a supported inLanguage', () => {
   assert.ok(schemas.length > 0, 'expected built Article schemas');
   for (const { file, schema } of schemas) {
     assert.ok(
-      ['en', 'es'].includes(schema.inLanguage),
-      `${file}: Article inLanguage must be en|es (got ${JSON.stringify(schema.inLanguage)})`,
+      ['en', 'es', 'zh-CN'].includes(schema.inLanguage),
+      `${file}: Article inLanguage must be en|es|zh-CN (got ${JSON.stringify(schema.inLanguage)})`,
     );
   }
 });

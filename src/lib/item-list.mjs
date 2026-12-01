@@ -45,7 +45,7 @@ export function buildItemList(name, routes) {
  * @param {{name: string, route: string}[]} opts.items Members, in rendered order.
  * @returns {object} schema.org CollectionPage
  */
-export function buildCollectionPage({ name, description, route, items }) {
+export function buildCollectionPage({ name, description, route, items, lang }) {
   const url = toAbsolute(route);
   return {
     '@context': 'https://schema.org',
@@ -54,7 +54,8 @@ export function buildCollectionPage({ name, description, route, items }) {
     url,
     name,
     description,
-    isPartOf: { '@id': `${SITE}/#website` },
+    ...(lang && { inLanguage: lang }),
+    isPartOf: { '@id': lang === 'zh-CN' ? SITE + '/zh/#website' : SITE + '/#website' },
     mainEntity: {
       '@type': 'ItemList',
       name,

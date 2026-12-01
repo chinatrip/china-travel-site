@@ -1,17 +1,9 @@
-// i18n registry + helpers for locale routing and reciprocal hreflang.
-//
-// Routing contract (see issue #104):
-//   - English is the DEFAULT locale and lives at the site root with NO /en/
-//     prefix (astro.config `prefixDefaultLocale: false`), so every existing URL
-//     and its indexing stay untouched.
-//   - Translated locales live under a path prefix (/es/…).
-//   - Only pages listed in TRANSLATIONS emit <link rel="alternate" hreflang>
-//     tags. Every English-only page resolves to `null` here, so BaseLayout
-//     leaves its <head> byte-identical to the pre-i18n output. This is the
-//     no-regression guarantee for the English site.
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import matter from 'gray-matter';
+import { contentSources, contentLocales, isPublishedPage } from './content-locales.mjs';
 
 export const DEFAULT_LOCALE = 'en';
-export const LOCALES = ['en', 'es'];
+export const LOCALES = ['en', 'es', 'zh-CN'];
 
 // Endonyms (each language named in itself) for the language switcher. Add a
 // locale here + to LOCALES (+ its TRANSLATIONS entries) and the switcher menu
@@ -19,33 +11,50 @@ export const LOCALES = ['en', 'es'];
 export const LOCALE_LABELS = {
   en: 'English',
   es: 'Español',
+  'zh-CN': '简体中文',
 };
 
 // og:locale value per locale (the region form OG crawlers expect).
 export const OG_LOCALE = {
   en: 'en_US',
   es: 'es_ES',
+  'zh-CN': 'zh_CN',
 };
 
-// Translation groups: each entry maps every locale that has a PUBLISHED
-// translation to its canonical trailing-slash path. Grow this list as pages are
-// translated (the Spanish minimal pilot adds the cornerstone guides here). The
-// default-locale (English) path is the x-default target.
-export const TRANSLATIONS = [
-  { en: '/', es: '/es/' },
-  { en: '/guides/city-guides/', es: '/es/guides/city-guides/' },
-  { en: '/guides/internet-connectivity/', es: '/es/guides/internet-connectivity/' },
-  { en: '/guides/mobile-payment/', es: '/es/guides/mobile-payment/' },
-  { en: '/guides/payment-failures/', es: '/es/guides/payment-failures/' },
-  { en: '/guides/trip-planning/', es: '/es/guides/trip-planning/' },
-  { en: '/guides/visa-types/', es: '/es/guides/visa-types/' },
-  { en: '/guides/vpn-or-esim/', es: '/es/guides/vpn-or-esim/' },
-];
+// Static reader pages and published article pairs share one alternate group per English path.
+const groups = new Map();
+function register(en, lang, path) {
+  if (!groups.has(en)) groups.set(en, { en });
+  groups.get(en)[lang] = path;
+}
+
+register('/', 'es', '/es/');
+for (const path of ['/', '/guides/', '/apps/', '/search/', '/checklist/', '/about/', '/editorial-policy/', '/updates/']) {
+  register(path, 'zh-CN', '/zh' + path);
+}
+for (const { collection, dir } of contentSources) {
+  const { lang, prefix, section } = contentLocales[collection];
+  if (!prefix || !existsSync(dir)) continue;
+  for (const file of readdirSync(dir).filter((name) => name.endsWith('.md'))) {
+    const source = `src/content/${section}/${file}`;
+    if (!existsSync(source)) continue;
+    const published = (path) => isPublishedPage(matter(readFileSync(path, 'utf8')).data);
+    if (!published(source) || !published(`${dir}/${file}`)) continue;
+    const en = `/${section}/${file.slice(0, -3)}/`;
+    register(en, lang, prefix + en);
+  }
+}
+export const TRANSLATIONS = [...groups.values()];
 
 // UI chrome strings per locale. Keep keys in sync across locales; t() falls back
 // to the default locale (then the raw key) for any gap, so a missing string
 // degrades to English rather than throwing.
 export const UI = {
+  'zh-CN': {
+    home: '首页', travelGuides: '旅行指南', essentialApps: '实用应用', lastVerified: '最近核验',
+    by: '核验方', faqHeading: '常见问题', relatedHeading: '相关指南', sourcesHeading: '来源与核验',
+    sourcesIntro: '本页参考了以下来源。', editorialPre: '了解我们的', editorialLink: '编辑与核验政策', editorialPost: '。',
+  },
   en: {
     home: 'Home',
     travelGuides: 'Travel Guides',
@@ -83,14 +92,11 @@ export function t(locale, key) {
 
 /** The section-hub URL for a locale (default locale lives at the site root). */
 export function localeHome(locale) {
-  return locale === DEFAULT_LOCALE ? '/' : `/${locale}/`;
+  return { en: '/', es: '/es/', 'zh-CN': '/zh/' }[locale];
 }
 
 /**
- * All locales as switch targets for the current page: each locale's counterpart
- * URL (from the translation registry) or its section hub as a fallback, plus its
- * endonym label and whether it is the current locale. Drives the language-switch
- * dropdown — the menu grows automatically as LOCALES / LOCALE_LABELS grow.
+ * Only offer actual counterparts of the current page.
  *
  * @param {string} pathname
  * @returns {{ locale: string, label: string, href: string, current: boolean }[]}
@@ -98,12 +104,11 @@ export function localeHome(locale) {
 export function localeSwitchTargets(pathname) {
   const current = localeOf(pathname);
   const alts = alternatesFor(pathname);
-  return LOCALES.map((locale) => ({
-    locale,
-    label: LOCALE_LABELS[locale] ?? locale,
-    href: alts?.find((a) => a.hreflang === locale)?.path ?? localeHome(locale),
-    current: locale === current,
-  }));
+  return (alts ?? [{ hreflang: current, path: normalize(pathname) }])
+    .filter(({ hreflang }) => hreflang !== 'x-default')
+    .map(({ hreflang: locale, path: href }) => ({
+      locale, href, label: LOCALE_LABELS[locale], current: locale === current,
+    }));
 }
 
 /**
@@ -141,7 +146,7 @@ export function localeOf(pathname) {
   const p = normalize(pathname);
   for (const loc of LOCALES) {
     if (loc === DEFAULT_LOCALE) continue;
-    if (p === `/${loc}/` || p.startsWith(`/${loc}/`)) return loc;
+    if (p.startsWith(localeHome(loc))) return loc;
   }
   return DEFAULT_LOCALE;
 }

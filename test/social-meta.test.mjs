@@ -211,3 +211,66 @@ test('default og:image points at the real og-default.png product', () => {
   assert.equal(metaContent(h, 'property', 'og:image'), OG_IMAGE);
   assert.equal(metaContent(h, 'name', 'twitter:image'), OG_IMAGE);
 });
+
+test('Navbar marks its landmark with an aria-label', () => {
+  assert.match(renderedNav(), /<nav[^>]*\baria-label=("|')[^"']+\1/);
+});
+
+test('Navbar exposes a single, descriptively labelled navigation landmark', () => {
+  // The <nav> itself carries the descriptive label so assistive tech can name
+  // it ("Main navigation") — and there is exactly one nav landmark (no nested
+  // role="navigation" duplicating it).
+  assert.match(renderedNav(), /<nav[^>]*aria-label=("|')Main navigation\1/);
+  assert.ok(!/role=("|')navigation\1/.test(renderedNav()), 'no redundant nested navigation landmark');
+});
+
+test('Navbar toggle button carries an aria-label naming the action', () => {
+  // e.g. "Open menu" / "Close menu" — a control with only an icon needs an
+  // accessible name.
+  assert.match(renderedNav(), /<button[^>]*aria-label=("|')[^"']*menu[^"']*\1/i);
+});
+
+test('Footer wraps its link lists in a <nav> landmark with an aria-label', () => {
+  assert.match(renderedFooter(), /<nav[^>]*\baria-label=("|')[^"']+\1/);
+});
+
+const FOOTER_REQUIRED_LINKS = [
+  '/guides/',
+  '/apps/',
+  '/checklist/',
+  '/about/',
+  '/editorial-policy/',
+];
+
+for (const href of FOOTER_REQUIRED_LINKS) {
+  test(`Footer links to ${href}`, () => {
+    assert.ok(
+      renderedFooter().includes(`href="${href}"`),
+      `Footer is missing a link to ${href}`,
+    );
+  });
+}
+
+
+
+function renderedNav() {
+  return readFileSync(join(outDir, 'index.html'), 'utf8').match(/<nav\b[\s\S]*?<\/nav>/)[0];
+}
+function renderedFooter() {
+  return readFileSync(join(outDir, 'index.html'), 'utf8').match(/<footer\b[\s\S]*?<\/footer>/)[0];
+}
+
+for (const route of ['about', 'checklist', 'search', 'zh/about', 'zh/checklist', 'zh/search']) {
+  test(`${route} has a nonempty description within the snippet budget`, () => {
+    const description = metaContent(head(route + '/index.html'), 'name', 'description');
+    assert.ok(description?.length > 0 && description.length <= 160);
+  });
+}
+for (const route of ['checklist', 'zh/checklist']) {
+  test(`${route} ItemList contains only links present on the rendered page`, () => {
+    const html = readFileSync(join(outDir, route, 'index.html'), 'utf8');
+    const schema = JSON.parse(html.match(/<script type="application\/ld\+json"[^>]*>([^<]*)<\/script>/)[1]);
+    assert.ok(schema.itemListElement.length >= 3);
+    for (const item of schema.itemListElement) assert.ok(html.includes(`href="${new URL(item.url).pathname}"`));
+  });
+}

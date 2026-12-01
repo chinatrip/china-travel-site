@@ -5,15 +5,19 @@ import { buildFactDetail, buildPageModel, buildReaderGuidanceDetails, SITE, SCHE
 // /api/v1/facts/<fact-id>.json — one addressable claim with its provenance.
 // Ids look like `sim-card.faq.3` or `es.visa-types.faq.1`.
 export const getStaticPaths = (async () => {
-  const [guides, apps, guidesEs] = await Promise.all([
+  const [guides, apps, guidesEs, guidesZh, appsZh] = await Promise.all([
     getCollection('guides', ({ data }) => data.status === 'audited'),
     getCollection('apps', ({ data }) => data.status === 'audited'),
     getCollection('guidesEs', ({ data }) => data.status === 'audited'),
+    getCollection('guidesZh', ({ data }) => data.status === 'audited'),
+    getCollection('appsZh', ({ data }) => data.status === 'audited'),
   ]);
   const entries = [
     ...guides.map((entry) => [entry, 'guides']),
     ...apps.map((entry) => [entry, 'apps']),
     ...guidesEs.map((entry) => [entry, 'guidesEs']),
+    ...guidesZh.map((entry) => [entry, 'guidesZh']),
+    ...appsZh.map((entry) => [entry, 'appsZh']),
   ];
   const paths = entries.flatMap(([entry, collection]) => {
     const model = buildPageModel(entry, collection);

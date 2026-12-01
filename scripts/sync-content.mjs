@@ -39,6 +39,7 @@ import { appendFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFi
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import matter from 'gray-matter';
+import { checkTranslationFreshness } from './check-translation-freshness.mjs';
 
 // Use HTTPS with token in CI, SSH locally
 const WIKI_REPO = process.env.GITHUB_TOKEN
@@ -296,7 +297,7 @@ export function hasConflictMarkers(text) {
 }
 
 /** Render the sync report (PR body + step summary). */
-export function renderSyncReport({ wikiSha, results, removed, siteOnly }) {
+export function renderSyncReport({ wikiSha, results, removed, siteOnly, translations = [] }) {
   const conflicted = results.filter((r) => r.conflicted);
   const fieldConflicts = results.filter((r) => r.fieldConflicts?.length);
   const noBase = results.filter((r) => r.noBase);
@@ -343,6 +344,9 @@ export function renderSyncReport({ wikiSha, results, removed, siteOnly }) {
     lines.push('');
   }
   lines.push('Review the diff + CI preview, resolve anything flagged above, then merge to publish.');
+  if (translations.length) {
+    lines.push('', '### Translations requiring review', ...translations.map((message) => `- ${message}`));
+  }
   return lines.join('\n');
 }
 
@@ -485,7 +489,7 @@ async function main() {
   // Persist state (sorted for stable diffs) + report.
   state.pages = Object.fromEntries(Object.entries(state.pages).sort(([a], [b]) => a.localeCompare(b)));
   writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n');
-  const report = renderSyncReport({ wikiSha, results, removed: plan.removed, siteOnly: plan.siteOnly });
+  const report = renderSyncReport({ wikiSha, results, removed: plan.removed, siteOnly: plan.siteOnly, translations: checkTranslationFreshness(CONTENT_DIR) });
   writeFileSync(REPORT_PATH, report);
   // Also surface the report on the workflow run page itself — visible even when
   // nothing changed and no PR materializes (e.g. a manual re-run).

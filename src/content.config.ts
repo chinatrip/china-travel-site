@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { isPublishedPage } from './lib/content-locales.mjs';
 
 // Coerce dates to strings since YAML auto-parses date-like values as Date objects
 const dateOrString = z.union([z.date().transform((d) => d.toISOString().slice(0, 10)), z.coerce.string()]);
@@ -25,6 +26,7 @@ const contentSchema = z.object({
   // is re-verified. See src/lib/i18n.mjs + scripts/check-translation-freshness.mjs.
   lang: z.string().optional(),
   source_en: z.string().optional(),
+  source_hash: z.string().optional(),
   source_last_verified: dateOrString.optional(),
   review: z.object({
     status: z.string().optional(),
@@ -34,7 +36,7 @@ const contentSchema = z.object({
   }).optional(),
 }).transform((page) => ({
   ...page,
-  status: page.status === 'audited' && page.review?.status === 'audited' && page.verified_against?.length ? 'audited' : 'draft',
+  status: isPublishedPage(page) ? 'audited' : 'draft',
 }));
 
 // Top-level `*.md` only, so a `<collection>/es/` translation subfolder is NOT
@@ -56,4 +58,10 @@ const guidesEs = defineCollection({
   schema: contentSchema,
 });
 
-export const collections = { guides, apps, guidesEs };
+const guidesZh = defineCollection({
+  loader: glob({ base: './src/content/guides/zh', pattern: '*.md' }), schema: contentSchema,
+});
+const appsZh = defineCollection({
+  loader: glob({ base: './src/content/apps/zh', pattern: '*.md' }), schema: contentSchema,
+});
+export const collections = { guides, apps, guidesEs, guidesZh, appsZh };

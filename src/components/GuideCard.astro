@@ -8,10 +8,11 @@ interface Props {
 
 const { title, href, description, lastVerified } = Astro.props;
 
+const zh = Astro.url.pathname.startsWith('/zh/');
 function formatDate(dateStr: string): string {
   const d = new Date(dateStr);
   if (isNaN(d.getTime())) return dateStr;
-  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+  return d.toLocaleDateString(zh ? 'zh-CN' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric' });
 }
 ---
 
@@ -26,7 +27,7 @@ function formatDate(dateStr: string): string {
   )}
   {lastVerified && (
     <p class="mt-2 text-xs text-muted">
-      Verified {formatDate(lastVerified)}
+      {zh ? '核验于' : 'Verified'} {formatDate(lastVerified)}
     </p>
   )}
 </a>

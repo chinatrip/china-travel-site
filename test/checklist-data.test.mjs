@@ -1,3 +1,4 @@
+import { itemsForChecklist } from '../src/lib/checklist-items.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -7,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 // link checker (scripts/check-internal-links.mjs) never sees these links and
 // the visa-free copy never goes through content review. Guard both at the source.
 const source = readFileSync(
-  fileURLToPath(new URL('../src/pages/checklist.astro', import.meta.url)),
+  fileURLToPath(new URL('../src/components/ChecklistPage.astro', import.meta.url)),
   'utf8',
 );
 
@@ -19,10 +20,9 @@ test('checklist asks for the entry route and covers uncertain travellers without
 
 // ---- link guard: checklist data links must use the canonical trailing-slash form ----
 test('every internal link in the checklist data ends with a trailing slash', () => {
-  // Quote-agnostic so `link: "..."` or a template literal can't slip past the guard.
-  const links = [...source.matchAll(/link:\s*(['"`])([^'"`]+)\1/g)].map((m) => m[2]);
-  assert.ok(links.length > 0, 'no link: fields found — extraction regex is broken');
-
+  const items = [...itemsForChecklist(false), ...itemsForChecklist(true)];
+  const links = items.map((item) => item.link);
+  assert.ok(links.length > 0);
   const offenders = links.filter((link) => {
     if (!link.startsWith('/')) return false; // external links are out of scope
     const path = link.split(/[#?]/)[0];

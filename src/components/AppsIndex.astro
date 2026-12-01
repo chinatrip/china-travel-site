@@ -1,0 +1,62 @@
+---
+import TranslatedText from './TranslatedText.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GuideCard from './GuideCard.astro';
+import { localizedEntries } from '../lib/localized-entries';
+import { buildCollectionPage, buildBreadcrumbList } from '../lib/item-list.mjs';
+
+const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
+const description = zh
+  ? '选择在中国旅行时用于支付、聊天、导航、乘火车、叫车、订酒店和点外卖的应用。'
+  : 'Choose travel apps for payments, messaging, maps, trains, ride-hailing, hotel bookings and food delivery in China.';
+
+const apps = await localizedEntries('apps', zh);
+
+const collectionSchema = buildCollectionPage({
+  name: zh ? '中国旅行必备应用' : 'Essential Apps for China Travel',
+  description,
+  ...(zh && { lang: 'zh-CN' }),
+  route: prefix + '/apps/',
+  items: apps.map((app) => ({ name: app.data.title, route: app.href })),
+});
+
+const breadcrumbSchema = buildBreadcrumbList([
+  { name: zh ? '首页' : 'Home', route: prefix + '/' },
+  { name: zh ? '必备应用' : 'Essential Apps', route: prefix + '/apps/' },
+]);
+---
+
+<BaseLayout title={zh ? "必备应用" : "Essential Apps"} description={description}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+    <nav class="text-sm text-muted mb-6">
+      <a href={prefix + "/"} class="hover:text-primary transition-colors"><TranslatedText zh="首页">Home</TranslatedText></a>
+      <span class="mx-2">/</span>
+      <span class="text-gray-900"><TranslatedText zh="必备应用">Essential Apps</TranslatedText></span>
+    </nav>
+
+    <header class="mb-8">
+      <h1 class="text-3xl font-bold text-secondary mb-2"><TranslatedText zh="必备应用">Essential Apps</TranslatedText></h1>
+      <p class="text-muted text-lg"><TranslatedText zh="出发来中国前值得下载的应用。">Apps you should download before arriving in China.</TranslatedText></p>
+    </header>
+
+    <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+    <section class="prose prose-gray max-w-none mb-10">
+      <h2><TranslatedText zh="选择适合行程的应用">Choose an app for your trip</TranslatedText></h2>
+      <p><TranslatedText zh="在商户付款前，可查看">For merchant payments see the</TranslatedText> <a href={prefix + "/guides/mobile-payment/"}><TranslatedText zh="移动支付指南">mobile payment guide</TranslatedText></a><TranslatedText zh="。如果需要出行，可比较">. For a journey, compare</TranslatedText> <a href={prefix + "/apps/12306/"}><TranslatedText zh="火车订票">rail booking</TranslatedText></a><TranslatedText zh="、">,</TranslatedText> <a href={prefix + "/apps/didi/"}><TranslatedText zh="预约用车">ride booking</TranslatedText></a> <TranslatedText zh="和">and</TranslatedText> <a href={prefix + "/apps/amap/"}><TranslatedText zh="英文导航">English navigation</TranslatedText></a><TranslatedText zh="。用餐时，可以用">. For meals, use</TranslatedText> <a href={prefix + "/apps/dianping/"}><TranslatedText zh="大众点评（Dianping）">Dianping (大众点评)</TranslatedText></a> <TranslatedText zh="找餐馆，或通过">to find a restaurant, or order delivery with</TranslatedText> <a href={prefix + "/apps/meituan/"}><TranslatedText zh="美团（Meituan）">Meituan (美团)</TranslatedText></a> <TranslatedText zh="或">or</TranslatedText> <a href={prefix + "/apps/eleme/"}><TranslatedText zh="淘宝闪购">Taobao Flash Shopping (淘宝闪购)</TranslatedText></a><TranslatedText zh="点外卖。预订酒店可查看">. For hotel bookings see</TranslatedText> <a href={prefix + "/apps/trip-com/"}><TranslatedText zh="Trip.com（携程国际版）">Trip.com</TranslatedText></a><TranslatedText zh="。还可以核对">. Check your</TranslatedText> <a href={prefix + "/guides/vpn-or-esim/"}><TranslatedText zh="移动网络">mobile connection</TranslatedText></a> <TranslatedText zh="，并参照">and use the</TranslatedText> <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-departure checklist</TranslatedText></a> <TranslatedText zh="做好准备。">to prepare.</TranslatedText></p>
+    </section>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {apps.map((app) => (
+        <GuideCard
+          title={app.data.title}
+          href={app.href}
+          description={app.data.description}
+          lastVerified={app.data.last_verified}
+        />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

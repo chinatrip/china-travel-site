@@ -9,6 +9,7 @@ import tailwindcss from '@tailwindcss/vite';
 import matter from 'gray-matter';
 
 import remarkWikiLinks from './src/plugins/remark-wikilinks.mjs';
+import remarkChineseLinks from './src/plugins/remark-chinese-links.mjs';
 import remarkTrailingSlash from './src/plugins/remark-trailing-slash.mjs';
 import remarkStripLeadingH1 from './src/plugins/remark-strip-leading-h1.mjs';
 import rehypePartnerRel from './src/plugins/rehype-partner-rel.mjs';
@@ -21,13 +22,7 @@ import { contentCommitDates } from './src/lib/git-dates.mjs';
 // for why the two were wrong to conflate. Non-content pages (/, /checklist/,
 // listings, …) have no reliable date and get no lastmod — a missing lastmod
 // beats a fabricated one.
-const CONTENT_SOURCES = [
-  { collection: 'guides', dir: 'src/content/guides' },
-  { collection: 'apps', dir: 'src/content/apps' },
-  // Translations live in a subfolder of guides/ and load via the parallel
-  // `guidesEs` collection (src/content.config.ts); they render at /es/guides/<slug>/.
-  { collection: 'guidesEs', dir: 'src/content/guides/es' },
-];
+import { contentSources as CONTENT_SOURCES } from './src/lib/content-locales.mjs';
 
 function loadContentEntries(gitDates) {
   const entries = [];
@@ -84,14 +79,14 @@ export default defineConfig({
   // untouched. Translated locales live under a path prefix (/es/…). See #104.
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'es'],
+    locales: ['en', 'es', { path: 'zh', codes: ['zh-CN'] }],
     routing: {
       prefixDefaultLocale: false,
     },
   },
 
   markdown: {
-    remarkPlugins: [remarkStripLeadingH1, remarkWikiLinks, remarkTrailingSlash],
+    remarkPlugins: [remarkStripLeadingH1, remarkWikiLinks, remarkChineseLinks, remarkTrailingSlash],
     // Qualifies outbound partner/sponsored links at render time so content
     // stays plain markdown (see src/plugins/rehype-partner-rel.mjs).
     rehypePlugins: [rehypePartnerRel],
@@ -108,7 +103,7 @@ export default defineConfig({
       // llms.txt/AGENTS.md, not via the sitemap.
       filter: (page) => {
         const { pathname } = new URL(page);
-        if (pathname === '/search/') return false;
+        if (['/search/', '/zh/search/'].includes(pathname)) return false;
         if (pathname.startsWith('/api/')) return false;
         if (pathname.endsWith('.md') || pathname.endsWith('.json') || pathname.endsWith('.txt')) {
           return false;

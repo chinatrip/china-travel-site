@@ -45,12 +45,7 @@ export function staleAfter(verifiedAt, volatility) {
   return date.toISOString().slice(0, 10);
 }
 
-/** Collection -> public route base. */
-function routeBase(collection) {
-  if (collection === 'apps') return 'apps';
-  if (collection === 'guidesEs') return 'es/guides';
-  return 'guides';
-}
+import { contentLocales, routeBase } from './content-locales.mjs';
 
 export function pageUrl(collection, slug) {
   return `${SITE}/${routeBase(collection)}/${slug}/`;
@@ -118,6 +113,12 @@ export function contentHash(data, body) {
   return `sha256:${createHash('sha256').update(canonical).digest('hex')}`;
 }
 
+function factPrefix(collection) {
+  const { lang, section } = contentLocales[collection];
+  if (lang === 'zh-CN') return `${lang}.${section}.`;
+  return lang === 'es' ? 'es.' : '';
+}
+
 /**
  * Promote authored FAQs to addressable facts.
  * @param {{id: string, data: object}} entry
@@ -130,10 +131,11 @@ export function buildFacts(entry, collection) {
   const confidence = confidenceOf(data);
   const sources = Array.isArray(data.verified_against) ? data.verified_against : [];
   const faqs = Array.isArray(data.faqs) ? data.faqs : [];
+  const idPrefix = factPrefix(collection);
   return faqs
     .filter((faq) => faq && typeof faq.q === 'string' && typeof faq.a === 'string')
     .map((faq, index) => ({
-      id: `${collection === 'guidesEs' ? 'es.' : ''}${entry.id}.faq.${faq.fact_number ?? index + 1}`,
+      id: `${idPrefix}${entry.id}.faq.${faq.fact_number ?? index + 1}`,
       type: 'faq',
       question: faq.q,
       claim: faq.a,
@@ -159,7 +161,7 @@ export function buildPageModel(entry, collection) {
     site: SITE,
     collection,
     slug: entry.id,
-    lang: collection === 'guidesEs' ? 'es' : 'en',
+    lang: contentLocales[collection].lang,
     title: data.title ?? null,
     tldr: buildTldr(data, body),
     description: data.description ?? null,
@@ -231,6 +233,7 @@ function detailFor(model, fact) {
     page: {
       slug: model.slug,
       collection: model.collection,
+      ...(model.lang === 'zh-CN' && { lang: model.lang }),
       title: model.title,
       url: model.url,
       json_url: model.json_url,
@@ -248,7 +251,7 @@ function detailFor(model, fact) {
 // visible list. Editorial responses stay outside the verified facts feed.
 export function buildReaderGuidanceDetails(model, body, numbers = {}) {
   const lines = (body ?? '').split(/\r?\n/);
-  const languagePrefix = model.lang === 'es' ? 'es.' : '';
+  const languagePrefix = model.collection ? factPrefix(model.collection) : model.lang === 'es' ? 'es.' : '';
   return Object.entries(numbers).map(([question, number]) => {
     const prefix = '- ' + question + ' — ';
     const line = lines.find((candidate) => candidate.startsWith(prefix));
