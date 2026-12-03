@@ -16,36 +16,20 @@ review:
   page_audit: 2026-12-01
   citation_check: 2026-12-01
   notes: Checked only the explicitly stated scope of this short guide against the linked government publications on 2026-11-17. This is not a complete checklist for every applicant or a guarantee of entry. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. On 1 December 2026, checked the filing options and timing against the embassy notice, the eight exemptions against the NIA filing instructions, and the distinction between filing and permission to enter against Article 24 of the Exit and Entry Administration Law. The filing page gives no date for the inclusion of the facilitated-clearance category.
-description: >-
-  Prepare China’s arrival card online or on arrival, check the seven exemptions,
-  and distinguish the form from a visa or permission to enter.
+description: Prepare China’s arrival card online or on arrival, check who is exempt, and distinguish the form from a visa or permission to enter.
 faqs:
   - q: Must I complete the arrival card before boarding?
-    a: >-
-      Since 20 November 2025, eligible foreign travelers may submit arrival
-      information before travel through NIA services. If unable to do so
-      beforehand, on-arrival QR, terminal or paper completion remains available.
-      The cited notice does not set a universal 72-hour-before-boarding
-      requirement. Scope: Foreign travelers required to complete an arrival
-      card.
+    a: "Since 20 November 2025, eligible foreign travelers may submit arrival information before travel through NIA services. If unable to do so beforehand, on-arrival QR, terminal or paper completion remains available. The cited notice does not set a universal 72-hour-before-boarding requirement. Scope: Foreign travelers required to complete an arrival card."
     sources:
-      - >-
-        https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202512/t20251203_11765346.htm
+      - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202512/t20251203_11765346.htm
     fact_number: 1
+    checked_at: 2026-12-01
   - q: Who is exempt from completing the arrival card?
-    a: >-
-      The notice exempts holders of a valid Chinese Foreign Permanent Resident
-      ID Card, holders of a valid Mainland Travel Permit for Hong Kong and Macao
-      Residents (non-Chinese citizens), group-visa/group-waiver travelers,
-      24-hour direct-transit passengers remaining within the designated port
-      area, same-vessel cruise return passengers, travelers entering through the
-      E-channel and foreign transport crew. Scope: Only the seven categories
-      specified in the notice.
+    a: "The NIA’s current filing instructions list eight exemptions. They include holders of a valid Chinese Foreign Permanent Resident ID Card or a valid Mainland Travel Permit for Hong Kong and Macao Residents (non-Chinese citizens), passengers in 24-hour direct transit who stay within the designated port area, and foreign tour group members with a group visa or group visa exemption. Foreign crew, drivers and other transport staff also qualify, as do cruise passengers entering and leaving on the same ship. The list also covers travelers eligible for facilitated border clearance through centralized submission of their entry and exit documents and travelers entering through a border inspection e-channel."
     sources:
-      - >-
-        https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202512/t20251203_11765346.htm
+      - https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply
     fact_number: 2
-    checked_at: 2026-11-23T00:00:00.000Z
+    checked_at: 2026-12-01
 category: guide
 ---
 

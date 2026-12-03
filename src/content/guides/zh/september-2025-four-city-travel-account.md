@@ -18,7 +18,7 @@ status: audited
 category: guide
 lang: zh-CN
 source_en: guides/september-2025-four-city-travel-account
-source_hash: a5f994fcfdc9c98dd41d27dc370f78080a0c3ab20dc591775f3e34b508d51272
+source_hash: 3913c961ffae18fc1c90fe40acf1f3449bcfec35acd05265b9a62e3db7a5b37f
 source_last_verified: 2026-11-20
 ---
 
