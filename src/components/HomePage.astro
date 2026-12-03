@@ -20,36 +20,63 @@ const featuredGuides = FEATURED_IDS
   .map((id) => guidesById.get(id))
   .filter((guide) => guide !== undefined);
 
+const MAX_GUIDES_PER_TOPIC = 10;
 const GUIDE_TOPICS = [
   {
     id: 'entry',
     en: 'Visas & entry',
     zh: '签证与入境',
-    guideIds: ['china-arrival-card', 'china-transit-area-check'],
+    guideIds: ['china-arrival-card', 'china-transit-area-check', 'tibet-permits'],
   },
   {
     id: 'itineraries',
     en: 'Cities & itineraries',
     zh: '城市与路线',
-    guideIds: ['city-guides', 'september-2025-four-city-travel-account', 'attraction-ticketing'],
+    guideIds: [
+      'city-guides',
+      'trip-planning',
+      'september-2025-four-city-travel-account',
+      'attraction-ticketing',
+    ],
   },
   {
     id: 'transport-accommodation',
     en: 'Transport & accommodation',
     zh: '交通与住宿',
-    guideIds: ['transportation', 'accommodation', 'china-accommodation-registration-online'],
+    guideIds: [
+      'transportation',
+      'accommodation',
+      'residence-registration',
+      'china-accommodation-registration-online',
+    ],
   },
   {
     id: 'payments-internet',
     en: 'Payments & internet',
     zh: '支付与上网',
-    guideIds: ['sim-card', 'foreign-exchange', 'internet-connectivity'],
+    guideIds: [
+      'sim-card',
+      'foreign-exchange',
+      'internet-connectivity',
+      'chinese-phone-number',
+      'vpn-or-esim',
+    ],
   },
   {
     id: 'daily-life',
     en: 'Daily life & emergencies',
     zh: '在华生活与应急',
-    guideIds: ['food-dining', 'emergency-safety', 'shopping-tax-refund'],
+    guideIds: [
+      'food-dining',
+      'emergency-safety',
+      'shopping-tax-refund',
+      'health-medical',
+      'language-barrier',
+      'cultural-etiquette',
+      'departure-customs',
+      'app-footprint',
+      'mini-programs',
+    ],
   },
 ];
 const guideTopics = GUIDE_TOPICS.map(({ guideIds, ...topic }) => ({
@@ -57,7 +84,8 @@ const guideTopics = GUIDE_TOPICS.map(({ guideIds, ...topic }) => ({
   guides: guideIds
     .filter((id) => !FEATURED_IDS.includes(id))
     .map((id) => guidesById.get(id))
-    .filter((guide) => guide !== undefined),
+    .filter((guide) => guide !== undefined)
+    .slice(0, MAX_GUIDES_PER_TOPIC),
 })).filter((topic) => topic.guides.length > 0);
 
 const prefix = zh ? '/zh' : '';
