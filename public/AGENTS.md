@@ -100,12 +100,14 @@ Compare the intended **entry date in China** with `effective_from` and
 when its sources were checked. The fact's `stale_after` schedules editorial
 review and supplies no evidence of coverage on a travel date.
 
-For example, the cited French ordinary-passport tourism rule covers entry on
-2026-12-31. For 2027-01-01, a client should say the cited notice does not cover
-the requested date and check for an updated official notice. A null boundary
-cannot establish historical or future eligibility: `no_fixed_end` means the
-source explicitly sets no fixed end, while `not_stated` means the cited text
-does not specify one. Recheck the rule's own `sources` for future travel.
+For a tourist with an ordinary French or Russian passport who meets the other
+conditions, the [1 December 2026 notice](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html)
+covers entry on 2027-01-01 and 2028-12-31. For entry on 2029-01-01, check for a
+later official notice before confirming eligibility.
+
+For Brunei, `no_fixed_end` means the official guidance explicitly sets no fixed
+end date. For Singapore, `not_stated` means the cited bilateral guidance gives
+no end date. Recheck each rule's own `sources` for future travel.
 
 ## Change feed
 

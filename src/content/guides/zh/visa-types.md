@@ -7,6 +7,8 @@ verified_against:
   - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
   - https://en.nia.gov.cn/n147418/n147468/c237295/content.html
   - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
+  - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+  - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
   - https://en.nia.gov.cn/n147418/n147463/c183412/content.html
@@ -17,7 +19,6 @@ verified_against:
   - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
   - https://www.nia.gov.cn/n897453/c1806111/content.html
   - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-  - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
   - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
   - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
   - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
@@ -52,14 +53,14 @@ review:
 description: 比较赴华免签、240 小时过境免签及旅游签证。预订前核对护照要求、允许停留的区域和离境时限。
 faqs:
   - q: 哪些国家的公民可以使用 30 天单方面免签？
-    a: 所引名单包括日本、德国、法国等 50 个国家的普通护照持有人。该公告未注明文莱的截止日期；俄罗斯适用至 2027 年 12 月 31 日，其余 48 国适用至 2026 年 12 月 31 日。新加坡适用单独的双边协定。
+    a: 中国对法国、德国、日本等 50 国的普通护照持有人实行单方面免签，符合条件者每次可停留最多 30 天。根据 2026 年 12 月 1 日的公告，其中包括俄罗斯在内的 49 国适用至 2028 年 12 月 31 日。中国驻外使馆的问答明确，文莱没有固定截止日期。新加坡适用单独的双边互免签证协定。
     sources:
-      - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
+      - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+      - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
       - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
       - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
-      - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-      - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
     fact_number: 5
+    checked_at: 2026-12-02
   - q: 使用 240 小时过境免签可以去九寨沟吗？
     a: 按所引允许停留区域表，不可以。四川限于列明的 11 个市，阿坝州（含九寨沟）不在名单中。黑龙江、广西和云南也有区域限制。
     sources:
@@ -202,7 +203,7 @@ reader_question_numbers:
   美国公民可以免签前往中国吗？: 2
 lang: zh-CN
 source_en: guides/visa-types
-source_hash: 57a7772bff9708f06fe5e55d7b4524277c70be90fbb49d728f91bad28331dcf4
+source_hash: b64e20d064bc2aefa271c5c9a1fbf9b945affe1af5ab6b9310b1b0a549ae8f22
 source_last_verified: 2026-11-23
 ---
 
@@ -240,9 +241,11 @@ source_last_verified: 2026-11-23
 
 - 旅游、经商、探亲访友、交流和过境适用；工作、学习和新闻采访不适用。
 - 使用在计划停留期间有效的普通护照。临时或紧急旅行证件不适用这项免签政策。
-- 公告未注明文莱的截止日期。俄罗斯适用至 **2027 年 12 月 31 日**，其余 48 国适用至 **2026 年 12 月 31 日** 。11 月 10 日， [斯洛伐克外交部](https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0) 表示，中方已准备延长对斯洛伐克公民的免签政策。计划在 2027 年出行，请在预订前核对 [中方已公布的条件](https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/)。
+- 根据[2026 年 12 月 1 日的延期公告](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html)，[包括俄罗斯在内的 49 国](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm)适用至 **2028 年 12 月 31 日 24 时**。中国驻外使馆的问答明确，文莱没有固定截止日期。
 - 30 天停留期从入境次日起算。携带与来华事由相符的材料，例如住宿和后续行程信息。
 - 如计划停留更久，应办理适当签证。如入境后临时需要延长停留，应向当地出入境管理机构申请，由其审批。
+
+单方面免签延期政策核验于 2026 年 12 月 2 日。
 
 <span id="section-b-bilateral-mutual-visa-exemption"></span>
 

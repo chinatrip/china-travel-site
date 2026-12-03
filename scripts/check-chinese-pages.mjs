@@ -186,11 +186,30 @@ for (const file of readdirSync(join(dist, 'api/v1/facts'))) {
 }
 const visaRules = json('api/v1/facts/visa-types.faq.5.json').fact.rules;
 assert.ok(visaRules?.length, 'Visa waiver FAQ must publish its rules');
+const extensionNotice = 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html';
+const ruleFor = country => {
+  const matches = visaRules.filter(rule => rule.applies_to.passport_nationalities.includes(country));
+  assert.equal(matches.length, 1, country + ' must resolve to one visa waiver rule');
+  return matches[0];
+};
+for (const country of ['FR', 'RU']) {
+  const rule = ruleFor(country);
+  assert.ok(rule.sources.includes(extensionNotice));
+  assert.equal(rule.end_status, 'dated');
+  assert.ok(rule.effective_from && rule.effective_from <= '2027-01-01');
+  assert.equal(rule.effective_until, '2028-12-31', country + ' last covered entry date');
+}
+for (const [country, status] of [['BN', 'no_fixed_end'], ['SG', 'not_stated']]) {
+  assert.equal(ruleFor(country).end_status, status);
+  assert.equal(ruleFor(country).effective_until, null);
+}
 for (const [prefix, collection] of [['', 'guides'], ['es.', 'guidesEs'], ['zh-CN.guides.', 'guidesZh']]) {
   assert.equal(json('api/v1/facts/' + prefix + 'visa-types.faq.1.json').page.collection, collection);
   const detail = json('api/v1/facts/' + prefix + 'visa-types.faq.5.json');
   const page = json(new URL(detail.page.json_url).pathname);
   assert.deepEqual(detail.fact.rules, visaRules, detail.fact.id + ' must publish the Wiki rules');
+  assert.ok(detail.fact.sources.includes(extensionNotice), detail.fact.id + ' must cite the extension');
+  assert.match(detail.fact.claim, /2028/, detail.fact.id + ' must explain the updated expiry');
   assert.deepEqual(page.facts.find(fact => fact.id === detail.fact.id), detail.fact);
 }
 assert.match(attr(elements(searchPath).find(n => attr(n, 'name') === 'robots'), 'content'), /noindex/);

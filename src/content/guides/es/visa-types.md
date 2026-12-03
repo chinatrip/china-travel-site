@@ -7,6 +7,8 @@ verified_against:
   - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
   - https://en.nia.gov.cn/n147418/n147468/c237295/content.html
   - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
+  - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+  - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
   - https://en.nia.gov.cn/n147418/n147463/c183412/content.html
@@ -17,7 +19,6 @@ verified_against:
   - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
   - https://www.nia.gov.cn/n897453/c1806111/content.html
   - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-  - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
   - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
   - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
   - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
@@ -55,14 +56,14 @@ review:
 description: Compara la entrada sin visado, el tránsito de 240 horas y el visado L para China. Revisa pasaporte, zonas permitidas y plazos antes de reservar.
 faqs:
   - q: ¿Qué países pueden usar la exención unilateral de 30 días?
-    a: La lista citada incluye 50 nacionalidades con pasaporte ordinario, entre ellas Japón, Alemania y Francia. Brunéi no tiene vencimiento indicado; Rusia, hasta el 31 de diciembre de 2027; los otros 48, hasta el 31 de diciembre de 2026 según el aviso. Singapur usa otro acuerdo bilateral.
+    a: La exención unilateral de hasta 30 días se aplica a titulares de pasaportes ordinarios de 50 países, entre ellos Japón, Alemania y Francia. El aviso chino del 1 de diciembre de 2026 prorroga la exención para 49 de esos países, incluida Rusia, hasta el 31 de diciembre de 2028 inclusive. Según la embajada china, la exención de Brunéi no tiene fecha de vencimiento fija. Singapur se rige por un acuerdo bilateral distinto.
     sources:
-      - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
+      - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+      - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
       - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
       - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
-      - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-      - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
     fact_number: 5
+    checked_at: 2026-12-02
   - q: ¿Puedo visitar Jiuzhaigou con el tránsito de 240 horas?
     a: "No según la tabla citada: Sichuan está limitada a 11 ciudades y Aba, donde está Jiuzhaigou, no figura. Heilongjiang, Guangxi y Yunnan también tienen zonas restringidas."
     sources:
@@ -231,9 +232,11 @@ Las [preguntas frecuentes de la embajada, del 19 de agosto de 2026](https://ch.c
 
 - Turismo, negocios, visitas a familiares/amigos, intercambios y tránsito; no trabajo, estudios ni periodismo.
 - Pasaporte ordinario válido durante la estancia prevista. Los documentos temporales o de emergencia no cumplen esta exención.
-- Brunéi no tiene fecha de vencimiento indicada; Rusia está cubierta hasta el **31 de diciembre de 2027** y los otros 48 países hasta el **31 de diciembre de 2026** en ese aviso. El [Ministerio de Exteriores eslovaco](https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0) comunicó el 10 de noviembre que China estaba dispuesta a prorrogar la exención para sus ciudadanos. Para viajes en 2027, consulta las [condiciones publicadas por China](https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/) antes de reservar.
+- El [aviso de prórroga del 1 de diciembre de 2026](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html) extiende la exención para [49 países, incluida Rusia](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm), hasta las **24:00 del 31 de diciembre de 2028**. Según la embajada china, la exención de Brunéi no tiene fecha de vencimiento fija.
 - Los 30 días empiezan el día siguiente a la entrada. Lleva pruebas acordes con el motivo del viaje, como alojamiento y transporte de salida.
 - Si planeas quedarte más tiempo, solicita el visado adecuado. Una necesidad imprevista de prolongar la estancia exige solicitar un permiso a la administración local de entrada y salida; no se concede automáticamente.
+
+La prórroga de la exención unilateral se verificó el 2 de diciembre de 2026.
 
 <span id="sección-b-exención-de-visa-bilateral-mutua"></span>
 
