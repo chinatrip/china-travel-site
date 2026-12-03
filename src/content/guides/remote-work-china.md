@@ -23,25 +23,38 @@ review:
 description: Check immigration permission for the work you intend to do.
 faqs:
   - q: Can I assume my visitor status permits remote work?
-    a: Describe the work, employer, location and duration truthfully to the competent authorities before relying on visitor status. The Exit and Entry Administration Law penalizes illegal employment. It does not give a blanket ruling on all remote-work arrangements.
+    a: >-
+      Describe the work, employer, location and duration truthfully to the
+      competent authorities before relying on visitor status. The Exit and Entry
+      Administration Law penalizes illegal employment. It does not give a
+      blanket ruling on all remote-work arrangements.
     sources:
-      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
+      - 'https://en.nia.gov.cn/n147418/n147458/c155978/content.html'
     fact_number: 1
   - q: What does the law say about unlawful employment?
-    a: Article 80 sets a fine of CNY 5,000–20,000 for foreigners who work illegally. In serious cases it provides for 5–15 days of detention together with the fine.
+    a: >-
+      Article 80 sets a fine of CNY 5,000–20,000 for foreigners who work
+      illegally. In serious cases it provides for 5–15 days of detention
+      together with the fine.
     sources:
-      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
+      - 'https://en.nia.gov.cn/n147418/n147458/c155978/content.html'
     fact_number: 2
   - q: When must I apply for a residence permit after entry?
-    a: If your visa specifies that a residence permit is required after entry, apply to the public-security exit and entry administration at the intended place of residence within 30 days of entry.
+    a: >-
+      If your visa specifies that a residence permit is required after entry,
+      apply to the public-security exit and entry administration at the intended
+      place of residence within 30 days of entry.
     sources:
-      - https://www.nia.gov.cn/n741440/n741547/c1013311/content.html
-      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
+      - 'https://www.nia.gov.cn/n741440/n741547/c1013311/content.html'
+      - 'https://en.nia.gov.cn/n147418/n147458/c155978/content.html'
     fact_number: 3
   - q: Which time zone should I use for meetings?
-    a: Beijing time is UTC+8. When arranging a call, use the meeting date to convert the other city’s local time, especially if that city observes daylight saving time.
+    a: >-
+      Beijing time is UTC+8. When arranging a call, use the meeting date to
+      convert the other city’s local time, especially if that city observes
+      daylight saving time.
     sources:
-      - https://www.hko.gov.hk/en/gts/time/time_text.htm
+      - 'https://www.hko.gov.hk/en/gts/time/time_text.htm'
     fact_number: 4
 category: guide
 ---

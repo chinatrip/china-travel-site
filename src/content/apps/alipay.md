@@ -24,70 +24,127 @@ review:
   page_audit: 2026-11-26
   citation_check: 2026-11-26
   notes: "Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations. 26 November 2026: integrated main through PRs #133 and #136; rechecked the inclusive fee boundary, checkout guidance and first-card promotion. Other statements retain their earlier review scope and dates. Retained Xing Chen’s 26 November description and Chinese merchant-code prompt when reconciling the concurrent PR update."
-description: Set up Alipay with an overseas card in China. Check the merchant QR code, passport verification and fees for payments up to and above ¥200.
+description: >-
+  Set up Alipay with an overseas card in China. Check the merchant QR code,
+  passport verification and fees for payments up to and above ¥200.
 faqs:
   - q: How do I make a payment at a merchant?
-    a: The Ministry of Commerce guide describes two ways to pay by mobile wallet. Scan the merchant’s collection code, or show the payment code in your own wallet for the merchant to scan. Check the merchant and the amount before authorizing payment.
+    a: >-
+      The Ministry of Commerce guide describes two ways to pay by mobile wallet.
+      Scan the merchant’s collection code, or show the payment code in your own
+      wallet for the merchant to scan. Check the merchant and the amount before
+      authorizing payment.
     sources:
-      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - >-
+        https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - >-
+        https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 5
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: What does it cost to use a linked overseas card?
-    a: For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai government guide says the platform fee is generally waived for a transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the entire purchase. At CNY 201, that would be CNY 6.03 before promotional exemptions or separate issuer charges. Check the amount shown at checkout. A fee threshold does not explain a bank decline.
+    a: >-
+      For an eligible overseas card linked to Alipay or WeChat Pay, the Shanghai
+      government guide says the platform fee is generally waived for a
+      transaction of CNY 200 or less. Above CNY 200 a 3% fee may apply to the
+      entire purchase. At CNY 201, that would be CNY 6.03 before promotional
+      exemptions or separate issuer charges. Check the amount shown at checkout.
+      A fee threshold does not explain a bank decline.
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
     fact_number: 6
-    checked_at: 2026-11-26
+    checked_at: 2026-11-26T00:00:00.000Z
   - q: What if Alipay or WeChat Pay cannot verify my foreign card?
-    a: Linking an overseas card requires verification by the card issuer. If verification fails, contact the issuer or the wallet’s customer service. Supported cards, limits and fees depend on the wallet. Check the information displayed for your own transaction. If scanning opens a personal transfer, ask for the shop’s merchant payment code or ask whether the cashier can scan your wallet’s payment code. For a bank decline, follow the issuer’s message. If the status is unclear, check your transaction history and confirm with the cashier before trying again.
+    a: >-
+      Linking an overseas card requires verification by the card issuer. If
+      verification fails, contact the issuer or the wallet’s customer service.
+      Supported cards, limits and fees depend on the wallet. Check the
+      information displayed for your own transaction. If scanning opens a
+      personal transfer, ask for the shop’s merchant payment code or ask whether
+      the cashier can scan your wallet’s payment code. For a bank decline,
+      follow the issuer’s message. If the status is unclear, check your
+      transaction history and confirm with the cashier before trying again.
     sources:
-      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
-      - https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
+      - >-
+        https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - >-
+        https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - >-
+        https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html
     fact_number: 7
-    checked_at: 2026-11-26
-  - q: Do I need a mainland bank account, and how much can I spend?
-    a: Visitors can link an eligible overseas card to Alipay or Weixin Pay without opening a mainland Chinese bank account. Shanghai’s guide gives upper limits of US$5,000 per transaction and US$50,000 cumulatively per year. Check the limit shown for your own account in the app.
+    checked_at: 2026-11-26T00:00:00.000Z
+  - q: 'Do I need a mainland bank account, and how much can I spend?'
+    a: >-
+      Visitors can link an eligible overseas card to Alipay or Weixin Pay
+      without opening a mainland Chinese bank account. Shanghai’s guide gives
+      upper limits of US$5,000 per transaction and US$50,000 cumulatively per
+      year. Check the limit shown for your own account in the app.
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html
     fact_number: 8
     aliases:
       - q: Can I use Alipay without a Chinese bank account?
         fact_number: 1
   - q: Can I use a wallet from home to scan merchant QR codes?
-    a: China’s official guide lists participating overseas wallets including GCash from the Philippines, Kakao Pay from South Korea and TrueMoney from Thailand. Users can scan supported merchant QR codes with the wallet they already hold. Check the payment screen for the terms of your transaction.
+    a: >-
+      China’s official guide lists participating overseas wallets including
+      GCash from the Philippines, Kakao Pay from South Korea and TrueMoney from
+      Thailand. Users can scan supported merchant QR codes with the wallet they
+      already hold. Check the payment screen for the terms of your transaction.
     sources:
-      - https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
+      - >-
+        https://english.www.gov.cn/AssetsZi/A_Guide_to_Working_and_Living_in_China_as_Business_Expatriates_2025.pdf
     fact_number: 9
   - q: Can I register Alipay before arriving in China?
-    a: Shanghai’s guide says you can register with an overseas mobile number before arrival. In the app, open Me, then Bank Cards, to add an eligible international card.
+    a: >-
+      Shanghai’s guide says you can register with an overseas mobile number
+      before arrival. In the app, open Me, then Bank Cards, to add an eligible
+      international card.
     sources:
-      - https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
+      - >-
+        https://english.shanghai.gov.cn/en-PaymentsInShanghai/20260920/f22b7e0f606c407e9da9d26b089eac48.html
     fact_number: 10
   - q: Can I link an overseas American Express card to Alipay?
-    a: Shanghai reported that eligible overseas American Express cards could be linked to Alipay from 25 February 2025. At launch, American Express cards issued by overseas partners were excluded. Check your own card’s eligibility in the app.
+    a: >-
+      Shanghai reported that eligible overseas American Express cards could be
+      linked to Alipay from 25 February 2025. At launch, American Express cards
+      issued by overseas partners were excluded. Check your own card’s
+      eligibility in the app.
     sources:
-      - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250228/5af2c2cb1807459a84f5b49e6a1ebb06.html
+      - >-
+        https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250228/5af2c2cb1807459a84f5b49e6a1ebb06.html
     fact_number: 11
   - q: How do I prepare a mobile wallet before shopping?
-    a: Install Alipay (支付宝) or WeChat (微信). Follow the registration and bank-card prompts. A foreign or Chinese mobile number can be used for registration. Your issuer verifies the card. At a merchant you can scan their collection code or show your payment code.
+    a: >-
+      Install Alipay (支付宝) or WeChat (微信). Follow the registration and bank-card
+      prompts. A foreign or Chinese mobile number can be used for registration.
+      Your issuer verifies the card. At a merchant you can scan their collection
+      code or show your payment code.
     sources:
-      - https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
+      - >-
+        https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html
     fact_number: 12
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
   - q: Where can I download Alipay (支付宝) on iPhone?
-    a: Look for Alipay (支付宝) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: >-
+      Look for Alipay (支付宝) in the App Store. The US storefront listed the
+      download at no charge on 23 November 2026. Service charges and purchases
+      inside the app are separate. Check availability in the storefront used by
+      your Apple account.
     sources:
-      - https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289
+      - 'https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289'
     fact_number: 13
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Where can I find the Android app for Alipay (支付宝)?
-    a: The linked Google Play listing is for Alipay. Check the listing and availability on your own device.
+    a: >-
+      The linked Google Play listing is for Alipay. Check the listing and
+      availability on your own device.
     sources:
-      - https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone
+      - >-
+        https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone
     fact_number: 14
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: app
 reader_question_numbers:
   Do I need to verify my passport on Alipay?: 2

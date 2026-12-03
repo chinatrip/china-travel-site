@@ -27,49 +27,79 @@ review:
 description: Check Beijing’s indoor smoking rules and official advice on photography.
 faqs:
   - q: Where is smoking restricted in Beijing?
-    a: Beijing prohibits smoking in indoor areas of public places and workplaces and on public transport. Check local rules when visiting another city.
+    a: >-
+      Beijing prohibits smoking in indoor areas of public places and workplaces
+      and on public transport. Check local rules when visiting another city.
     sources:
-      - https://www.beijing.gov.cn/zhengce/dfxfg/202111/t20211103_2528426.html
+      - 'https://www.beijing.gov.cn/zhengce/dfxfg/202111/t20211103_2528426.html'
     fact_number: 5
   - q: Can I photograph military facilities?
-    a: Canada’s travel advice for China warns that photographing military installations or government buildings is prohibited. Follow posted restrictions and staff instructions at the place you visit.
+    a: >-
+      Canada’s travel advice for China warns that photographing military
+      installations or government buildings is prohibited. Follow posted
+      restrictions and staff instructions at the place you visit.
     sources:
-      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://www.12306.cn/en/faq.html
-      - https://travel.gc.ca/destinations/china
+      - >-
+        https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - 'https://www.12306.cn/en/faq.html'
+      - 'https://travel.gc.ca/destinations/china'
     fact_number: 6
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Do restaurants and hotels in Shanghai expect a tip?
-    a: Shanghai’s municipal guide says that most local restaurants and hotels do not expect a tip. Check the bill if you want to know whether a particular venue has included a service charge.
+    a: >-
+      Shanghai’s municipal guide says that most local restaurants and hotels do
+      not expect a tip. Check the bill if you want to know whether a particular
+      venue has included a service charge.
     sources:
-      - https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-DailyLife/20261010/e9b9ae3c71bb4d12ae0c366cfce1ab12.html
+      - >-
+        https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-DailyLife/20261010/e9b9ae3c71bb4d12ae0c366cfce1ab12.html
     fact_number: 7
   - q: Which chopsticks should I use to serve food from a shared dish?
-    a: Use the communal serving chopsticks (公筷, gōngkuài) when provided, and keep your personal chopsticks for eating. The dining guide also advises against leaving chopsticks stuck upright in food.
+    a: >-
+      Use the communal serving chopsticks (公筷, gōngkuài) when provided, and keep
+      your personal chopsticks for eating. The dining guide also advises against
+      leaving chopsticks stuck upright in food.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
     fact_number: 8
   - q: How can I offer a business card at a meeting?
-    a: Offer the card with both hands. If one side is printed in Chinese, turn that side face up. When someone offers you a card, accept it with both hands and take a moment to read it.
+    a: >-
+      Offer the card with both hands. If one side is printed in Chinese, turn
+      that side face up. When someone offers you a card, accept it with both
+      hands and take a moment to read it.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
-      - https://www.trade.gov/country-commercial-guides/china-business-travel
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+      - 'https://www.trade.gov/country-commercial-guides/china-business-travel'
     fact_number: 9
   - q: What does 干杯 mean at a toast?
-    a: 干杯 (gānbēi) means “cheers” or “bottoms up”; the literal sense is “dry cup”.
+    a: >-
+      干杯 (gānbēi) means “cheers” or “bottoms up”; the literal sense is “dry
+      cup”.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
     fact_number: 10
-  - q: How do I thank someone who pours tea without interrupting the conversation?
-    a: Shanghai’s etiquette guide describes a light tap on the table with the index and middle fingers as a way to acknowledge the person pouring a drink.
+  - q: >-
+      How do I thank someone who pours tea without interrupting the
+      conversation?
+    a: >-
+      Shanghai’s etiquette guide describes a light tap on the table with the
+      index and middle fingers as a way to acknowledge the person pouring a
+      drink.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html
     fact_number: 11
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Is tapping my bowl with my chopsticks customary?
-    a: Shanghai’s guide advises against tapping the rim of a bowl with your chopsticks. It describes a historical association with begging.
+    a: >-
+      Shanghai’s guide advises against tapping the rim of a bowl with your
+      chopsticks. It describes a historical association with begging.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240308/d0979306259d4239bd63ea8e55e13035.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240308/d0979306259d4239bd63ea8e55e13035.html
     fact_number: 12
 category: guide
 reader_question_numbers:

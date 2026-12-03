@@ -1,6 +1,5 @@
 ---
 title: "Four cities in September 2025: a China travel diary"
-description: How Agus and Lu paced a September trip through Beijing, Xi’an, Zhangjiajie and Shanghai, and which stops they would change.
 date: 2026-11-20
 last_verified: 2026-11-20
 verified_against:
@@ -16,7 +15,9 @@ review:
   page_audit: 2026-11-20
   citation_check: 2026-11-20
   notes: ChinaGuide compared the account with chapter 13 of RealChinaGuide and the authors’ public introduction. Review applies to attribution and the September 2025 account. Timings, prices, entry rules and reservations for a future trip require separate checks.
-status: audited
+description: >-
+  How Agus and Lu paced a September trip through Beijing, Xi’an, Zhangjiajie and
+  Shanghai, and which stops they would change.
 category: guide
 ---
 

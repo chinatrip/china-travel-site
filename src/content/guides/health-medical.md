@@ -40,163 +40,306 @@ review:
   page_audit: 2026-11-23
   citation_check: 2026-11-23
   notes: Full review of the retained body and FAQs on 2026-11-18. Removed unsupported hospital prices/directories, blanket insurance and medicine claims, vaccination-by-hotel advice and dosing; corrected altitude red flags and rabies action. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
-description: "Prepare for healthcare in China: ambulance number, hospital payment, medicines, animal bites and altitude warning signs, with official health sources."
+description: >-
+  Prepare for healthcare in China: ambulance number, hospital payment,
+  medicines, animal bites and altitude warning signs, with official health
+  sources.
 faqs:
   - q: What number should I call for an ambulance in China?
     a: Call 120 for an ambulance.
     sources:
-      - https://www.gov.uk/foreign-travel-advice/china/health
+      - 'https://www.gov.uk/foreign-travel-advice/china/health'
     fact_number: 5
   - q: Will my travel insurance pay the hospital directly?
-    a: Not necessarily. Ask the hospital and insurer about direct billing, accepted payment methods, deposits and claim documents before planned treatment.
+    a: >-
+      Not necessarily. Ask the hospital and insurer about direct billing,
+      accepted payment methods, deposits and claim documents before planned
+      treatment.
     sources:
-      - https://www.gov.uk/foreign-travel-advice/china/health
-      - https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
+      - 'https://www.gov.uk/foreign-travel-advice/china/health'
+      - >-
+        https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
     fact_number: 6
     aliases:
       - q: How do I pay for a hospital visit in China?
         fact_number: 2
   - q: What should I do after an animal bite or scratch?
-    a: Wash the wound thoroughly with soap and water and seek prompt medical assessment for possible rabies exposure. Do not wait for symptoms; treatment depends on prior vaccination and clinical assessment.
+    a: >-
+      Wash the wound thoroughly with soap and water and seek prompt medical
+      assessment for possible rabies exposure. Do not wait for symptoms;
+      treatment depends on prior vaccination and clinical assessment.
     sources:
-      - https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html
+      - >-
+        https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html
     fact_number: 7
   - q: Is breathlessness at rest a normal altitude symptom?
-    a: Treat it as an urgent warning sign, especially with confusion or difficulty walking. Seek emergency assistance and arrange safe descent rather than continuing higher.
+    a: >-
+      Treat it as an urgent warning sign, especially with confusion or
+      difficulty walking. Seek emergency assistance and arrange safe descent
+      rather than continuing higher.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
     fact_number: 8
   - q: Does Rhodiola prevent altitude sickness?
-    a: Reliable evidence does not establish its effectiveness. NIH reports side effects and a possible losartan interaction; it should not replace acclimatization or medical care.
+    a: >-
+      Reliable evidence does not establish its effectiveness. NIH reports side
+      effects and a possible losartan interaction; it should not replace
+      acclimatization or medical care.
     sources:
-      - https://www.nccih.nih.gov/health/rhodiola
+      - 'https://www.nccih.nih.gov/health/rhodiola'
     fact_number: 9
   - q: When should I check travel-health advice?
-    a: The UK’s China travel advice recommends checking vaccination recommendations and where to obtain them at least eight weeks before travel. Discuss your activities and individual needs with a travel-health professional.
+    a: >-
+      The UK’s China travel advice recommends checking vaccination
+      recommendations and where to obtain them at least eight weeks before
+      travel. Discuss your activities and individual needs with a travel-health
+      professional.
     sources:
-      - https://www.gov.uk/foreign-travel-advice/china/health
+      - 'https://www.gov.uk/foreign-travel-advice/china/health'
     fact_number: 10
   - q: Which ambulance numbers does Beijing publish?
-    a: For a medical emergency in Beijing, call 120. Since 1 January 2022, Beijing has unified pre-hospital emergency dispatch under 120. The 999 service handles non-emergency medical transfers. Give the dispatcher your exact location and describe the emergency.
+    a: >-
+      For a medical emergency in Beijing, call 120. Since 1 January 2022,
+      Beijing has unified pre-hospital emergency dispatch under 120. The 999
+      service handles non-emergency medical transfers. Give the dispatcher your
+      exact location and describe the emergency.
     sources:
-      - https://wjw.beijing.gov.cn/English/News_1/PressReleases/202201/t20220114_2591285.html
+      - >-
+        https://wjw.beijing.gov.cn/English/News_1/PressReleases/202201/t20220114_2591285.html
     fact_number: 11
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Where do Beijing and Shanghai list international hospital services?
-    a: Beijing lists international emergency services at Peking Union Medical College Hospital (北京协和医院) and United Family Healthcare in Beijing (北京和睦家医院). Shanghai lists international general practice at Huashan Hospital (华山医院), affiliated with Fudan University. For an emergency, use the local emergency number.
+    a: >-
+      Beijing lists international emergency services at Peking Union Medical
+      College Hospital (北京协和医院) and United Family Healthcare in Beijing
+      (北京和睦家医院). Shanghai lists international general practice at Huashan
+      Hospital (华山医院), affiliated with Fudan University. For an emergency, use
+      the local emergency number.
     sources:
-      - https://english.beijing.gov.cn/quickguideservices/medicalguide/step/202312/t20231220_3505652.html
-      - https://english.shanghai.gov.cn/en-FindaHospital/20241014/e3bebde56c344efcbc3ca57e3a50e55a.html
+      - >-
+        https://english.beijing.gov.cn/quickguideservices/medicalguide/step/202312/t20231220_3505652.html
+      - >-
+        https://english.shanghai.gov.cn/en-FindaHospital/20241014/e3bebde56c344efcbc3ca57e3a50e55a.html
     fact_number: 12
-  - q: What should I take to a Shanghai outpatient appointment and where do I fill a prescription?
-    a: Take your passport to registration (挂号). The local hospital guide describes paying for prescribed medicines and collecting them at the hospital pharmacy. A licensed pharmacy can also fill a valid prescription after a pharmacist reviews it.
+  - q: >-
+      What should I take to a Shanghai outpatient appointment and where do I
+      fill a prescription?
+    a: >-
+      Take your passport to registration (挂号). The local hospital guide
+      describes paying for prescribed medicines and collecting them at the
+      hospital pharmacy. A licensed pharmacy can also fill a valid prescription
+      after a pharmacist reviews it.
     sources:
-      - https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-Healthcare/20261112/ae5cf8520810497e8c3bcc6f05b770f2.html
-      - https://english.shanghai.gov.cn/en-Individuals-Healthcare-TreatmentServices/20260805/ee10b819a6b94f7585e4f20dbda2c158.html
+      - >-
+        https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-Healthcare/20261112/ae5cf8520810497e8c3bcc6f05b770f2.html
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-Healthcare-TreatmentServices/20260805/ee10b819a6b94f7585e4f20dbda2c158.html
     fact_number: 13
   - q: What happens to a hospital admission deposit?
-    a: If a hospital asks for an admission deposit, treatment costs are deducted from it. At discharge, check the final bill and the balance to be refunded or still payable with the hospital. Keep your receipts for an insurance claim.
+    a: >-
+      If a hospital asks for an admission deposit, treatment costs are deducted
+      from it. At discharge, check the final bill and the balance to be refunded
+      or still payable with the hospital. Keep your receipts for an insurance
+      claim.
     sources:
-      - https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
+      - >-
+        https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
     fact_number: 14
-  - q: Can I carry any amount of my prescription medicine across the Chinese border?
-    a: Limit medicines to a reasonable amount for your own use and present them for Customs supervision when required. For medically necessary narcotic drugs or Category I psychotropic medicines, the published rule requires proof of diagnosis and identity and limits the quantity to that allowed on one prescription. Check the classification of your medicine before travel.
+  - q: >-
+      Can I carry any amount of my prescription medicine across the Chinese
+      border?
+    a: >-
+      Limit medicines to a reasonable amount for your own use and present them
+      for Customs supervision when required. For medically necessary narcotic
+      drugs or Category I psychotropic medicines, the published rule requires
+      proof of diagnosis and identity and limits the quantity to that allowed on
+      one prescription. Check the classification of your medicine before travel.
     sources:
-      - https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782389.html
-      - https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_02e3fdb9755849ac9966f5075e92ca09.html
+      - >-
+        https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782389.html
+      - >-
+        https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_02e3fdb9755849ac9966f5075e92ca09.html
     fact_number: 15
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Is it safe to drink tap water in mainland China?
-    a: CDC advises against drinking untreated tap water in mainland China, including in major cities. Choose boiled or sealed bottled water, and use safe water when preparing food.
+    a: >-
+      CDC advises against drinking untreated tap water in mainland China,
+      including in major cities. Choose boiled or sealed bottled water, and use
+      safe water when preparing food.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/asia/china.html
+      - 'https://www.cdc.gov/yellow-book/hcp/asia/china.html'
     fact_number: 16
   - q: When does CDC suggest discussing typhoid vaccination for a trip to China?
-    a: CDC says typhoid is not a significant risk in China’s major urban areas. It advises travellers visiting rural areas, adventure travellers and people visiting friends or relatives to give vaccination particular consideration. Discuss your itinerary and routine vaccinations with a travel-health clinician.
+    a: >-
+      CDC says typhoid is not a significant risk in China’s major urban areas.
+      It advises travellers visiting rural areas, adventure travellers and
+      people visiting friends or relatives to give vaccination particular
+      consideration. Discuss your itinerary and routine vaccinations with a
+      travel-health clinician.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/asia/china.html
+      - 'https://www.cdc.gov/yellow-book/hcp/asia/china.html'
     fact_number: 17
   - q: What symptoms after a rapid ascent should I watch for?
-    a: After a recent ascent, a headache with fatigue, dizziness or nausea can indicate acute mountain sickness. Do not climb higher while symptoms persist. If they worsen, descend and seek medical help. Confusion or trouble walking can signal high-altitude cerebral edema and need urgent attention.
+    a: >-
+      After a recent ascent, a headache with fatigue, dizziness or nausea can
+      indicate acute mountain sickness. Do not climb higher while symptoms
+      persist. If they worsen, descend and seek medical help. Confusion or
+      trouble walking can signal high-altitude cerebral edema and need urgent
+      attention.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
-      - https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes/
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+      - 'https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes/'
     fact_number: 18
-  - q: Will an international clinic in Shanghai charge the same registration fee as an ordinary public outpatient service?
-    a: Shanghai’s August 2025 guide illustrates the difference. It listed ordinary public outpatient registration at CNY 10, 18 or 25 depending on facility level, while international hospitals and clinics typically charged several hundred yuan or more. Ask the facility for its current registration fee and separate treatment charges.
+  - q: >-
+      Will an international clinic in Shanghai charge the same registration fee
+      as an ordinary public outpatient service?
+    a: >-
+      Shanghai’s August 2025 guide illustrates the difference. It listed
+      ordinary public outpatient registration at CNY 10, 18 or 25 depending on
+      facility level, while international hospitals and clinics typically
+      charged several hundred yuan or more. Ask the facility for its current
+      registration fee and separate treatment charges.
     sources:
-      - https://english.shanghai.gov.cn/en-ServiceGuide/20250819/582682e5d2c6473cb88ecad51a48dab4.html
+      - >-
+        https://english.shanghai.gov.cn/en-ServiceGuide/20250819/582682e5d2c6473cb88ecad51a48dab4.html
     fact_number: 19
   - q: What medical information can I carry in Chinese?
-    a: CDC recommends carrying a card in the local language listing your blood type, chronic conditions or serious allergies, and the generic names of any medicines you take. Keep a list of local doctors or hospitals with your travel documents.
+    a: >-
+      CDC recommends carrying a card in the local language listing your blood
+      type, chronic conditions or serious allergies, and the generic names of
+      any medicines you take. Keep a list of local doctors or hospitals with
+      your travel documents.
     sources:
-      - https://wwwnc.cdc.gov/travel/destinations/traveler/none/china/
+      - 'https://wwwnc.cdc.gov/travel/destinations/traveler/none/china/'
     fact_number: 20
   - q: How can a traveller be exposed to typhoid?
-    a: CDC identifies food or drinking water contaminated with the bacteria as the route of exposure. Consult country-specific travel health guidance for prevention advice.
+    a: >-
+      CDC identifies food or drinking water contaminated with the bacteria as
+      the route of exposure. Consult country-specific travel health guidance for
+      prevention advice.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html
     fact_number: 21
-  - q: Which fine-particle concentration counts as “Good” on the US EPA air-quality scale?
-    a: For the US EPA daily PM2.5 index, “Good” (AQI 0–50) corresponds to a 24-hour PM2.5 concentration of 0.0–9.0 micrograms per cubic metre. Check which index your app displays before comparing readings.
+  - q: >-
+      Which fine-particle concentration counts as “Good” on the US EPA
+      air-quality scale?
+    a: >-
+      For the US EPA daily PM2.5 index, “Good” (AQI 0–50) corresponds to a
+      24-hour PM2.5 concentration of 0.0–9.0 micrograms per cubic metre. Check
+      which index your app displays before comparing readings.
     sources:
-      - https://document.airnow.gov/technical-assistance-document-for-the-reporting-of-daily-air-quailty.pdf
+      - >-
+        https://document.airnow.gov/technical-assistance-document-for-the-reporting-of-daily-air-quailty.pdf
     fact_number: 22
   - q: What precautions can I take if outdoor particle pollution is high?
-    a: Check local air quality before outdoor activities. The US CDC advises considering a well-fitting, NIOSH-approved particulate respirator such as an N95 when exposure is likely. During severe pollution, reduce time outdoors and follow local health advice.
+    a: >-
+      Check local air quality before outdoor activities. The US CDC advises
+      considering a well-fitting, NIOSH-approved particulate respirator such as
+      an N95 when exposure is likely. During severe pollution, reduce time
+      outdoors and follow local health advice.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/air-quality-and-ionizing-radiation-during-travel.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/air-quality-and-ionizing-radiation-during-travel.html
     fact_number: 23
   - q: Can acetazolamide cause tingling or change how fizzy drinks taste?
-    a: Yes. The CDC describes tingling as a common side effect and explains that carbonated drinks can taste different while taking acetazolamide. Ask a clinician about suitability and dosing for your planned ascent.
+    a: >-
+      Yes. The CDC describes tingling as a common side effect and explains that
+      carbonated drinks can taste different while taking acetazolamide. Ask a
+      clinician about suitability and dosing for your planned ascent.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
     fact_number: 24
   - q: Which international hospitals or clinics does Shanghai list?
-    a: The city’s guide includes SinoUnited Health, Parkway Hospital and Shanghai United Family Hospital. Contact the facility for its services, appointment availability and charges.
+    a: >-
+      The city’s guide includes SinoUnited Health, Parkway Hospital and Shanghai
+      United Family Hospital. Contact the facility for its services, appointment
+      availability and charges.
     sources:
-      - https://english.shanghai.gov.cn/en-ServiceGuide/20250819/582682e5d2c6473cb88ecad51a48dab4.html
+      - >-
+        https://english.shanghai.gov.cn/en-ServiceGuide/20250819/582682e5d2c6473cb88ecad51a48dab4.html
     fact_number: 25
   - q: Which Guangzhou hospitals appear in the city’s 2024 investment guide?
-    a: The directory names Guangzhou United Family Hospital (广州和睦家医院) and Clifford Hospital (广东祈福医院). Check directly with the facility for current departments, hours and fees.
+    a: >-
+      The directory names Guangzhou United Family Hospital (广州和睦家医院) and
+      Clifford Hospital (广东祈福医院). Check directly with the facility for current
+      departments, hours and fees.
     sources:
-      - https://www.gz.gov.cn/attachment/7/7665/7665178/9871954.pdf
+      - 'https://www.gz.gov.cn/attachment/7/7665/7665178/9871954.pdf'
     fact_number: 26
   - q: Can I expect to find the same medicine brand that I use in the UK?
-    a: The UK’s guidance for China says certain medicines, including some familiar UK brands, may be unavailable. If you use a prescription medicine, check import restrictions and arrange a sufficient legal supply or access to it in China.
+    a: >-
+      The UK’s guidance for China says certain medicines, including some
+      familiar UK brands, may be unavailable. If you use a prescription
+      medicine, check import restrictions and arrange a sufficient legal supply
+      or access to it in China.
     sources:
-      - https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
+      - >-
+        https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
     fact_number: 27
   - q: When does the US CDC suggest scheduling a travel-health consultation?
-    a: The US CDC advises seeing a clinician about four to six weeks or more before departure to discuss the specific destination, vaccines and medicines. If you are leaving sooner, seek advice as soon as possible.
+    a: >-
+      The US CDC advises seeing a clinician about four to six weeks or more
+      before departure to discuss the specific destination, vaccines and
+      medicines. If you are leaving sooner, seek advice as soon as possible.
     sources:
-      - https://wwwnc.cdc.gov/travel/page/before-travel/
+      - 'https://wwwnc.cdc.gov/travel/page/before-travel/'
     fact_number: 28
   - q: Can a visitor use an ordinary public hospital department in Shanghai?
-    a: Yes. Shanghai says foreigners can use its public hospitals. VIP departments are widespread in district and city hospitals, and some hospitals have international departments with bilingual staff. The city recommends booking in advance for specialists. Confirm the department and its fee when you book.
+    a: >-
+      Yes. Shanghai says foreigners can use its public hospitals. VIP
+      departments are widespread in district and city hospitals, and some
+      hospitals have international departments with bilingual staff. The city
+      recommends booking in advance for specialists. Confirm the department and
+      its fee when you book.
     sources:
-      - https://english.shanghai.gov.cn/en-ServiceGuide/20250819/582682e5d2c6473cb88ecad51a48dab4.html
+      - >-
+        https://english.shanghai.gov.cn/en-ServiceGuide/20250819/582682e5d2c6473cb88ecad51a48dab4.html
     fact_number: 29
-  - q: Can the British embassy pay my medical bill or arrange medical repatriation from China?
-    a: The British embassy and consulates cannot pay the bill, organise medical repatriation or cover its cost. Contact your insurer or assistance provider if you need to arrange a medical transfer.
+  - q: >-
+      Can the British embassy pay my medical bill or arrange medical
+      repatriation from China?
+    a: >-
+      The British embassy and consulates cannot pay the bill, organise medical
+      repatriation or cover its cost. Contact your insurer or assistance
+      provider if you need to arrange a medical transfer.
     sources:
-      - https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
+      - >-
+        https://www.gov.uk/government/publications/medical-treatment-in-china/medical-treatment-in-china
     fact_number: 30
-  - q: Does a rabies vaccination before travel remove the need for care after a bite?
-    a: No. Seek prompt medical attention after a possible exposure even if you completed a recognised vaccination series. CDC describes a shorter post-exposure regimen for previously vaccinated people that does not include rabies immune globulin. Discuss vaccination before travel if animal exposure is likely, including travel in Sichuan.
+  - q: >-
+      Does a rabies vaccination before travel remove the need for care after a
+      bite?
+    a: >-
+      No. Seek prompt medical attention after a possible exposure even if you
+      completed a recognised vaccination series. CDC describes a shorter
+      post-exposure regimen for previously vaccinated people that does not
+      include rabies immune globulin. Discuss vaccination before travel if
+      animal exposure is likely, including travel in Sichuan.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/asia/china.html
-      - https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html
+      - 'https://www.cdc.gov/yellow-book/hcp/asia/china.html'
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html
     fact_number: 31
   - q: What can my prescriber put in a medication letter for travel?
-    a: Ask your prescriber to list each medicine’s generic name, dose and reason for use. Check China’s rules for the individual medicine separately.
+    a: >-
+      Ask your prescriber to list each medicine’s generic name, dose and reason
+      for use. Check China’s rules for the individual medicine separately.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html
     fact_number: 32
-  - q: When can mountain sickness start, and when should I avoid alcohol?
-    a: CDC says acute mountain sickness usually starts two to twelve hours after reaching a higher altitude, often during the first night. It advises avoiding alcohol for the first 48 hours at altitude.
+  - q: 'When can mountain sickness start, and when should I avoid alcohol?'
+    a: >-
+      CDC says acute mountain sickness usually starts two to twelve hours after
+      reaching a higher altitude, often during the first night. It advises
+      avoiding alcohol for the first 48 hours at altitude.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
     fact_number: 33
 category: guide
 reader_question_numbers:

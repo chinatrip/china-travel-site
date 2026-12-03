@@ -30,52 +30,84 @@ review:
 description: Explore supported route types and prepare a Chinese destination address.
 faqs:
   - q: What can I use for English navigation?
-    a: Shanghai’s guide to Amap (高德地图) describes driving, public transport, walking and cycling routes in English. Save the destination’s name and address so you can check the selected location before leaving.
+    a: >-
+      Shanghai’s guide to Amap (高德地图) describes driving, public transport,
+      walking and cycling routes in English. Save the destination’s name and
+      address so you can check the selected location before leaving.
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html
     fact_number: 5
     aliases:
       - q: Does Amap work in English?
         fact_number: 1
   - q: How can I explain a destination to a driver?
-    a: Canada’s travel advisory recommends carrying the destination and the name and address of your hotel written in Chinese characters. Ask your hotel for its Chinese address and keep a copy you can show without a connection.
+    a: >-
+      Canada’s travel advisory recommends carrying the destination and the name
+      and address of your hotel written in Chinese characters. Ask your hotel
+      for its Chinese address and keep a copy you can show without a connection.
     sources:
-      - https://travel.gc.ca/destinations/china
+      - 'https://travel.gc.ca/destinations/china'
     fact_number: 6
   - q: Which places have English labels on Amap?
-    a: Amap’s English map provides English labels for places including attractions, restaurants and hotels. For a specific destination, keep the Chinese name or address from your booking so you can check that the result is the right place.
+    a: >-
+      Amap’s English map provides English labels for places including
+      attractions, restaurants and hotels. For a specific destination, keep the
+      Chinese name or address from your booking so you can check that the result
+      is the right place.
     sources:
-      - https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250123/78d115a256af4c29a607b3d326ac2d8a.html
+      - >-
+        https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250123/78d115a256af4c29a607b3d326ac2d8a.html
     fact_number: 7
   - q: What trip details can I see in Amap before leaving?
-    a: Enter your start and destination, then open a transit route to see where to board the bus or metro, where to get off and the walking connection. In biking mode, Amap distinguishes bicycle and e-bike routes and shows estimated time and distance.
+    a: >-
+      Enter your start and destination, then open a transit route to see where
+      to board the bus or metro, where to get off and the walking connection. In
+      biking mode, Amap distinguishes bicycle and e-bike routes and shows
+      estimated time and distance.
     sources:
-      - https://english.shanghai.gov.cn/en-UsefulApps/20240223/06d761174b294dad869d395cc3e38382.html
+      - >-
+        https://english.shanghai.gov.cn/en-UsefulApps/20240223/06d761174b294dad869d395cc3e38382.html
     fact_number: 8
   - q: What should I save in Amap before landing?
-    a: You can save your hotel and the destinations you plan to visit before departure in Amap (高德地图). Keep the Chinese address and branch name handy for pickup or directions.
+    a: >-
+      You can save your hotel and the destinations you plan to visit before
+      departure in Amap (高德地图). Keep the Chinese address and branch name handy
+      for pickup or directions.
     sources:
-      - https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
+      - >-
+        https://english.shanghai.gov.cn/en-EasyShanghai/20260713/379bcea6e1bd4defaa7db2451d68d3dd.html
     fact_number: 9
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
   - q: Where can I download AMap Global (高德地图) on iPhone?
-    a: Look for AMap Global (高德地图) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: >-
+      Look for AMap Global (高德地图) in the App Store. The US storefront listed the
+      download at no charge on 23 November 2026. Service charges and purchases
+      inside the app are separate. Check availability in the storefront used by
+      your Apple account.
     sources:
-      - https://apps.apple.com/us/app/amap-global/id461703208
+      - 'https://apps.apple.com/us/app/amap-global/id461703208'
     fact_number: 10
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Where can I find the Android app for AMap Global (高德地图)?
-    a: The linked Google Play listing is for AMap Global. Check the listing and availability on your own device.
+    a: >-
+      The linked Google Play listing is for AMap Global. Check the listing and
+      availability on your own device.
     sources:
-      - https://play.google.com/store/apps/details?id=com.autonavi.minimap
+      - 'https://play.google.com/store/apps/details?id=com.autonavi.minimap'
     fact_number: 11
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
   - q: Can I use Amap offline?
-    a: Amap’s Chinese app help describes downloading offline city map data and searching the downloaded area. Check for the feature in your version, download the right city while connected and test a search in airplane mode. Live traffic and every feature of the international edition are outside that guide’s scope.
+    a: >-
+      Amap’s Chinese app help describes downloading offline city map data and
+      searching the downloaded area. Check for the feature in your version,
+      download the right city while connected and test a search in airplane
+      mode. Live traffic and every feature of the international edition are
+      outside that guide’s scope.
     sources:
-      - https://wap.amap.com/offline/index.html
+      - 'https://wap.amap.com/offline/index.html'
     fact_number: 3
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: app
 reader_question_numbers:
   Do I need a VPN or Chinese number to use Amap?: 2
