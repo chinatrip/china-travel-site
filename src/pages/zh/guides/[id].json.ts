@@ -1,10 +1,10 @@
 import type { APIRoute, GetStaticPaths, InferGetStaticPropsType } from 'astro';
-import { getCollection } from 'astro:content';
+import { getTranslatedGuidesForFacts } from '../../../lib/translated-guide-facts';
 import { buildPageModel } from '../../../lib/facts.mjs';
 
 // /zh/guides/<slug>.json — machine model for a Chinese translation.
 export const getStaticPaths = (async () => {
-  const guides = await getCollection('guidesZh', ({ data }) => data.status === 'audited');
+  const guides = await getTranslatedGuidesForFacts('guidesZh');
   return guides.map((entry) => ({
     params: { id: entry.id },
     props: { model: buildPageModel(entry, 'guidesZh') },

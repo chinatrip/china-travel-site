@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { getTranslatedGuidesForFacts } from '../../../lib/translated-guide-facts';
 import { buildPageModel, buildPagesIndex } from '../../../lib/facts.mjs';
 
 // /api/v1/pages.json — discovery index for AI agents.
@@ -9,8 +10,8 @@ export const GET: APIRoute = async () => {
   const [guides, apps, guidesEs, guidesZh, appsZh] = await Promise.all([
     getCollection('guides', ({ data }) => data.status === 'audited'),
     getCollection('apps', ({ data }) => data.status === 'audited'),
-    getCollection('guidesEs', ({ data }) => data.status === 'audited'),
-    getCollection('guidesZh', ({ data }) => data.status === 'audited'),
+    getTranslatedGuidesForFacts('guidesEs'),
+    getTranslatedGuidesForFacts('guidesZh'),
     getCollection('appsZh', ({ data }) => data.status === 'audited'),
   ]);
   const models = [

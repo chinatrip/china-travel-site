@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { getTranslatedGuidesForFacts } from '../../../lib/translated-guide-facts';
 import { buildPageModel, SITE, SCHEMA_VERSION } from '../../../lib/facts.mjs';
 import { contentChanges, snapshotChanges } from '../../../lib/git-changes.mjs';
 
@@ -11,8 +12,8 @@ export const GET: APIRoute = async () => {
   const [guides, apps, guidesEs, guidesZh, appsZh] = await Promise.all([
     getCollection('guides', ({ data }) => data.status === 'audited'),
     getCollection('apps', ({ data }) => data.status === 'audited'),
-    getCollection('guidesEs', ({ data }) => data.status === 'audited'),
-    getCollection('guidesZh', ({ data }) => data.status === 'audited'),
+    getTranslatedGuidesForFacts('guidesEs'),
+    getTranslatedGuidesForFacts('guidesZh'),
     getCollection('appsZh', ({ data }) => data.status === 'audited'),
   ]);
   const models = [

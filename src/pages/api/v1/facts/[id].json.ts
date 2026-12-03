@@ -1,5 +1,6 @@
 import type { APIRoute, GetStaticPaths, InferGetStaticPropsType } from 'astro';
 import { getCollection } from 'astro:content';
+import { getTranslatedGuidesForFacts } from '../../../../lib/translated-guide-facts';
 import { buildFactDetail, buildPageModel, buildReaderGuidanceDetails, SITE, SCHEMA_VERSION } from '../../../../lib/facts.mjs';
 
 // /api/v1/facts/<fact-id>.json — one addressable claim with its provenance.
@@ -8,8 +9,8 @@ export const getStaticPaths = (async () => {
   const [guides, apps, guidesEs, guidesZh, appsZh] = await Promise.all([
     getCollection('guides', ({ data }) => data.status === 'audited'),
     getCollection('apps', ({ data }) => data.status === 'audited'),
-    getCollection('guidesEs', ({ data }) => data.status === 'audited'),
-    getCollection('guidesZh', ({ data }) => data.status === 'audited'),
+    getTranslatedGuidesForFacts('guidesEs'),
+    getTranslatedGuidesForFacts('guidesZh'),
     getCollection('appsZh', ({ data }) => data.status === 'audited'),
   ]);
   const entries = [

@@ -7,6 +7,8 @@ verified_against:
   - https://en.nia.gov.cn/n147418/n147463/c237273/content.html
   - https://en.nia.gov.cn/n147418/n147468/c237295/content.html
   - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
+  - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+  - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
   - https://en.nia.gov.cn/n147418/n147463/c183412/content.html
@@ -17,7 +19,6 @@ verified_against:
   - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
   - https://www.nia.gov.cn/n897453/c1806111/content.html
   - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-  - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
   - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
   - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
   - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
@@ -53,16 +54,152 @@ review:
   citation_check: 2026-11-23
   notes: Full review of the retained body and FAQs on 2026-11-18. Rebuilt decision routes, nationality roster, permitted areas, clock, passport scope and FAQs. Removed unsourced bilateral count, generic visa durations/fees, agent promises, universal rejection claims and travel anecdotes. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
 description: Compare China visa-free entry, 240-hour transit and tourist visas. Check passport rules, permitted areas and stay deadlines before booking.
+policy_rules:
+  "5":
+    - id: unilateral-nov-2024
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["AD", "AT", "AU", "BE", "BG", "CH", "CY", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IS", "IT", "JP", "KR", "LI", "LU", "LV", "MC", "ME", "MK", "MT", "NL", "NO", "NZ", "PL", "PT", "RO", "SI", "SK"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2024-11-30"
+      effective_until: "2028-12-31"
+      end_status: dated
+      verified_at: "2026-12-02"
+      sources:
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+        - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+        - https://english.www.gov.cn/news/202504/14/content_WS680dee2dc6d0868f4e8f21cb.html
+        - https://english.www.gov.cn/news/202411/22/content_WS67407351c6d0868f4e8ed533.html
+    - id: unilateral-brunei
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["BN"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2024-11-30"
+      effective_until: null
+      end_status: no_fixed_end
+      verified_at: "2026-12-01"
+      sources:
+        - https://bn.china-embassy.gov.cn/eng/lsfws/qzsq/202411/t20241125_11532308.htm
+        - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+    - id: unilateral-latin-america
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["AR", "BR", "CL", "PE", "UY"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2025-06-01"
+      effective_until: "2028-12-31"
+      end_status: dated
+      verified_at: "2026-12-02"
+      sources:
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+        - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+        - https://english.www.gov.cn/english.www.gov.cn/news/202506/02/content_WS683cebdac6d0868f4e8f3071.html
+    - id: unilateral-gulf
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["BH", "KW", "OM", "SA"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2025-06-09"
+      effective_until: "2028-12-31"
+      end_status: dated
+      verified_at: "2026-12-02"
+      sources:
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+        - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+        - https://english.www.gov.cn/news/202505/28/content_WS68390156c6d0868f4e8f2f9b.html
+    - id: unilateral-russia
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["RU"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2025-09-15"
+      effective_until: "2028-12-31"
+      end_status: dated
+      verified_at: "2026-12-02"
+      sources:
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+        - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202509/t20250902_11700533.html
+        - https://ru.china-embassy.gov.cn/lsfw/zytz_142816/202605/t20260520_11914280.htm
+    - id: unilateral-sweden
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["SE"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2025-11-10"
+      effective_until: "2028-12-31"
+      end_status: dated
+      verified_at: "2026-12-02"
+      sources:
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+        - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202511/t20251103_11746081.html
+    - id: unilateral-canada-uk
+      scheme: unilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["CA", "GB"]
+        passport_type: ordinary
+        passport_valid_for_stay: true
+        purposes: [business, tourism, family_or_friend_visit, exchange_visit, transit]
+        max_stay_days: 30
+      effective_from: "2026-02-17"
+      effective_until: "2028-12-31"
+      end_status: dated
+      verified_at: "2026-12-02"
+      sources:
+        - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+        - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+        - https://www.fmprc.gov.cn/eng/xw/fyrbt/202602/t20260215_11860467.html
+    - id: bilateral-singapore
+      scheme: bilateral
+      applies_to:
+        destination: "CN"
+        passport_nationalities: ["SG"]
+        passport_type: ordinary
+        prior_approval_activities: excluded
+        max_stay_days: 30
+      effective_from: "2024-02-09"
+      effective_until: null
+      end_status: not_stated
+      verified_at: "2026-12-01"
+      sources:
+        - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
 faqs:
   - q: Which countries can use the unilateral 30-day waiver?
-    a: The cited list has 50 ordinary-passport nationalities, including Japan, Germany and France. Brunei has no stated expiry, Russia is covered through 31 December 2027, and the other 48 through 31 December 2026 in the cited notice. Singapore uses a separate bilateral agreement.
+    a: The unilateral 30-day waiver covers ordinary-passport holders from 50 countries, including Japan, Germany and France. China’s 1 December 2026 notice extends the waiver for 49 of those countries, including Russia, through 31 December 2028. Brunei has no fixed end date under the cited Chinese Embassy guidance. Singapore uses a separate bilateral agreement.
     sources:
-      - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
+      - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+      - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
       - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
       - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
-      - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-      - https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0
     fact_number: 5
+    checked_at: 2026-12-02
   - q: Can I visit Jiuzhaigou on 240-hour transit?
     a: "No under the cited permitted-area table: Sichuan is limited to 11 named cities, and Aba Prefecture, including Jiuzhaigou, is outside that list. Heilongjiang, Guangxi and Yunnan also have restricted areas."
     sources:
@@ -239,9 +376,11 @@ The [Chinese Embassy FAQ dated 19 August 2026](https://ch.china-embassy.gov.cn/l
 
 - Tourism, business, family/friend visits, exchanges and transit qualify; work, study and journalism do not.
 - Use an ordinary passport valid for the intended stay. Temporary/emergency travel documents do not qualify under this waiver.
-- Brunei has no stated expiry, Russia is covered through **31 December 2027**, and the other 48 countries through **31 December 2026** in that notice. On 10 November the [Slovak foreign ministry](https://www.mzv.sk/en/pressreleasedetail?articleId=60664557&groupId=10182&p_p_id=sk_mzv_portal_pressrelease_detail_portlet_PressReleaseDetailPortlet&p_p_lifecycle=0) reported that China was prepared to extend the waiver for Slovak citizens. For travel in 2027, check the [published Chinese terms](https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/) before booking.
+- The [1 December 2026 extension notice](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html) covers [49 countries, including Russia](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm), through **31 December 2028 at 24:00**. The Chinese Embassy FAQ lists no fixed end date for Brunei.
 - The 30-day clock starts the day after entry. Bring evidence matching your purpose, such as accommodation and onward travel details.
 - A planned longer stay requires an appropriate visa. An unexpected need to stay longer requires an application to local exit-entry authorities; approval is not automatic.
+
+Scope: Unilateral visa waiver extension. Checked: 2026-12-02.
 
 <span id="section-b-bilateral-mutual-visa-exemption"></span>
 

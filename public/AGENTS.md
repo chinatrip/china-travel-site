@@ -82,6 +82,33 @@ cookies, or required headers. Cache responses for at most 5 minutes.
   to skip re-fetching unchanged pages.
 - `facts[].id` — stable id. Safe to cite (`chinaguide.ai fact sim-card.faq.1`).
 
+## Policy rules on visa FAQ 5
+
+The English, Spanish and Chinese visa waiver FAQ (canonical fact number 5)
+includes an optional `fact.rules` list in the [fact response](https://chinaguide.ai/api/v1/facts/visa-types.faq.5.json)
+and the page JSON. Rule IDs and values are shared across languages. Existing
+clients can still read the original claim and page-level `applies_to` label.
+
+Match a rule's `scheme` and `applies_to` conditions to the traveller: destination,
+passport country (ISO 3166-1 alpha-2), passport type, trip purpose, and intended
+length of stay. Ask for missing conditions. The Singapore rule describes a
+separate bilateral agreement and excludes activities requiring prior approval.
+
+Compare the intended **entry date in China** with `effective_from` and
+`effective_until` (both inclusive, dates for this version of the rule).
+`max_stay_days` limits the individual visit. `verified_at` on the rule records
+when its sources were checked. The fact's `stale_after` schedules editorial
+review and supplies no evidence of coverage on a travel date.
+
+For a tourist with an ordinary French or Russian passport who meets the other
+conditions, the [1 December 2026 notice](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html)
+covers entry on 2027-01-01 and 2028-12-31. For entry on 2029-01-01, check for a
+later official notice before confirming eligibility.
+
+For Brunei, `no_fixed_end` means the official guidance explicitly sets no fixed
+end date. For Singapore, `not_stated` means the cited bilateral guidance gives
+no end date. Recheck each rule's own `sources` for future travel.
+
 ## Change feed
 
 `/api/v1/changes.json` lists recent content commits (180-day window) with

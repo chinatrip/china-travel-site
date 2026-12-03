@@ -55,6 +55,24 @@ test('staleAfter applies the volatility window', () => {
   assert.equal(staleAfter(null, 'high'), null);
 });
 
+test('policy coverage is attached by explicit FAQ number and participates in the page hash', () => {
+  const entry = makeEntry({
+    faqs: [
+      { q: 'Legacy question', a: 'Legacy answer' },
+      { q: 'Which passports?', a: 'See the notice.', fact_number: 5 },
+    ],
+    policy_rules: { 5: [{ id: 'sample', effective_until: '2026-12-31' }] },
+  });
+  const model = buildPageModel(entry, 'guides');
+  const fact = buildFactDetail(model, 'sim-card.faq.5').fact;
+  assert.deepEqual(fact.rules, entry.data.policy_rules[5]);
+  assert.equal(fact.stale_after, model.stale_after);
+  assert.equal(fact.applies_to, entry.data.title);
+  assert.ok(!('rules' in model.facts[0]));
+  entry.data.policy_rules[5][0].effective_until = '2027-12-31';
+  assert.notEqual(buildPageModel(entry, 'guides').content_hash, model.content_hash);
+});
+
 test('confidence mirrors review status, never inventing verification', () => {
   assert.equal(confidenceOf({ review: { status: 'audited' } }), 'audited');
   assert.equal(confidenceOf({ review: { status: 'verified' } }), 'verified');
