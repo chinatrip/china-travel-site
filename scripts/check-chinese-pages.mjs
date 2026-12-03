@@ -60,7 +60,18 @@ function compareTranslation(route, article) {
       ? attr(n, 'class')?.split(/\s+/).includes('prose')
       : n.tagName === 'main');
     assert.ok(root, path);
-    const entries = descendants(root);
+    let entries = descendants(root);
+    if (path === '/') {
+      // The Telegram card is the English homepage's own contact entry point.
+      // Check it directly, then compare the content shared by both homepages.
+      const cards = entries.filter(n => n.tagName === 'a' && attr(n, 'href') === 'https://t.me/china_travel_guide_bot');
+      assert.equal(cards.length, 1, 'English homepage Telegram link');
+      const cardEntries = descendants(cards[0]);
+      assert.ok(cardEntries.some(n => n.tagName === 'img' && attr(n, 'src') === '/chinaguide-telegram-qr.png'),
+        'Telegram card should contain its clickable QR image');
+      const englishOnly = new Set([cards[0], ...cardEntries]);
+      entries = entries.filter(n => !englishOnly.has(n));
+    }
     const blocks = entries.filter(n => article
       ? articleBlocks.has(n.tagName)
       : !['script', 'style'].includes(n.tagName));

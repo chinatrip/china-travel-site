@@ -89,6 +89,7 @@ const guideTopics = GUIDE_TOPICS.map(({ guideIds, ...topic }) => ({
 })).filter((topic) => topic.guides.length > 0);
 
 const prefix = zh ? '/zh' : '';
+const telegramUrl = 'https://t.me/china_travel_guide_bot';
 const description = zh
   ? '为来华境外旅客提供实用旅行指南，涵盖签证、移动支付、应用、交通、餐饮和安全。根据官方来源核验，2026 年更新。'
   : 'Practical travel guides for foreigners visiting China — visa, mobile payment, apps, transportation, food, and safety. Verified from official sources, updated 2026.';
@@ -111,6 +112,25 @@ const organizationSchema = buildOrganizationSchema(new URL('/og-default.png', As
       <p class="text-lg sm:text-xl text-blue-200 max-w-2xl mb-8">
         <TranslatedText zh="按附有来源的指南，规划入境、支付、交通和住宿。">Plan your entry, payments, transport and accommodation with guides linked to their sources.</TranslatedText>
       </p>
+
+      {Astro.url.pathname === '/' && (
+        <a
+          href={telegramUrl}
+          class="mb-6 inline-flex w-full max-w-sm items-center gap-4 rounded-xl border border-blue-100 bg-white p-3 text-secondary shadow-sm transition-colors hover:bg-blue-50 focus-visible:outline-white"
+        >
+          <span class="min-w-0 flex-1 pl-1">
+            <span class="block font-semibold leading-snug">Ask ChinaGuide on Telegram</span>
+            <span class="mt-1 block text-sm text-gray-600">Click or scan to start the bot.</span>
+          </span>
+          <img
+            src="/chinaguide-telegram-qr.png"
+            width="336"
+            height="336"
+            alt=""
+            class="size-24 shrink-0 sm:size-28"
+          />
+        </a>
+      )}
 
       <div class="flex flex-wrap gap-6 text-sm text-blue-200">
         <div class="flex items-center gap-2">
