@@ -4,9 +4,11 @@ interface Props {
   href: string;
   description?: string;
   lastVerified?: string;
+  headingLevel?: 3 | 4;
 }
 
-const { title, href, description, lastVerified } = Astro.props;
+const { title, href, description, lastVerified, headingLevel = 3 } = Astro.props;
+const Heading = headingLevel === 4 ? 'h4' : 'h3';
 
 const zh = Astro.url.pathname.startsWith('/zh/');
 function formatDate(dateStr: string): string {
@@ -17,9 +19,9 @@ function formatDate(dateStr: string): string {
 ---
 
 <a href={href} class="group block rounded-lg border border-gray-200 p-5 transition-all hover:shadow-md hover:-translate-y-0.5 hover:border-gray-300 bg-white">
-  <h3 class="font-semibold text-gray-900 group-hover:text-primary transition-colors leading-snug">
+  <Heading class="font-semibold text-gray-900 group-hover:text-primary transition-colors leading-snug">
     {title}
-  </h3>
+  </Heading>
   {description && (
     <p class="mt-1.5 text-sm text-gray-600 line-clamp-2">
       {description}
