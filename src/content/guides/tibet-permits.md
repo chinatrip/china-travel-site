@@ -27,66 +27,112 @@ review:
   page_audit: 2026-11-19
   citation_check: 2026-11-19
   notes: Full review of the retained body and FAQs on 2026-11-18. Separated UK advisory scope and NIA foreign-applicant rules. Removed invented processing/fee guarantees, unsupported closure history, Nepal universal-visa assertion, dosing and medicine threshold. Current Shigatse reopening remains explicitly unconfirmed. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026.
-description: Plan Tibet travel permits, border-area checks and altitude preparation. Separate China entry rules from local permissions and verify your route before paying.
+description: >-
+  Plan Tibet travel permits, border-area checks and altitude preparation.
+  Separate China entry rules from local permissions and verify your route before
+  paying.
 faqs:
   - q: Does visa-free entry remove the Tibet permit requirement?
-    a: Do not assume so. A China entry exemption and permission to visit Tibet are separate. Confirm your nationality, tour and route requirements with the responsible authorities and a specialist operator.
+    a: >-
+      Do not assume so. A China entry exemption and permission to visit Tibet
+      are separate. Confirm your nationality, tour and route requirements with
+      the responsible authorities and a specialist operator.
     sources:
-      - https://www.gov.uk/foreign-travel-advice/china/regional-risks
+      - 'https://www.gov.uk/foreign-travel-advice/china/regional-risks'
     fact_number: 5
     aliases:
       - q: Do foreigners need a special permit for Tibet?
         fact_number: 1
   - q: Can foreign tourists apply for the electronic border-area permit online?
-    a: The cited NIA notice directs foreign nationals to apply in person at the relevant exit-entry administration or designated police station. The mainland-resident online route should not be generalized to them.
+    a: >-
+      The cited NIA notice directs foreign nationals to apply in person at the
+      relevant exit-entry administration or designated police station. The
+      mainland-resident online route should not be generalized to them.
     sources:
-      - https://en.nia.gov.cn/n147418/n147468/c199270/content.html
+      - 'https://en.nia.gov.cn/n147418/n147468/c199270/content.html'
     fact_number: 6
   - q: Is Shigatse open now?
-    a: This review does not confirm current route availability. The dated NIA notice suspended electronic border-area permits naming Shigatse from 28 August 2026 and said resumption would be announced separately. Recheck with 12367 and your operator.
+    a: >-
+      This review does not confirm current route availability. The dated NIA
+      notice suspended electronic border-area permits naming Shigatse from 28
+      August 2026 and said resumption would be announced separately. Recheck
+      with 12367 and your operator.
     sources:
-      - https://www.nia.gov.cn/n897453/c1797217/content.html
+      - 'https://www.nia.gov.cn/n897453/c1797217/content.html'
     fact_number: 7
   - q: How long does a Tibet permit take?
-    a: This guide does not establish a guaranteed processing time. Ask your specialist operator for current requirements, approved dates, delivery arrangements and cancellation terms before paying.
+    a: >-
+      This guide does not establish a guaranteed processing time. Ask your
+      specialist operator for current requirements, approved dates, delivery
+      arrangements and cancellation terms before paying.
     sources:
-      - https://www.gov.uk/foreign-travel-advice/china/regional-risks
-      - https://np.china-embassy.gov.cn/eng/ConsularServices/cv/202505/t20250529_11636825.htm
+      - 'https://www.gov.uk/foreign-travel-advice/china/regional-risks'
+      - >-
+        https://np.china-embassy.gov.cn/eng/ConsularServices/cv/202505/t20250529_11636825.htm
     fact_number: 8
-  - q: How high is Lhasa, and how should I plan the first days at altitude?
-    a: Lhasa (拉萨) is about 3,650 metres above sea level. CDC recommends a gradual ascent where possible. For at least the first 48 hours above 8,000 feet (about 2,440 metres), avoid alcohol and strenuous exercise. If altitude symptoms develop, wait until they resolve before going higher.
+  - q: 'How high is Lhasa, and how should I plan the first days at altitude?'
+    a: >-
+      Lhasa (拉萨) is about 3,650 metres above sea level. CDC recommends a gradual
+      ascent where possible. For at least the first 48 hours above 8,000 feet
+      (about 2,440 metres), avoid alcohol and strenuous exercise. If altitude
+      symptoms develop, wait until they resolve before going higher.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/asia/china.html
-      - https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes/
+      - 'https://www.cdc.gov/yellow-book/hcp/asia/china.html'
+      - 'https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes/'
     fact_number: 9
   - q: Can acetazolamide help me adjust to altitude?
-    a: Acetazolamide can help the body acclimatize faster. The CDC bases prevention advice on your ascent, sleeping altitude and prior experience at altitude. Discuss your route and whether the medicine is appropriate for you with a clinician before travelling.
+    a: >-
+      Acetazolamide can help the body acclimatize faster. The CDC bases
+      prevention advice on your ascent, sleeping altitude and prior experience
+      at altitude. Discuss your route and whether the medicine is appropriate
+      for you with a clinician before travelling.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+      - >-
+        https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
     fact_number: 10
   - q: Can a foreign tourist travel independently in the Tibet Autonomous Region?
-    a: Shannan’s municipal guidance tells foreign tourists visiting the Tibet Autonomous Region to join a tour organised by a qualified travel agency. The agency applies for the Tibet travel approval letter (入藏函) on their behalf. Check your exact route with the agency because border-area documentation is a separate step.
+    a: >-
+      Shannan’s municipal guidance tells foreign tourists visiting the Tibet
+      Autonomous Region to join a tour organised by a qualified travel agency.
+      The agency applies for the Tibet travel approval letter (入藏函) on their
+      behalf. Check your exact route with the agency because border-area
+      documentation is a separate step.
     sources:
-      - https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html
+      - 'https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html'
     fact_number: 11
     aliases:
       - q: How do I get a Tibet Travel Permit?
         fact_number: 2
-  - q: Does the Tibet travel letter rule differ for Hong Kong, Macao and Taiwan residents?
-    a: Shannan’s municipal guide says Hong Kong and Macao residents entering Tibet with a Mainland Travel Permit for Hong Kong and Macao Residents (回乡证) do not need the Tibet travel letter. It directs Taiwan residents to use a qualified travel agency and supply a scan of their Mainland Travel Permit for Taiwan Residents (台胞证).
+  - q: >-
+      Does the Tibet travel letter rule differ for Hong Kong, Macao and Taiwan
+      residents?
+    a: >-
+      Shannan’s municipal guide says Hong Kong and Macao residents entering
+      Tibet with a Mainland Travel Permit for Hong Kong and Macao Residents
+      (回乡证) do not need the Tibet travel letter. It directs Taiwan residents to
+      use a qualified travel agency and supply a scan of their Mainland Travel
+      Permit for Taiwan Residents (台胞证).
     sources:
-      - https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html
+      - 'https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html'
     fact_number: 12
   - q: Which Shigatse counties does Shannan list as border areas?
-    a: Shannan’s border-permit guide lists Yadong (亚东) and Tingri (定日) among the border counties in Shigatse (日喀则). A county’s inclusion on that list does not establish that a particular road, crossing or visitor route is open. Check the current route before booking.
+    a: >-
+      Shannan’s border-permit guide lists Yadong (亚东) and Tingri (定日) among the
+      border counties in Shigatse (日喀则). A county’s inclusion on that list does
+      not establish that a particular road, crossing or visitor route is open.
+      Check the current route before booking.
     sources:
-      - https://www.shannan.gov.cn/zjsn/snly/jzcs/202512/t20251229_162221.html
-      - https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html
+      - 'https://www.shannan.gov.cn/zjsn/snly/jzcs/202512/t20251229_162221.html'
+      - 'https://www.shannan.gov.cn/zjsn/snly/jzcs/202609/t20260918_176895.html'
     fact_number: 13
   - q: When did Gyirong Port reopen after the July 2025 flood?
-    a: The Tibet regional government records that flooding interrupted clearance at Gyirong Port (吉隆口岸) on 8 July 2025. Passenger and cargo clearance resumed on 1 January 2026. Check current border notices separately before booking.
+    a: >-
+      The Tibet regional government records that flooding interrupted clearance
+      at Gyirong Port (吉隆口岸) on 8 July 2025. Passenger and cargo clearance
+      resumed on 1 January 2026. Check current border notices separately before
+      booking.
     sources:
-      - https://www.xizang.gov.cn/xwzx_406/bmkx/202601/t20260102_517200.html
+      - 'https://www.xizang.gov.cn/xwzx_406/bmkx/202601/t20260102_517200.html'
     fact_number: 14
 category: guide
 reader_question_numbers:

@@ -45,61 +45,101 @@ review:
   page_audit: 2026-11-23
   citation_check: 2026-11-23
   notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
-description: Choose a route and season, adapt a two-person travel budget and check the documents and bookings you need for your dates.
+description: >-
+  Choose a route and season, adapt a two-person travel budget and check the
+  documents and bookings you need for your dates.
 faqs:
   - q: How much passport validity do I need?
-    a: Check the specific entry route. For unilateral visa-free visits the ordinary passport must cover the intended stay. For 240-hour visa-free transit the ordinary passport must have at least three months remaining. For a visa application follow the instructions of the mission that will receive it.
+    a: >-
+      Check the specific entry route. For unilateral visa-free visits the
+      ordinary passport must cover the intended stay. For 240-hour visa-free
+      transit the ordinary passport must have at least three months remaining.
+      For a visa application follow the instructions of the mission that will
+      receive it.
     sources:
-      - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
-      - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
-      - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - >-
+        https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
+      - >-
+        https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
+      - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 5
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Can I include Jiuzhaigou on a 240-hour transit trip through Sichuan?
-    a: The published Sichuan stay area lists eleven cities. Aba Prefecture, where Jiuzhaigou is located, is outside that area. Check each destination and the ports for the entire route before booking.
+    a: >-
+      The published Sichuan stay area lists eleven cities. Aba Prefecture, where
+      Jiuzhaigou is located, is outside that area. Check each destination and
+      the ports for the entire route before booking.
     sources:
-      - https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm
-      - https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml
+      - >-
+        https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm
+      - 'https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml'
     fact_number: 6
   - q: How can I explain a destination to a driver?
-    a: Canada’s travel advisory recommends carrying the destination and the name and address of your hotel written in Chinese characters. Ask your hotel for its Chinese address and keep a copy you can show without a connection.
+    a: >-
+      Canada’s travel advisory recommends carrying the destination and the name
+      and address of your hotel written in Chinese characters. Ask your hotel
+      for its Chinese address and keep a copy you can show without a connection.
     sources:
-      - https://travel.gc.ca/destinations/china
+      - 'https://travel.gc.ca/destinations/china'
     fact_number: 7
-  - q: What dates did the official 2026 holiday calendar give for Spring Festival and National Day?
-    a: For 2026, the State Council calendar set the Spring Festival break for 15–23 February and the National Day break for 1–7 October. Use the notice for your travel year when planning future trips.
+  - q: >-
+      What dates did the official 2026 holiday calendar give for Spring Festival
+      and National Day?
+    a: >-
+      For 2026, the State Council calendar set the Spring Festival break for
+      15–23 February and the National Day break for 1–7 October. Use the notice
+      for your travel year when planning future trips.
     sources:
-      - https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568275.html
+      - 'https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568275.html'
     fact_number: 8
   - q: Which other holiday breaks were on China’s 2026 calendar?
-    a: The State Council listed 1–3 January for New Year, 4–6 April for Qingming Festival, 1–5 May for Labour Day, 19–21 June for Dragon Boat Festival and 25–27 September for Mid-Autumn Festival. These dates refer to the 2026 calendar.
+    a: >-
+      The State Council listed 1–3 January for New Year, 4–6 April for Qingming
+      Festival, 1–5 May for Labour Day, 19–21 June for Dragon Boat Festival and
+      25–27 September for Mid-Autumn Festival. These dates refer to the 2026
+      calendar.
     sources:
-      - https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568275.html
+      - 'https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568275.html'
     fact_number: 9
   - q: What power supply should my charger support in mainland China?
-    a: Mainland China’s standard low-voltage single-phase supply is 220 V AC at 50 Hz. Check your device’s input rating before packing. A plug adapter changes the plug shape, so it will not make a voltage-incompatible device suitable.
+    a: >-
+      Mainland China’s standard low-voltage single-phase supply is 220 V AC at
+      50 Hz. Check your device’s input rating before packing. A plug adapter
+      changes the plug shape, so it will not make a voltage-incompatible device
+      suitable.
     sources:
-      - https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20347
-      - https://www.cac.gov.cn/2014-11/10/c_1114048375.htm
+      - 'https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20347'
+      - 'https://www.cac.gov.cn/2014-11/10/c_1114048375.htm'
     fact_number: 10
   - q: What should I check in a travel insurance policy for China?
-    a: Check that the policy covers every destination on your itinerary, including transit stops, and the activities you plan to do. Look for emergency medical treatment, ambulance transport and the cost of getting home on medical grounds. Adventure activities may require extra cover.
+    a: >-
+      Check that the policy covers every destination on your itinerary,
+      including transit stops, and the activities you plan to do. Look for
+      emergency medical treatment, ambulance transport and the cost of getting
+      home on medical grounds. Adventure activities may require extra cover.
     sources:
-      - https://www.gov.uk/guidance/foreign-travel-insurance?pubDate=20250808
+      - 'https://www.gov.uk/guidance/foreign-travel-insurance?pubDate=20250808'
     fact_number: 11
-  - q: Are Beijing, Singapore and Japan on the same local time?
-    a: The Hong Kong Observatory lists Beijing and Singapore at UTC+8 and Sapporo, Japan, at UTC+9. When it is noon in Beijing, it is noon in Singapore and 13:00 in Sapporo.
+  - q: 'Are Beijing, Singapore and Japan on the same local time?'
+    a: >-
+      The Hong Kong Observatory lists Beijing and Singapore at UTC+8 and
+      Sapporo, Japan, at UTC+9. When it is noon in Beijing, it is noon in
+      Singapore and 13:00 in Sapporo.
     sources:
-      - https://www.hko.gov.hk/en/gts/time/time_text.htm
+      - 'https://www.hko.gov.hk/en/gts/time/time_text.htm'
     fact_number: 12
   - q: What is an example of a rail trip out of Shanghai?
-    a: Shanghai’s guide to Zhejiang lists rail travel from Shanghai to Hangzhou or Ningbo. Use current schedules for the station and date you want. For Hangzhou you can build a visit around West Lake (西湖).
+    a: >-
+      Shanghai’s guide to Zhejiang lists rail travel from Shanghai to Hangzhou
+      or Ningbo. Use current schedules for the station and date you want. For
+      Hangzhou you can build a visit around West Lake (西湖).
     sources:
-      - https://english.shanghai.gov.cn/en-TravelAcrossChina/20250515/fc5c158cf2b141dc8bbc8e7e2fb63256.html
-      - https://www.ehangzhou.gov.cn/2020-04/22/c_242880.htm
+      - >-
+        https://english.shanghai.gov.cn/en-TravelAcrossChina/20250515/fc5c158cf2b141dc8bbc8e7e2fb63256.html
+      - 'https://www.ehangzhou.gov.cn/2020-04/22/c_242880.htm'
     fact_number: 13
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: guide
 reader_question_numbers:
   How many days should I spend in China?: 1

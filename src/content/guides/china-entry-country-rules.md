@@ -1,6 +1,5 @@
 ---
 title: China Entry Rules by Passport and Application Location
-description: Check China entry rules by nationality, passport type and application location, including unilateral waivers, Singapore’s agreement and US visa applications.
 date: 2026-11-17
 last_verified: 2026-11-17
 verified_against:
@@ -27,28 +26,59 @@ review:
   page_audit: 2026-11-17
   citation_check: 2026-11-17
   notes: Checked only the explicitly stated scope of this short guide against the linked government publications on 2026-11-17. This is not a complete checklist for every applicant or a guarantee of entry.
-category: guide
+description: >-
+  Check China entry rules by nationality, passport type and application
+  location, including unilateral waivers, Singapore’s agreement and US visa
+  applications.
 faqs:
   - q: Which sampled nationalities qualify for the unilateral waiver?
-    a: "The cited Chinese embassy FAQ lists Japan, Germany, France, the UK, Australia, Canada and South Korea among eligible ordinary-passport nationalities for visits up to 30 days for the specified business, tourism, family/friends, exchange or transit purposes. Work, study and journalism are outside this waiver. Scope: Named ordinary-passport holders; mainland China; qualifying purposes. Recorded policy end: 2026-12-31."
+    a: >-
+      The cited Chinese embassy FAQ lists Japan, Germany, France, the UK,
+      Australia, Canada and South Korea among eligible ordinary-passport
+      nationalities for visits up to 30 days for the specified business,
+      tourism, family/friends, exchange or transit purposes. Work, study and
+      journalism are outside this waiver. Scope: Named ordinary-passport
+      holders; mainland China; qualifying purposes. Recorded policy end:
+      2026-12-31.
     sources:
-      - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - >-
+        https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
     fact_number: 1
   - q: What passport validity applies to this waiver?
-    a: "For this unilateral waiver, the ordinary passport must cover the intended stay; non-ordinary temporary/emergency documents do not qualify under this rule. Do not substitute the different passport-validity rules for visa applications or 240-hour transit. Scope: Unilateral visa waiver only."
+    a: >-
+      For this unilateral waiver, the ordinary passport must cover the intended
+      stay; non-ordinary temporary/emergency documents do not qualify under this
+      rule. Do not substitute the different passport-validity rules for visa
+      applications or 240-hour transit. Scope: Unilateral visa waiver only.
     sources:
-      - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - >-
+        https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
     fact_number: 2
   - q: What rules apply to Singapore ordinary passports?
-    a: "The China–Singapore ordinary-passport agreement permits stays not exceeding 30 days without a visa. Activities needing prior approval, such as employment or journalism, and intended stays over 30 days require the appropriate visa in advance. Scope: Singapore ordinary passport; mainland China bilateral agreement."
+    a: >-
+      The China–Singapore ordinary-passport agreement permits stays not
+      exceeding 30 days without a visa. Activities needing prior approval, such
+      as employment or journalism, and intended stays over 30 days require the
+      appropriate visa in advance. Scope: Singapore ordinary passport; mainland
+      China bilateral agreement.
     sources:
-      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
+      - >-
+        https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
     fact_number: 3
   - q: Do US visa applicants need flight and hotel bookings?
-    a: "For tourist L-visa applications submitted in the United States, the Chinese mission notice removes the routine flight-booking, hotel-booking, itinerary and invitation-letter submissions; case-specific requests remain possible. Follow the consular district and COVA instructions. This is an application-location rule, not a universal exemption for US citizens applying elsewhere. Scope: Tourist L applications within the United States."
+    a: >-
+      For tourist L-visa applications submitted in the United States, the
+      Chinese mission notice removes the routine flight-booking, hotel-booking,
+      itinerary and invitation-letter submissions; case-specific requests remain
+      possible. Follow the consular district and COVA instructions. This is an
+      application-location rule, not a universal exemption for US citizens
+      applying elsewhere. Scope: Tourist L applications within the United
+      States.
     sources:
-      - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
+      - >-
+        https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
     fact_number: 4
+category: guide
 ---
 
 # China Entry Rules by Passport and Application Location

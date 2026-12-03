@@ -56,142 +56,233 @@ review:
   page_audit: 2026-11-23
   citation_check: 2026-11-23
   notes: Retained statements checked within the scope of the linked publications. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
-description: Plan for food allergies, read restaurant reviews and check delivery options in Shanghai.
+description: >-
+  Plan for food allergies, read restaurant reviews and check delivery options in
+  Shanghai.
 faqs:
   - q: Which food precautions does CDC recommend for China?
-    a: CDC advises avoiding unpasteurized milk and undercooked meat and taking food, water and hand-hygiene precautions. If you have a food allergy or follow a vegetarian diet, write down ingredients to check with the restaurant before ordering.
+    a: >-
+      CDC advises avoiding unpasteurized milk and undercooked meat and taking
+      food, water and hand-hygiene precautions. If you have a food allergy or
+      follow a vegetarian diet, write down ingredients to check with the
+      restaurant before ordering.
     sources:
-      - https://www.cdc.gov/yellow-book/hcp/asia/china.html
+      - 'https://www.cdc.gov/yellow-book/hcp/asia/china.html'
     fact_number: 5
   - q: How can I order a meal in Shanghai?
-    a: Shanghai’s guide describes ordering on Meituan (美团) and Taobao Instant Commerce (淘宝闪购). Choose a delivery address, review the order and check the total before paying. Ask your accommodation where deliveries can be collected.
+    a: >-
+      Shanghai’s guide describes ordering on Meituan (美团) and Taobao Instant
+      Commerce (淘宝闪购). Choose a delivery address, review the order and check the
+      total before paying. Ask your accommodation where deliveries can be
+      collected.
     sources:
-      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+      - >-
+        https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
     fact_number: 6
     aliases:
       - q: Can I get food delivery as a foreigner in China?
         fact_number: 3
   - q: What is Dianping useful for?
-    a: Shanghai’s municipal portal describes Dianping (大众点评) as a customer review app. Use reviews to shortlist places, then check the address, opening hours and any dietary questions directly with the venue.
+    a: >-
+      Shanghai’s municipal portal describes Dianping (大众点评) as a customer review
+      app. Use reviews to shortlist places, then check the address, opening
+      hours and any dietary questions directly with the venue.
     sources:
-      - https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
+      - >-
+        https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
     fact_number: 7
   - q: What are Shanghai soup dumplings?
-    a: 小笼包 (xiaolongbao, or soup dumplings) are small steamed dumplings with hot broth inside. Shanghai’s municipal guide describes 南翔小笼包 (Nanxiang soup dumplings) in connection with Nanxiang in Shanghai’s Jiading District. Ask the restaurant about the filling before ordering.
+    a: >-
+      小笼包 (xiaolongbao, or soup dumplings) are small steamed dumplings with hot
+      broth inside. Shanghai’s municipal guide describes 南翔小笼包 (Nanxiang soup
+      dumplings) in connection with Nanxiang in Shanghai’s Jiading District. Ask
+      the restaurant about the filling before ordering.
     sources:
-      - https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html
+      - >-
+        https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html
     fact_number: 8
   - q: How do I tell a restaurant I have a peanut allergy?
-    a: Show or say 我对花生过敏 (I am allergic to peanuts). You can ask 你们用花生油吗？ (Do you use peanut oil?). Tell staff the specific ingredient and check preparation with them before deciding whether to eat the dish.
+    a: >-
+      Show or say 我对花生过敏 (I am allergic to peanuts). You can ask 你们用花生油吗？ (Do
+      you use peanut oil?). Tell staff the specific ingredient and check
+      preparation with them before deciding whether to eat the dish.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240408/233e22b629f64bf1bfe06d155a3109c7.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240408/233e22b629f64bf1bfe06d155a3109c7.html
     fact_number: 9
   - q: How can I say I am vegan?
-    a: 我吃纯素 (wǒ chī chún sù) means “I eat a vegan diet.” If you need to avoid particular ingredients, name them and ask how the dish is prepared.
+    a: >-
+      我吃纯素 (wǒ chī chún sù) means “I eat a vegan diet.” If you need to avoid
+      particular ingredients, name them and ask how the dish is prepared.
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240408/233e22b629f64bf1bfe06d155a3109c7.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240408/233e22b629f64bf1bfe06d155a3109c7.html
     fact_number: 10
-  - q: Which local dishes can I look for in Chengdu, Guangzhou and Beijing?
-    a: In Chengdu (成都), look for mapo tofu (麻婆豆腐), a Sichuan tofu dish. In Guangzhou (广州), morning tea (早茶) includes Cantonese dim sum (点心). In Beijing (北京), look for Peking duck (北京烤鸭). Use the Chinese names when searching a menu.
+  - q: 'Which local dishes can I look for in Chengdu, Guangzhou and Beijing?'
+    a: >-
+      In Chengdu (成都), look for mapo tofu (麻婆豆腐), a Sichuan tofu dish. In
+      Guangzhou (广州), morning tea (早茶) includes Cantonese dim sum (点心). In
+      Beijing (北京), look for Peking duck (北京烤鸭). Use the Chinese names when
+      searching a menu.
     sources:
-      - https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/f7ab3a6e7ea0426d8fd104fc7c93df79
-      - https://www.eguangzhou.gov.cn/gzspecialreports/intlblocks/fun/cuisine/content/post_31934.html
-      - https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html
+      - >-
+        https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/f7ab3a6e7ea0426d8fd104fc7c93df79
+      - >-
+        https://www.eguangzhou.gov.cn/gzspecialreports/intlblocks/fun/cuisine/content/post_31934.html
+      - >-
+        https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html
     fact_number: 11
   - q: Which Chinese ingredient names can help me explain a food allergy?
-    a: Name the specific ingredient and ask staff to confirm it with the kitchen. Examples include milk (奶类), eggs (蛋类), peanuts (花生), tree nuts (木本坚果) and crustaceans (甲壳类动物). Wheat (小麦) is one of several cereals containing gluten (麸质).
+    a: >-
+      Name the specific ingredient and ask staff to confirm it with the kitchen.
+      Examples include milk (奶类), eggs (蛋类), peanuts (花生), tree nuts (木本坚果) and
+      crustaceans (甲壳类动物). Wheat (小麦) is one of several cereals containing
+      gluten (麸质).
     sources:
-      - https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_240_01.html
-      - https://www.cfs.gov.hk/tc_chi/multimedia/multimedia_pub/multimedia_pub_fsf_240_01.html
+      - >-
+        https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_240_01.html
+      - >-
+        https://www.cfs.gov.hk/tc_chi/multimedia/multimedia_pub/multimedia_pub_fsf_240_01.html
     fact_number: 12
   - q: Which Chinese words identify a menu or a vegetarian menu?
     a: 菜单 means “menu”. 素食菜单 means “vegetarian menu”.
     sources:
-      - https://wb.beijing.gov.cn/home/wswm/yyhj/bscx/bjdfbz/202110/P020211015580261528243.pdf
+      - >-
+        https://wb.beijing.gov.cn/home/wswm/yyhj/bscx/bjdfbz/202110/P020211015580261528243.pdf
     fact_number: 13
   - q: How can I recognise coriander on a Chinese menu?
-    a: 香菜 (xiāng cài) means coriander, also called cilantro.
+    a: '香菜 (xiāng cài) means coriander, also called cilantro.'
     sources:
-      - https://english.shanghai.gov.cn/en-LearnChinese/20240516/3410e17a9855459eaaca8abc89ab9f8f.html
+      - >-
+        https://english.shanghai.gov.cn/en-LearnChinese/20240516/3410e17a9855459eaaca8abc89ab9f8f.html
     fact_number: 14
   - q: How can I tell a restaurant how spicy I want my food?
-    a: Use 不辣 (bù là) for “not spicy”, 少辣 (shǎo là) for “less spicy”, or 微辣 (wēi là) for “mildly spicy”. These describe how you want the dish prepared.
+    a: >-
+      Use 不辣 (bù là) for “not spicy”, 少辣 (shǎo là) for “less spicy”, or 微辣 (wēi
+      là) for “mildly spicy”. These describe how you want the dish prepared.
     sources:
-      - https://one.sipac.gov.cn/szgyyqwsdt/szyqzwdt/html/pages/foreign/files/%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB%E7%94%9F%E6%B4%BB%E6%89%8B%E5%86%8C.pdf
+      - >-
+        https://one.sipac.gov.cn/szgyyqwsdt/szyqzwdt/html/pages/foreign/files/%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB%E7%94%9F%E6%B4%BB%E6%89%8B%E5%86%8C.pdf
     fact_number: 15
-  - q: What are some regional foods I can look for in Xi’an, Xiamen and Yunnan?
-    a: Xi’an lists roujiamo (肉夹馍), a meat-filled flatbread, among its food-making traditions. A food guide republished by Fujian’s foreign affairs office describes shacha noodles (沙茶面); China Daily’s Xiamen dining guide describes oyster omelettes (海蛎煎). In Yunnan, look for crossing-the-bridge rice noodles (过桥米线).
+  - q: 'What are some regional foods I can look for in Xi’an, Xiamen and Yunnan?'
+    a: >-
+      Xi’an lists roujiamo (肉夹馍), a meat-filled flatbread, among its food-making
+      traditions. A food guide republished by Fujian’s foreign affairs office
+      describes shacha noodles (沙茶面); China Daily’s Xiamen dining guide
+      describes oyster omelettes (海蛎煎). In Yunnan, look for crossing-the-bridge
+      rice noodles (过桥米线).
     sources:
-      - https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html
-      - https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm
-      - https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html
-      - https://govt.chinadaily.com.cn/s/201803/23/WS5b78790d498e855160e8ee58/oyster-omelet-hai-li-jian-hailijian.html
+      - 'https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html'
+      - >-
+        https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm
+      - >-
+        https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html
+      - >-
+        https://govt.chinadaily.com.cn/s/201803/23/WS5b78790d498e855160e8ee58/oyster-omelet-hai-li-jian-hailijian.html
     fact_number: 16
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: What flavour does Shanghai associate with its local Benbang cooking?
-    a: Shanghai describes Benbang cuisine (本帮菜) as rich and often salty-sweet, with red-braising among its characteristic methods. This describes a regional tradition; the seasoning varies by dish.
+    a: >-
+      Shanghai describes Benbang cuisine (本帮菜) as rich and often salty-sweet,
+      with red-braising among its characteristic methods. This describes a
+      regional tradition; the seasoning varies by dish.
     sources:
-      - https://www.shanghai.gov.cn/hpfy/index.html
+      - 'https://www.shanghai.gov.cn/hpfy/index.html'
     fact_number: 17
   - q: How are halal-food businesses identified in Shanghai?
-    a: Shanghai’s regulations require factories, shops and stalls operating halal-food businesses to identify halal food on their signboards. Look for 清真 and check with staff about the food you want.
+    a: >-
+      Shanghai’s regulations require factories, shops and stalls operating
+      halal-food businesses to identify halal food on their signboards. Look for
+      清真 and check with staff about the food you want.
     sources:
-      - https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
+      - >-
+        https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
     fact_number: 18
   - q: What should I check before eating cooked food while travelling?
-    a: CDC recommends food that is fully cooked and served hot. Food that has been standing at room temperature can pose a risk even when it looks fresh.
+    a: >-
+      CDC recommends food that is fully cooked and served hot. Food that has
+      been standing at room temperature can pose a risk even when it looks
+      fresh.
     sources:
-      - https://wwwnc.cdc.gov/travel/page/food-water-safety
+      - 'https://wwwnc.cdc.gov/travel/page/food-water-safety'
     fact_number: 19
   - q: Which places do the cuisine names 湘菜 and 鲁菜 refer to?
-    a: 湘菜 means Hunan cuisine and 鲁菜 means Shandong cuisine. Both appear in the National Immigration Administration’s guide to China’s eight major culinary traditions.
+    a: >-
+      湘菜 means Hunan cuisine and 鲁菜 means Shandong cuisine. Both appear in the
+      National Immigration Administration’s guide to China’s eight major
+      culinary traditions.
     sources:
-      - https://www.nia.gov.cn/2022cn/files/basic-html/page29.html
+      - 'https://www.nia.gov.cn/2022cn/files/basic-html/page29.html'
     fact_number: 20
   - q: Which Xinjiang foods might I see listed as 大盘鸡 and 拌面?
-    a: A regional food list published by the Ili prefectural government includes big-plate chicken (大盘鸡) and Xinjiang mixed noodles (新疆拌面). These names identify dishes; preparation can vary.
+    a: >-
+      A regional food list published by the Ili prefectural government includes
+      big-plate chicken (大盘鸡) and Xinjiang mixed noodles (新疆拌面). These names
+      identify dishes; preparation can vary.
     sources:
-      - https://www.xjyl.gov.cn/xjylz/c112874/202604/280de5febd2649ed8118be24085a8c21.shtml
+      - >-
+        https://www.xjyl.gov.cn/xjylz/c112874/202604/280de5febd2649ed8118be24085a8c21.shtml
     fact_number: 21
   - q: What hot-pot options can I ask about in Chongqing?
-    a: Chongqing’s tourism authority lists yuanyang hot pot (鸳鸯锅) and red-broth hot pot (红汤锅), with different levels of heat. Ask which broths the restaurant serves.
+    a: >-
+      Chongqing’s tourism authority lists yuanyang hot pot (鸳鸯锅) and red-broth
+      hot pot (红汤锅), with different levels of heat. Ask which broths the
+      restaurant serves.
     sources:
-      - https://whlyw.cq.gov.cn/zjwl/szq/zqms/202411/t20241111_13787035.html
+      - 'https://whlyw.cq.gov.cn/zjwl/szq/zqms/202411/t20241111_13787035.html'
     fact_number: 22
   - q: Are mushrooms part of Yunnan’s local cuisine?
-    a: Yunnan’s provincial commerce department identifies mushroom banquets (菌子宴) among the region’s distinctive meals.
+    a: >-
+      Yunnan’s provincial commerce department identifies mushroom banquets (菌子宴)
+      among the region’s distinctive meals.
     sources:
-      - https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html
+      - >-
+        https://swt.yn.gov.cn/zfxxgk/fdzdgknr/zcfg/zcfb/202603/t20260326_3217183.html
     fact_number: 23
   - q: What does 味精 mean on a menu or ingredient list?
     a: 味精 means monosodium glutamate (MSG).
     sources:
-      - https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/resources/technology-and-living/TL%20glossary%202018_update%202022_final.pdf
+      - >-
+        https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/resources/technology-and-living/TL%20glossary%202018_update%202022_final.pdf
     fact_number: 24
   - q: Where is Xi’an’s Huimin Street and what food does the city describe there?
-    a: Xi’an identifies Huimin Street (回民街) as its Muslim Quarter. One snack the city describes there is jinggao (甑糕), made with sticky rice and dates.
+    a: >-
+      Xi’an identifies Huimin Street (回民街) as its Muslim Quarter. One snack the
+      city describes there is jinggao (甑糕), made with sticky rice and dates.
     sources:
-      - https://en.xa.gov.cn/MediaCenter/News/1691691410275291138.html
+      - 'https://en.xa.gov.cn/MediaCenter/News/1691691410275291138.html'
     fact_number: 25
   - q: How do I ask for a table for two at a Chinese restaurant?
-    a: A table for two is 两人桌 (liǎng rén zhuō). If the host asks 请问一共几位？ (“How many people?”), reply 两位 (liǎng wèi), meaning “two of us.”
+    a: >-
+      A table for two is 两人桌 (liǎng rén zhuō). If the host asks 请问一共几位？ (“How
+      many people?”), reply 两位 (liǎng wèi), meaning “two of us.”
     sources:
-      - https://wb.beijing.gov.cn/home/wswm/yyhj/smjwy/202209/t20220922_2820937.html
-      - https://hunan.gov.cn/topic/ccjhl/dez/202101/t20210127_14290088.html
+      - >-
+        https://wb.beijing.gov.cn/home/wswm/yyhj/smjwy/202209/t20220922_2820937.html
+      - 'https://hunan.gov.cn/topic/ccjhl/dez/202101/t20210127_14290088.html'
     fact_number: 26
   - q: What makes some Sichuan dishes taste numbing as well as spicy?
-    a: Sichuan pepper (花椒, huājiāo) gives some dishes their numbing sensation. This combination of numbing and spicy is called 麻辣 (málà) and is characteristic of Sichuan cuisine from Sichuan and Chongqing.
+    a: >-
+      Sichuan pepper (花椒, huājiāo) gives some dishes their numbing sensation.
+      This combination of numbing and spicy is called 麻辣 (málà) and is
+      characteristic of Sichuan cuisine from Sichuan and Chongqing.
     sources:
-      - https://english.scio.gov.cn/featured/chinakeywords/2024-08/30/content_117397262.htm
-      - https://dfz.cq.gov.cn/zqlswh/rwby_417819/202412/t20241219_13907530.html
+      - >-
+        https://english.scio.gov.cn/featured/chinakeywords/2024-08/30/content_117397262.htm
+      - 'https://dfz.cq.gov.cn/zqlswh/rwby_417819/202412/t20241219_13907530.html'
     fact_number: 27
   - q: Which app should I use to find a restaurant or order takeaway?
-    a: For restaurant reviews try Dianping (大众点评). For food delivery try Meituan (美团) or Taobao Flash Shopping (淘宝闪购). On Meituan tap 外卖, choose dishes and review the order before paying.
+    a: >-
+      For restaurant reviews try Dianping (大众点评). For food delivery try Meituan
+      (美团) or Taobao Flash Shopping (淘宝闪购). On Meituan tap 外卖, choose dishes and
+      review the order before paying.
     sources:
-      - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
-      - https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
+      - >-
+        https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+      - >-
+        https://english.shanghai.gov.cn/en-UsefulApps/20240109/89844b5729d64b199463a156bc8ef43d.html
     fact_number: 28
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: guide
 reader_question_numbers:
   How do I order food in China if I don't speak Chinese?: 1

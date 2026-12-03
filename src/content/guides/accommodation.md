@@ -34,40 +34,68 @@ review:
   page_audit: 2026-11-23
   citation_check: 2026-11-23
   notes: Full review of the retained body and FAQs on 2026-11-18. Replaced foreign-guest licensing claims with primary policy. Removed platform/chain/payment guarantees, unsourced prices, discounts and DiDi Hotel anecdote; converted shopping advice to explicit prebooking checks. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
-description: Book accommodation in China with clear passport check-in, payment and registration steps. Learn hotel duties and the 24-hour rule outside hotels.
+description: >-
+  Book accommodation in China with clear passport check-in, payment and
+  registration steps. Learn hotel duties and the 24-hour rule outside hotels.
 faqs:
   - q: Do hotels need a special licence to accept foreign visitors?
-    a: The July 2024 seven-department notice says qualifications should not be used as a barrier to receiving overseas guests. Still confirm the specific property’s check-in arrangements before booking.
+    a: >-
+      The July 2024 seven-department notice says qualifications should not be
+      used as a barrier to receiving overseas guests. Still confirm the specific
+      property’s check-in arrangements before booking.
     sources:
-      - https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html
+      - >-
+        https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_10ddb29858c24ece86b3f575bda1d9c4.html
     fact_number: 5
   - q: Do I need to register if I stay with friends?
-    a: Yes. Outside hotels, you or your host must register within 24 hours after arrival. National online channels have been available since 21 September 2026; in-person registration remains valid.
+    a: >-
+      Yes. Outside hotels, you or your host must register within 24 hours after
+      arrival. National online channels have been available since 21 September
+      2026; in-person registration remains valid.
     sources:
-      - https://www.nia.gov.cn/n897453/c1806111/content.html
+      - 'https://www.nia.gov.cn/n897453/c1806111/content.html'
     fact_number: 6
   - q: Will every hotel accept my foreign card?
-    a: Do not assume so. Confirm your exact payment method and deposit arrangement with the property; platform payment options do not establish what the front desk accepts.
+    a: >-
+      Do not assume so. Confirm your exact payment method and deposit
+      arrangement with the property; platform payment options do not establish
+      what the front desk accepts.
     sources:
-      - https://english.shanghai.gov.cn/cmsres/11/11a3dd13306c44d6a744ce1575ad8ed4/016e480d2524ff7a6b905577d6557c77.pdf
+      - >-
+        https://english.shanghai.gov.cn/cmsres/11/11a3dd13306c44d6a744ce1575ad8ed4/016e480d2524ff7a6b905577d6557c77.pdf
     fact_number: 7
   - q: Where can I compare hotel listings before booking in Shanghai?
-    a: Shanghai’s accommodation guide lists Ctrip (携程) and Meituan (美团) for comparing and booking hotels. Ctrip lets you filter by location, price, star rating and amenities. Compare the same room, dates and cancellation terms when checking prices.
+    a: >-
+      Shanghai’s accommodation guide lists Ctrip (携程) and Meituan (美团) for
+      comparing and booking hotels. Ctrip lets you filter by location, price,
+      star rating and amenities. Compare the same room, dates and cancellation
+      terms when checking prices.
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-Tourism-Accommodation/20260813/aa459a1a8c904a61b49381717e308188.html
     fact_number: 8
   - q: What happens to a hotel deposit in Shanghai?
-    a: Under Article 15 of Shanghai’s hotel rules, a hotel collecting a deposit agrees the amount with the guest at booking or check-in and gives a receipt. If the deposit exceeds what you owe, the hotel must return the balance at settlement.
+    a: >-
+      Under Article 15 of Shanghai’s hotel rules, a hotel collecting a deposit
+      agrees the amount with the guest at booking or check-in and gives a
+      receipt. If the deposit exceeds what you owe, the hotel must return the
+      balance at settlement.
     sources:
-      - https://www.shanghai.gov.cn/xxzfgzwj/20210608/e1ceccf2959645d8b2b85ad0dae3ea95.html
+      - >-
+        https://www.shanghai.gov.cn/xxzfgzwj/20210608/e1ceccf2959645d8b2b85ad0dae3ea95.html
     fact_number: 9
   - q: Can I use Airbnb or short-term rentals in China?
-    a: Airbnb reported removing its mainland China listings in July 2022 when it closed its domestic business. If you arrange a private stay through another channel, confirm the address and who will handle accommodation registration. The historical announcement does not establish the availability of a particular property.
+    a: >-
+      Airbnb reported removing its mainland China listings in July 2022 when it
+      closed its domestic business. If you arrange a private stay through
+      another channel, confirm the address and who will handle accommodation
+      registration. The historical announcement does not establish the
+      availability of a particular property.
     sources:
-      - https://news.airbnb.com/airbnb-q4-2022-and-full-year-financial-results
-      - https://www.nia.gov.cn/n897453/c1806111/content.html
+      - 'https://news.airbnb.com/airbnb-q4-2022-and-full-year-financial-results'
+      - 'https://www.nia.gov.cn/n897453/c1806111/content.html'
     fact_number: 4
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: guide
 reader_question_numbers:
   Why do some hotels in China refuse foreign guests?: 1

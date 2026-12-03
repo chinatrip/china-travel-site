@@ -47,13 +47,6 @@ related:
   - wiki/concepts/china-arrival-card.md
   - wiki/concepts/china-transit-area-check.md
 volatility: high
-review:
-  status: audited
-  auditor: Codex
-  page_audit: 2026-11-23
-  citation_check: 2026-11-23
-  notes: Full review of the retained body and FAQs on 2026-11-18. Rebuilt decision routes, nationality roster, permitted areas, clock, passport scope and FAQs. Removed unsourced bilateral count, generic visa durations/fees, agent promises, universal rejection claims and travel anecdotes. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
-description: Compare China visa-free entry, 240-hour transit and tourist visas. Check passport rules, permitted areas and stay deadlines before booking.
 policy_rules:
   "5":
     - id: unilateral-nov-2024
@@ -190,151 +183,319 @@ policy_rules:
       verified_at: "2026-12-01"
       sources:
         - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
+review:
+  status: audited
+  auditor: Codex
+  page_audit: 2026-11-23
+  citation_check: 2026-11-23
+  notes: Full review of the retained body and FAQs on 2026-11-18. Rebuilt decision routes, nationality roster, permitted areas, clock, passport scope and FAQs. Removed unsourced bilateral count, generic visa durations/fees, agent promises, universal rejection claims and travel anecdotes. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page. The 23 November 2026 follow-up corrects the external PR-131 audit findings; practical recommendations remain advice. See the item-by-item audit disposition for verification scope and limitations.
+description: >-
+  Compare China visa-free entry, 240-hour transit and tourist visas. Check
+  passport rules, permitted areas and stay deadlines before booking.
 faqs:
   - q: Which countries can use the unilateral 30-day waiver?
-    a: The unilateral 30-day waiver covers ordinary-passport holders from 50 countries, including Japan, Germany and France. China’s 1 December 2026 notice extends the waiver for 49 of those countries, including Russia, through 31 December 2028. Brunei has no fixed end date under the cited Chinese Embassy guidance. Singapore uses a separate bilateral agreement.
+    a: >-
+      The unilateral 30-day waiver covers ordinary-passport holders from 50
+      countries, including Japan, Germany and France. China’s 1 December 2026
+      notice extends the waiver for 49 of those countries, including Russia,
+      through 31 December 2028. Brunei has no fixed end date under the cited
+      Chinese Embassy guidance. Singapore uses a separate bilateral agreement.
     sources:
-      - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
-      - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
-      - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
-      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
+      - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
+      - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
+      - >-
+        https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - >-
+        https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
     fact_number: 5
-    checked_at: 2026-12-02
+    checked_at: 2026-12-02T00:00:00.000Z
   - q: Can I visit Jiuzhaigou on 240-hour transit?
-    a: "No under the cited permitted-area table: Sichuan is limited to 11 named cities, and Aba Prefecture, including Jiuzhaigou, is outside that list. Heilongjiang, Guangxi and Yunnan also have restricted areas."
+    a: >-
+      No under the cited permitted-area table: Sichuan is limited to 11 named
+      cities, and Aba Prefecture, including Jiuzhaigou, is outside that list.
+      Heilongjiang, Guangxi and Yunnan also have restricted areas.
     sources:
-      - https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm
-      - https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml
+      - >-
+        https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm
+      - 'https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml'
     fact_number: 6
   - q: How do I count the 240-hour stay?
-    a: The clock starts at 00:00 the day after entry. Arrival on 16 November 2026 gives a start of 17 November at 00:00 and a 240-hour boundary of 27 November at 00:00, China time. Follow the actual border-inspection deadline.
+    a: >-
+      The clock starts at 00:00 the day after entry. Arrival on 16 November 2026
+      gives a start of 17 November at 00:00 and a 240-hour boundary of 27
+      November at 00:00, China time. Follow the actual border-inspection
+      deadline.
     sources:
-      - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
+      - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
     fact_number: 7
   - q: Can I leave the airport during a 24-hour transit?
-    a: You must first obtain temporary entry permission from the port border-inspection authority to leave the restricted area. Approval is not guaranteed.
+    a: >-
+      You must first obtain temporary entry permission from the port
+      border-inspection authority to leave the restricted area. Approval is not
+      guaranteed.
     sources:
-      - https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm
-      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
+      - >-
+        https://toronto.china-consulate.gov.cn/chn/lsfw/HQGR/50/202407/t20240709_11451153.htm
+      - 'https://en.nia.gov.cn/n147418/n147458/c155978/content.html'
     fact_number: 8
   - q: Does every China visit require six months of passport validity?
-    a: No single rule covers all entry routes. The unilateral waiver requires an ordinary passport valid for the intended stay; 240-hour transit requires at least three months remaining. The cited US visa-application checklist requires more than six months and two blank visa pages.
+    a: >-
+      No single rule covers all entry routes. The unilateral waiver requires an
+      ordinary passport valid for the intended stay; 240-hour transit requires
+      at least three months remaining. The cited US visa-application checklist
+      requires more than six months and two blank visa pages.
     sources:
-      - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
-      - https://www.nia.gov.cn/n741440/n741542/c1751080/content.html
-      - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
+      - >-
+        https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
+      - >-
+        https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
     fact_number: 9
     aliases:
       - q: How long must my passport be valid to enter China?
         fact_number: 4
   - q: What does Hainan’s own visa exemption cover?
-    a: Ordinary passport holders from the 61 countries on the National Immigration Administration’s Hainan list, including the United States, can enter through Hainan’s open ports and stay within the province for up to 30 days. Count from 00:00 on the day after the date of entry recorded by immigration. Follow the stay deadline granted by border inspection. Tourism, business visits and family visits qualify; work and study do not. For a trip beyond Hainan, check whether you qualify separately to enter the rest of mainland China before booking.
+    a: >-
+      Ordinary passport holders from the 61 countries on the National
+      Immigration Administration’s Hainan list, including the United States, can
+      enter through Hainan’s open ports and stay within the province for up to
+      30 days. Count from 00:00 on the day after the date of entry recorded by
+      immigration. Follow the stay deadline granted by border inspection.
+      Tourism, business visits and family visits qualify; work and study do not.
+      For a trip beyond Hainan, check whether you qualify separately to enter
+      the rest of mainland China before booking.
     sources:
-      - https://en.nia.gov.cn/n147418/n147463/c180637/content.html
-      - https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html
+      - 'https://en.nia.gov.cn/n147418/n147463/c180637/content.html'
+      - 'https://enfaohn.hainan.gov.cn/News/Latest/202608/t20260822_4133032.html'
     fact_number: 10
-    checked_at: 2026-11-23
-  - q: Which Chinese visa letters refer to tourism, business or exchanges?
-    a: L is for tourism, M for commercial or trade activities, and F for exchanges, visits and study tours. Z covers work, G covers transit, C covers eligible transport crew, and D is for people intending to settle permanently. Check the entries and duration actually granted on your visa.
+    checked_at: 2026-11-23T00:00:00.000Z
+  - q: 'Which Chinese visa letters refer to tourism, business or exchanges?'
+    a: >-
+      L is for tourism, M for commercial or trade activities, and F for
+      exchanges, visits and study tours. Z covers work, G covers transit, C
+      covers eligible transport crew, and D is for people intending to settle
+      permanently. Check the entries and duration actually granted on your visa.
     sources:
-      - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
+      - >-
+        https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
     fact_number: 11
-  - q: How does the 180-day boundary work for study, family and journalism visas?
-    a: For study, X1 is for an intended stay over 180 days and X2 for up to 180 days. Q1 covers qualifying family reunion or foster care for more than 180 days; Q2 covers visits of up to 180 days to relatives who are Chinese citizens living in China or foreign permanent residents. J1 covers resident foreign journalists staying over 180 days, and J2 covers short-term reporting for up to 180 days.
+  - q: 'How does the 180-day boundary work for study, family and journalism visas?'
+    a: >-
+      For study, X1 is for an intended stay over 180 days and X2 for up to 180
+      days. Q1 covers qualifying family reunion or foster care for more than 180
+      days; Q2 covers visits of up to 180 days to relatives who are Chinese
+      citizens living in China or foreign permanent residents. J1 covers
+      resident foreign journalists staying over 180 days, and J2 covers
+      short-term reporting for up to 180 days.
     sources:
-      - https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
+      - >-
+        https://english.shanghai.gov.cn/en-VisaClassification/20231209/2855b4cd70084cc680c2887c4b0a77f8.html
     fact_number: 12
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: When should I take my passport to the Chinese visa office in Chicago?
-    a: After online preliminary review, wait for the status “Passport to be submitted” before bringing the required documents to the Chicago consulate’s visa office. The pickup slip gives the earliest estimated date. Wait for “Passport to be collected” before collecting your passport.
+    a: >-
+      After online preliminary review, wait for the status “Passport to be
+      submitted” before bringing the required documents to the Chicago
+      consulate’s visa office. The pickup slip gives the earliest estimated
+      date. Wait for “Passport to be collected” before collecting your passport.
     sources:
-      - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
+      - >-
+        https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
     fact_number: 13
-  - q: When did China extend its earlier 72- and 144-hour visa-free transit to 240 hours?
-    a: The National Immigration Administration announced the change on 17 December 2024. On that date the expanded scheme covered 60 designated entry ports. The later NIA table dated 20 August 2026 lists 65. Check the latest table for your port and permitted destinations before booking.
+  - q: >-
+      When did China extend its earlier 72- and 144-hour visa-free transit to
+      240 hours?
+    a: >-
+      The National Immigration Administration announced the change on 17
+      December 2024. On that date the expanded scheme covered 60 designated
+      entry ports. The later NIA table dated 20 August 2026 lists 65. Check the
+      latest table for your port and permitted destinations before booking.
     sources:
-      - https://www.nia.gov.cn/n741435/n1194535/n1689182/index.html
-      - https://en.nia.gov.cn/n147418/n147463/c183412/content.html
+      - 'https://www.nia.gov.cn/n741435/n1194535/n1689182/index.html'
+      - 'https://en.nia.gov.cn/n147418/n147463/c183412/content.html'
     fact_number: 14
   - q: Do I need a fingerprint appointment for a short-stay Chinese visa?
-    a: Check the Chinese embassy or visa centre serving your place of residence. Singapore’s cited notice waives fingerprints for single- or double-entry short-stay visas of up to 180 days through 31 December 2026. India’s notice dated 22 October 2026 waives fingerprints for all short-term visa applicants with stays of no more than 180 days through 31 December 2026. It also lists collection for stays over 180 days, D/J1/Q1/S1/X1/Z applicants needing a residence permit, and multiple-entry applicants, with personal exemptions. For a short-stay multiple-entry application or another overlap, confirm how the receiving office applies these clauses before attending.
+    a: >-
+      Check the Chinese embassy or visa centre serving your place of residence.
+      Singapore’s cited notice waives fingerprints for single- or double-entry
+      short-stay visas of up to 180 days through 31 December 2026. India’s
+      notice dated 22 October 2026 waives fingerprints for all short-term visa
+      applicants with stays of no more than 180 days through 31 December 2026.
+      It also lists collection for stays over 180 days, D/J1/Q1/S1/X1/Z
+      applicants needing a residence permit, and multiple-entry applicants, with
+      personal exemptions. For a short-stay multiple-entry application or
+      another overlap, confirm how the receiving office applies these clauses
+      before attending.
     sources:
-      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
-      - https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm
+      - >-
+        https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
+      - >-
+        https://in.china-embassy.gov.cn/eng/lsfw/qz/202408/t20240820_11476941.htm
     fact_number: 15
-    checked_at: 2026-11-23
-  - q: How do I read “Valid Until”, “Duration of Stay” and “Entries” on my Chinese visa?
-    a: "The validity date is the deadline to enter China. Duration of stay is the maximum for each entry. The entries field shows how many entries the visa allows during its validity: 01 for one, 02 for two, and M for multiple entries."
+    checked_at: 2026-11-23T00:00:00.000Z
+  - q: >-
+      How do I read “Valid Until”, “Duration of Stay” and “Entries” on my
+      Chinese visa?
+    a: >-
+      The validity date is the deadline to enter China. Duration of stay is the
+      maximum for each entry. The entries field shows how many entries the visa
+      allows during its validity: 01 for one, 02 for two, and M for multiple
+      entries.
     sources:
-      - https://sg.china-embassy.gov.cn/eng/lsfwx/va/cjwd/202609/t20260917_12024749.htm
+      - >-
+        https://sg.china-embassy.gov.cn/eng/lsfwx/va/cjwd/202609/t20260917_12024749.htm
     fact_number: 16
-  - q: Which 240-hour transit terms does the National Immigration Administration publish?
-    a: The NIA lists 57 eligible nationalities, including US passport holders, and 65 designated entry ports across 24 provincial-level regions. Eligible visitors need an ordinary passport and a confirmed onward journey to a third country or region. Stay within the areas the policy specifies. Tourism, business visits and family visits are listed purposes; work, study and journalism requiring prior approval still require the appropriate visa.
+  - q: >-
+      Which 240-hour transit terms does the National Immigration Administration
+      publish?
+    a: >-
+      The NIA lists 57 eligible nationalities, including US passport holders,
+      and 65 designated entry ports across 24 provincial-level regions. Eligible
+      visitors need an ordinary passport and a confirmed onward journey to a
+      third country or region. Stay within the areas the policy specifies.
+      Tourism, business visits and family visits are listed purposes; work,
+      study and journalism requiring prior approval still require the
+      appropriate visa.
     sources:
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 17
     aliases:
       - q: What is the 240-hour transit-free policy?
         fact_number: 3
-  - q: For an L visa application in Laos, can I submit an invitation instead of hotel bookings?
-    a: Yes. The Chinese embassy in Laos lists either travel evidence such as return flight and hotel bookings, or a qualifying invitation from an individual or organisation in China. Other consulates can publish different document lists.
+  - q: >-
+      For an L visa application in Laos, can I submit an invitation instead of
+      hotel bookings?
+    a: >-
+      Yes. The Chinese embassy in Laos lists either travel evidence such as
+      return flight and hotel bookings, or a qualifying invitation from an
+      individual or organisation in China. Other consulates can publish
+      different document lists.
     sources:
-      - https://la.china-embassy.gov.cn/lsfw/zshfl/lszjfhqz/
+      - 'https://la.china-embassy.gov.cn/lsfw/zshfl/lszjfhqz/'
     fact_number: 18
   - q: What if an emergency will take me beyond my 240-hour transit permission?
-    a: For an urgent, reasonable reason or force majeure that requires staying longer or going beyond the permitted area, the National Immigration Administration instructs travellers to apply in advance to the local public security exit-entry authority for a stay permit. Permission is not automatic.
+    a: >-
+      For an urgent, reasonable reason or force majeure that requires staying
+      longer or going beyond the permitted area, the National Immigration
+      Administration instructs travellers to apply in advance to the local
+      public security exit-entry authority for a stay permit. Permission is not
+      automatic.
     sources:
-      - https://www.nia.gov.cn/n741435/n1194535/n1689182/n1689239/index.html
+      - 'https://www.nia.gov.cn/n741435/n1194535/n1689182/n1689239/index.html'
     fact_number: 19
   - q: How can I tell whether a mutual visa waiver covers my passport?
-    a: On 8 March 2026, the foreign minister reported comprehensive mutual exemptions with 29 countries. For a trip, find your country and passport category in the Foreign Ministry’s treaty table. Some agreements cover only diplomatic or service passports.
+    a: >-
+      On 8 March 2026, the foreign minister reported comprehensive mutual
+      exemptions with 29 countries. For a trip, find your country and passport
+      category in the Foreign Ministry’s treaty table. Some agreements cover
+      only diplomatic or service passports.
     sources:
-      - https://www.fmprc.gov.cn/web/wjbz_673089/xghd_673097/202603/t20260308_11870492.shtml
-      - https://cs.mfa.gov.cn/zggmcgx/cgqzapecswlxk/ylb/202607/t20260716_11984014.html
+      - >-
+        https://www.fmprc.gov.cn/web/wjbz_673089/xghd_673097/202603/t20260308_11870492.shtml
+      - >-
+        https://cs.mfa.gov.cn/zggmcgx/cgqzapecswlxk/ylb/202607/t20260716_11984014.html
     fact_number: 20
-  - q: Which ports offer the 24-hour transit exemption and which tickets do I need?
-    a: The 24-hour rule covers all open exit-entry ports. You need a valid international travel document and a confirmed onward air, sea or rail ticket to a third country or region. Stay inside the port’s restricted area unless border inspection grants temporary entry permission.
+  - q: >-
+      Which ports offer the 24-hour transit exemption and which tickets do I
+      need?
+    a: >-
+      The 24-hour rule covers all open exit-entry ports. You need a valid
+      international travel document and a confirmed onward air, sea or rail
+      ticket to a third country or region. Stay inside the port’s restricted
+      area unless border inspection grants temporary entry permission.
     sources:
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 21
-  - q: What background and size does the Chinese embassy specify for a visa photo?
-    a: The Chinese embassy in Venezuela specifies a photo 48 mm high and 33 mm wide with a white or nearly white background. Check the application instructions for the office that will take your photo or upload.
+  - q: >-
+      What background and size does the Chinese embassy specify for a visa
+      photo?
+    a: >-
+      The Chinese embassy in Venezuela specifies a photo 48 mm high and 33 mm
+      wide with a white or nearly white background. Check the application
+      instructions for the office that will take your photo or upload.
     sources:
-      - https://ve.china-embassy.gov.cn/chn/lsyw/1002A/fuhuaqianzheng/202401/t20240106_11219314.htm
+      - >-
+        https://ve.china-embassy.gov.cn/chn/lsyw/1002A/fuhuaqianzheng/202401/t20240106_11219314.htm
     fact_number: 22
   - q: When should a visa holder apply to extend a stay in China?
-    a: If your visa authorizes a stay of up to 180 days and you need more time, apply to the local public security exit-entry authority seven days before your authorized stay expires. Submit evidence explaining the request. If approved, the total extension cannot exceed the original duration of stay printed on the visa. If refused, leave by the original deadline.
+    a: >-
+      If your visa authorizes a stay of up to 180 days and you need more time,
+      apply to the local public security exit-entry authority seven days before
+      your authorized stay expires. Submit evidence explaining the request. If
+      approved, the total extension cannot exceed the original duration of stay
+      printed on the visa. If refused, leave by the original deadline.
     sources:
-      - https://en.nia.gov.cn/n147418/n147458/c155978/content.html
+      - 'https://en.nia.gov.cn/n147418/n147458/c155978/content.html'
     fact_number: 23
-  - q: When were Indonesia and the five additional ports added to 240-hour transit?
-    a: Indonesia became eligible on 12 June 2025, bringing the country count to 55 at that time. On 5 November 2025 the National Immigration Administration added Guangzhou Pazhou Ferry Terminal, Hengqin, the Hong Kong–Zhuhai–Macao Bridge, Zhongshan Passenger Port and the West Kowloon high-speed rail station as entry ports, increasing the port count from 60 to 65. For a trip today, use the current eligibility and permitted-area lists.
+  - q: >-
+      When were Indonesia and the five additional ports added to 240-hour
+      transit?
+    a: >-
+      Indonesia became eligible on 12 June 2025, bringing the country count to
+      55 at that time. On 5 November 2025 the National Immigration
+      Administration added Guangzhou Pazhou Ferry Terminal, Hengqin, the Hong
+      Kong–Zhuhai–Macao Bridge, Zhongshan Passenger Port and the West Kowloon
+      high-speed rail station as entry ports, increasing the port count from 60
+      to 65. For a trip today, use the current eligibility and permitted-area
+      lists.
     sources:
-      - https://www.nia.gov.cn/n794014/n1050181/n1050489/c1722957/content.html
-      - https://en.nia.gov.cn/n147418/n147468/c187308/content.html
+      - 'https://www.nia.gov.cn/n794014/n1050181/n1050489/c1722957/content.html'
+      - 'https://en.nia.gov.cn/n147418/n147468/c187308/content.html'
     fact_number: 24
-  - q: How much does a Chinese tourist visa cost in the United States, and how fast is express service in Chicago?
-    a: Through 31 December 2026, the Chinese missions in the US list a regular single-entry tourist visa at US$140 for a US citizen and ordinarily US$23 for other nationalities, with nationality-specific exceptions. Express service adds US$25. In Chicago, applicants with urgent travel can provide supporting documents when they submit their passport. The consulate gives three working days for an accepted express request. Online review comes first and some applications take longer.
+  - q: >-
+      How much does a Chinese tourist visa cost in the United States, and how
+      fast is express service in Chicago?
+    a: >-
+      Through 31 December 2026, the Chinese missions in the US list a regular
+      single-entry tourist visa at US$140 for a US citizen and ordinarily US$23
+      for other nationalities, with nationality-specific exceptions. Express
+      service adds US$25. In Chicago, applicants with urgent travel can provide
+      supporting documents when they submit their passport. The consulate gives
+      three working days for an accepted express request. Online review comes
+      first and some applications take longer.
     sources:
-      - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241227_11519914.htm
-      - https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
+      - >-
+        https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241227_11519914.htm
+      - >-
+        https://chicago.china-consulate.gov.cn/eng/ywsz/va/Visa/202510/t20251022_11738238.htm
     fact_number: 25
   - q: What if my plans exceed the 30-day unilateral visa waiver?
-    a: If you already plan to spend more than 30 days in China, apply to a Chinese embassy or consulate before departure for a visa matching your purpose. If circumstances change after visa-free entry and you have sufficient grounds to stay longer, apply before your permitted stay ends to the local public security exit-entry authority for a stay permit and provide the relevant documents. Approval is individual.
+    a: >-
+      If you already plan to spend more than 30 days in China, apply to a
+      Chinese embassy or consulate before departure for a visa matching your
+      purpose. If circumstances change after visa-free entry and you have
+      sufficient grounds to stay longer, apply before your permitted stay ends
+      to the local public security exit-entry authority for a stay permit and
+      provide the relevant documents. Approval is individual.
     sources:
-      - https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
-      - https://en.nia.gov.cn/n147423/n147478/n147715/c158215/content.html
+      - 'https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/'
+      - 'https://en.nia.gov.cn/n147423/n147478/n147715/c158215/content.html'
     fact_number: 26
-  - q: Can border inspection refuse entry if my planned activity conflicts with my visa type?
-    a: Yes. Article 25 of the Exit and Entry Administration Law requires refusal of entry if a visitor may engage in activities incompatible with their visa type. Under Article 26, a person refused entry is ordered to return. Deportation under Article 81 is a separate measure with different legal conditions.
+  - q: >-
+      Can border inspection refuse entry if my planned activity conflicts with
+      my visa type?
+    a: >-
+      Yes. Article 25 of the Exit and Entry Administration Law requires refusal
+      of entry if a visitor may engage in activities incompatible with their
+      visa type. Under Article 26, a person refused entry is ordered to return.
+      Deportation under Article 81 is a separate measure with different legal
+      conditions.
     sources:
-      - https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html
+      - 'https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html'
     fact_number: 27
-  - q: If my passport is outside the 240-hour list, do I always need a Chinese visa?
-    a: Article 15 of the Exit and Entry Administration Law generally requires a visa for entry unless the law provides an exception. Check your documents and itinerary as well as your nationality. Article 22 includes holders of a valid Chinese residence permit for foreigners and qualifying international transit. If no exception covers your visit, apply for the visa appropriate to your purpose before travelling.
+  - q: >-
+      If my passport is outside the 240-hour list, do I always need a Chinese
+      visa?
+    a: >-
+      Article 15 of the Exit and Entry Administration Law generally requires a
+      visa for entry unless the law provides an exception. Check your documents
+      and itinerary as well as your nationality. Article 22 includes holders of
+      a valid Chinese residence permit for foreigners and qualifying
+      international transit. If no exception covers your visit, apply for the
+      visa appropriate to your purpose before travelling.
     sources:
-      - https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html
-      - https://www.nia.gov.cn/n741440/n741577/c1731205/content.html
+      - 'https://www.nia.gov.cn/n794014/n1050181/n1050479/c757592/content.html'
+      - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 28
 category: guide
 reader_question_numbers:

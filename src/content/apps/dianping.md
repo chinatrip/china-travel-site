@@ -30,44 +30,68 @@ review:
 description: Use customer reviews to find a venue and confirm the details for your visit.
 faqs:
   - q: What is Dianping useful for?
-    a: Shanghai’s municipal portal describes Dianping (大众点评) as a customer review app. Use reviews to shortlist places, then check the address, opening hours and any dietary questions directly with the venue.
+    a: >-
+      Shanghai’s municipal portal describes Dianping (大众点评) as a customer review
+      app. Use reviews to shortlist places, then check the address, opening
+      hours and any dietary questions directly with the venue.
     sources:
-      - https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
+      - >-
+        https://english.shanghai.gov.cn/en-BarsandPubs/20240227/fbb5411eab8b489ea719f013131d7c23.html
     fact_number: 5
     aliases:
       - q: What is Dianping and can foreigners use it?
         fact_number: 1
   - q: How can I explain a destination to a driver?
-    a: Canada’s travel advisory recommends carrying the destination and the name and address of your hotel written in Chinese characters. Ask your hotel for its Chinese address and keep a copy you can show without a connection.
+    a: >-
+      Canada’s travel advisory recommends carrying the destination and the name
+      and address of your hotel written in Chinese characters. Ask your hotel
+      for its Chinese address and keep a copy you can show without a connection.
     sources:
-      - https://travel.gc.ca/destinations/china
+      - 'https://travel.gc.ca/destinations/china'
     fact_number: 6
   - q: Where can I find restaurant recommendations in English in Shanghai?
-    a: Try Dianping (大众点评) for restaurant discovery. Shanghai documented a specific Shanghai Must Eat List with food recommendations in English, Chinese and Korean. That language coverage applies to the list.
+    a: >-
+      Try Dianping (大众点评) for restaurant discovery. Shanghai documented a
+      specific Shanghai Must Eat List with food recommendations in English,
+      Chinese and Korean. That language coverage applies to the list.
     sources:
-      - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
-      - https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20250709/d2cee37808e448d5b3e5ac0a14f7ed6a.html
+      - >-
+        https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+      - >-
+        https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20250709/d2cee37808e448d5b3e5ac0a14f7ed6a.html
     fact_number: 7
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
   - q: Where can I download Dianping (大众点评) on iPhone?
-    a: Look for Dianping (大众点评) in the App Store. The US storefront listed the download at no charge on 23 November 2026. Service charges and purchases inside the app are separate. Check availability in the storefront used by your Apple account.
+    a: >-
+      Look for Dianping (大众点评) in the App Store. The US storefront listed the
+      download at no charge on 23 November 2026. Service charges and purchases
+      inside the app are separate. Check availability in the storefront used by
+      your Apple account.
     sources:
-      - https://apps.apple.com/us/app/dianping-discover-good-places/id351091731
+      - 'https://apps.apple.com/us/app/dianping-discover-good-places/id351091731'
     fact_number: 8
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Where can I find the Android app for Dianping (大众点评)?
-    a: The linked Google Play listing is for Dianping. Check the listing and availability on your own device.
+    a: >-
+      The linked Google Play listing is for Dianping. Check the listing and
+      availability on your own device.
     sources:
-      - https://play.google.com/store/apps/details?id=com.dianping.v1
+      - 'https://play.google.com/store/apps/details?id=com.dianping.v1'
     fact_number: 9
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
   - q: How do I find vegetarian or halal restaurants on Dianping?
-    a: Use Dianping (大众点评) to look for places and try 素食 (vegetarian) or 清真 (halal) with the neighbourhood name. Confirm the actual dishes and preparation with staff. Shanghai describes halal-food identification separately; a user review alone does not establish suitability.
+    a: >-
+      Use Dianping (大众点评) to look for places and try 素食 (vegetarian) or 清真
+      (halal) with the neighbourhood name. Confirm the actual dishes and
+      preparation with staff. Shanghai describes halal-food identification
+      separately; a user review alone does not establish suitability.
     sources:
-      - https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
-      - https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
+      - >-
+        https://english.shanghai.gov.cn/cmsres/46/46fb01aff21a41d48bd4ae57be8bbda9/3e350b415280adf5ba42fe7ee7ca866e.pdf
+      - >-
+        https://english.shanghai.gov.cn/en-LocalRules/20260924/ea0bcdb1a46f4a78be38bab289cdb9ca.html
     fact_number: 3
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: app
 reader_question_numbers:
   Do I need to download the Dianping app?: 2

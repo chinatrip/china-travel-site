@@ -29,40 +29,75 @@ review:
 description: Apply for local mobile service and check device and carrier compatibility.
 faqs:
   - q: Where can I get a local SIM card?
-    a: Bring your passport or Foreign Permanent Resident ID Card to a service centre of a telecom operator such as China Mobile, China Telecom or China Unicom. Ask about data, voice minutes and the documents needed for the plan you want.
+    a: >-
+      Bring your passport or Foreign Permanent Resident ID Card to a service
+      centre of a telecom operator such as China Mobile, China Telecom or China
+      Unicom. Ask about data, voice minutes and the documents needed for the
+      plan you want.
     sources:
-      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+      - >-
+        https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - 'https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/'
     fact_number: 5
   - q: Will a particular eSIM work on my phone?
-    a: The Ministry of Commerce says some operators offer eSIM service. Before buying, give the operator your exact handset model, purchase region and travel dates and ask which plan it can activate. Verify roaming and access to any service you depend on with your provider.
+    a: >-
+      The Ministry of Commerce says some operators offer eSIM service. Before
+      buying, give the operator your exact handset model, purchase region and
+      travel dates and ask which plan it can activate. Verify roaming and access
+      to any service you depend on with your provider.
     sources:
-      - https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
-      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/
+      - >-
+        https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html
+      - 'https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/'
     fact_number: 6
   - q: How do I check the balance on a mainland Chinese SIM?
-    a: For China Mobile, text YE to 10086. For China Unicom, text 102 to 10010. For China Telecom, text 102 to 10001. If you prefer a voice call, the respective service numbers are 10086, 10010 and 10000.
+    a: >-
+      For China Mobile, text YE to 10086. For China Unicom, text 102 to 10010.
+      For China Telecom, text 102 to 10001. If you prefer a voice call, the
+      respective service numbers are 10086, 10010 and 10000.
     sources:
-      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
+      - >-
+        https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
     fact_number: 7
   - q: How can I top up a mainland SIM card?
-    a: Beijing’s guide lists the mobile operator’s service hall, official app and customer-service line. WeChat and Alipay also offer a mobile recharge option. Check the operator, phone number, amount and payment methods offered for that order. A linked overseas card may not be accepted for a particular top-up; use another operator-supported channel if payment fails.
+    a: >-
+      Beijing’s guide lists the mobile operator’s service hall, official app and
+      customer-service line. WeChat and Alipay also offer a mobile recharge
+      option. Check the operator, phone number, amount and payment methods
+      offered for that order. A linked overseas card may not be accepted for a
+      particular top-up; use another operator-supported channel if payment
+      fails.
     sources:
-      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
+      - >-
+        https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504017.html
     fact_number: 8
-    checked_at: 2026-11-23
+    checked_at: 2026-11-23T00:00:00.000Z
   - q: Can I order a SIM online or will I need to visit a shop?
-    a: The method depends on the carrier and city. Shanghai’s guide describes showing your passport at an operator’s store. Its Nihao Mobile example allows online ordering and asks for passport and entry documentation plus a video selfie to activate the SIM. Beijing separately lists online reservation with collection at Capital or Daxing airport. Check the instructions for the offer you choose.
+    a: >-
+      The method depends on the carrier and city. Shanghai’s guide describes
+      showing your passport at an operator’s store. Its Nihao Mobile example
+      allows online ordering and asks for passport and entry documentation plus
+      a video selfie to activate the SIM. Beijing separately lists online
+      reservation with collection at Capital or Daxing airport. Check the
+      instructions for the offer you choose.
     sources:
-      - https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Mobilephone/20260813/cb62ccf29651428f995a92255cd3291a.html
-      - https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/stepsim/202312/t20231219_3503994.html
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Mobilephone/20260813/cb62ccf29651428f995a92255cd3291a.html
+      - >-
+        https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/stepsim/202312/t20231219_3503994.html
     fact_number: 9
   - q: Do I need a VPN if I use a foreign eSIM in China?
-    a: It depends on the package and the connection. Airalo says its China, regional Asia and global plans with mainland China coverage route mobile data abroad and can reach Google and WhatsApp without a separate VPN. Its description applies while using that eSIM’s cellular data. Check your own provider and plan if you switch networks.
+    a: >-
+      It depends on the package and the connection. Airalo says its China,
+      regional Asia and global plans with mainland China coverage route mobile
+      data abroad and can reach Google and WhatsApp without a separate VPN. Its
+      description applies while using that eSIM’s cellular data. Check your own
+      provider and plan if you switch networks.
     sources:
-      - https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
+      - >-
+        https://www.airalo.com/help/using-managing-esims/ZSEEHBT5HW6F/stay-connected-in-china-your-guide-to-unfiltered-internet-access-is-a-vpn-required/ZDZBNIKI4TFP
     fact_number: 1
-    checked_at: 2026-11-20
+    checked_at: 2026-11-20T00:00:00.000Z
 category: guide
 reader_question_numbers:
   Which eSIMs work best for China?: 2

@@ -41,101 +41,194 @@ review:
   page_audit: 2026-11-20
   citation_check: 2026-11-20
   notes: Full review of the retained body and FAQs on 2026-11-18. Removed outbound/inbound customs conflation, false mall names, unsourced merchant directories/prices, payment timelines and categorical product exclusions. Corrected net refund, advance process, bag inspection order and local conditions. Practical checklists are advice, not guarantees. Dated sources are not live policy checks. Local review only; no publication or deployment. Additional questions and their linked sources were checked in the follow-up source review on 19 November 2026. The 20 November 2026 follow-up covered the restored travel tips on this page.
-description: Check China departure tax refund eligibility, the ¥200 threshold, net refund calculation and instant-refund conditions before shopping and departure.
+description: >-
+  Check China departure tax refund eligibility, the ¥200 threshold, net refund
+  calculation and instant-refund conditions before shopping and departure.
 faqs:
   - q: What is the minimum purchase for a China departure tax refund?
-    a: CNY 200 at the same participating refund shop on the same day. Goods and the traveller must also satisfy the other eligibility conditions.
+    a: >-
+      CNY 200 at the same participating refund shop on the same day. Goods and
+      the traveller must also satisfy the other eligibility conditions.
     sources:
-      - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5240071/content.html
-      - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+      - 'https://fgk.chinatax.gov.cn/zcfgk/c100012/c5240071/content.html'
+      - >-
+        https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
     fact_number: 5
   - q: How much is the China tax refund?
-    a: Under the cited Shanghai schedule, the net refund is 9% or 6% after the 2% fee, depending on the goods’ refund rate. A CNY 1,000 invoice gives CNY 90 or CNY 60, subject to Customs verification.
+    a: >-
+      Under the cited Shanghai schedule, the net refund is 9% or 6% after the 2%
+      fee, depending on the goods’ refund rate. A CNY 1,000 invoice gives CNY 90
+      or CNY 60, subject to Customs verification.
     sources:
-      - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
-      - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
-      - https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html
+      - >-
+        https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+      - 'https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html'
+      - >-
+        https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html
     fact_number: 3
   - q: Can I skip Customs if I received an instant refund?
-    a: An instant refund is an advance backed by credit-card authorization. Follow the Customs system’s instruction at departure. An exempt form needs no Customs inspection. Complete the agent’s review and meet the agreed deadline and port conditions.
+    a: >-
+      An instant refund is an advance backed by credit-card authorization.
+      Follow the Customs system’s instruction at departure. An exempt form needs
+      no Customs inspection. Complete the agent’s review and meet the agreed
+      deadline and port conditions.
     sources:
-      - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html
-      - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
-      - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
-      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+      - 'https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html'
+      - 'https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html'
+      - >-
+        https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+      - 'https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html'
     fact_number: 7
   - q: Do ordinary and instant refunds have the same deadline?
-    a: Ordinary refunds require departure within 90 days of purchase. The national instant-refund rules set a 28-day departure commitment. Check the port named in your agreement and whether its agents support cross-region handling.
+    a: >-
+      Ordinary refunds require departure within 90 days of purchase. The
+      national instant-refund rules set a 28-day departure commitment. Check the
+      port named in your agreement and whether its agents support cross-region
+      handling.
     sources:
-      - https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
-      - https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html
-      - https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html
-      - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
-      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+      - >-
+        https://shanghai.chinatax.gov.cn/tax/xwdt/ztzl/zcgll/ljts/zchb/201911/t449153.html
+      - 'https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239603/content.html'
+      - 'https://shanghai.chinatax.gov.cn/zcfw/rdwd/202608/t481206.html'
+      - >-
+        https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+      - 'https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html'
     fact_number: 8
   - q: Which Shanghai airport terminals have departure tax refund desks?
-    a: Shanghai’s published directory lists refund agencies at Hongqiao International Airport Terminal 1 and Pudong International Airport Terminals 1 and 2. Check the directory for the location in your departure terminal and allow time for Customs verification.
+    a: >-
+      Shanghai’s published directory lists refund agencies at Hongqiao
+      International Airport Terminal 1 and Pudong International Airport
+      Terminals 1 and 2. Check the directory for the location in your departure
+      terminal and allow time for Customs verification.
     sources:
-      - https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20240313/55aec996b80949bc818fb4486ea2f50f.html
+      - >-
+        https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20240313/55aec996b80949bc818fb4486ea2f50f.html
     fact_number: 9
   - q: When can I choose a cash departure tax refund?
-    a: If the refund itself is CNY 20,000 or less, you may choose cash in RMB or a bank transfer. A refund above CNY 20,000 must be paid by bank transfer. The threshold uses the refund amount, not the price of the goods.
+    a: >-
+      If the refund itself is CNY 20,000 or less, you may choose cash in RMB or
+      a bank transfer. A refund above CNY 20,000 must be paid by bank transfer.
+      The threshold uses the refund amount, not the price of the goods.
     sources:
-      - https://tianjin.chinatax.gov.cn/11200000000/0300/030004/03000418/20250428092052057.shtml
+      - >-
+        https://tianjin.chinatax.gov.cn/11200000000/0300/030004/03000418/20250428092052057.shtml
     fact_number: 10
   - q: What should I keep for a departure tax refund on purchases?
-    a: The scheme covers eligible overseas visitors who have stayed in mainland China for no more than 183 consecutive days before departure. Ask the participating shop for the refund application form and sales invoice. Keep the goods unused and available for Customs inspection, and take them out as accompanied or checked baggage within 90 days of purchase. Use a departure port with a refund agency.
+    a: >-
+      The scheme covers eligible overseas visitors who have stayed in mainland
+      China for no more than 183 consecutive days before departure. Ask the
+      participating shop for the refund application form and sales invoice. Keep
+      the goods unused and available for Customs inspection, and take them out
+      as accompanied or checked baggage within 90 days of purchase. Use a
+      departure port with a refund agency.
     sources:
-      - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240901/content.html
-      - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240903/content.html
-      - https://www.chinatax.gov.cn/eng/c101276/c102444/c5240906/content.html
+      - 'https://www.chinatax.gov.cn/eng/c101276/c102444/c5240901/content.html'
+      - 'https://www.chinatax.gov.cn/eng/c101276/c102444/c5240903/content.html'
+      - 'https://www.chinatax.gov.cn/eng/c101276/c102444/c5240906/content.html'
     fact_number: 11
   - q: Do I need paper forms or a physical inspection for a departure tax refund?
-    a: Ask the refund shop for the sales invoice and application form. Electronic versions are accepted, and you can request paper copies. From 1 July 2026, goods on forms with sales below CNY 10,000 are selected for physical inspection at random. At CNY 10,000 or above, Customs inspects each form’s goods. Keep your ID and purchases accessible until you have followed the port’s instructions. If the system exempts your form from verification, proceed to the refund agent.
+    a: >-
+      Ask the refund shop for the sales invoice and application form. Electronic
+      versions are accepted, and you can request paper copies. From 1 July 2026,
+      goods on forms with sales below CNY 10,000 are selected for physical
+      inspection at random. At CNY 10,000 or above, Customs inspects each form’s
+      goods. Keep your ID and purchases accessible until you have followed the
+      port’s instructions. If the system exempts your form from verification,
+      proceed to the refund agent.
     sources:
-      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
-      - https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
+      - 'https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html'
+      - >-
+        https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_c588cb1b63c34184849ebf6a79027cf4.html
     fact_number: 12
-  - q: Where do I take checked purchases for a departure tax refund at Guangzhou Baiyun?
-    a: Guangzhou Customs placed the verification points at the baggage check-in area and added signs in terminals T2 and T3 of Guangzhou Baiyun International Airport (广州白云国际机场). If your purchases need inspection, take them to the verification point before handing over the bag.
+  - q: >-
+      Where do I take checked purchases for a departure tax refund at Guangzhou
+      Baiyun?
+    a: >-
+      Guangzhou Customs placed the verification points at the baggage check-in
+      area and added signs in terminals T2 and T3 of Guangzhou Baiyun
+      International Airport (广州白云国际机场). If your purchases need inspection, take
+      them to the verification point before handing over the bag.
     sources:
-      - https://tradeinservices.mofcom.gov.cn/article/xwdt/dfdt/202608/200762.html
+      - >-
+        https://tradeinservices.mofcom.gov.cn/article/xwdt/dfdt/202608/200762.html
     fact_number: 13
   - q: Can I bargain at Silk Street in Beijing?
-    a: Beijing’s visitor guide describes bargaining at Silk Street (秀水街) and lists clothing, shoes, souvenirs and rugs among the goods sold there. It also notes that shopkeepers use English and other languages. Confirm the item and the final price with your seller.
+    a: >-
+      Beijing’s visitor guide describes bargaining at Silk Street (秀水街) and
+      lists clothing, shoes, souvenirs and rugs among the goods sold there. It
+      also notes that shopkeepers use English and other languages. Confirm the
+      item and the final price with your seller.
     sources:
-      - https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html
+      - >-
+        https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html
     fact_number: 14
-  - q: Which airport, land or ferry departure ports publish tax-refund services?
-    a: Beijing lists a refund counter in Terminal 3 of Capital International Airport and also reports handling at Daxing International Airport. Shenzhen lists Bao’an International Airport (深圳宝安国际机场), Shekou Cruise Home Port (蛇口邮轮母港) and designated land crossings. At Shenzhen Bay and Wenjindu, the cited notice places the refund point in the passenger inspection channel, not the vehicle lane.
+  - q: 'Which airport, land or ferry departure ports publish tax-refund services?'
+    a: >-
+      Beijing lists a refund counter in Terminal 3 of Capital International
+      Airport and also reports handling at Daxing International Airport.
+      Shenzhen lists Bao’an International Airport (深圳宝安国际机场), Shekou Cruise Home
+      Port (蛇口邮轮母港) and designated land crossings. At Shenzhen Bay and Wenjindu,
+      the cited notice places the refund point in the passenger inspection
+      channel, not the vehicle lane.
     sources:
-      - https://map.beijing.gov.cn/place?categoryId=ljtsfwd&placeId=6826b348f8f52a79c0ac67c7
-      - https://www.beijing.gov.cn/ywdt/gzdt/202504/t20250427_4075218.html
-      - https://taxfree.mofcom.gov.cn/taxfreeCnMp/zcwj/2025/7/5a4545e307d54ed4866627dea764a5d6542.html
+      - >-
+        https://map.beijing.gov.cn/place?categoryId=ljtsfwd&placeId=6826b348f8f52a79c0ac67c7
+      - 'https://www.beijing.gov.cn/ywdt/gzdt/202504/t20250427_4075218.html'
+      - >-
+        https://taxfree.mofcom.gov.cn/taxfreeCnMp/zcwj/2025/7/5a4545e307d54ed4866627dea764a5d6542.html
     fact_number: 15
-  - q: Can I complete a Chongqing instant refund when flying from Chengdu or Xi’an?
-    a: For eligible purchases at participating Chongqing instant-refund shops, Chongqing lists Chengdu Tianfu International Airport (成都天府国际机场) and Xi’an Xianyang International Airport (西安咸阳国际机场) among the departure ports where the advance can be settled. Confirm your port and participating agents when signing the agreement.
+  - q: >-
+      Can I complete a Chongqing instant refund when flying from Chengdu or
+      Xi’an?
+    a: >-
+      For eligible purchases at participating Chongqing instant-refund shops,
+      Chongqing lists Chengdu Tianfu International Airport (成都天府国际机场) and Xi’an
+      Xianyang International Airport (西安咸阳国际机场) among the departure ports where
+      the advance can be settled. Confirm your port and participating agents
+      when signing the agreement.
     sources:
-      - https://www.cq.gov.cn/ykbzt/yhyshj/zxdt/202601/t20260122_15343347.html
-      - https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html
+      - 'https://www.cq.gov.cn/ykbzt/yhyshj/zxdt/202601/t20260122_15343347.html'
+      - 'https://shanghai.chinatax.gov.cn/zcfw/zcfgk/jckss/202607/t480927.html'
     fact_number: 16
-  - q: Where can I browse electronics, antiques or local crafts?
-    a: For electronics in Shenzhen, look for Huaqiangbei (华强北), where the city lists specialist electronics markets. In Beijing, Panjiayuan Antique Market (潘家园旧货市场) is near Panjiayuan Station on metro line 10. Shanghai’s Yuyuan Bazaar (豫园商城) sells handicrafts and local snacks. A listing does not certify the authenticity or export eligibility of any particular item.
+  - q: 'Where can I browse electronics, antiques or local crafts?'
+    a: >-
+      For electronics in Shenzhen, look for Huaqiangbei (华强北), where the city
+      lists specialist electronics markets. In Beijing, Panjiayuan Antique
+      Market (潘家园旧货市场) is near Panjiayuan Station on metro line 10. Shanghai’s
+      Yuyuan Bazaar (豫园商城) sells handicrafts and local snacks. A listing does
+      not certify the authenticity or export eligibility of any particular item.
     sources:
-      - https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html
-      - https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line10/202206/t20220624_2750413.html
-      - https://english.shanghai.gov.cn/en-PlanANightOut/20231206/04f4626499ef46cab5a5862e577e3c68.html
+      - 'https://www.sz.gov.cn/en_szgov/news/latest/content/post_12950959.html'
+      - >-
+        https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line10/202206/t20220624_2750413.html
+      - >-
+        https://english.shanghai.gov.cn/en-PlanANightOut/20231206/04f4626499ef46cab5a5862e577e3c68.html
     fact_number: 17
-  - q: How can I tell whether a shop in Shanghai participates in departure tax refunds?
-    a: Check the national departure tax refund information platform or ask the shop before purchasing. Shanghai reported more than 1,700 registered shops at the end of November 2025 and identified a central instant-refund counter in the IAPM mall (环贸广场) on Huaihai Road. Those figures describe that period. Confirm the current shop and counter for your purchase.
+  - q: >-
+      How can I tell whether a shop in Shanghai participates in departure tax
+      refunds?
+    a: >-
+      Check the national departure tax refund information platform or ask the
+      shop before purchasing. Shanghai reported more than 1,700 registered shops
+      at the end of November 2025 and identified a central instant-refund
+      counter in the IAPM mall (环贸广场) on Huaihai Road. Those figures describe
+      that period. Confirm the current shop and counter for your purchase.
     sources:
-      - https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=20260109132651910
-      - https://fgk.chinatax.gov.cn/zcfgk/c100013/c5240079/content.html
+      - 'https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=20260109132651910'
+      - 'https://fgk.chinatax.gov.cn/zcfgk/c100013/c5240079/content.html'
     fact_number: 18
-  - q: Which Shanghai malls list a shared tax refund counter for participating shops?
-    a: Shanghai’s September 2026 directory lists IFC Mall (国金中心商场) at 8 Century Avenue, Plaza 66 (恒隆广场) on West Nanjing Road, and IAPM Mall (环贸广场) at 999 Middle Huaihai Road. These counters handle claims for participating stores in the relevant shopping centre or area. Ask your retailer whether your purchase qualifies.
+  - q: >-
+      Which Shanghai malls list a shared tax refund counter for participating
+      shops?
+    a: >-
+      Shanghai’s September 2026 directory lists IFC Mall (国金中心商场) at 8 Century
+      Avenue, Plaza 66 (恒隆广场) on West Nanjing Road, and IAPM Mall (环贸广场) at 999
+      Middle Huaihai Road. These counters handle claims for participating stores
+      in the relevant shopping centre or area. Ask your retailer whether your
+      purchase qualifies.
     sources:
-      - https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20261029/072dd12ff3b545dfb530a19fd8ecded5.html
+      - >-
+        https://english.shanghai.gov.cn/en-TaxRefundandDutyFree/20261029/072dd12ff3b545dfb530a19fd8ecded5.html
     fact_number: 19
 category: guide
 reader_question_numbers:

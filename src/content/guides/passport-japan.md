@@ -1,6 +1,5 @@
 ---
 title: "Japan Passport: Application Preparation"
-description: Check Japan passport application preparation using official sources. Confirm the route for your age and residence before planning travel to China.
 date: 2026-11-19
 last_verified: 2026-11-19
 verified_against:
@@ -16,21 +15,37 @@ review:
   page_audit: 2026-11-19
   citation_check: 2026-11-19
   notes: Retained statements checked within the scope of the linked publications.
+description: >-
+  Check Japan passport application preparation using official sources. Confirm
+  the route for your age and residence before planning travel to China.
 faqs:
   - q: What documents does a first paper application require?
-    a: "Paper applications require the form, a family-register transcript issued within six months, a compliant 45×35 mm photo taken within six months, and original identity evidence. A residence certificate is required only in specified circumstances. Scope: Japanese citizens applying domestically; first passport using paper application"
+    a: >-
+      Paper applications require the form, a family-register transcript issued
+      within six months, a compliant 45×35 mm photo taken within six months, and
+      original identity evidence. A residence certificate is required only in
+      specified circumstances. Scope: Japanese citizens applying domestically;
+      first passport using paper application
     sources:
-      - https://www.mofa.go.jp/mofaj/toko/passport/pass_2.html
+      - 'https://www.mofa.go.jp/mofaj/toko/passport/pass_2.html'
     fact_number: 1
   - q: Where can I apply and collect my passport?
-    a: "Applications are handled by prefectural passport offices in Japan and diplomatic missions abroad. Online first applications and renewals are also available, subject to channel eligibility. Collection requires the applicant to attend. Scope: Japanese citizens applying domestically; first passport using paper application"
+    a: >-
+      Applications are handled by prefectural passport offices in Japan and
+      diplomatic missions abroad. Online first applications and renewals are
+      also available, subject to channel eligibility. Collection requires the
+      applicant to attend. Scope: Japanese citizens applying domestically; first
+      passport using paper application
     sources:
-      - https://www.mofa.go.jp/mofaj/toko/passport/pass_2.html
+      - 'https://www.mofa.go.jp/mofaj/toko/passport/pass_2.html'
     fact_number: 2
   - q: What should I prepare for the trip to China?
-    a: "For a stay of less than three months, Japan’s foreign ministry recommends registering with its Tabi-Regi travel service. Scope: Advice for travellers from Japan."
+    a: >-
+      For a stay of less than three months, Japan’s foreign ministry recommends
+      registering with its Tabi-Regi travel service. Scope: Advice for
+      travellers from Japan.
     sources:
-      - https://www.anzen.mofa.go.jp/m/mbconsideration_009.html
+      - 'https://www.anzen.mofa.go.jp/m/mbconsideration_009.html'
     fact_number: 3
 category: guide
 ---
