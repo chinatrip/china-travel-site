@@ -89,6 +89,7 @@ const guideTopics = GUIDE_TOPICS.map(({ guideIds, ...topic }) => ({
 })).filter((topic) => topic.guides.length > 0);
 
 const prefix = zh ? '/zh' : '';
+const telegramUrl = 'https://t.me/china_travel_guide_bot';
 const description = zh
   ? '为来华境外旅客提供实用旅行指南，涵盖签证、移动支付、应用、交通、餐饮和安全。根据官方来源核验，2026 年更新。'
   : 'Practical travel guides for foreigners visiting China — visa, mobile payment, apps, transportation, food, and safety. Verified from official sources, updated 2026.';
@@ -111,6 +112,30 @@ const organizationSchema = buildOrganizationSchema(new URL('/og-default.png', As
       <p class="text-lg sm:text-xl text-blue-200 max-w-2xl mb-8">
         <TranslatedText zh="按附有来源的指南，规划入境、支付、交通和住宿。">Plan your entry, payments, transport and accommodation with guides linked to their sources.</TranslatedText>
       </p>
+
+      {Astro.url.pathname === '/' && (
+        <a
+          href={telegramUrl}
+          class="group relative mb-5 inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-white/40 bg-white/10 px-3 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/20 focus-visible:outline-white"
+        >
+          <img src="/telegram-logo.svg" width="16" height="16" alt="" class="size-4 shrink-0" />
+          Ask on Telegram <span aria-hidden="true">↗</span>
+          <span
+            aria-hidden="true"
+            class="invisible absolute top-full left-0 z-20 pt-2 group-hover:visible group-focus-visible:visible sm:top-0 sm:left-full sm:pt-0 sm:pl-2"
+          >
+            <span class="block rounded-lg bg-white p-1 shadow-lg">
+              <img
+                src="/chinaguide-telegram-qr.png"
+                width="336"
+                height="336"
+                alt=""
+                class="size-28 max-w-none"
+              />
+            </span>
+          </span>
+        </a>
+      )}
 
       <div class="flex flex-wrap gap-6 text-sm text-blue-200">
         <div class="flex items-center gap-2">
