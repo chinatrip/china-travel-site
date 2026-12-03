@@ -11,14 +11,54 @@ const apps = await localizedEntries('apps', zh);
 const totalGuides = guides.length + apps.length;
 
 // "Start here" — the three things foreign visitors ask about most, pulled to the
-// top of the page so they aren't lost in the full guide grid. Payment leads
+// top of the page so they aren't lost in the guide collection. Payment leads
 // (the most universal pain point); each id must be an audited guide or it's
-// silently skipped. These are excluded from the grid below to avoid duplication.
+// silently skipped. These are excluded from the topic groups below.
 const FEATURED_IDS = ['mobile-payment', 'visa-types', 'payment-failures'];
+const guidesById = new Map(guides.map((guide) => [guide.id, guide]));
 const featuredGuides = FEATURED_IDS
-  .map((id) => guides.find((g) => g.id === id))
-  .filter(Boolean);
-const restGuides = guides.filter((g) => !FEATURED_IDS.includes(g.id));
+  .map((id) => guidesById.get(id))
+  .filter((guide) => guide !== undefined);
+
+const GUIDE_TOPICS = [
+  {
+    id: 'entry',
+    en: 'Visas & entry',
+    zh: '签证与入境',
+    guideIds: ['china-arrival-card', 'china-transit-area-check'],
+  },
+  {
+    id: 'itineraries',
+    en: 'Cities & itineraries',
+    zh: '城市与路线',
+    guideIds: ['city-guides', 'september-2025-four-city-travel-account', 'attraction-ticketing'],
+  },
+  {
+    id: 'transport-accommodation',
+    en: 'Transport & accommodation',
+    zh: '交通与住宿',
+    guideIds: ['transportation', 'accommodation', 'china-accommodation-registration-online'],
+  },
+  {
+    id: 'payments-internet',
+    en: 'Payments & internet',
+    zh: '支付与上网',
+    guideIds: ['sim-card', 'foreign-exchange', 'internet-connectivity'],
+  },
+  {
+    id: 'daily-life',
+    en: 'Daily life & emergencies',
+    zh: '在华生活与应急',
+    guideIds: ['food-dining', 'emergency-safety', 'shopping-tax-refund'],
+  },
+];
+const guideTopics = GUIDE_TOPICS.map(({ guideIds, ...topic }) => ({
+  ...topic,
+  guides: guideIds
+    .filter((id) => !FEATURED_IDS.includes(id))
+    .map((id) => guidesById.get(id))
+    .filter((guide) => guide !== undefined),
+})).filter((topic) => topic.guides.length > 0);
 
 const prefix = zh ? '/zh' : '';
 const description = zh
@@ -82,19 +122,27 @@ const organizationSchema = buildOrganizationSchema(new URL('/og-default.png', As
   )}
 
   <!-- Guides Section -->
-  <section class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-    <div class="flex items-center justify-between mb-6">
-      <h2 class="text-2xl font-bold text-secondary"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></h2>
-      <a href={prefix + "/guides/"} class="text-sm text-primary font-medium hover:underline"><TranslatedText zh="查看全部 →">View all &rarr;</TranslatedText></a>
+  <section aria-labelledby="travel-guides-heading" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+    <div class="flex items-center justify-between gap-4 mb-6">
+      <h2 id="travel-guides-heading" class="text-2xl font-bold text-secondary"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></h2>
+      <a href={prefix + "/guides/"} class="text-sm text-primary font-medium hover:underline"><TranslatedText zh="查看全部指南 →">View all guides &rarr;</TranslatedText></a>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-      {restGuides.map((guide) => (
-        <GuideCard
-          title={guide.data.title}
-          href={guide.href}
-          description={guide.data.description}
-          lastVerified={guide.data.last_verified}
-        />
+    <div class="space-y-8">
+      {guideTopics.map((topic) => (
+        <section aria-labelledby={`guide-topic-${topic.id}`}>
+          <h3 id={`guide-topic-${topic.id}`} class="text-lg font-semibold text-secondary mb-3">{zh ? topic.zh : topic.en}</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {topic.guides.map((guide) => (
+              <GuideCard
+                title={guide.data.title}
+                href={guide.href}
+                description={guide.data.description}
+                lastVerified={guide.data.last_verified}
+                headingLevel={4}
+              />
+            ))}
+          </div>
+        </section>
       ))}
     </div>
   </section>
