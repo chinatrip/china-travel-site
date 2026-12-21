@@ -3,9 +3,10 @@ name: CI & Preview
 # Runs on every PR to main (code PRs AND the auto content-sync PR).
 # 1. npm test = node:test + astro build + internal-link trailing-slash guard
 # 2. Deploy a Cloudflare Workers PREVIEW version (does not touch production)
-# 3. Surface the preview URL in BOTH the run Summary page and a PR comment
+# 3. Verify the actual HTML build, affected routes, Agent data and browser interactions.
+# 4. Refresh one PR comment and the Actions summary. AI advice is informational.
 #
-# The Cloudflare steps are guarded by `env.CF_TOKEN != ''`, so before the
+# The Cloudflare steps are guarded by `env.HAS_CF_TOKEN == 'true'`, so before the
 # CLOUDFLARE_API_TOKEN secret is configured the workflow still passes (test only).
 #
 # A separate `seo-review` job runs in PARALLEL and reviews the SEO/GEO quality of
@@ -40,12 +41,25 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     env:
-      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+      CI_BUILD_ID: ${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+      QA_ORIGIN: https://pr-${{ github.event.number }}-china-travel-site.yiyang-pku.workers.dev
+      QA_BASE: ${{ github.event.pull_request.base.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
           # See deploy.yml — the sitemap build reads git history for <lastmod>.
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Mark this PR revision pending
+        id: pending
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { pending } = await import(process.env.GITHUB_WORKSPACE + '/scripts/acceptance/report.mjs');
+            return pending({ github, context, core });
 
       - uses: actions/setup-node@v4
         with:
@@ -60,7 +74,7 @@ jobs:
 
       - name: Deploy preview (Cloudflare Workers version)
         id: preview
-        if: env.CF_TOKEN != ''
+        if: env.HAS_CF_TOKEN == 'true' && steps.pending.outputs.result == 'true'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -68,100 +82,24 @@ jobs:
           # Stable per-PR preview URL: pr-<number>-china-travel-site.<subdomain>.workers.dev
           command: versions upload --preview-alias pr-${{ github.event.number }}
 
-      # Render the CI result + preview links on the run's Summary page.
-      # Runs on `always()` so the failure paths below are reachable (with
-      # `success()` the whole step is skipped on failure → dead code). We must
-      # therefore report the REAL test/preview outcomes, not a hardcoded "passed".
-      # `versions upload` does NOT populate wrangler-action's `deployment-url`,
-      # so the preview line keys off the step OUTCOME + the deterministic alias.
-      - name: CI report (run summary)
-        if: always()
-        env:
-          TESTS_OUTCOME: ${{ steps.tests.outcome }}
-          PREVIEW_OUTCOME: ${{ steps.preview.outcome }}
-          PREVIEW_URL: ${{ steps.preview.outputs.deployment-url }}
-          PR_NUMBER: ${{ github.event.number }}
-        run: |
-          {
-            if [ "$TESTS_OUTCOME" = "success" ]; then
-              echo "## ✅ CI Report"
-              echo ""
-              echo "**Tests + build + internal-link guard:** passed"
-            else
-              echo "## ❌ CI Report"
-              echo ""
-              echo "**Tests + build + internal-link guard:** ${TESTS_OUTCOME:-failed} — see logs"
-            fi
-            echo ""
-            # Preview ("Deploy preview" implicitly ANDs success(), so it is
-            # skipped when tests fail even though CF_TOKEN is set).
-            if [ "$PREVIEW_OUTCOME" = "success" ]; then
-              echo "### 🔍 Preview deployment"
-              echo ""
-              echo "| | |"
-              echo "|---|---|"
-              echo "| Stable alias | <https://pr-${PR_NUMBER}-china-travel-site.yiyang-pku.workers.dev> |"
-              if [ -n "$PREVIEW_URL" ]; then
-                echo "| Version URL | <$PREVIEW_URL> |"
-              fi
-            elif [ "$PREVIEW_OUTCOME" = "failure" ]; then
-              echo "> ⚠️ Preview deploy failed — see logs."
-            elif [ -z "$CF_TOKEN" ]; then
-              echo "> 🔍 Preview skipped — \`CLOUDFLARE_API_TOKEN\` not configured."
-            else
-              echo "> 🔍 Preview skipped — tests failed (preview only runs on green tests)."
-            fi
-          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify preview build, affected pages and Telegram in Chrome
+        id: verify
+        if: steps.preview.outcome == 'success'
+        timeout-minutes: 6
+        run: node scripts/acceptance/check.mjs
 
-      # Runs on `always()` so the single marker comment ALWAYS reflects the
-      # CURRENT commit. With `if: outcome == success` a later failing push would
-      # leave a stale "✅ ready" comment (same marker) pointing at an old version.
-      # Fork PRs receive a read-only GITHUB_TOKEN. Their test/build results stay
-      # in checks and the job summary; do not fail green tests trying to comment.
-      - name: Comment preview URL on PR
-        if: always() && github.event.pull_request.head.repo.full_name == github.repository
+      - name: Report preview acceptance on this run and its PR
+        if: always()
         uses: actions/github-script@v7
         env:
           TESTS_OUTCOME: ${{ steps.tests.outcome }}
-          PREVIEW_OUTCOME: ${{ steps.preview.outcome }}
-          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          # `versions upload` doesn't fill deployment-url; use the deterministic stable alias.
-          STABLE_URL: https://pr-${{ github.event.number }}-china-travel-site.yiyang-pku.workers.dev
+          DEPLOY_OUTCOME: ${{ steps.preview.outcome }}
+          VERIFY_OUTCOME: ${{ steps.verify.outcome }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         with:
           script: |
-            const marker = '<!-- ci-preview-bot -->';
-            const url = process.env.STABLE_URL;
-            const tests = process.env.TESTS_OUTCOME;
-            const preview = process.env.PREVIEW_OUTCOME;
-            const hasToken = (process.env.CF_TOKEN || '') !== '';
-            const stamp = `_(更新于 ${new Date().toISOString()})_`;
-            // Build the body from the CURRENT commit's status (single source of truth).
-            let body;
-            if (tests !== 'success') {
-              body = `${marker}\n❌ **CI 失败** — 本次提交测试/构建未通过,预览不可用。见 Actions logs。\n\n${stamp}`;
-            } else if (preview === 'success') {
-              body = `${marker}\n✅ **CI 通过,预览就绪**:${url}\n\n审核人见本 PR 的 Reviewers 栏。${stamp}`;
-            } else if (preview === 'failure') {
-              body = `${marker}\n⚠️ **CI 通过,但预览部署失败** — 见 Actions logs。\n\n${stamp}`;
-            } else if (!hasToken) {
-              body = `${marker}\n✅ **CI 通过**;预览 URL 未配置(\`CLOUDFLARE_API_TOKEN\` 未设)。\n\n${stamp}`;
-            } else {
-              // tests green + token set but preview neither success/failure (unexpected).
-              body = `${marker}\n✅ **CI 通过**;预览状态未知(${preview || 'n/a'})— 见 Actions logs。\n\n${stamp}`;
-            }
-            const { data: comments } = await github.rest.issues.listComments({
-              owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number,
-            });
-            const existing = comments.find((c) => c.body && c.body.includes(marker));
-            if (existing) {
-              await github.rest.issues.updateComment({
-                owner: context.repo.owner, repo: context.repo.repo, comment_id: existing.id, body,
-              });
-            } else {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number, body,
-              });
-            }
+            const { report } = await import(process.env.GITHUB_WORKSPACE + '/scripts/acceptance/report.mjs');
+            await report({ github, context, core });
 
   # Independent advisory check (parallel to `test`): AI review of SEO/GEO quality of
   # changed content. Preview lives in `test` and is NEVER affected by this job.

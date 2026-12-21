@@ -26,7 +26,9 @@
   },
   "devDependencies": {
     "@astrojs/markdown-remark": "^7.1.2",
+    "jsqr": "1.4.0",
     "parse5": "^7.3.0",
+    "playwright-core": "1.58.2",
     "wrangler": "^4.98.0",
     "zod": "^4.4.3"
   }
