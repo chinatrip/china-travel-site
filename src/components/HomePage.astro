@@ -19,11 +19,14 @@ const appsById = new Map(apps.map(app => [app.id, app]));
 const featured = [
   { id: 'mobile-payment', title: zh ? '设置手机支付' : 'Set up payments',
     note: zh ? '把银行卡绑定到支付宝或微信支付。' : 'Link a card to Alipay or WeChat Pay.' },
-  { id: 'visa-types', title: zh ? '查询签证要求' : 'Check visa rules',
+  { id: 'visa-checker', title: zh ? '查询免签资格' : 'Visa checker',
     note: zh ? '按护照和行程核对适用的入境规定。' : 'Find the entry rules for your passport.' },
   { id: 'payment-failures', title: zh ? '付款失败？' : 'Card declined?',
     note: zh ? '排查手机支付失败的原因，找到解决办法。' : 'Troubleshoot a failed mobile payment.' },
 ].flatMap((item, art) => {
+  if (item.id === 'visa-checker') {
+    return [{ ...item, art, guide: { href: prefix + '/tools/visa-checker/', data: { title: item.title } } }];
+  }
   const guide = guidesById.get(item.id);
   return guide ? [{ ...item, art, guide }] : [];
 });
@@ -43,8 +46,13 @@ const essentials = [
 const MAX_GUIDES_PER_TOPIC = 10;
 const topics = [
   { id: 'entry', title: zh ? '签证与入境' : 'Visas & entry', links: [
+    ['visa-types', 'Visas & visa-free entry', '签证与免签入境'],
     ['china-arrival-card', 'Arrival cards & exemptions', '入境卡与免填情形'],
     ['china-transit-area-check', '240-hour transit areas', '240 小时过境停留范围'],
+    ['shanghai-pudong-transit', 'Shanghai Pudong transit', '上海浦东过境'],
+    ['beijing-airports-transit', 'Beijing airport transit', '北京两机场过境'],
+    ['guangzhou-baiyun-transit', 'Guangzhou transit', '广州白云过境'],
+    ['chengdu-tianfu-transit', 'Chengdu transit', '成都天府过境'],
     ['tibet-permits', 'Tibet travel permits', '西藏旅行许可'],
   ] },
   { id: 'itineraries', title: zh ? '城市与路线' : 'Cities & itineraries', links: [
@@ -64,6 +72,8 @@ const topics = [
     ['foreign-exchange', 'Cash, ATMs & exchange', '现金、取款与换汇'],
     ['internet-connectivity', 'Mobile data & Wi-Fi', '移动数据与无线网络'],
     ['chinese-phone-number', 'Chinese phone numbers', '办理中国手机号'],
+    ['whatsapp-in-china', 'WhatsApp in China', '在中国使用 WhatsApp'],
+    ['apple-pay-in-china', 'Apple Pay, Visa & Mastercard', 'Apple Pay、Visa 与 Mastercard'],
     ['vpn-or-esim', 'VPN or eSIM?', '选择 VPN 还是 eSIM？'],
   ] },
   { id: 'daily-life', title: zh ? '在华生活与应急' : 'Daily life & emergencies', links: [

@@ -39,6 +39,11 @@ export const SITE_PAGES = [
       'Index of must-have Chinese apps for travelers (WeChat, Alipay, DiDi, …) with setup walkthroughs.',
   },
   {
+    title: 'China Visa & 240-Hour Transit Eligibility Checker',
+    url: `${SITE}/tools/visa-checker/`,
+    description: 'Screen an ordinary passport, stay and itinerary for visa-free tourism or transit in mainland China.',
+  },
+  {
     title: 'China Readiness Checklist',
     url: `${SITE}/checklist/`,
     description:
@@ -194,6 +199,7 @@ ${HEADER_BLOCKQUOTE}
 
 License: ${LICENSE_URL}
 Index version: ${SITE}/llms.txt
+Visa checker: ${SITE}/tools/visa-checker/
 Each content page below begins with "# <page title>" and its canonical "URL:" line.
 
 ${pages.map((p) => `${PAGE_SEPARATOR}\n\n${p}`).join('\n\n')}

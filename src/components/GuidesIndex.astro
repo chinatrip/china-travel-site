@@ -1,6 +1,7 @@
 ---
 import TranslatedText from './TranslatedText.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { airports, services } from '../lib/travel-topics.mjs';
 import GuideCard from './GuideCard.astro';
 import { localizedEntries } from '../lib/localized-entries';
 import { buildCollectionPage, buildBreadcrumbList } from '../lib/item-list.mjs';
@@ -13,12 +14,22 @@ const description = zh
 
 const guides = await localizedEntries('guides', zh);
 
+const sections = [
+  { id: 'passports', title: zh ? '按护照查入境指南' : 'Passport guides', match: (id: string) => id.startsWith('passport-') },
+  { id: 'airports', title: zh ? '机场过境与抵达' : 'Airport transit and arrivals', match: (id: string) => id in airports },
+  { id: 'services', title: zh ? '海外应用与支付' : 'Using overseas apps and cards', match: (id: string) => id in services },
+];
+const groups = [...sections, {
+  id: 'travel', title: zh ? '旅行与生活' : 'Travel and daily life',
+  match: (id: string) => !sections.some(section => section.match(id)),
+}].map(section => ({ ...section, entries: guides.filter(guide => section.match(guide.id)) }));
+
 const collectionSchema = buildCollectionPage({
   name: zh ? '中国旅行指南' : 'China Travel Guides',
   description,
   ...(zh && { lang: 'zh-CN' }),
   route: prefix + '/guides/',
-  items: guides.map((guide) => ({ name: guide.data.title, route: guide.href })),
+  items: groups.flatMap(group => group.entries).map((guide) => ({ name: guide.data.title, route: guide.href })),
 });
 
 const breadcrumbSchema = buildBreadcrumbList([
@@ -38,6 +49,10 @@ const breadcrumbSchema = buildBreadcrumbList([
     <header class="mb-8">
       <h1 class="text-3xl font-bold text-secondary mb-2"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></h1>
       <p class="text-muted text-lg"><TranslatedText zh="来中国旅行前和旅途中需要了解的实用信息。">Everything you need to know before and during your trip to China.</TranslatedText></p>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 mt-5 font-semibold text-primary">
+        <a href={prefix + '/tools/visa-checker/'}>{zh ? '免签资格查询' : 'Visa checker'}</a>
+        {groups.map(group => <a href={'#' + group.id}>{group.title}</a>)}
+      </div>
     </header>
 
     <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
@@ -48,8 +63,11 @@ const breadcrumbSchema = buildBreadcrumbList([
       <p><TranslatedText zh="使用">Use the</TranslatedText> <a href={prefix + "/checklist/"}><TranslatedText zh="行前清单">pre-departure checklist</TranslatedText></a> <TranslatedText zh="规划行程。先通过">to plan your trip. Check your route in the</TranslatedText> <a href={prefix + "/guides/visa-types/"}><TranslatedText zh="签证与入境指南">visa and entry guide</TranslatedText></a><TranslatedText zh="核对路线，再了解">, review</TranslatedText> <a href={prefix + "/guides/mobile-payment/"}><TranslatedText zh="移动支付方式">mobile payment options</TranslatedText></a><TranslatedText zh="，并查看">, and check</TranslatedText> <a href={prefix + "/guides/residence-registration/"}><TranslatedText zh="住宿登记要求">accommodation registration</TranslatedText></a><TranslatedText zh="。抵达前先保存">. Before arrival, save a</TranslatedText> <a href={prefix + "/guides/transportation/"}><TranslatedText zh="交通方案">transport option</TranslatedText></a> <TranslatedText zh="，并选好">and choose</TranslatedText> <a href={prefix + "/guides/app-footprint/"}><TranslatedText zh="旅途中要用的应用">apps for your trip</TranslatedText></a><TranslatedText zh="。在华期间，也可查阅指南了解">. During your stay, use the guides to</TranslatedText> <a href={prefix + "/guides/food-dining/"}><TranslatedText zh="如何找餐馆">finding meals</TranslatedText></a><TranslatedText zh="、">,</TranslatedText> <a href={prefix + "/guides/language-barrier/"}><TranslatedText zh="如何沟通">communication</TranslatedText></a> <TranslatedText zh="和">and</TranslatedText> <a href={prefix + "/guides/health-medical/"}><TranslatedText zh="如何就医">medical care</TranslatedText></a><TranslatedText zh="。">.</TranslatedText></p>
     </section>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-      {guides.map((guide) => (
+    {groups.map(group => (
+    <section id={group.id} class="mt-10">
+      <h2 class="text-2xl font-bold text-secondary mb-4">{group.title}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {group.entries.map((guide) => (
         <GuideCard
           title={guide.data.title}
           href={guide.href}
@@ -57,6 +75,8 @@ const breadcrumbSchema = buildBreadcrumbList([
           lastVerified={guide.data.last_verified}
         />
       ))}
-    </div>
+      </div>
+    </section>
+    ))}
   </div>
 </BaseLayout>

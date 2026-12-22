@@ -61,6 +61,13 @@ function compareTranslation(route, article) {
       : n.tagName === 'main');
     assert.ok(root, path);
     const entries = descendants(root);
+    // Country names use each locale's own collation. Compare by ISO code.
+    if (path.endsWith('/tools/visa-checker/')) {
+      const options = entries.filter(n => n.tagName === 'option' && attr(n, 'value')?.length === 2 && /^[A-Z]{2}$/.test(attr(n, 'value')));
+      const sorted = [...options].sort((a,b) => attr(a, 'value').localeCompare(attr(b, 'value')));
+      const indexes = options.map(option => entries.indexOf(option));
+      indexes.forEach((index, i) => { entries[index] = sorted[i]; });
+    }
     const blocks = entries.filter(n => article
       ? articleBlocks.has(n.tagName)
       : !['script', 'style'].includes(n.tagName));
@@ -113,7 +120,7 @@ const expected = new Set(sources.map((p) => p.url.replace(site, site + '/zh')));
 for (const page of chinese) assert.ok(expected.delete(page.url), 'Orphan or duplicate translation: ' + page.url);
 if (process.argv.includes('--full-coverage')) assert.deepEqual([...expected], [], 'Published pages awaiting translation');
 const searchPath = '/zh/search/';
-const routes = ['/', '/guides/', '/apps/', '/search/', '/checklist/', '/about/', '/editorial-policy/', '/updates/'].map(p => '/zh' + p);
+const routes = ['/', '/guides/', '/apps/', '/search/', '/checklist/', '/tools/visa-checker/', '/about/', '/editorial-policy/', '/updates/'].map(p => '/zh' + p);
 routes.push(...chinese.map(p => new URL(p.url).pathname));
 const sitemapIndex = read('sitemap-index.xml');
 const sitemap = [...sitemapIndex.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => read(new URL(m[1]).pathname)).join('');
