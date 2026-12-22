@@ -60,18 +60,7 @@ function compareTranslation(route, article) {
       ? attr(n, 'class')?.split(/\s+/).includes('prose')
       : n.tagName === 'main');
     assert.ok(root, path);
-    let entries = descendants(root);
-    if (path === '/') {
-      // The Telegram card is the English homepage's own contact entry point.
-      // Check it directly, then compare the content shared by both homepages.
-      const cards = entries.filter(n => n.tagName === 'a' && attr(n, 'href') === 'https://t.me/china_travel_guide_bot');
-      assert.equal(cards.length, 1, 'English homepage Telegram link');
-      const cardEntries = descendants(cards[0]);
-      assert.ok(cardEntries.some(n => n.tagName === 'img' && attr(n, 'src') === '/chinaguide-telegram-qr.png'),
-        'Telegram card should contain its clickable QR image');
-      const englishOnly = new Set([cards[0], ...cardEntries]);
-      entries = entries.filter(n => !englishOnly.has(n));
-    }
+    const entries = descendants(root);
     const blocks = entries.filter(n => article
       ? articleBlocks.has(n.tagName)
       : !['script', 'style'].includes(n.tagName));
@@ -88,6 +77,33 @@ function compareTranslation(route, article) {
   chinese.copy.forEach((node, i) => {
     checkTerminology(text(english.copy[i]), text(node), route + " " + node.tagName + "[" + i + "]");
   });
+}
+
+// The bot moved into the navigation. Assert on the actual page rather than
+// dropping a subtree from the shared English / Chinese content comparison.
+const bot = 'https://t.me/china_travel_guide_bot';
+for (const path of ['/', '/zh/', '/es/']) {
+  const cards = elements(path).filter(n => n.tagName === 'a' && attr(n, 'href') === bot);
+  assert.equal(cards.length, path === '/' ? 1 : 0, path + ' Telegram link count');
+  if (cards.length) {
+    const images = descendants(cards[0]).filter(n => n.tagName === 'img').map(n => attr(n, 'src'));
+    assert.ok(images.includes('/chinaguide-telegram-qr.png'), 'Clickable Telegram QR image');
+    assert.ok(images.includes('/telegram-logo.svg'), 'Telegram logo');
+  }
+}
+for (const path of ['/', '/zh/']) {
+  const home = elements(path);
+  const form = home.find(n => n.tagName === 'form' && attr(n, 'role') === 'search');
+  assert.ok(form, path + ' search form');
+  assert.equal(attr(form, 'action'), path + 'search/');
+  assert.ok(descendants(form).some(n => attr(n, 'name') === 'q' && attr(n, 'type') === 'search'));
+  const topics = home.filter(n => n.tagName === 'section' && attr(n, 'aria-labelledby')?.startsWith('guide-topic-'));
+  assert.equal(topics.length, 5, path + ' topic sections');
+  for (const topic of topics) {
+    const links = descendants(topic).filter(n => n.tagName === 'a');
+    assert.ok(links.length > 0 && links.length <= 10, 'Each guide topic must have 1–10 direct links');
+    assert.ok(links.every(n => attr(n, 'href').startsWith(path + 'guides/')), path + ' localized guides');
+  }
 }
 
 const indexed = json('api/v1/pages.json').pages;

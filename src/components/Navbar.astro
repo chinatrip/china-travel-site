@@ -2,7 +2,9 @@
 // Normalise to a single trailing slash so exact comparisons against link
 // hrefs (which are directory-format, e.g. "/guides/") are stable regardless of
 // how Astro hands us the pathname.
-import { localeOf, localeSwitchTargets } from '../lib/i18n.mjs';
+import Brand from './Brand.astro';
+import SiteIcon from './SiteIcon.astro';
+import { localeSwitchTargets } from '../lib/i18n.mjs';
 
 const withSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
 const currentPath = withSlash(Astro.url.pathname);
@@ -14,11 +16,17 @@ const currentPath = withSlash(Astro.url.pathname);
 // readers don't misreport a section link as the current page.
 const zh = Astro.url.pathname.startsWith('/zh/');
 const prefix = zh ? '/zh' : '';
+const home = currentPath === prefix + '/';
+const englishHome = currentPath === '/';
 const links = [
-  { href: '/guides/', label: zh ? '旅行指南' : 'Guides', match: '/guides' },
-  { href: '/apps/', label: zh ? '实用应用' : 'Apps', match: '/apps' },
-  { href: '/checklist/', label: zh ? '行前清单' : 'Checklist', match: '/checklist' },
-].map((link) => ({ ...link, href: prefix + link.href, match: prefix + link.match }));
+  { href: '/guides/', label: zh ? '旅行指南' : 'Travel guides', match: '/guides' },
+  { href: '/apps/', label: zh ? '必备应用' : 'Essential apps', match: '/apps' },
+  { href: '/checklist/', label: zh ? '行前清单' : 'Trip checklist', match: '/checklist' },
+].map(link => ({
+  ...link,
+  href: home && link.match !== '/checklist' ? '#' + link.match.slice(1) : prefix + link.href,
+  match: prefix + link.match,
+}));
 
 // Visual highlight: this link is the current page OR an ancestor section of it.
 const isActive = (match: string) => currentPath.startsWith(match);
@@ -44,35 +52,33 @@ const currentLangLabel = (langTargets.find((l) => l.current) ?? langTargets[0]).
 const showLangSwitch = langTargets.length > 1;
 ---
 
-<nav class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm" aria-label={zh ? '主导航' : "Main navigation"} data-site-nav>
-  <div class="max-w-5xl mx-auto px-4 sm:px-6">
-    <div class="flex items-center justify-between h-16">
-      {/* Left group: brand + language switcher (docs-site convention). */}
-      <div class="flex items-center gap-3 sm:gap-5">
-        <a href={zh ? '/zh/' : '/'} class="flex items-center gap-2 text-secondary font-bold text-lg tracking-tight" aria-label={zh ? 'ChinaGuide.ai 首页' : "ChinaGuide.ai home"}>
-          <span class="text-primary text-xl" aria-hidden="true">&#x2766;</span>
-          ChinaGuide.ai
-        </a>
-
-        {/* Language switcher — desktop dropdown beside the brand. <details> gives a
-            zero-JS accessible disclosure; the inline script only adds outside-click /
-            Esc close. Mobile shows the same choices in the hamburger panel below. */}
+<nav class="site-nav sticky top-0 z-50" aria-label={zh ? '主导航' : 'Main navigation'} data-site-nav>
+  <div class="site-wrap">
+    <div class="topbar">
+      <Brand />
+      <div class="nav-main hidden sm:flex">
+        {links.map(link => (
+          <a href={link.href} aria-current={ariaCurrent(link.href)}
+            class:list={['navlink', isActive(link.match) && 'text-primary']}>{link.label}</a>
+        ))}
+      </div>
+      <div class="tools">
         {showLangSwitch && (
-          <details class="relative hidden sm:block" data-lang-switch>
-            <summary class="flex items-center gap-1 cursor-pointer list-none select-none text-sm font-medium text-gray-600 hover:text-primary [&::-webkit-details-marker]:hidden" aria-label={zh ? '语言' : "Language"}>
-              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <details class="relative hidden sm:block lang" data-lang-switch>
+            <summary class="flex items-center gap-2 cursor-pointer list-none select-none text-sm font-medium hover:text-primary [&::-webkit-details-marker]:hidden" aria-label={zh ? '语言' : "Language"}>
+              <svg class="w-[18px] h-[18px]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="12" cy="12" r="9" />
                 <path stroke-linecap="round" d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18" />
               </svg>
-              <span>{currentLangLabel}</span>
+              <span class="current-label">{currentLangLabel}</span>
               <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" /></svg>
             </summary>
-            <ul class="absolute left-0 mt-2 min-w-[9rem] rounded-md border border-gray-100 bg-white shadow-lg py-1 z-50">
+            <ul class="absolute right-0 mt-2 min-w-[9rem] rounded-md border border-gray-100 bg-white shadow-lg py-1 z-50">
               {langTargets.map((l) => (
                 <li>
                   {l.current ? (
                     <span class="flex items-center gap-2 px-3 py-2 text-sm font-medium text-primary" aria-current="true">
-                      <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                      <svg class="w-[18px] h-[18px] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
                       {l.label}
                     </span>
                   ) : (
@@ -83,53 +89,44 @@ const showLangSwitch = langTargets.length > 1;
             </ul>
           </details>
         )}
-      </div>
-
-      {/* sm+ : primary links + search on the right. */}
-      <div class="hidden sm:flex items-center gap-6">
-        {links.map((link) => (
-          <a
-            href={link.href}
-            aria-current={ariaCurrent(link.href)}
-            class:list={[linkBase, isActive(link.match) ? 'text-primary' : 'text-gray-600']}
-          >
-            {link.label}
+        {englishHome && (
+          <a class="telegram" href="https://t.me/china_travel_guide_bot" aria-label="Ask on Telegram">
+            <img class="plane" width="19" height="19" src="/telegram-logo.svg" alt="" />
+            <span><span class="ask">Ask on </span>Telegram</span>
+            <SiteIcon name="external" size={15} />
+            <span class="qr" aria-hidden="true">
+              <img width="140" height="140" src="/chinaguide-telegram-qr.png" alt="" />
+            </span>
           </a>
-        ))}
-        <a
-          href={prefix + '/search/'}
-          aria-current={ariaCurrent(prefix + '/search/')}
-          class:list={[linkBase, searchActive ? 'text-primary' : 'text-gray-600']}
-          aria-label={zh ? '搜索' : "Search"}
+        )}
+        {!home && (
+          <a class="p-2 hover:text-primary" href={prefix + '/search/'}
+            aria-current={ariaCurrent(prefix + '/search/')} aria-label={zh ? '搜索' : 'Search'}>
+            <SiteIcon name="search" size={21} />
+          </a>
+        )}
+        <button
+          type="button"
+          class="nav-toggle sm:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-600 transition-colors hover:text-primary"
+          aria-label={zh ? '打开菜单' : "Open menu"}
+          aria-expanded="false"
+          aria-controls="mobile-nav-panel"
+          data-nav-toggle
         >
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
+          {/* Hamburger (shown when closed) → X (shown when open), toggled via data-open. */}
+          <svg class="w-6 h-6 nav-icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
-        </a>
+          <svg class="w-6 h-6 nav-icon-close hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M6 18L18 6" />
+          </svg>
+        </button>
       </div>
-
-      {/* < sm : a hamburger toggle that discloses the link panel below the bar. */}
-      <button
-        type="button"
-        class="sm:hidden inline-flex items-center justify-center -mr-2 p-2 rounded-md text-gray-600 transition-colors hover:text-primary"
-        aria-label={zh ? '打开菜单' : "Open menu"}
-        aria-expanded="false"
-        aria-controls="mobile-nav-panel"
-        data-nav-toggle
-      >
-        {/* Hamburger (shown when closed) → X (shown when open), toggled via data-open. */}
-        <svg class="w-6 h-6 nav-icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-        <svg class="w-6 h-6 nav-icon-close hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M6 18L18 6" />
-        </svg>
-      </button>
     </div>
 
-    {/* Collapsible mobile panel. Hidden by default and on sm+; revealed when the
+    {/* Collapsible mobile panel. Hidden by default; revealed when the
         toggle sets aria-expanded="true" (script removes the `hidden` class). */}
-    <div id="mobile-nav-panel" class="hidden sm:hidden pb-3" data-nav-panel>
+    <div id="mobile-nav-panel" class="hidden min-[901px]:hidden pb-3 max-h-[75vh] overflow-auto" data-nav-panel>
       <div class="flex flex-col gap-1 border-t border-gray-100 pt-2">
         {links.map((link) => (
           <a
@@ -169,7 +166,7 @@ const showLangSwitch = langTargets.length > 1;
 
 <script>
   // Progressive enhancement, no third-party code, no cookies. The panel and
-  // toggle are mobile-only (sm:hidden); on sm+ the inline row is shown and this
+  // toggle are mobile-only. On wide screens the inline row is shown and this
   // script is a no-op because the elements are display:none.
   function initSiteNav() {
     document.querySelectorAll<HTMLElement>('[data-site-nav]').forEach((nav) => {
@@ -195,6 +192,9 @@ const showLangSwitch = langTargets.length > 1;
       const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
 
       toggle.addEventListener('click', () => setOpen(!isOpen()));
+      document.addEventListener('click', event => {
+        if (isOpen() && !nav.contains(event.target as Node)) setOpen(false);
+      });
 
       // Esc closes the panel and returns focus to the toggle button.
       nav.addEventListener('keydown', (event) => {
@@ -233,3 +233,64 @@ const showLangSwitch = langTargets.length > 1;
   initSiteNav();
   document.addEventListener('astro:page-load', initSiteNav);
 </script>
+
+<style>
+  .site-nav { background: #fffdf8; border-bottom: 1px solid #162a2912; color: var(--ink); }
+  .topbar, .tools, .telegram { display: flex; align-items: center; }
+  .topbar { height: 80px; gap: 32px; justify-content: space-between; }
+  .nav-main { gap: clamp(20px, 2.7vw, 44px); margin-left: 24px; }
+  .navlink, .tools { font-weight: 500; letter-spacing: -.3px; font-size: 14.5px; white-space: nowrap; }
+  .navlink:hover { color: var(--red); }
+  .tools { gap: 24px; }
+  .telegram {
+    flex: none;
+    gap: 8px;
+    border-radius: 22px;
+    border: 1px solid #d6dcd5;
+    background: var(--color-surface);
+    padding: 10px 15px;
+    font-size: 14px;
+    line-height: 20px;
+    position: relative;
+  }
+  .telegram:hover { background: #f8fcff; border-color: #a3d1e4; color: #146a91; }
+  .plane { width: 19px; height: 19px; }
+  .qr { visibility: hidden; position: absolute; top: 100%; right: 0; padding-top: 10px; }
+  .qr img { width: 156px; max-width: none; padding: 8px; background: white; border-radius: 12px; box-shadow: 0 5px 22px #0a39382b; }
+  @media (hover:hover) { .telegram:hover .qr { visibility: visible; } }
+  .telegram:focus-visible .qr { visibility: visible; }
+  @media (max-width: 1230px) {
+    .nav-main { margin-left: 0; }
+    .topbar { gap: 19px; }
+    .tools { gap: 17px; }
+  }
+  @media (max-width: 1040px) {
+    .nav-main { gap: 20px; }
+    .navlink, .telegram { font-size: 13.5px; }
+    .lang .current-label { display: none; }
+    .tools { gap: 15px; }
+    .topbar { height: 69px; gap: 12px; }
+  }
+  @media (width < 901px) {
+    .nav-main, .lang { display: none; }
+    .nav-toggle { display: inline-flex; }
+    .tools { gap: 22px; }
+  }
+  @media (max-width: 730px) {
+    .topbar { height: 64px; gap: 10px; }
+    .tools { gap: 15px; }
+    .telegram { padding: 7px 11px; font-size: 12.5px; gap: 6px; }
+    .telegram > :global(svg) { display: none; }
+    .plane { width: 16px; height: 16px; }
+  }
+  @media (max-width: 430px) {
+    .tools { gap: 4px; }
+    .topbar { gap: 6px; }
+    .telegram { padding-inline: 9px; font-size: 12px; }
+  }
+  @media (max-width: 380px) {
+    .telegram { padding: 6px 9px; font-size: 12px; }
+    .tools { gap: 5px; }
+  }
+  @media (max-width: 384px) { .ask { display: none; } }
+</style>

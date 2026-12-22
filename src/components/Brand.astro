@@ -1,0 +1,32 @@
+---
+import { localeHome, localeOf } from '../lib/i18n.mjs';
+const locale = localeOf(Astro.url.pathname);
+---
+<a class="brand" href={localeHome(locale)} aria-label={locale === 'zh-CN' ? 'ChinaGuide.ai 首页' : 'ChinaGuide.ai'}>
+  <svg class="seal" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+    <rect width="42" height="42" rx="10" fill="#CE432D"/>
+    <g fill="#fff9ee">
+      <circle cx="21" cy="7.7" r="1.75"/>
+      <path d="M5.4 15.3c5.3 1 12.3-3.2 15.6-6.2 4.5 4.2 11.9 7 15.6 6.2-1.1 2.5-3.5 3.7-6.4 3.7H11.8c-3.8 0-5.5-1.5-6.4-3.7ZM11 20.5h20v2.3H11zM7 25.3a28 28 0 0 0 8-1h12a28 28 0 0 0 8 1c-.7 1.9-2.3 2.5-4.1 2.5H11.2c-1.8 0-3.5-.6-4.2-2.5ZM11.1 29h19.8v5h-6.5v-1.6a3.4 3.4 0 0 0-6.8 0V34h-6.5Z"/>
+    </g>
+  </svg>
+  <span>ChinaGuide<span class="dot">.ai</span></span>
+</a>
+<style>
+  .brand {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    font-weight: 700;
+    color: var(--ink);
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: -.05em;
+    white-space: nowrap;
+  }
+  .seal { width: 1.54em; height: 1.54em; }
+  .dot { color: var(--red); }
+  @media (max-width: 1040px) { .brand { font-size: 21px; gap: 8px; } }
+  @media (max-width: 730px) { .brand { font-size: 20px; gap: 7px; } }
+  @media (max-width: 410px) { .brand { font-size: 18px; } }
+</style>
