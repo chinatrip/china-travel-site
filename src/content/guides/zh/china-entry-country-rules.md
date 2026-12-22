@@ -4,6 +4,9 @@ description: 按国籍、护照种类和申请地点核对赴华入境规定，�
 date: 2026-11-17
 last_verified: 2026-11-17
 verified_against:
+  - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+  - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+  - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241224_11516392.htm
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
   - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
@@ -27,9 +30,12 @@ review:
 category: guide
 faqs:
   - q: 本指南所列国家中，哪些适用单方面免签？
-    a: 据所引中国使馆问答，日本、德国、法国、英国、澳大利亚、加拿大和韩国等国的普通护照持有人，可因规定的经商、旅游、探亲访友、交流或过境事由免签停留不超过 30 天。工作、学习和新闻采访不适用。适用范围：所列国家普通护照持有人因符合条件的事由前往中国大陆。所引政策截止日为 2026-12-31。
+    a: 日本、德国、法国、英国、澳大利亚、加拿大和韩国均在延期的 49 国名单内，政策适用至北京时间 2028-12-31 24 时。持这些国家普通护照，因经商、旅游观光、探亲访友、交流访问或过境来中国大陆，可免签停留不超过 30 天。工作、学习和新闻采访不适用。
+    checked_at: 2026-12-22
     sources:
-      - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+      - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+      - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241224_11516392.htm
     fact_number: 1
   - q: 此项免签对护照有效期有什么要求？
     a: 适用单方面免签时，普通护照须在计划停留期间有效；临时或紧急等非普通旅行证件不适用。请区分签证申请、240 小时过境免签各自的护照有效期要求。 适用范围：仅限单方面免签。
@@ -48,7 +54,7 @@ faqs:
     fact_number: 4
 lang: zh-CN
 source_en: guides/china-entry-country-rules
-source_hash: 3500a7d927422519a0b8ff5c0bd06b07494979274b4be1338d0b60780a472d6a
+source_hash: be032689f3b90e4a2b8d9afe462b69225405bfb7b6b9de7b65a14888ac38b64c
 source_last_verified: 2026-11-17
 ---
 
@@ -57,9 +63,10 @@ source_last_verified: 2026-11-17
 日本、新加坡、美国、德国、法国、英国、澳大利亚、加拿大、韩国及印度的适用规定各有不同。不能凭所说语言或出发机场推断国籍或入境条件。
 
 ## 本指南所列国家中，哪些适用单方面免签？
-据所引中国使馆问答，日本、德国、法国、英国、澳大利亚、加拿大和韩国等国的普通护照持有人，因符合规定的经商、旅游、探亲访友、交流或过境目的来华，可免签停留不超过 30 天。工作、学习和新闻采访不适用该免签政策。
+日本、德国、法国、英国、澳大利亚、加拿大和韩国均在延期的 49 国名单内，政策适用至北京时间 2028-12-31 24 时。持这些国家普通护照，因经商、旅游观光、探亲访友、交流访问或过境来中国大陆，可免签停留不超过 30 天。工作、学习和新闻采访不适用。
 
-适用范围：所列国家普通护照持有人，前往中国大陆并符合所列事由。核验日期：2026-11-17。记录的政策截止日为 2026-12-31，此后的行程须另行核实。来源： [中国驻瑞士大使馆](https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm)
+核验日期：2026-12-22。计划在政策截止日后入境，请重新核实。
+来源：[外交部延期公告](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html) · [49 国名单](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm) · [中国驻美国大使馆问答](https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241224_11516392.htm)
 
 ## 此项免签对护照有效期有什么要求？
 适用单方面免签时，普通护照须在计划停留期间有效；临时或紧急等非普通旅行证件不适用。请区分签证申请、240 小时过境免签各自的护照有效期要求。
