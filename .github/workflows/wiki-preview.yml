@@ -1,0 +1,84 @@
+name: Wiki legacy preview
+
+# Bootstrap the isolated workers.dev preview once. No DNS or zone changes.
+on:
+  push:
+    branches: [wiki/legacy-preview]
+
+permissions:
+  contents: read
+
+concurrency: wiki-legacy-preview
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the approved legacy snapshot
+        run: |
+          git diff --exit-code d7e24be1ae55cb952dcf44deca92fa51ce03880e HEAD -- src public astro.config.mjs package.json package-lock.json
+          npm ci --no-audit --no-fund
+          npm run build
+          grep -Fq 'Your practical guide to' dist/index.html
+          grep -Fq '你的实用指南' dist/zh/index.html
+      - name: Require a new, unbound Wiki Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import { readFileSync } from 'node:fs';
+          const config = JSON.parse(readFileSync('wrangler.json'));
+          assert.equal(config.name, 'china-travel-wiki');
+          assert.equal(config.workers_dev, true);
+          assert.deepEqual(config.routes, []);
+          assert(!config.route && !config.analytics_engine_datasets && !config.account_id);
+          const { CLOUDFLARE_ACCOUNT_ID: id, CLOUDFLARE_API_TOKEN: token } = process.env;
+          async function read(path) {
+            const response = await fetch('https://api.cloudflare.com/client/v4/accounts/' + id + '/workers/' + path,
+              { headers: { Authorization: 'Bearer ' + token }, redirect: 'error' });
+            assert(response.ok, path + ' status ' + response.status);
+            const data = await response.json();
+            assert(data.success);
+            return data.result;
+          }
+          assert.equal((await read('subdomain')).subdomain, 'yiyang-pku');
+          const scripts = await read('scripts');
+          assert(scripts.every(s => s.id && s.id !== config.name), 'Worker already exists, refusing to overwrite');
+          NODE
+      - name: Create the separate preview on workers.dev
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: ./node_modules/.bin/wrangler deploy --config wrangler.json --name china-travel-wiki
+      - name: Check preview and production separately
+        run: |
+          set -euo pipefail
+          base=https://china-travel-wiki.yiyang-pku.workers.dev
+          check() {
+            url=$1
+            expected=$2
+            status=$(curl -sS --max-time 20 --retry 4 --retry-all-errors --fail -D headers -o body -w '%{http_code}' "$url")
+            test "$status" = 200
+            grep -Fq "$expected" body
+            echo "$status $url"
+          }
+          check "$base/" 'Your practical guide to'
+          grep -iq '^x-robots-tag: noindex' headers
+          grep -Fq 'rel="canonical" href="https://chinaguide.ai/"' body
+          check "$base/zh/" '你的实用指南'
+          check "$base/es/" 'Tu guía práctica para'
+          check "$base/guides/mobile-payment/" 'Mobile payments with Alipay and WeChat Pay'
+          check "$base/api/v1/facts/mobile-payment.faq.5.json" 'mobile-payment.faq.5'
+          check 'https://chinaguide.ai/' 'Travel China'
+          if grep -iq '^x-robots-tag: noindex' headers; then exit 1; fi
+          curl -sS --max-time 20 -o /dev/null -w '%{http_code} %{redirect_url}\n' https://wiki.chinaguide.ai/

@@ -1,28 +1,14 @@
 {
-  "name": "china-travel-site",
+  "name": "china-travel-wiki",
   "compatibility_date": "2026-05-30",
   "main": "worker/index.js",
-  "preview_urls": true,
-  "routes": [
-    {
-      "pattern": "chinaguide.ai",
-      "custom_domain": true
-    },
-    {
-      "pattern": "www.chinaguide.ai",
-      "custom_domain": true
-    }
-  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     "run_worker_first": true,
     "not_found_handling": "404-page"
-  },
-  "analytics_engine_datasets": [
-    {
-      "binding": "REFERRALS",
-      "dataset": "chinaguide_referrals"
-    }
-  ]
+  }
 }

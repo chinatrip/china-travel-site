@@ -341,6 +341,8 @@ export function applySecurityHeaders(response) {
   for (const [name, value] of Object.entries(securityHeaders())) {
     hardened.headers.set(name, value);
   }
+  // The legacy mirror keeps the original site's canonical URLs.
+  hardened.headers.set('X-Robots-Tag', 'noindex');
   return hardened;
 }
 
