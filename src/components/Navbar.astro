@@ -21,10 +21,11 @@ const englishHome = currentPath === '/';
 const links = [
   { href: '/guides/', label: zh ? '旅行指南' : 'Travel guides', match: '/guides' },
   { href: '/apps/', label: zh ? '必备应用' : 'Essential apps', match: '/apps' },
+  { href: '/tools/visa-checker/', label: zh ? '免签查询' : 'Visa checker', match: '/tools/visa-checker' },
   { href: '/checklist/', label: zh ? '行前清单' : 'Trip checklist', match: '/checklist' },
 ].map(link => ({
   ...link,
-  href: home && link.match !== '/checklist' ? '#' + link.match.slice(1) : prefix + link.href,
+  href: home && ['/guides', '/apps'].includes(link.match) ? '#' + link.match.slice(1) : prefix + link.href,
   match: prefix + link.match,
 }));
 
@@ -126,7 +127,7 @@ const showLangSwitch = langTargets.length > 1;
 
     {/* Collapsible mobile panel. Hidden by default; revealed when the
         toggle sets aria-expanded="true" (script removes the `hidden` class). */}
-    <div id="mobile-nav-panel" class="hidden min-[901px]:hidden pb-3 max-h-[75vh] overflow-auto" data-nav-panel>
+    <div id="mobile-nav-panel" class="hidden min-[1010px]:hidden pb-3 max-h-[75vh] overflow-auto" data-nav-panel>
       <div class="flex flex-col gap-1 border-t border-gray-100 pt-2">
         {links.map((link) => (
           <a
@@ -264,14 +265,14 @@ const showLangSwitch = langTargets.length > 1;
     .topbar { gap: 19px; }
     .tools { gap: 17px; }
   }
-  @media (max-width: 1040px) {
+  @media (max-width: 1160px) {
     .nav-main { gap: 20px; }
     .navlink, .telegram { font-size: 13.5px; }
     .lang .current-label { display: none; }
     .tools { gap: 15px; }
     .topbar { height: 69px; gap: 12px; }
   }
-  @media (width < 901px) {
+  @media (width < 1010px) {
     .nav-main, .lang { display: none; }
     .nav-toggle { display: inline-flex; }
     .tools { gap: 22px; }

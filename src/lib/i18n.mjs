@@ -29,7 +29,7 @@ function register(en, lang, path) {
 }
 
 register('/', 'es', '/es/');
-for (const path of ['/', '/guides/', '/apps/', '/search/', '/checklist/', '/about/', '/editorial-policy/', '/updates/']) {
+for (const path of ['/', '/guides/', '/apps/', '/search/', '/checklist/', '/tools/visa-checker/', '/about/', '/editorial-policy/', '/updates/']) {
   register(path, 'zh-CN', '/zh' + path);
 }
 for (const { collection, dir } of contentSources) {
