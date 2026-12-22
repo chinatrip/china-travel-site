@@ -24,7 +24,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: 新西兰人来中国旅游能免签吗？
-    a: 可以。新西兰普通护照游客符合条件时可在中国内地免签停留 30 天，政策有效至 2028 年底。
+    a: 可以。截至 2028 年 12 月 31 日，符合条件的新西兰普通护照持有人可免签赴中国内地旅游，最多停留 30 天。
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -45,26 +45,30 @@ faqs:
     fact_number: 3
     checked_at: "2026-12-22"
   - q: 这项免签能用于探亲吗？
-    a: 可以用于符合条件的探亲。把亲友的住址存好，有邀请函就随身带上。
+    a: 可以。探亲也在免签范围内，住亲友家时记得存好对方的中文住址和联系电话。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-new-zealand
-source_hash: 4df2f76f6f61a5706313bb30d70be209b861f4370decff483bb5014c41e0680a
+source_hash: 9c476c0840301fc95415e5fb57a43a377a113b681c6cc3990558e8409f17e9b9
 source_last_verified: "2026-12-22"
 ---
 
 # 新西兰护照来华免签与家庭行程准备
 
-持新西兰普通护照赴中国内地旅游或探亲访友，可免签停留不超过 30 天，[政策有效至 2028 年 12 月 31 日](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm)。全家出行，订票前先逐人使用[免签查询器](/zh/tools/visa-checker/)。
+持新西兰普通护照赴中国内地旅游或探亲访友，可免签停留不超过 30 天。按[延期公告](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm)，政策有效至 2028 年 12 月 31 日。全家出行，订票前先逐人使用[免签查询器](/zh/tools/visa-checker/)。
 
 ## 给孩子订票时，填哪本证件？
 
 孩子若还有中国证件，在机票上填写护照资料前，先向[中国驻新西兰使领馆](https://nz.china-embassy.gov.cn/eng/)确认应使用的证件。中国不承认双重国籍。[新西兰 SafeTravel 旅行建议](https://www.safetravel.govt.nz/destinations/china)提醒，持中国证件旅行的双重国籍人士可能无法获得新西兰领事协助。
 
-把答复与订单放在一起。可在 [SafeTravel 登记行程](https://www.safetravel.govt.nz/register)接收旅行提醒。住亲友家时，请对方发来中文住址，如有邀请函也一并带上。
+把答复与订单放在一起。可在 [SafeTravel 登记行程](https://www.safetravel.govt.nz/register)接收旅行提醒。
+
+## 免签来华探亲，住亲友家要准备什么？
+
+[免签事由包括探亲访友](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html)。请亲友发来中文住址和联系电话，提前存到手机里。收到邀请函的旅客可随身带上邀请函和返程订单，方便在边检说明来意。
 
 ## 奥克兰经悉尼转机还能免签吗？
 

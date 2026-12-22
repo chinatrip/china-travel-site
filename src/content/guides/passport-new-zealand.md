@@ -45,7 +45,7 @@ faqs:
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Can I stay with relatives on this waiver?
-    a: A qualifying family visit is covered. Have your host’s address ready and bring an invitation if you have one.
+    a: 'Yes. For a family visit, keep the Chinese address and a contact number for the relative you’re staying with.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
@@ -79,13 +79,17 @@ policy_rules:
 
 # China Entry for New Zealand Passports
 
-A New Zealand ordinary passport can cover a visa-free holiday or family visit to mainland China for up to 30 days, [through 31 December 2028](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm). Use the [visa checker](/tools/visa-checker/) for each person before booking a family trip.
+A New Zealand ordinary passport can cover a visa-free holiday or family visit to mainland China for up to 30 days. The [waiver extension](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm) runs through 31 December 2028. Use the [visa checker](/tools/visa-checker/) for each person before booking a family trip.
 
 ## Which document should I put on my child’s ticket?
 
 If your child also has Chinese documents, ask the [Chinese mission in New Zealand](https://nz.china-embassy.gov.cn/eng/) which document to use before entering passport details. China does not recognise dual nationality. [New Zealand’s SafeTravel advice](https://www.safetravel.govt.nz/destinations/china) warns that dual citizens travelling on Chinese documents may have limited access to New Zealand consular assistance.
 
-Keep the reply with your booking. You can [register your trip with SafeTravel](https://www.safetravel.govt.nz/register) to receive updates. For a visit to relatives, ask for the host’s address in Chinese and take an invitation if available.
+Keep the reply with your booking. You can [register your trip with SafeTravel](https://www.safetravel.govt.nz/register) to receive updates.
+
+## What do I need if I’m staying with relatives?
+
+The [waiver covers family visits](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html). Save your host’s address in Chinese and their phone number. If they have sent you an invitation, carry it with your return booking to help explain your visit at the border.
 
 ## Does Auckland → Sydney → China still work?
 
