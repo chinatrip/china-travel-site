@@ -1,13 +1,13 @@
 ---
 title: 上海浦东机场（PVG）240 小时过境免签与落地指南
 description: 上海浦东机场可以申请 240 小时过境免签。核对前后航段、临时入境手续和江浙沪停留范围，分清浦东机场、虹桥机场与虹桥火车站。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
-  - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
   - 'https://english.shanghai.gov.cn/en-Transportation/20241231/f66f14bbd4b549ab88e6f3aec375790c.html'
+  - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
 related:
   - wiki/concepts/china-transit-area-check.md
   - wiki/concepts/china-arrival-card.md
@@ -16,8 +16,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 上海浦东机场能申请 240 小时过境免签吗？
     a: 上海浦东机场（PVG）是 240 小时过境免签指定口岸。须持适用国普通护照，并已订妥前往第三国或地区的联程客票。
@@ -25,36 +25,35 @@ faqs:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 飞回日本另一座城市算合格过境吗？
     a: 东京 → 上海 → 首尔符合路线要求。东京 → 上海 → 大阪仍是返回日本，即使在上海换机场也不符合。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 到了虹桥会重新开始计时吗？
     a: 240 小时自入境次日零时起算。更换机场不会重新计时。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
-      - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 从上海出发可以跨省吗？
     a: 上海、江苏、浙江均为全域适用。去江苏苏州或浙江杭州可符合活动范围要求。请核对全程路线与出境口岸。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 市域机场线能到虹桥机场吗？
     a: 市域机场线连接浦东 1 号 2 号航站楼站与虹桥 2 号航站楼站。下一程的航站楼或火车站须另行核对。
     sources:
       - 'https://english.shanghai.gov.cn/en-Transportation/20241231/f66f14bbd4b549ab88e6f3aec375790c.html'
     fact_number: 5
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/shanghai-pudong-transit
-source_hash: d35f3443605a658e4d2ccd0c81678582bd0b625c28365964d5438d63939916dd
-source_last_verified: '2026-12-22'
+source_hash: 37fe3355cf3e9e3cda49e7cdd033681ed89a9a38f8720ab0908b6d668bcabb60
+source_last_verified: "2026-12-22"
 ---
 
 # 上海浦东机场（PVG）240 小时过境免签与落地指南

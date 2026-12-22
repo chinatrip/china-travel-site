@@ -81,19 +81,19 @@ const schema = {
   const zh = document.documentElement.lang === 'zh-CN';
   const guides = zh ? '/zh/guides/' : '/guides/';
   const pick = (en: string, cn: string) => zh ? cn : en;
-  const field = (id: string) => root.querySelector<HTMLInputElement>('#' + id)!;
+  const field = (id: string) => root.querySelector<HTMLInputElement | HTMLSelectElement>('#' + id)!;
   const link = (id: string) => root.querySelector<HTMLAnchorElement>('#' + id)!;
   const arrival = field('arrival');
   arrival.value = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Shanghai'}).format(new Date());
   function update() {
     const code = field('passport').value;
-    const days = field('days').valueAsNumber;
+    const days = root.querySelector<HTMLInputElement>('#days')!.valueAsNumber;
     const onward = field('onward').value === 'yes';
     const unilateral = waivers[code];
     const rule = agreements[code];
     const result = screen({code, days, onward, date: arrival.value, unilateral});
-    let title = pick('Choose a passport', '请选择护照国籍');
-    let detail = pick('Use a valid entry date and a positive whole number of days.', '请填写有效的入境日期和正整数天数。');
+    let title = code ? pick('Check your dates', '请核对日期和天数') : pick('Choose a passport', '请选择护照国籍');
+    let detail = pick('Enter a date from 22 December 2026 onwards and a positive whole number of days.', '请填写 2026 年 12 月 22 日或以后的日期，停留天数须为正整数。');
     let source = sources.unilateral;
     const transitLink = ['transit', 'longTransit', 'return'].includes(result);
     if (result === 'unilateral') {
@@ -127,13 +127,17 @@ const schema = {
       if (result === 'long') detail = pick('Your stay exceeds the ' + (rule ?? unilateral).days + '-day limit. Apply in advance for the appropriate visa.', '停留超过 ' + (rule ?? unilateral).days + ' 天的上限，请提前办理相应签证。');
       if (result === 'return') detail = pick('A return to the same country or region, or an unconfirmed onward trip, does not qualify for 240-hour transit.', '返回同一国家或地区，或未订妥联程客票，不符合 240 小时过境条件。');
       if (result === 'longTransit') detail = pick('This exceeds 240 hours under the next-day counting rule.', '从入境次日零时起算，所选停留时间超过 240 小时。');
+      if (result === 'visa') source = sources.visa;
       if (result === 'visa') detail = pick('No general waiver or 240-hour match here. Check special routes before applying.', '未匹配到一般旅游免签或 240 小时过境免签。办签前可再查专项政策。');
+    }
+    if (result === 'visa' && onward && days === 1) {
+      detail += pick(' For an airside connection of 24 hours or less, check direct transit separately.', ' 如在口岸限定区域内直接过境不超过 24 小时，另查直接过境政策。');
     }
     if (onward && transit.has(code) && days <= 10 && ['unilateral','bilateral'].includes(result)) {
       detail += pick(' You can also check the separate 240-hour route below.', ' 也可另查下方 240 小时过境条件。');
     }
-    field('verdict').textContent = title;
-    field('explain').textContent = detail;
+    root.querySelector('#verdict')!.textContent = title;
+    root.querySelector('#explain')!.textContent = detail;
     link('authority').href = source;
     link('authority').hidden = result === 'incomplete';
     link('next').href = guides + (transitLink ? 'china-transit-area-check/' : 'visa-types/');

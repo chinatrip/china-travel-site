@@ -1,8 +1,8 @@
 ---
 title: 'Beijing PEK & PKX: 240-Hour Visa-Free Transit'
 description: 'Both Beijing airports accept 240-hour transit applications. Check a Capital to Daxing transfer, a Tianjin visit and your actual departure deadline.'
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html'
@@ -17,8 +17,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: Can I apply at either Beijing airport?
     a: Beijing Capital (PEK) and Beijing Daxing (PKX) are both designated 240-hour visa-free transit ports. A transfer between them requires entering mainland China.
@@ -27,35 +27,34 @@ faqs:
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html'
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899220.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Does a PEK to PKX switch make a return to Korea eligible?
     a: 'Seoul → PEK, then PKX → Singapore passes the routing test. Seoul → PEK, then PKX → Busan returns to South Korea and fails it.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Is a confirmed onward ticket enough on its own?
     a: 'Bring an ordinary passport from one of the 57 eligible countries with at least three months remaining, confirmed onward travel to a third country or region and documents for entry there.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Are Dongzhimen and Caoqiao for the same airport?
     a: Beijing lists Dongzhimen on the Capital Airport route and Caoqiao on the Daxing Airport line. Plan the city connection separately.
     sources:
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html'
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899220.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Is Tianjin within the permitted area from Beijing?
     a: 'Beijing, Tianjin and Hebei are covered throughout. Travel between them can fit the permitted area. Keep the same permit deadline and verify the exit port.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
-      - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
     fact_number: 5
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 ---
 
 # Beijing PEK & PKX: 240-Hour Visa-Free Transit

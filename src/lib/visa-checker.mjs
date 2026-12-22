@@ -28,7 +28,9 @@ export const agreements = {
   GE: { days: 30, rolling: true, source: 'https://ge.china-embassy.gov.cn/chn/lsfw/202405/t20240527_11312566.htm' },
   KZ: { days: 30, rolling: true, source: 'https://kz.china-embassy.gov.cn/lsfw/zhengjian/qianzheng/202604/t20260424_11899223.htm' },
   MU: { days: 60, source: 'https://mu.china-embassy.gov.cn/eng/lsfw/visa/201706/t20170601_6782717.htm' },
-  MV: { days: 30, source: 'https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/china' },
+  // The Maldivian MFA confirms 30 days but sometimes blocks automated requests.
+  // https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/china
+  MV: { days: 30, source: 'https://mv.china-embassy.gov.cn/eng/lsfw/fac/' },
   MY: { days: 30, rolling: true, source: 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm' },
   QA: { days: 30, source: 'https://qa.china-embassy.gov.cn/chn/lsfw/lszj/fhqz/202611/t20261102_12051036.htm' },
   RS: { days: 30, source: 'https://treaty.mfa.gov.cn/tykfiles/20211123/1637650229386.pdf#page=1' },

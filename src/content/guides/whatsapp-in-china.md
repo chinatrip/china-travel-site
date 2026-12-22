@@ -1,11 +1,11 @@
 ---
 title: Can I Use WhatsApp in China?
 description: 'WhatsApp is usually blocked on local mainland networks. Compare roaming with hotel Wi-Fi and set up a backup for messages, calls and airport pickups.'
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
-  - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+  - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
   - 'https://www.airalo.com/blog/best-esim-for-china'
   - 'https://apps.apple.com/us/app/wechat/id414478124'
 related:
@@ -16,35 +16,37 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: Can I rely on WhatsApp to contact my driver on arrival?
     a: WhatsApp is generally blocked on local mobile data and hotel Wi-Fi in mainland China. Arrange another way to reach your pickup driver before you fly.
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
+      - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Can the hotel network change WhatsApp access?
     a: Your phone may have switched from international roaming to local Wi-Fi. A working connection to the hotel network does not guarantee WhatsApp access.
     sources:
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Will any travel eSIM work for WhatsApp?
     a: An eSIM alone does not guarantee WhatsApp. Some travel plans use international roaming. Check the exact plan before buying.
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: What can I use instead of WhatsApp for calls and texts?
     a: Set up WeChat with your contacts before departure. Exchange a message and try a call while both sides can still troubleshoot together.
     sources:
       - 'https://apps.apple.com/us/app/wechat/id414478124'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 ---
 
 # Can I Use WhatsApp in China?

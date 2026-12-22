@@ -1,13 +1,13 @@
 ---
 title: 在中国内地能用 Gmail 和 Google 服务吗？
 description: 在中国内地使用本地网络时，Gmail 和 Google 服务通常无法访问。出发前把机票、住宿订单和重要文件存到手机，检查离线副本，并准备两步验证备用方式。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
-  - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+  - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
   - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
-  - 'https://support.google.com/accounts/answer/1187538?hl=en'
   - 'https://www.airalo.com/blog/best-esim-for-china'
+  - 'https://support.google.com/accounts/answer/1187538?hl=en'
   - 'https://apps.apple.com/us/app/wechat/id414478124'
 related:
   - wiki/concepts/internet-connectivity.md
@@ -17,39 +17,40 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 在中国内地能依靠酒店无线网络收 Gmail 邮件吗？
     a: 在中国内地使用本地网络时，通常无法访问 Gmail 等 Google 服务。起飞前把订单从邮箱另存到设备。
     sources:
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
+      - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 行程单只存 Google 云端硬盘链接够吗？
     a: 把车票或机票文件、酒店确认单和保险联系方式保存在设备里。只有 Google 云端硬盘链接，仍然得能打开链接才行。
     sources:
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Google 备用验证码能帮我登录吗？
     a: 如果已开启两步验证，Google 备用验证码可以替代平常的第二步验证，但不能恢复 Gmail 的网络连接。
     sources:
       - 'https://support.google.com/accounts/answer/1187538?hl=en'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 切换漫游能保证 Gmail 可用吗？
     a: 本地无线网络无法访问时，国际漫游或旅行 eSIM 可能可以使用。请核实具体套餐，另约独立的联系方式。
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/gmail-in-china
-source_hash: f48f94648da18b7a6503f6b9bd0da3131cfad36f80d7829799868897a1575da1
-source_last_verified: '2026-12-22'
+source_hash: 2722b641eb4610a16601b8a331cb31efcad4151b452d8860057b248aefe16e20
+source_last_verified: "2026-12-22"
 ---
 
 # 在中国内地能用 Gmail 和 Google 服务吗？

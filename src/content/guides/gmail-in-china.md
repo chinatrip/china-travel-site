@@ -1,13 +1,13 @@
 ---
 title: Can I Use Gmail and Google Services in China?
 description: 'Gmail and Google services can be unavailable on local networks in China. Save tickets, test offline files and prepare two-step verification before departure.'
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
-  - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+  - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
   - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
-  - 'https://support.google.com/accounts/answer/1187538?hl=en'
   - 'https://www.airalo.com/blog/best-esim-for-china'
+  - 'https://support.google.com/accounts/answer/1187538?hl=en'
   - 'https://apps.apple.com/us/app/wechat/id414478124'
 related:
   - wiki/concepts/internet-connectivity.md
@@ -17,35 +17,36 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: Can I count on Gmail on hotel Wi-Fi in mainland China?
     a: Expect Gmail and other Google services to be blocked on local mainland Chinese networks. Save your bookings outside your inbox before flying.
     sources:
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
+      - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Should I keep only a Google Drive link to my itinerary?
     a: 'Save the actual ticket, hotel confirmation and insurance contact details on your device. A link to a file in Google Drive still depends on being able to open it.'
     sources:
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Can a Google backup code help me sign in?
     a: A Google backup code can replace the usual second verification step if you have set up two-step verification. It cannot restore network access to Gmail.
     sources:
       - 'https://support.google.com/accounts/answer/1187538?hl=en'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Will switching to roaming guarantee Gmail access?
     a: International roaming or a travel eSIM may allow access where local Wi-Fi does not. Verify your specific plan and arrange an independent contact method.
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 ---
 
 # Can I Use Gmail and Google Services in China?

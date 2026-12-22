@@ -1,8 +1,8 @@
 ---
 title: Can I Use Google Maps in China?
 description: Do not rely on Google Maps in mainland China. Move your hotel and station details to Amap and check the right entrance before you leave the airport.
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
   - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
@@ -15,8 +15,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: Is Google Maps reliable for live navigation in mainland China?
     a: Do not rely on Google Maps for live directions in mainland China. Local networks generally block Google services. Set up Amap before your first ride.
@@ -24,25 +24,25 @@ faqs:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: How do I find the right hotel branch in Amap?
     a: Search Amap for the hotel’s Chinese name and street address. Match the district and house number to the reservation before saving the result.
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Can I navigate in English with Amap?
     a: Amap Global offers an English map. Keep the Chinese place name as well so a driver can identify the destination.
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Will a travel eSIM guarantee Google Maps directions?
     a: International roaming or a travel eSIM may change access to Google. Neither verifies the hotel entrance or guarantees live directions.
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 ---
 
 # Can I Use Google Maps in China?

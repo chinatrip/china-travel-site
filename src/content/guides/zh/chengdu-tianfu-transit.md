@@ -1,14 +1,14 @@
 ---
 title: 成都天府机场（TFU）240 小时过境免签与四川停留范围
 description: 成都天府机场可申请 240 小时过境免签。列出四川允许停留的 11 个城市，说明乐山与九寨沟的区别，并核对下机申请、地铁与离境时间。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml'
   - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
-  - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
   - 'https://www.csrc.gov.cn/sichuan/c104894/c7619301/content.shtml'
+  - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
 related:
   - wiki/concepts/china-transit-area-check.md
   - wiki/concepts/china-arrival-card.md
@@ -17,8 +17,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 在天府机场办 240 小时过境免签后能去九寨沟吗？
     a: 成都天府机场（TFU）是 240 小时过境免签口岸。乐山在允许范围内，阿坝州的九寨沟不在范围内。
@@ -26,37 +26,36 @@ faqs:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 四川全省都在范围内吗？
     a: 允许活动的 11 个城市为成都、自贡、泸州、德阳、遂宁、内江、乐山、宜宾、雅安、眉山和资阳。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 回曼谷后再转机，能满足过境路线要求吗？
     a: 曼谷 → 成都 → 新加坡符合路线要求。曼谷 → 成都 → 曼谷不符合，即使之后还要转飞其他地方回家。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 落地后 240 小时怎么算？
     a: 例如 4 月 3 日入境，从 4 月 4 日零时起算，加上 240 小时是北京时间 4 月 14 日零时。请在实际许可截止前离境。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
-      - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 成都天府机场有哪条地铁线？
     a: TFU 是天府机场。从天府机场坐地铁可查 18 号线。双流是另一座机场，规划返程前先核对下一张机票上的机场名。
     sources:
       - 'https://www.csrc.gov.cn/sichuan/c104894/c7619301/content.shtml'
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 5
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/chengdu-tianfu-transit
-source_hash: ce6a99264ffe76db2fee0a642078c1fd2ee86a69a610e9980ab9f0ce8132de66
-source_last_verified: '2026-12-22'
+source_hash: 64896842a4aab39d2d0ba90701ac7a28b3240df1703577df6b865e14110898d3
+source_last_verified: "2026-12-22"
 ---
 
 # 成都天府机场（TFU）240 小时过境免签与四川停留范围

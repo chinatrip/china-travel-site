@@ -1,8 +1,8 @@
 ---
 title: China Visa-Free Entry for Malaysians
 description: 'Check the China–Malaysia visa agreement, six-month passport requirement and 90-in-180 limit before another visit. Prepare Touch ’n Go and a backup.'
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
   - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
@@ -16,8 +16,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: What are the China visa-free limits for Malaysians?
     a: 'Malaysian tourists with ordinary passports valid for at least six months may enter mainland China visa-free for up to 30 days per visit, with a maximum of 90 days in any 180 days.'
@@ -25,28 +25,28 @@ faqs:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Can I stay another 30 days after 82 counted days?
     a: 'If 82 counted days stay in the window throughout your visit, only eight days remain. A new flight booking does not reset that total.'
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Do my earlier days on a visa count?
     a: 'Days spent in China on a visa, residence permit or APEC Business Travel Card are excluded from this visa-free total.'
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: Can I use Touch ’n Go eWallet in mainland China?
     a: Touch ’n Go eWallet supports payments at participating mainland merchants. Confirm acceptance at the shop and check the ringgit amount before approving.
     sources:
       - 'https://www.touchngo.com.my/news/touch-n-go-ewallet-expands-its-cross-border-payment-capabilities-to-mainland-china'
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 policy_rules:
   '1':
     - id: bilateral-my
@@ -62,7 +62,7 @@ policy_rules:
       effective_from: '2025-07-17'
       effective_until: null
       end_status: not_stated
-      verified_at: '2026-12-22'
+      verified_at: "2026-12-22"
       sources:
         - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
         - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'

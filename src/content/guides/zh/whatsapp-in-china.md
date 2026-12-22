@@ -1,11 +1,11 @@
 ---
 title: 在中国内地能用 WhatsApp 吗？
 description: 在中国内地用本地手机卡或酒店无线网络时，通常无法使用 WhatsApp。出发前核对国际漫游与旅行 eSIM 的区别，和家人、接机人约好备用联系方式。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
-  - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+  - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
   - 'https://www.airalo.com/blog/best-esim-for-china'
   - 'https://apps.apple.com/us/app/wechat/id414478124'
 related:
@@ -16,39 +16,41 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 落地时能靠 WhatsApp 联系接机人吗？
     a: 在中国内地使用本地移动数据或酒店无线网络时，通常无法使用 WhatsApp。起飞前就和接机人约好备用联系方式。
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
+      - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 切换到酒店网络会影响 WhatsApp 吗？
     a: 手机可能已从国际漫游切换到酒店的本地无线网络。能连上酒店网络，不代表能用 WhatsApp。
     sources:
-      - 'https://isomer-user-content.by.gov.sg/916/e0c6cac9-9b09-4884-9b87-5a184708613e/Briefing%20slides_YSS_13oct2026.pdf#page=54'
+      - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
+      - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 旅行 eSIM 都能用 WhatsApp 吗？
     a: 使用 eSIM 本身不能保证 WhatsApp 可用。部分旅行套餐采用国际漫游，购买前要核实具体套餐。
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 不用 WhatsApp，通话和发消息可以用什么？
     a: 出发前与联系人一起设置微信。先互发消息，再试着通话，趁双方都在时排查问题。
     sources:
       - 'https://apps.apple.com/us/app/wechat/id414478124'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/whatsapp-in-china
-source_hash: 13dd33c8f722682729d87457d04b3281729c03aa0782c004d4f25ea9b9226804
-source_last_verified: '2026-12-22'
+source_hash: 3e91fb778ecd6c68f193dbed79192e53df5688fa72833e3015f898766dd56cdf
+source_last_verified: "2026-12-22"
 ---
 
 # 在中国内地能用 WhatsApp 吗？

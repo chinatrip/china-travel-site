@@ -1,14 +1,14 @@
 ---
 title: 广州白云机场（CAN）240 小时过境免签与离境口岸
 description: 从广州白云机场申请 240 小时过境免签，核对经香港的路线、广东全省活动范围及出境口岸规则。下机后办好临时入境，再确认航站楼与接驳。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://www.safe.gov.cn/safe/file/file/20260710/56639663fdce4d2f9635da58de58b37b.pdf#page=18'
   - 'https://www.lw.gov.cn/ywb/zx/content/mpost_10806782.html'
-  - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
   - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
+  - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
 related:
   - wiki/concepts/china-transit-area-check.md
   - wiki/concepts/china-arrival-card.md
@@ -17,8 +17,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 从广州前往香港可以满足第三地区要求吗？
     a: 广州白云机场（CAN）可申请 240 小时过境免签。从香港以外的其他境外地点抵达后前往香港，可满足第三地区的路线要求。
@@ -26,32 +26,30 @@ faqs:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.safe.gov.cn/safe/file/file/20260710/56639663fdce4d2f9635da58de58b37b.pdf#page=18'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 香港往返广州算合格过境吗？
     a: 比较进入内地前的最后一站与离开内地后的第一站。曼谷 → 广州 → 香港符合这项要求。香港 → 广州 → 香港不符合。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.safe.gov.cn/safe/file/file/20260710/56639663fdce4d2f9635da58de58b37b.pdf#page=18'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 必须从广州白云机场飞走吗？
     a: 广东全省都在允许活动范围内，包括深圳。官方表格允许从广东省所有对外开放口岸出境。该出境规定不代表每个口岸都能办理过境免签入境。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 能按以前的 T1 接机截图走吗？
     a: 广州在 2026 年 5 月公布了 T1 航班转至 T3 的安排。向航司复核当天航站楼，将更新后的接机点发给司机。
     sources:
       - 'https://www.lw.gov.cn/ywb/zx/content/mpost_10806782.html'
-      - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
-      - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/guangzhou-baiyun-transit
-source_hash: 2fd0284adb4e706212d68d0ccf988f1a399b3524c55586cbbf7360ede95a437f
-source_last_verified: '2026-12-22'
+source_hash: 40af7209083a5b64c016e77173a0717401bb1d7ad415c2b5637253575469ada1
+source_last_verified: "2026-12-22"
 ---
 
 # 广州白云机场（CAN）240 小时过境免签与离境口岸

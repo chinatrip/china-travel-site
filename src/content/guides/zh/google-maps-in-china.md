@@ -1,8 +1,8 @@
 ---
 title: 在中国内地能用 Google 地图吗？
 description: 在中国内地不要只靠 Google 地图。出发前把酒店和车站信息转到高德地图，核对分店、街道和入口，另存一份即使手机没有网络也能给司机看的中文地址。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
   - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
@@ -15,8 +15,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 在中国内地用 Google 地图实时导航可靠吗？
     a: 在中国内地不要只靠 Google 地图实时导航。本地网络通常无法访问 Google 服务，第一次乘车前先准备好高德地图。
@@ -24,29 +24,29 @@ faqs:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 怎样在高德地图找对酒店分店？
     a: 在高德地图搜索酒店中文名和街道地址。保存前对照预订单上的区名和门牌号。
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 能用高德地图的英文版导航吗？
     a: 高德地图国际版提供英文地图。也请保存中文地名，便于司机辨认目的地。
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 旅行 eSIM 能保证 Google 地图导航可用吗？
     a: 国际漫游或旅行 eSIM 可能改变 Google 的可用性。两者都不能核实酒店入口，也不能保证实时导航可用。
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/google-maps-in-china
 source_hash: c486e47fa773fd0cfb238388ab97253aa73f96f2385160bc9660c3850d9a3160
-source_last_verified: '2026-12-22'
+source_last_verified: "2026-12-22"
 ---
 
 # 在中国内地能用 Google 地图吗？

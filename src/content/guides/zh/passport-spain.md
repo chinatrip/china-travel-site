@@ -1,8 +1,8 @@
 ---
 title: 西班牙护照来华免签与证件核对
 description: 西班牙普通护照来华旅游可按条件免签 30 天。了解为什么不能只带西班牙身份证或居留卡，如何核对马德里往返路线，以及两人同行时怎样准备支付。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
   - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -18,8 +18,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 西班牙游客来华能免签吗？
     a: 西班牙普通护照持有人赴中国内地旅游可免签停留不超过 30 天，政策有效至 2028 年 12 月 31 日，无需前往第三地。
@@ -28,36 +28,36 @@ faqs:
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 持西班牙 DNI 可以来中国吗？
     a: 带上能覆盖全程的有效西班牙普通护照。只有西班牙身份证（DNI）不符合护照要求。临时或紧急证件也不适用这项免签。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 伴侣有西班牙居留卡就能免签吗？
     a: 西班牙居留卡不能让其他国籍的护照享受西班牙护照的免签待遇。请逐人核对，包括儿童。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 回到西班牙另一座城市算过境吗？
     a: 马德里 → 北京 → 巴塞罗那仍是返回西班牙。符合条件的旅游可用单方面免签，但不满足 240 小时过境免签前往第三国或地区的要求。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 到了店里怎样用手机钱包付款？
     a: 在店里可以询问商户收款码，也可以让收银员扫你的钱包付款码。确认前先核对金额。
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
     fact_number: 5
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-spain
 source_hash: b393eab187c45e7c23306884ae6346065a0f2ce3beb18855c46a50965342e189
-source_last_verified: '2026-12-22'
+source_last_verified: "2026-12-22"
 ---
 
 # 西班牙护照来华免签与证件核对

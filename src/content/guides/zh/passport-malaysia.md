@@ -1,8 +1,8 @@
 ---
 title: 马来西亚护照来华互免签证与累计停留
 description: 马来西亚普通护照来华旅游适用双边互免协定。核对护照六个月有效期、单次与累计停留上限，并为 Touch ’n Go 钱包准备备用付款方式。
-date: '2026-12-22'
-last_verified: '2026-12-22'
+date: "2026-12-22"
+last_verified: "2026-12-22"
 verified_against:
   - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
   - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
@@ -16,8 +16,8 @@ category: guide
 volatility: high
 review:
   status: audited
-  page_audit: '2026-12-22'
-  citation_check: '2026-12-22'
+  page_audit: "2026-12-22"
+  citation_check: "2026-12-22"
 faqs:
   - q: 马来西亚游客来华免签有什么限制？
     a: 持有效期不少于六个月的马来西亚普通护照赴中国内地旅游，可免签入境，单次停留不超过 30 天，每 180 天累计不超过 90 天。
@@ -25,32 +25,32 @@ faqs:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 1
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 已经累计 82 天还能再住 30 天吗？
     a: 如果本次全程都有此前 82 天计入窗口，就只剩 8 天。重新买机票不会让累计天数清零。
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 2
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 以前持签证停留的天数也要加上吗？
     a: 持签证、居留许可或 APEC 商务旅行卡在华停居留的时间不计入这项免签累计天数。
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 3
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
   - q: 能在中国内地使用 Touch ’n Go 电子钱包吗？
     a: Touch ’n Go 电子钱包支持在中国内地的参与商户付款。先确认门店支持，再核对林吉特金额后付款。
     sources:
       - 'https://www.touchngo.com.my/news/touch-n-go-ewallet-expands-its-cross-border-payment-capabilities-to-mainland-china'
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
     fact_number: 4
-    checked_at: '2026-12-22'
+    checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-malaysia
 source_hash: ac7b5486caa186285d0d52d8e61e99a1b83f819b5fe719ea2d21c31010661209
-source_last_verified: '2026-12-22'
+source_last_verified: "2026-12-22"
 ---
 
 # 马来西亚护照来华互免签证与累计停留
