@@ -1,6 +1,6 @@
 ---
 title: 俄罗斯护照来华免签与俄发银行卡使用
-description: 俄罗斯普通护照持有人赴中国内地旅游，符合条件可免签停留 30 天，政策已延至 2028 年底。个人游客走陆路要确认口岸是否对外国旅客开放，自驾还要另查车辆手续。俄罗斯往返哈尔滨不能按第三地过境办理。出发前也别只靠俄罗斯发行的 Visa 卡付款。
+description: 俄罗斯普通护照持有人赴中国内地旅游，符合条件可免签停留 30 天，政策已延至 2028 年底。个人游客走陆路要确认口岸是否对外国旅客开放，自驾还要另查车辆手续。俄罗斯往返哈尔滨不能按第三地过境办理。俄发 Visa 和 Mastercard 无法在境外交易，请预备人民币及可用的备用卡。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -10,7 +10,7 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
-  - 'https://www.mastercard.com/au/en/news-and-trends/press/2022/march/mastercard-statement-on-suspension-of-russian-operations.html'
+  - 'https://www.cbr.ru/eng/press/event/?id=12741'
   - 'https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html'
 related:
   - wiki/concepts/apple-pay-in-china.md
@@ -48,13 +48,13 @@ faqs:
     a: 不能指望这两类俄发卡在境外付款。先备人民币，另向银行核实手头其他卡是否能用。
     sources:
       - 'https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/'
-      - 'https://www.mastercard.com/au/en/news-and-trends/press/2022/march/mastercard-statement-on-suspension-of-russian-operations.html'
+      - 'https://www.cbr.ru/eng/press/event/?id=12741'
       - 'https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html'
     fact_number: 4
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-russia
-source_hash: 2e3397f3a68f1b3731264af9239072b4390d49cceedcb9cade98004e669c9d92
+source_hash: 07d7d8da1af2d4a21f5cf0ea8d42452f60a044cab2d0a93ab3d914f2a053b1c1
 source_last_verified: "2026-12-22"
 ---
 
@@ -64,7 +64,7 @@ source_last_verified: "2026-12-22"
 
 ## 常用卡在境外用不了，该准备什么？
 
-按 [Visa](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/) 和 [Mastercard](https://www.mastercard.com/au/en/news-and-trends/press/2022/march/mastercard-statement-on-suspension-of-russian-operations.html) 的暂停业务公告，俄罗斯银行发行的这两类卡已停用境外网络交易。中国商户即使贴着熟悉的卡组织标识，也改变不了发卡地限制。
+[俄罗斯央行](https://www.cbr.ru/eng/press/event/?id=12741)明确说明，俄罗斯银行发行的 Visa 和 Mastercard 卡不能在境外交易。按 [Visa 的暂停业务公告](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/)，即使商店接受 Visa，也刷不了俄发 Visa 卡。
 
 | 出发前 | 具体怎么准备 |
 |---|---|

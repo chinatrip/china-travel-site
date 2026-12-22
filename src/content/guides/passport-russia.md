@@ -1,6 +1,6 @@
 ---
 title: 'Russian Passports in China: Entry and Cards'
-description: 'Check the China waiver for Russian tourists, the difference between a land crossing and 240-hour transit, and the limits of Russian-issued Visa cards.'
+description: 'Check the 30-day China waiver for Russian tourists, land border rules and ways to pay without relying on a Russian-issued Visa or Mastercard.'
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -10,7 +10,7 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
-  - 'https://www.mastercard.com/au/en/news-and-trends/press/2022/march/mastercard-statement-on-suspension-of-russian-operations.html'
+  - 'https://www.cbr.ru/eng/press/event/?id=12741'
   - 'https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html'
 related:
   - wiki/concepts/apple-pay-in-china.md
@@ -48,7 +48,7 @@ faqs:
     a: No. The network suspensions affect Russian-issued cards abroad. Prepare RMB and ask your bank about a separately supported card before departure.
     sources:
       - 'https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/'
-      - 'https://www.mastercard.com/au/en/news-and-trends/press/2022/march/mastercard-statement-on-suspension-of-russian-operations.html'
+      - 'https://www.cbr.ru/eng/press/event/?id=12741'
       - 'https://www.mofcom.gov.cn/ztxx/art/2026/art_90fd4865144d4ddab192742bf386bbd1.html'
     fact_number: 4
     checked_at: "2026-12-22"
@@ -85,7 +85,7 @@ Russian ordinary passport holders can visit mainland China for tourism for up to
 
 ## What will work if my usual cards don’t?
 
-The suspension notices from [Visa](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/) and [Mastercard](https://www.mastercard.com/au/en/news-and-trends/press/2022/march/mastercard-statement-on-suspension-of-russian-operations.html) mean you can’t count on cards issued by Russian banks on those networks outside Russia. A familiar logo at a Chinese checkout won’t change where your card was issued.
+The [Bank of Russia](https://www.cbr.ru/eng/press/event/?id=12741) confirms that Russian-issued Visa and Mastercard cards cannot be used for transactions abroad. As [Visa’s suspension notice](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html/) explains, a shop that accepts Visa still can’t process a Russian-issued Visa card.
 
 | Before leaving | What to ask or do |
 |---|---|
