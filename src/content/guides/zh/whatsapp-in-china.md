@@ -1,6 +1,6 @@
 ---
 title: 在中国内地能用 WhatsApp 吗？
-description: 在中国内地用本地手机卡或酒店无线网络时，通常无法使用 WhatsApp。出发前核对国际漫游与旅行 eSIM 的区别，和家人、接机人约好备用联系方式。
+description: 在中国内地使用本地手机卡、机场公共网络或酒店无线网络时，通常无法使用 WhatsApp。国际漫游和旅行 eSIM 的实际体验取决于具体套餐。出发前和家人用微信试通一次电话，给接机人发航班号和会合点截图，再约好没收到消息时如何通过电话或短信联系。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -77,4 +77,4 @@ source_last_verified: "2026-12-22"
 2. 把航班号发给接机人，选有明显标志的会合点，双方都截图保存。
 3. 没收到消息时，按约定改打电话或发短信。提前查好语音和短信漫游费用。
 
-家人无法安装[微信](/zh/apps/wechat/)时，把酒店电话和预订姓名留给对方。临行前再查一遍[上网方案](/zh/guides/internet-connectivity/)。
+家人无法安装[[wiki/entities/wechat.md|微信]]时，把酒店电话和预订姓名留给对方。临行前再查一遍[[wiki/concepts/internet-connectivity.md|上网方案]]。

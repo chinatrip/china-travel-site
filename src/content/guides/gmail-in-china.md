@@ -70,3 +70,5 @@ Generate codes in your Google Account before you leave and store them securely a
 International roaming or a travel eSIM may allow access where local Wi-Fi does not. Verify your specific plan and arrange an independent contact method.
 
 Ask the hotel whether it can message you on WeChat. Check for changes in the airline’s own app before leaving for the airport. For directions, keep your [[wiki/concepts/google-maps-in-china.md|addresses and map backups]] with your tickets.
+
+Agree on a [[wiki/concepts/whatsapp-in-china.md|backup for WhatsApp]] if that is your usual family chat.

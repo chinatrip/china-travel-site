@@ -95,4 +95,6 @@ Save the first night’s address, onward bookings and a contact number on both p
 
 Set up an eligible card in a wallet before leaving Auckland. Keep a second card with the other adult in case the phone used for payment is flat. See [[wiki/concepts/apple-pay-in-china.md|using cards at checkout]].
 
+If your [[wiki/concepts/gmail-in-china.md|bookings are in Gmail]], save the attachments separately.
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

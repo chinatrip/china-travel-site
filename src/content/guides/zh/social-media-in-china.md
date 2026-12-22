@@ -1,6 +1,6 @@
 ---
 title: 在中国内地能用 Instagram、YouTube 和 TikTok 吗？
-description: 在中国内地使用 Instagram、YouTube 和 TikTok 前，先了解本地网络和国际漫游的差异、抖音与 TikTok 的区别，并把视频里的地点存成可离线查看的行程。
+description: 中国内地本地网络通常无法访问 Instagram 和 YouTube，TikTok 也未在内地提供服务。抖音是独立应用，不能假定原有账号或收藏会自动转移。出发前把视频里的店名、地铁出口和地标存成离线笔记，并向运营商核实漫游或旅行 eSIM 的流量与应用可用性。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -71,10 +71,10 @@ source_last_verified: "2026-12-22"
 
 把场馆名、所在区、最近车站和入口写进能离线打开的备忘录。只收藏帖子，到了当地可能找不到路。
 
-看 YouTube 步行路线时，记下出口编号和两个地标。在[高德地图](/zh/guides/google-maps-in-china/)复查位置，向场馆确认目前开放时间。旧视频里的入口可能已经关闭。
+看 YouTube 步行路线时，记下出口编号和两个地标。在[[wiki/concepts/google-maps-in-china.md|高德地图]]复查位置，向场馆确认目前开放时间。旧视频里的入口可能已经关闭。
 
 ## 适合约好每天更新视频吗？
 
 漫游与旅行 eSIM 套餐的连接可能不同于本地无线网络。两者都不能保证三个平台都能用，也不能保证可以上传视频。
 
-出发前向运营商核对流量额度和应用可用性。原片保存在设备上，和家人约定[备用报平安方式](/zh/guides/whatsapp-in-china/)。
+出发前向运营商核对流量额度和应用可用性。原片保存在设备上，和家人约定[[wiki/concepts/whatsapp-in-china.md|备用报平安方式]]。

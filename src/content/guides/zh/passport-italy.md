@@ -1,6 +1,6 @@
 ---
 title: 意大利护照赴华免签与参展准备
-description: 持意大利普通护照从米兰到广州参展，了解 30 天单方面免签的适用范围、展会与工作的区别、往返航线判断，以及如何分开准备公司和个人付款。
+description: 持意大利普通护照赴中国内地旅游或参加展会，符合条件可免签停留 30 天，政策有效至 2028 年底。米兰往返广州无需加订第三地机票，展后观光也算在这 30 天里。若客户请你留下安装设备，先向使领馆说明任务。另附参展证明、公司卡与个人消费的准备建议。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -50,7 +50,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-italy
-source_hash: 9435b30e1333af569d75ed02bf6f83830f7f9ecabccc357a581ff6dd5f91de3d
+source_hash: 4aa99d36cf013cd46dcd14fe2255d9cc372e292c4de6b04a63aff540a58fb1b3
 source_last_verified: "2026-12-22"
 ---
 
@@ -74,6 +74,8 @@ source_last_verified: "2026-12-22"
 
 绑定公司卡前先看单位用卡规定，问酒店的刷卡机是否支持该卡组织。每次确认前核对钱包选中的付款卡。
 
-保存交易记录，并按财务要求索取凭证。第一次打车前可先看[移动支付指南](/zh/guides/mobile-payment/)。
+保存交易记录，并按财务要求索取凭证。第一次打车前可先看[[wiki/concepts/mobile-payment.md|移动支付指南]]。
+
+展会后要转飞其他地方，可按[[wiki/concepts/guangzhou-baiyun-transit.md|广州过境指南]]核对航段。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

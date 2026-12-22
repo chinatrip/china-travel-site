@@ -98,4 +98,6 @@ Dutch travel advice warns that not every Chinese bank accepts every debit card. 
 
 Before you lose access to your usual network, set up a supported card in Alipay or Weixin Pay and save your bank’s phone number. Agree on a fallback with anyone expecting a [[wiki/concepts/whatsapp-in-china.md|WhatsApp update]] after landing.
 
+Check the [[wiki/concepts/apple-pay-in-china.md|card network accepted by the merchant]] before trying to tap your phone.
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

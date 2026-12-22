@@ -109,4 +109,6 @@ Before leaving Brazil, try linking an eligible card to Weixin Pay while you can 
 
 Use the [[wiki/concepts/apple-pay-in-china.md|card and wallet guide]] to choose between tapping and scanning at checkout.
 
+Before landing, keep the address with your [[wiki/concepts/china-arrival-card.md|arrival information]].
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

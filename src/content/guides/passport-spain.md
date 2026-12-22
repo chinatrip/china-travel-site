@@ -103,4 +103,6 @@ Set up a wallet on each traveller’s own phone. Test that each person can appro
 
 At a shop, ask for the merchant QR code or show the cashier your wallet’s payment code. Check the amount before confirming.
 
+Check the [[wiki/concepts/apple-pay-in-china.md|card network]] on the terminal before trying a contactless payment.
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

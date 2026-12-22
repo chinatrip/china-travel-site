@@ -1,6 +1,6 @@
 ---
 title: 荷兰护照来华免签、转机与借记卡准备
-description: 持荷兰普通护照来中国内地旅游，核对 30 天免签政策。对比阿姆斯特丹往返与经另一国转机，了解如何为借记卡和 WhatsApp 准备后备方案。
+description: 荷兰普通护照持有人赴中国内地旅游，符合条件可免签停留 30 天。从阿姆斯特丹出发不会改变同行人的护照待遇。若经巴黎飞上海再回巴黎，前后两站都在法国，不符合 240 小时过境路线要求。出发前向银行确认借记卡在欧洲以外能否使用，另备一种付款方式。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -52,7 +52,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-netherlands
-source_hash: 38f6dc989b6151261eaae8a6c291c61d8fd626e8984f21caea125ab30e9b71b2
+source_hash: cb1fca80923c152d9dd873ce3d04bb2b34c530dc28aca58ae1119ed82be202df
 source_last_verified: "2026-12-22"
 ---
 
@@ -75,6 +75,8 @@ source_last_verified: "2026-12-22"
 
 荷兰政府旅行建议提醒，并非每家中国银行都支持所有借记卡。请向发卡行核对欧洲以外的使用范围，另备一种付款方式。
 
-离开平时使用的网络前，先尝试将支持的卡绑定到支付宝或微信支付，保存银行电话。若亲友等你落地后用[WhatsApp 报平安](/zh/guides/whatsapp-in-china/)，先约好备用联系方式。
+离开平时使用的网络前，先尝试将支持的卡绑定到支付宝或微信支付，保存银行电话。若亲友等你落地后用[[wiki/concepts/whatsapp-in-china.md|WhatsApp 报平安]]，先约好备用联系方式。
+
+使用手机碰一碰付款前，先核对[[wiki/concepts/apple-pay-in-china.md|商户支持的卡组织]]。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

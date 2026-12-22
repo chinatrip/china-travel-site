@@ -1,6 +1,6 @@
 ---
 title: 马来西亚护照来华互免签证与累计停留
-description: 马来西亚普通护照来华旅游适用双边互免协定。核对护照六个月有效期、单次与累计停留上限，并为 Touch ’n Go 钱包准备备用付款方式。
+description: 马来西亚普通护照有效期须不少于六个月，来中国内地旅游可按双边协定免签，单次不超过 30 天，每 180 天累计不超过 90 天。如果本次全程都有此前 82 天计入窗口，就只剩 8 天。了解哪些停留不计入总数，并在付款前确认商家是否支持 Touch ’n Go 电子钱包。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -49,7 +49,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-malaysia
-source_hash: ac7b5486caa186285d0d52d8e61e99a1b83f819b5fe719ea2d21c31010661209
+source_hash: faf0d378e786230f3adf5461c21e3b8528788759809a2eacd0c02a4bb21b159d
 source_last_verified: "2026-12-22"
 ---
 
@@ -73,6 +73,8 @@ source_last_verified: "2026-12-22"
 
 Touch ’n Go 电子钱包支持在中国内地的参与商户付款。先确认门店支持，再核对林吉特金额后付款。
 
-若现场二维码不受支持，换用备用付款方式。落地前保存酒店中文名，查看[商户付款流程](/zh/guides/mobile-payment/)。
+若现场二维码不受支持，换用备用付款方式。落地前保存酒店中文名，查看[[wiki/concepts/mobile-payment.md|商户付款流程]]。
+
+若在白云机场落地，安排接机前先查[[wiki/concepts/guangzhou-baiyun-transit.md|广州航站楼提示]]。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

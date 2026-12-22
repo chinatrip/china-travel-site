@@ -1,6 +1,6 @@
 ---
 title: 俄罗斯护照来华免签与俄发银行卡使用
-description: 俄罗斯普通护照持有人来中国内地旅游，如何核对免签期限、陆路口岸和过境免签的区别？出发前也要查清俄罗斯发行的 Visa 卡是否能在境外使用。
+description: 俄罗斯普通护照持有人赴中国内地旅游，符合条件可免签停留 30 天，政策已延至 2028 年底。个人游客走陆路要确认口岸是否对外国旅客开放，自驾还要另查车辆手续。俄罗斯往返哈尔滨不能按第三地过境办理。出发前也别只靠俄罗斯发行的 Visa 卡付款。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -51,7 +51,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-russia
-source_hash: 3d569f1fc44d70cf141d23d3fa0da1cf373f887b8468336ef5cbbf615e5da912
+source_hash: 6d0874fe600cf89080c762bfc3b742e4731965efc7bd7f8787cf894d1c5947d6
 source_last_verified: "2026-12-22"
 ---
 
@@ -75,6 +75,8 @@ source_last_verified: "2026-12-22"
 
 Visa 的暂停业务公告说明，俄罗斯发行的 Visa 卡无法在俄罗斯境外使用。中国商户贴有 Visa 标识，也不能据此认定俄发卡能用。
 
-出发前请发卡行核实具体卡片，准备另一种能独立使用的支付方式。走陆路前可看[现金与换汇指南](/zh/guides/foreign-exchange/)。
+出发前请发卡行核实具体卡片，准备另一种能独立使用的支付方式。走陆路前可看[[wiki/concepts/foreign-exchange.md|现金与换汇指南]]。
+
+如果出境后前往第三地，可查[[wiki/concepts/china-transit-area-check.md|过境免签活动范围]]。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

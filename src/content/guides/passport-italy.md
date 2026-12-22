@@ -98,4 +98,6 @@ Check your employer’s card policy before linking a company card to a wallet. A
 
 Save the transaction record and request whatever receipt your accounts team requires. See [[wiki/concepts/mobile-payment.md|mobile payments]] before your first taxi ride.
 
+Flying onward after the fair? Compare the flight legs in the [[wiki/concepts/guangzhou-baiyun-transit.md|Guangzhou transit guide]].
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

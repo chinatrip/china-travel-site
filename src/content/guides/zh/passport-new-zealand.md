@@ -1,6 +1,6 @@
 ---
 title: 新西兰护照来华免签与家庭行程准备
-description: 持新西兰普通护照到中国内地旅游，先看 30 天免签适用条件。带孩子从奥克兰出发前，逐人核对国籍与入境证件，准备转机材料和家庭备用付款方式。
+description: 新西兰普通护照持有人赴中国内地旅游，符合条件可免签停留 30 天。从奥克兰经悉尼转机可以适用，澳大利亚转机规定须另查。孩子若还持有中国证件，订票前先向使领馆确认该用哪本证件。两位家长可分别保存首晚住址、后续订单和联系电话，确保断网时也能查看。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -48,7 +48,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-new-zealand
-source_hash: 122adb19d36dd9fbc57ee04e731fe595aab589bff84890757b5b324375fe721f
+source_hash: 2ab514feda4f950fb198b18646676c98e4105759e7c706dbf7ef79f808831d16
 source_last_verified: "2026-12-22"
 ---
 
@@ -72,6 +72,8 @@ source_last_verified: "2026-12-22"
 
 两部手机都保存首晚住址、后续订单和联系电话。开飞行模式试着打开一次，避免到了机场才发现只有一位家长能查看预订邮件。
 
-离开奥克兰前先尝试把支持的卡绑到钱包里。另一位家长带好自己的备用卡，以防付款手机没电。参阅[结账用卡指南](/zh/guides/apple-pay-in-china/)。
+离开奥克兰前先尝试把支持的卡绑到钱包里。另一位家长带好自己的备用卡，以防付款手机没电。参阅[[wiki/concepts/apple-pay-in-china.md|结账用卡指南]]。
+
+如果[[wiki/concepts/gmail-in-china.md|订单存在 Gmail 里]]，请把附件另存一份。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

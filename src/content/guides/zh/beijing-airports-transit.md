@@ -1,6 +1,6 @@
 ---
 title: 北京首都（PEK）与大兴（PKX）机场 240 小时过境免签
-description: 北京首都和大兴机场均为 240 小时过境免签指定口岸。核对两场换乘、京津冀跨省活动范围、入境申请材料与离境截止时间。
+description: 北京首都与大兴机场都可申请 240 小时过境免签。两场换乘需要进入中国内地，换机场并不会让返回同一国家的行程满足过境要求。出发前逐张核对机票上的 PEK 和 PKX。落地后先向边检申请临时入境，再按实际许可期限安排京津冀行程与两场之间的交通。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -57,7 +57,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/beijing-airports-transit
-source_hash: aa14b2269e6c396f10eacb40058772dcb590bb24767ed1f476de4bfb56098e00
+source_hash: d7ea194774c5db06c2aba9162fd92034acbca4ba8ef8c3db487045ebcc7b0664
 source_last_verified: "2026-12-22"
 ---
 
@@ -75,7 +75,7 @@ source_last_verified: "2026-12-22"
 
 带上 57 个适用国家之一签发、剩余有效期不少于三个月的普通护照，已订妥前往第三国或地区的联程客票，以及进入当地所需的证件。
 
-1. 填报所需的[入境信息](/zh/guides/china-arrival-card/)，或抵达后询问工作人员如何填报。
+1. 填报所需的[[wiki/concepts/china-arrival-card.md|入境信息]]，或抵达后询问工作人员如何填报。
 2. 在首个中国内地入境口岸申请临时入境，出示已定日期和座位的前后航班凭证，说明要换机场。
 3. 等待批准，在离开查验区前看清许可。从入境次日零时起算，按实际许可期限提前离境。
 
@@ -88,5 +88,7 @@ source_last_verified: "2026-12-22"
 ## 可以去天津或河北吗？
 
 北京、天津、河北均全域适用，在三地之间出行可符合活动范围要求。原许可期限不变，仍须核对出境口岸。
+
+准备去其他省份时，买火车票前先查[[wiki/concepts/china-transit-area-check.md|允许停留的城市]]。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

@@ -1,6 +1,6 @@
 ---
 title: 在中国内地能用 Gmail 和 Google 服务吗？
-description: 在中国内地使用本地网络时，Gmail 和 Google 服务通常无法访问。出发前把机票、住宿订单和重要文件存到手机，检查离线副本，并准备两步验证备用方式。
+description: 在中国内地使用本地网络时，通常无法访问 Gmail 和 Google 云端硬盘。出发前把机票、住宿确认单和保险电话存到设备，开飞行模式测试附件能否打开。两步验证备用码可帮你完成登录验证，却不能恢复网络连接。另约一种能收到临时航班变动的联系方式。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -49,7 +49,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/gmail-in-china
-source_hash: 2722b641eb4610a16601b8a331cb31efcad4151b452d8860057b248aefe16e20
+source_hash: cfe528fcb9aaeadabfef1dbdff4fb6b2f739c9b7c254964c2b8a74f7eb78dd81
 source_last_verified: "2026-12-22"
 ---
 
@@ -73,4 +73,6 @@ source_last_verified: "2026-12-22"
 
 本地无线网络无法访问时，国际漫游或旅行 eSIM 可能可以使用。请核实具体套餐，另约独立的联系方式。
 
-问酒店能否通过微信联系。去机场前在航空公司自己的应用里查一次变动。把[地址与备用地图](/zh/guides/google-maps-in-china/)和机票存在一起。
+问酒店能否通过微信联系。去机场前在航空公司自己的应用里查一次变动。把[[wiki/concepts/google-maps-in-china.md|地址与备用地图]]和机票存在一起。
+
+平时用 WhatsApp 和家人联系的，另约[[wiki/concepts/whatsapp-in-china.md|备用联络方式]]。

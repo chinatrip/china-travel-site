@@ -98,4 +98,6 @@ Visa’s suspension notice says cards issued in Russia do not work outside Russi
 
 Ask your issuer about the exact card before departure. Arrange an independently usable payment method and read the [[wiki/concepts/foreign-exchange.md|cash and exchange guide]] before a land crossing.
 
+For a route that continues beyond China, look up the [[wiki/concepts/china-transit-area-check.md|transit area limits]].
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

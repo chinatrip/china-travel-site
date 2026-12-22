@@ -76,3 +76,5 @@ Add your card before departure. Confirm you can receive bank prompts abroad. A d
 Check the wallet record and the merchant’s receipt before retrying. If payment is pending, resolve its status first to avoid paying twice.
 
 For a personal transfer screen, ask “请问有商家收款码吗？” (Do you have a merchant payment code?). Keep cash and a physical card separate from the phone. See [[wiki/concepts/payment-failures.md|payment troubleshooting]] if the bank declines again.
+
+If you have time to try another wallet before departure, check the [[wiki/entities/alipay.md|Alipay setup steps]].

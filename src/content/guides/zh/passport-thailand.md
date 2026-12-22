@@ -1,6 +1,6 @@
 ---
 title: 泰国普通护照来华互免签证与扫码支付
-description: 泰国普通护照赴中国内地旅游，单次和累计天数要一起算。用曼谷往返与短期多次来华的例子核对行程，并分清泰国和中国跨境扫码支付的方向。
+description: 泰国普通护照持有人赴中国内地旅游可按双边协定免签，单次最多 30 天，每 180 天累计不超过 90 天。曼谷往返成都无需前往第三地。即使周末离境，之前的停留也不一定移出计算窗口。行前还要核对泰国银行应用能否在中国商户扫码，提前备好另一种付款方式。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -49,7 +49,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-thailand
-source_hash: 870453db2055e8bb7aac3e801f40a71db3d0714d5860a370b3dd65cc49a4877c
+source_hash: 0c4fc9b7a57c069f1c705fcf80f5de75c646d7507b192050f5e0afd8fdbbeac0
 source_last_verified: "2026-12-22"
 ---
 
@@ -73,6 +73,8 @@ source_last_verified: "2026-12-22"
 
 泰国央行 2025 年 10 月的公告介绍的是中国用户在泰国扫泰国商户码，不能据此认定反方向在中国门店也能付款。
 
-问银行该应用是否支持中国内地商户，准备一张可绑定微信支付的卡，练习找到付款码。参阅[商户付款方法](/zh/guides/mobile-payment/)。
+问银行该应用是否支持中国内地商户，准备一张可绑定微信支付的卡，练习找到付款码。参阅[[wiki/concepts/mobile-payment.md|商户付款方法]]。
+
+查机场地铁可看[[wiki/concepts/chengdu-tianfu-transit.md|天府机场抵达指南]]。其中的过境活动范围限制只适用于使用该过境政策的旅客。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

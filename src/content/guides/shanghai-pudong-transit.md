@@ -80,4 +80,6 @@ The Airport Link Line connects Pudong Airport Terminals 1 and 2 with Hongqiao Ai
 
 For a train ticket marked 上海虹桥, follow signs to the railway station. For a flight marked SHA, check the airline’s terminal. Allow for luggage collection, the ground transfer and a fresh security check. Verify operating hours on the day.
 
+Before a longer side trip, check the [[wiki/concepts/china-transit-area-check.md|regional limits]].
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

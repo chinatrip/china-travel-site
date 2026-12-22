@@ -85,4 +85,6 @@ For a cross-airport trip, check the live journey from your arrival terminal to t
 
 Beijing, Tianjin and Hebei are covered throughout. Travel between them can fit the permitted area. Keep the same permit deadline and verify the exit port.
 
+For another province, look up the [[wiki/concepts/china-transit-area-check.md|permitted cities]] before booking a train.
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

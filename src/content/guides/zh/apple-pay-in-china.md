@@ -1,6 +1,6 @@
 ---
 title: 在中国能用 Apple Pay、Visa 和 Mastercard 吗？
-description: 在中国内地结账时，Apple Pay、Visa 和 Mastercard 能否使用取决于终端、卡组织与发卡行。看懂碰卡与扫码的区别，备好付款码，避免失败后重复扣款。
+description: 中国内地部分商户接受 Visa 和 Mastercard。使用 Apple Pay 时，还要看商家是否支持所选卡片的支付网络。柜台只有收款码时，可改用支持该商户码的钱包。出发前确认境外能收到银行验证提示，付款显示处理中时先核对记录再重试，避免重复付款。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -51,7 +51,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/apple-pay-in-china
-source_hash: b5e5c5b96a3c37358f359ea188826269100c3bc3b250579882e65716ccbaa366
+source_hash: 73aeb5e139d108b158d176e09adc95f0e216b714f8f150e94254c5a26880a028
 source_last_verified: "2026-12-22"
 ---
 
@@ -79,4 +79,6 @@ source_last_verified: "2026-12-22"
 
 重试前先对照钱包记录和商户收款凭证。若交易处理中，先确认状态，避免重复付款。
 
-若屏幕显示个人转账，可以问“请问有商家收款码吗？”现金和实体卡与手机分开放。银行再次拒付时，可看[付款失败排查](/zh/guides/payment-failures/)。
+若屏幕显示个人转账，可以问“请问有商家收款码吗？”现金和实体卡与手机分开放。银行再次拒付时，可看[[wiki/concepts/payment-failures.md|付款失败排查]]。
+
+出发前若有时间准备第二个钱包，可查看[[wiki/entities/alipay.md|支付宝设置步骤]]。

@@ -1,6 +1,6 @@
 ---
 title: 巴西护照来华免签与 Pix 支付准备
-description: 持巴西普通护照赴中国内地旅游，先核对 30 天单方面免签期限。用跨日转机示例计算停留天数，弄清 Pix 跨境合作的支付方向，并准备备用付款方式。
+description: 巴西普通护照持有人赴中国内地旅游，符合条件可免签停留 30 天，政策有效至 2028 年 12 月 31 日。即使航班从圣保罗出发后跨了两天才抵达，停留也从入境次日算起。回程无需绕道第三国。出发前分清 Pix 跨境合作的付款方向，准备能在当地使用的备用卡和人民币。
 date: "2026-12-22"
 last_verified: "2026-12-22"
 verified_against:
@@ -60,7 +60,7 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-brazil
-source_hash: 19a19909770a1ca01ce7f46b7f559d3a9ed05bc993277e14d60f95b16867c3c1
+source_hash: 4973ae6a323e10434ed0fd03f1d417ee19b811e521043c4c09e4eca63bc02ca6
 source_last_verified: "2026-12-22"
 ---
 
@@ -86,6 +86,8 @@ Alipay+ 公告说的是访客在巴西向 Pix 商户付款。不能据此认定�
 
 离开巴西前，趁方便联系银行时，试着把符合条件的卡绑定到微信支付。出机场时带好实体卡和少量人民币。
 
-结账时是碰卡还是扫码，可参阅[银行卡与钱包指南](/zh/guides/apple-pay-in-china/)。
+结账时是碰卡还是扫码，可参阅[[wiki/concepts/apple-pay-in-china.md|银行卡与钱包指南]]。
+
+落地前，把住宿地址与[[wiki/concepts/china-arrival-card.md|入境资料]]一起保存。
 
 [按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。

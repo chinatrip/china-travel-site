@@ -90,4 +90,6 @@ Touch ’n Go eWallet supports payments at participating mainland merchants. Con
 
 Keep a second way to pay if the displayed QR code is unsupported. Save the hotel name in Chinese and review [[wiki/concepts/mobile-payment.md|merchant payments]] before landing.
 
+If you are landing at CAN, check the [[wiki/concepts/guangzhou-baiyun-transit.md|Guangzhou terminal advice]] before arranging pickup.
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.

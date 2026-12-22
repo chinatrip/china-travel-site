@@ -90,4 +90,6 @@ The Bank of Thailand’s October 2025 announcement describes Chinese users scann
 
 Ask your bank whether your app supports mainland merchants. Prepare an eligible card in Weixin Pay and practise finding the payment code. See [[wiki/concepts/mobile-payment.md|how to pay a merchant]].
 
+For the airport train, see the [[wiki/concepts/chengdu-tianfu-transit.md|Tianfu arrival guide]]. Its transit restrictions apply only to travellers using that separate scheme.
+
 [Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
