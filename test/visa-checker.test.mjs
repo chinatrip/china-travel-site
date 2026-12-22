@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import matter from 'gray-matter';
-import { agreements, screen, transit, unilateralByPassport } from '../src/lib/visa-checker.mjs';
+import { agreements, passports, sources, screen, transit, unilateralByPassport } from '../src/lib/visa-checker.mjs';
 import { airports, services } from '../src/lib/travel-topics.mjs';
 
 const read = name => readFileSync('src/content/' + name, 'utf8');
@@ -50,7 +50,14 @@ test('treaty limits distinguish calendar years, rolling periods, calendar months
   }
 });
 
-test('native guide FAQs quote their own body and translations preserve sources and numbers', () => {
+// Compare visible text, so putting a link or emphasis around a copied answer
+// cannot disguise it. Semantic grounding is reviewed separately in CI.
+const visibleText = text => text
+  .replace(/\[\[wiki\/[^|]+\|([^\]]+)\]\]/g, '$1')
+  .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+  .replace(/[*_\s]/g, '').toLowerCase();
+
+test('FAQs paraphrase the guide, keep numeric details grounded and preserve bilingual provenance', () => {
   const countries = ['brazil','spain','italy','netherlands','new-zealand','russia','malaysia','thailand'];
   const slugs = [...countries.map(name => 'passport-' + name), ...Object.keys(airports), ...Object.keys(services)];
   assert.equal(new Set(slugs).size, 18);
@@ -63,9 +70,49 @@ test('native guide FAQs quote their own body and translations preserve sources a
       assert.ok(data.description.length >= 50 && data.description.length <= 180, slug);
       assert.ok(data.faqs.length >= 4, slug);
       assert.equal(new Set(data.faqs.map(f => f.q)).size, data.faqs.length);
-      for (const faq of data.faqs) assert.ok(content.includes(faq.a), slug + ': ' + faq.q);
+      const body = visibleText(content);
+      const numbers = new Set(body.match(/\d+(?:\.\d+)?%?/g));
+      for (const { q, a } of data.faqs) {
+        assert.ok(a.trim() && !body.includes(visibleText(a)), slug + ': copied answer to ' + q);
+        for (const sentence of a.split(/(?<=[.!?。！？])\s*/u)) {
+          const text = visibleText(sentence);
+          if (text.length >= 14) assert.ok(!body.includes(text), slug + ': copied sentence ' + sentence);
+        }
+        for (const n of visibleText(a).match(/\d+(?:\.\d+)?%?/g) ?? []) {
+          assert.ok(numbers.has(n), slug + ': missing ' + n + ' for ' + q);
+        }
+      }
     }
     const provenance = page => page.data.faqs.map(f => [f.fact_number, f.sources, f.checked_at]);
     assert.deepEqual(provenance(original), provenance(translated));
+  }
+});
+
+test('all checker passport links lead to a pair of guides', () => {
+  assert.equal(new Set(Object.values(passports)).size, 18);
+  for (const name of Object.values(passports)) {
+    for (const prefix of ['', 'zh/']) assert.ok(guide(prefix + 'passport-' + name).data.title);
+  }
+});
+
+test('both editions put practical links and transport choices in the guide body', () => {
+  for (const prefix of ['', 'zh/']) {
+    function needs(slug, ...targets) {
+      const { content } = guide(prefix + slug);
+      for (const target of targets) assert.ok(content.includes(target), prefix + slug + ': missing ' + target);
+    }
+    const checker = '/' + prefix + 'tools/visa-checker/';
+    for (const slug of Object.keys(airports)) {
+      needs(slug, checker, sources.transit, 'china-transit-area-check', 'china-arrival-card',
+        'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply', 'Temporary Entry Permit', '|---|---|---|');
+    }
+    for (const app of ['whatsapp', 'gmail', 'social-media']) {
+      needs(app + '-in-china', 'vpn-or-esim', 'internet-connectivity');
+    }
+    needs('gmail-in-china', 'https://myaccount.google.com/two-step-verification/backup-codes');
+    needs('uber-in-china', 'https://www.uber.com/gb/en/r/cities/', 'didi.md');
+    needs('passport-new-zealand', 'https://www.safetravel.govt.nz/register');
+    needs('passport-thailand', checker, sources.transit);
+    needs('apple-pay-in-china', '200', '3%', 'payment-failures');
   }
 });

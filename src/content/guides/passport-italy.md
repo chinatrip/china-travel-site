@@ -10,6 +10,7 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
+  - 'https://consular.mfa.gov.cn/VISA/'
 related:
   - wiki/concepts/visa-types.md
   - wiki/concepts/mobile-payment.md
@@ -22,7 +23,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can I attend a trade fair in China on an Italian passport without a visa?
-    a: 'Italian ordinary passport holders may visit mainland China visa-free for up to 30 days for tourism or qualifying business, including attending a trade fair. The policy runs through 31 December 2028.'
+    a: Trade fair attendance can qualify for the 30-day business waiver for Italian ordinary passport holders in mainland China through 31 December 2028.
     sources:
       - 'https://it.china-embassy.gov.cn/ita/lstz/202612/t20261201_12071045.htm'
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
@@ -31,19 +32,19 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: What evidence should I carry for a business visit?
-    a: 'Bring your exhibitor invitation or visitor registration, your hotel booking and your flight itinerary. Keep the organiser’s address in Chinese for the driver.'
+    a: Pack the fair invitation or visitor registration with your flight details and hotel confirmation.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Does my fair badge cover work at a client’s factory?
-    a: 'Work is excluded. If a customer asks you to stay to install equipment, describe the tasks to the Chinese mission in Italy before accepting. A visitor badge alone cannot settle the visa question.'
+    a: No. Ask the Chinese mission about the actual factory tasks before agreeing to them. Employment is outside the waiver.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Can I stay for sightseeing after the fair?
-    a: A Milan–Guangzhou round trip can qualify under the unilateral waiver without a third stop. Count from the day after entry and include sightseeing after the fair in the same 30 days.
+    a: 'Yes, if the fair and the holiday together fit the same 30-day stay. Count from the day after arrival.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
@@ -78,26 +79,20 @@ policy_rules:
 
 # China Visa Waiver for Italian Passports
 
-Italian ordinary passport holders may visit mainland China visa-free for up to 30 days for tourism or qualifying business, including attending a trade fair. The policy runs through 31 December 2028.
+Attending a trade fair in Guangzhou? Italian ordinary passport holders can visit mainland China without a visa for tourism or qualifying business, including a fair, for up to 30 days [through 31 December 2028](https://it.china-embassy.gov.cn/ita/lstz/202612/t20261201_12071045.htm). A Milan return needs no third stop.
 
-## What should I show for a fair in Guangzhou?
+## What should I show for a trade fair?
 
-Bring your exhibitor invitation or visitor registration, your hotel booking and your flight itinerary. Keep the organiser’s address in Chinese for the driver.
+Use the [visa checker](/tools/visa-checker/) for dates and the [official purpose rules](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html) for business activities. Bring your exhibitor invitation or visitor registration, hotel confirmation and flight itinerary. Ask the organiser for the venue entrance in Chinese. Save that separately from your hotel address so the driver gets the right one.
 
-Work is excluded. If a customer asks you to stay to install equipment, describe the tasks to the Chinese mission in Italy before accepting. A visitor badge alone cannot settle the visa question.
+A fair badge doesn’t authorise employment. Work falls outside the waiver. If a customer wants you to install equipment at a factory, describe the tasks to the [Chinese embassy in Italy](https://it.china-embassy.gov.cn/ita/lstz/202612/t20261201_12071045.htm) and ask about the [[wiki/concepts/visa-types.md|appropriate visa]] before accepting.
 
-## Should I book a side trip to qualify?
+## How long can I stay after the exhibition?
 
-A Milan–Guangzhou round trip can qualify under the unilateral waiver without a third stop. Count from the day after entry and include sightseeing after the fair in the same 30 days.
+The clock starts the day after entry. Sightseeing after the fair uses the same 30 days. Keep your ordinary passport valid for the whole trip. If you plan to exceed the limit, [apply for the appropriate visa](https://consular.mfa.gov.cn/VISA/) before leaving Italy. For a connection at CAN, use the [[wiki/concepts/guangzhou-baiyun-transit.md|Guangzhou terminal guide]].
 
-Keep your ordinary passport valid throughout. For a longer planned visit, arrange the appropriate visa before leaving Italy. Check any connecting country separately.
+## How can I keep company expenses separate?
 
-## How do I separate work expenses from dinner?
+Before linking a corporate card, ask whether your company allows it in a [[wiki/concepts/mobile-payment.md|mobile wallet]]. Ask the hotel which [[wiki/concepts/apple-pay-in-china.md|card networks]] its terminal accepts. Bring a personal backup card for meals and rides if the company card can’t be linked.
 
-Check your employer’s card policy before linking a company card to a wallet. Ask the hotel whether its terminal accepts your specific card network. Choose the funding card before approving each purchase.
-
-Save the transaction record and request whatever receipt your accounts team requires. See [[wiki/concepts/mobile-payment.md|mobile payments]] before your first taxi ride.
-
-Flying onward after the fair? Compare the flight legs in the [[wiki/concepts/guangzhou-baiyun-transit.md|Guangzhou transit guide]].
-
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+At each checkout, read the card name before confirming. Save the transaction record and ask for the receipt your accounts team needs. If the terminal times out, [[wiki/concepts/payment-failures.md|verify the charge]] before switching cards.

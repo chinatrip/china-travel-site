@@ -21,7 +21,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can I apply at either Beijing airport?
-    a: Beijing Capital (PEK) and Beijing Daxing (PKX) are both designated 240-hour visa-free transit ports. A transfer between them requires entering mainland China.
+    a: 'Both PEK and PKX are designated. If you need to travel between them, apply for entry at the first mainland port.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html'
@@ -29,27 +29,27 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Does a PEK to PKX switch make a return to Korea eligible?
-    a: 'Seoul → PEK, then PKX → Singapore passes the routing test. Seoul → PEK, then PKX → Busan returns to South Korea and fails it.'
+    a: No. Seoul before Beijing and Busan afterwards still mean a return to South Korea.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Is a confirmed onward ticket enough on its own?
-    a: 'Bring an ordinary passport from one of the 57 eligible countries with at least three months remaining, confirmed onward travel to a third country or region and documents for entry there.'
+    a: 'You also need an eligible ordinary passport valid for at least three more months, entry documents for the next stop and border approval.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Are Dongzhimen and Caoqiao for the same airport?
-    a: Beijing lists Dongzhimen on the Capital Airport route and Caoqiao on the Daxing Airport line. Plan the city connection separately.
+    a: Dongzhimen is on the Capital Airport route. Choose the Daxing line for Caoqiao.
     sources:
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html'
       - 'https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899220.html'
     fact_number: 4
     checked_at: "2026-12-22"
   - q: Is Tianjin within the permitted area from Beijing?
-    a: 'Beijing, Tianjin and Hebei are covered throughout. Travel between them can fit the permitted area. Keep the same permit deadline and verify the exit port.'
+    a: 'Yes, Tianjin is covered in full. Check that you can still leave by the deadline on the original permit.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
@@ -59,32 +59,29 @@ faqs:
 
 # Beijing PEK & PKX: 240-Hour Visa-Free Transit
 
-Beijing Capital (PEK) and Beijing Daxing (PKX) are both designated 240-hour visa-free transit ports. A transfer between them requires entering mainland China.
+Both Beijing Capital (PEK) and Daxing (PKX) accept [240-hour visa-free transit applications](/tools/visa-checker/). **PEK and PKX are different airports.** You need permission to enter mainland China to travel between them.
 
-## Will changing airports make this a transit trip?
+## Do my flight legs qualify?
 
-Seoul → PEK, then PKX → Singapore passes the routing test. Seoul → PEK, then PKX → Busan returns to South Korea and fails it.
+Seoul → PEK, then PKX → Singapore meets the route test. Seoul → PEK, then PKX → Busan returns to South Korea. Changing airports cannot turn that return into a trip to a third country or region. Use the [[wiki/concepts/visa-types.md|entry guide]] to compare alternatives before buying separate tickets.
 
-Treat these as examples, not flight schedules. Check each ticket for PEK or PKX. If you need entry to collect bags or change airports, establish your entry route before buying separate tickets.
+1. Open the [official 57-country and 65-port table (Chinese)](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html). Confirm your nationality, first port and exit plan. You need an ordinary passport with at least three months remaining and documents for admission to the next destination.
+2. Save both flight bookings with dates and confirmed seats. Make the PEK and PKX codes easy to find. Ask the airline where to collect your bags.
+3. Follow the [[wiki/concepts/china-arrival-card.md|arrival card instructions]] and [submit your details online](https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply) before boarding. Ask for a form on arrival if necessary.
 
-## What do I need at border inspection?
+## Where should I go when I land?
 
-Bring an ordinary passport from one of the 57 eligible countries with at least three months remaining, confirmed onward travel to a third country or region and documents for entry there.
+Head toward Arrivals and border inspection. Look for **24/240-Hour Visa-Free Transit** or **Temporary Entry Permit**. Wording varies. Before entering an airside transfer queue, show both tickets and ask “我要换机场，在哪里办临时入境许可？” (I’m changing airports. Where do I apply for temporary entry?)
 
-1. Submit the required [[wiki/concepts/china-arrival-card.md|arrival information]] or ask staff how to complete it on arrival.
-2. Request temporary entry at the first mainland port. Show both flight confirmations with dates and seats, including the change of airport.
-3. Wait for approval and read the permit before leaving inspection. Count from 00:00 the day after entry and leave before your actual deadline.
+At the first mainland port, show your documents and onward itinerary to border inspection. Wait for the [temporary entry decision (Chinese instructions)](https://www.nia.gov.cn/n741440/n741542/c1751080/content.html). Check the permit deadline. Time counts from 00:00 on the day after entry, including any time you spend travelling to the other airport after the clock starts.
 
-## Which airport train should I look for?
+## Which route should I take after immigration?
 
-Beijing lists Dongzhimen on the Capital Airport route and Caoqiao on the Daxing Airport line. Plan the city connection separately.
+| Option | Best for | What to check |
+|---|---|---|
+| [Capital Airport Express](https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html) | PEK passengers heading toward Sanyuanqiao or Dongzhimen | Use the PEK terminal on your ticket. This train does not go to PKX. |
+| [Daxing Airport Express](https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899220.html) | PKX passengers connecting at Caoqiao | Route the rest of the trip from Caoqiao to the hotel in [Amap](/apps/amap/). |
+| Airport trains and city metro | Changing between PEK and PKX with light bags | Plan the city connection between the two express lines. Allow for walking, luggage and check-in. |
+| Taxi or [DiDi](/apps/didi/) | Families or a direct road transfer | Show the driver 首都机场 (PEK) or 大兴机场 (PKX) and the departure terminal. Allow for traffic and security. |
 
-For a cross-airport trip, check the live journey from your arrival terminal to the actual departure terminal. Budget for entry, bags, ground travel, check-in and security. Confirm the last train with the operator.
-
-## Can I add Tianjin or Hebei?
-
-Beijing, Tianjin and Hebei are covered throughout. Travel between them can fit the permitted area. Keep the same permit deadline and verify the exit port.
-
-For another province, look up the [[wiki/concepts/china-transit-area-check.md|permitted cities]] before booking a train.
-
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+Beijing, Tianjin and Hebei are covered throughout. You can visit Tianjin within the same deadline. For another province, check the [[wiki/concepts/china-transit-area-check.md|permitted cities]] and exit port first.

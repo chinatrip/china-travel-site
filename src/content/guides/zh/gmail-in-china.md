@@ -9,6 +9,7 @@ verified_against:
   - 'https://www.airalo.com/blog/best-esim-for-china'
   - 'https://support.google.com/accounts/answer/1187538?hl=en'
   - 'https://apps.apple.com/us/app/wechat/id414478124'
+  - 'https://myaccount.google.com/two-step-verification/backup-codes'
 related:
   - wiki/concepts/internet-connectivity.md
   - wiki/concepts/whatsapp-in-china.md
@@ -21,7 +22,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: 在中国内地能依靠酒店无线网络收 Gmail 邮件吗？
-    a: 在中国内地使用本地网络时，通常无法访问 Gmail 等 Google 服务。起飞前把订单从邮箱另存到设备。
+    a: 建议先把订单下载好。中国内地酒店的本地网络通常打不开 Gmail。
     sources:
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
@@ -29,19 +30,19 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: 行程单只存 Google 云端硬盘链接够吗？
-    a: 把车票或机票文件、酒店确认单和保险联系方式保存在设备里。只有 Google 云端硬盘链接，仍然得能打开链接才行。
+    a: 把链接里的文件另存到手机。出门前用飞行模式试一遍，确认能从文件管理器直接打开。
     sources:
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Google 备用验证码能帮我登录吗？
-    a: 如果已开启两步验证，Google 备用验证码可以替代平常的第二步验证，但不能恢复 Gmail 的网络连接。
+    a: 开通两步验证后，可以用备用码完成第二步。要登录 Google，网络本身也得能连通。
     sources:
       - 'https://support.google.com/accounts/answer/1187538?hl=en'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: 切换漫游能保证 Gmail 可用吗？
-    a: 本地无线网络无法访问时，国际漫游或旅行 eSIM 可能可以使用。请核实具体套餐，另约独立的联系方式。
+    a: 要看具体套餐。可以关闭本地 Wi-Fi，切回已开通的漫游数据，再刷新收件箱。
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
@@ -49,30 +50,28 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/gmail-in-china
-source_hash: cfe528fcb9aaeadabfef1dbdff4fb6b2f739c9b7c254964c2b8a74f7eb78dd81
+source_hash: e7863e99e673ab78a5acb6a9dfff29851719ced4d8c886743667bd5bd6f986a3
 source_last_verified: "2026-12-22"
 ---
 
 # 在中国内地能用 Gmail 和 Google 服务吗？
 
-在中国内地使用本地网络时，通常无法访问 Gmail 等 Google 服务。起飞前把订单从邮箱另存到设备。
+在中国内地，酒店或机场 Wi-Fi、本地手机卡通常无法访问 Gmail、云端硬盘等 Google 服务。**起飞前先把票据下载到手机。** 现在能看到邮件，不代表到了柜台还能打开附件。
 
-## 邮箱里哪些资料要单独保存？
+## 断网时，哪些东西还能打开？
 
-把车票或机票文件、酒店确认单和保险联系方式保存在设备里。只有 Google 云端硬盘链接，仍然得能打开链接才行。
+1. 把机票文件、酒店确认单、保险电话和酒店的[[wiki/concepts/google-maps-in-china.md|中文地址]]存到手机文件夹。收到的是云端硬盘分享链接时，把链接里的文件也下载下来。
+2. 关掉 Gmail，打开飞行模式。从文件管理器逐个点开文件，放大看清预订编号。如果还提示登录，说明这份资料仍依赖网络。
+3. 在航空公司自己的应用里找到预订记录。动身去机场前用它查看变动，旧截图可能已过时。
 
-关闭邮箱应用，开启飞行模式，从手机文件管理器逐个打开附件并放大订单号。票据可能更新时，向承运人确认如何获取最新版。截图也会过期。
+## 平时的登录验证方式用不了怎么办？
 
-## 登录 Google 时要求第二步验证怎么办？
+已启用两步验证时，出发前打开 [Google 账户的备用验证码页面](https://myaccount.google.com/two-step-verification/backup-codes)，登录后生成一组，妥善保存在手机以外的地方。界面不同时参照 [Google 官方说明](https://support.google.com/accounts/answer/1187538?hl=en)。工作账户先向管理员询问允许使用的验证方式。
 
-如果已开启两步验证，Google 备用验证码可以替代平常的第二步验证，但不能恢复 Gmail 的网络连接。
+备用码能替代登录时的第二步验证，但不能恢复网络。即使有人正在帮你处理订单，也不要把验证码告诉对方。
 
-出发前在 Google 账户生成备用码，与手机分开妥善保存。不要把验证码发给司机或订票人员。工作账户请向管理员确认允许使用的方式。
+## 到了机场，收件箱怎么不刷新了？
 
-## 临时改签通知怎么收？
+手机可能自动连上了本地 Wi-Fi。本国运营商国际漫游或经境外转接的旅行 eSIM 往往能恢复访问。购买前先看[[wiki/concepts/vpn-or-esim.md|VPN 与 eSIM 对比]]，再核对[[wiki/concepts/internet-connectivity.md|移动数据设置与资费]]。
 
-本地无线网络无法访问时，国际漫游或旅行 eSIM 可能可以使用。请核实具体套餐，另约独立的联系方式。
-
-问酒店能否通过微信联系。去机场前在航空公司自己的应用里查一次变动。把[[wiki/concepts/google-maps-in-china.md|地址与备用地图]]和机票存在一起。
-
-平时用 WhatsApp 和家人联系的，另约[[wiki/concepts/whatsapp-in-china.md|备用联络方式]]。
+关掉 Wi-Fi，选中原本打算用的漫游数据线路，再刷新 Gmail。仍收不到时，直接在航司应用中调出订单，或请酒店改用[[wiki/entities/wechat.md|微信]]发来变动信息。

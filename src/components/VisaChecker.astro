@@ -53,17 +53,25 @@ const schema = {
         <div class="stamp" aria-hidden="true"></div>
         <h2 id="verdict">{zh ? '先看护照，再看路线' : 'Start with your passport'}</h2>
         <p id="explain">{zh ? '即使从同一地往返，也可能适用单方面免签或双边互免。' : 'Even a round trip may qualify under a unilateral waiver or a bilateral agreement.'}</p>
-        <a id="authority" href={sources.unilateral}>{zh ? '官方规定' : 'Official rules'}</a>
+        <a id="authority" href={sources.unilateral}>{zh ? '官方规定' : 'Official rules (Chinese)'}</a>
         <a id="next" href={prefix + '/guides/visa-types/'}>{zh ? '签证与入境指南' : 'Visa and entry guide'}</a>
         <a hidden id="country-link"></a>
+        <div hidden id="transit-help">
+          <strong>{zh ? '办 240 小时过境免签' : 'For 240-hour transit'}</strong>
+          <a href={prefix + '/guides/china-transit-area-check/'}>{zh ? '核对停留区域与离境期限' : 'Check permitted areas and departure deadline'}</a>
+          <a href={prefix + '/guides/china-arrival-card/'}>{zh ? '入境卡填写指南' : 'Arrival card guide'}</a>
+          <a href="https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply">{zh ? '在线填报入境卡' : 'Fill in the official form'}</a>
+          <strong>{zh ? '在哪办手续、怎么进城？' : 'Where to apply and how to get into town'}</strong>
+          {Object.entries(airports).map(([id,labels]) => <a href={prefix + '/guides/' + id + '/'}>{labels[zh ? 1 : 0]}</a>)}
+        </div>
       </section>
     </div>
     <noscript>{zh ? '请启用 JavaScript 使用查询功能，或直接查阅下方官方名单。' : 'Enable JavaScript for results or use the official lists below.'}</noscript>
-    <p class="note">{zh ? '最近核验' : 'Last verified'} {lastVerified} · {zh ? '仅供行前筛查。出发前向中国使领馆及承运人核验，入境由边检决定。' : 'Screening only. Recheck with a Chinese mission and your carrier before departure. Border officers decide admission.'}</p>
+    <p class="note">{zh ? '最近核验' : 'Last verified'} {lastVerified} · {zh ? '订票前请向承运人确认登机要求。入境由边检决定。' : 'Ask your carrier about boarding requirements before booking. Border officers decide admission.'} <a href={sources.visa}>{zh ? '查询中国使领馆签证要求' : 'Check visa requirements with a Chinese mission'}</a></p>
     <h2>{zh ? '还需要核对什么？' : 'What else should I check?'}</h2>
     <ul>
-      <li><a href={sources.extension}>{zh ? '49 国延期公告' : '49-country extension'}</a> · <a href={sources.unilateral}>{zh ? '单方面免签条件' : 'Unilateral conditions'}</a> · <a href={sources.bilateral}>{zh ? '互免协定表' : 'Bilateral agreements'}</a></li>
-      <li><a href={sources.transit}>{zh ? '57 国、65 个口岸及活动区域' : '57 nationalities, 65 entry ports and permitted areas'}</a> · <a href={sources.conditions}>{zh ? '临时入境手续' : 'Transit formalities'}</a> · <a href={sources.regions}>{zh ? '第三地区说明（仅参阅地区定义）' : 'Third regions (definition only)'}</a></li>
+      <li><a href={sources.extension}>{zh ? '49 国延期公告' : '49-country extension (Chinese)'}</a> · <a href={sources.unilateral}>{zh ? '单方面免签条件' : 'Unilateral conditions (Chinese)'}</a> · <a href={sources.bilateral}>{zh ? '互免协定表' : 'Bilateral agreements'}</a></li>
+      <li><a href={sources.transit}>{zh ? '57 国、65 个口岸及活动区域' : '57 nationalities, 65 entry ports and permitted areas (Chinese)'}</a> · <a href={sources.conditions}>{zh ? '临时入境手续' : 'Transit formalities (Chinese)'}</a> · <a href={sources.regions}>{zh ? '第三地区说明（仅参阅地区定义）' : 'Third regions (definition only, Chinese PDF)'}</a></li>
       <li>{zh ? '不涵盖工作、学习、采访、团体、海南专项政策或 24 小时直接过境。不同政策的天数不能相加。' : 'This excludes work, study, journalism, group schemes, Hainan-specific entry and 24-hour direct transit. Do not add allowances together.'} <a href={prefix + '/guides/visa-types/'}>{zh ? '查看其他入境方式' : 'Other entry options'}</a></li>
     </ul>
     <h2>{zh ? '从哪个机场入境？' : 'Where will you land?'}</h2>
@@ -95,7 +103,7 @@ const schema = {
     let title = code ? pick('Check your dates', '请核对日期和天数') : pick('Choose a passport', '请选择护照国籍');
     let detail = pick('Enter a date from 22 December 2026 onwards and a positive whole number of days.', '请填写 2026 年 12 月 22 日或以后的日期，停留天数须为正整数。');
     let source = sources.unilateral;
-    const transitLink = ['transit', 'longTransit', 'return'].includes(result);
+    const transitLink = ['longTransit', 'return'].includes(result);
     if (result === 'unilateral') {
       title = pick('Visa-free visit possible', '可能适用单方面免签');
       detail = pick('Up to ' + unilateral.days + ' days. Your ordinary passport must cover the stay. Bring bookings that show your travel purpose. No third stop needed.',
@@ -133,20 +141,32 @@ const schema = {
     if (result === 'visa' && onward && days === 1) {
       detail += pick(' For an airside connection of 24 hours or less, check direct transit separately.', ' 如在口岸限定区域内直接过境不超过 24 小时，另查直接过境政策。');
     }
-    if (onward && transit.has(code) && days <= 10 && ['unilateral','bilateral'].includes(result)) {
+    const alternateTransit = onward && transit.has(code) && days <= 10 && ['unilateral','bilateral'].includes(result);
+    root.querySelector<HTMLElement>('#transit-help')!.hidden = result !== 'transit' && !alternateTransit;
+    if (alternateTransit) {
       detail += pick(' You can also check the separate 240-hour route below.', ' 也可另查下方 240 小时过境条件。');
     }
     root.querySelector('#verdict')!.textContent = title;
     root.querySelector('#explain')!.textContent = detail;
     link('authority').href = source;
+    link('authority').textContent = pick(
+      source === sources.visa ? 'Visa application portal' :
+      source.includes('.pdf') ? 'Official treaty (PDF)' :
+      source.includes('/eng/') ? 'Official rules' : 'Official rules (Chinese)',
+      source === sources.visa ? '签证申请入口' : '官方规定'
+    );
     link('authority').hidden = result === 'incomplete';
-    link('next').href = guides + (transitLink ? 'china-transit-area-check/' : 'visa-types/');
-    link('next').textContent = transitLink ? pick('Transit areas and clock', '停留范围与计时') : pick('Visa and entry guide', '签证与入境指南');
+    link('next').href = alternateTransit ? sources.transit : guides + (transitLink ? 'china-transit-area-check/' : 'visa-types/');
+    link('next').textContent = alternateTransit ? pick('Transit list (Chinese)', '过境免签名单与口岸') : transitLink ? pick('Transit areas and clock', '停留范围与计时') : pick('Visa and entry guide', '签证与入境指南');
     const country = link('country-link');
     country.hidden = !passports[code];
     if (!country.hidden) {
       country.href = guides + 'passport-' + passports[code] + '/';
-      country.textContent = pick('Passport guide', '查看该国护照攻略');
+      const name = root.querySelector<HTMLSelectElement>('#passport')!.selectedOptions[0].text;
+      country.textContent = pick('Passport guide · ' + name, name + '护照攻略');
+    } else {
+      country.removeAttribute('href');
+      country.textContent = '';
     }
   }
   root.addEventListener('input', update);
@@ -174,6 +194,9 @@ const schema = {
   a { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
   a:hover { color: var(--color-primary); }
   .answer a:not([hidden]) { display: inline-block; margin: 14px 14px 0 0; }
+  #transit-help { margin-top: 18px; border-top: 1px dashed #c6b899; }
+  #transit-help strong { display: block; margin-top: 14px; }
+  #transit-help a { margin-top: 6px; }
   li { margin-block: 8px; }
   .destinations { display: flex; flex-wrap: wrap; gap: 10px 24px; }
   @media(max-width: 760px) {

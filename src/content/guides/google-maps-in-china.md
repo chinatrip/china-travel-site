@@ -19,26 +19,26 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Is Google Maps reliable for live navigation in mainland China?
-    a: Do not rely on Google Maps for live directions in mainland China. Local networks generally block Google services. Set up Amap before your first ride.
+    a: Local access to Google is often blocked. Set up Amap and save your first destination before arriving in mainland China.
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 1
     checked_at: "2026-12-22"
   - q: How do I find the right hotel branch in Amap?
-    a: Search Amap for the hotel’s Chinese name and street address. Match the district and house number to the reservation before saving the result.
+    a: 'Search with the Chinese branch name, then compare the district and street number against the hotel’s details.'
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Can I navigate in English with Amap?
-    a: Amap Global offers an English map. Keep the Chinese place name as well so a driver can identify the destination.
+    a: Amap Global has an English map. Keep the Chinese address alongside it for your driver.
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Will a travel eSIM guarantee Google Maps directions?
-    a: International roaming or a travel eSIM may change access to Google. Neither verifies the hotel entrance or guarantees live directions.
+    a: 'No plan can verify that you picked the right entrance. Overseas routing may help you connect, but keep screenshots in case live directions fail.'
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 4
@@ -47,24 +47,24 @@ faqs:
 
 # Can I Use Google Maps in China?
 
-Do not rely on Google Maps for live directions in mainland China. Local networks generally block Google services. Set up Amap before your first ride.
+Don’t rely on Google Maps for live directions in mainland China. Local networks generally block Google services. Open [[wiki/entities/amap.md|Amap Global]] before flying and find **the entrance to your first hotel** while you can still compare it with your booking.
 
-## How do I move a saved hotel pin?
+## How do I move my saved places across?
 
-Search Amap for the hotel’s Chinese name and street address. Match the district and house number to the reservation before saving the result.
+Start with the three places you will need while tired or carrying luggage. A shared Google Maps link is hard to use if the map won’t load. Keep the Chinese name and telephone number as plain text as well.
 
-1. Ask the hotel for its Chinese address and nearest entrance. A shared map link alone leaves you dependent on that app.
-2. Compare the branch name against your confirmation. Look for a station, airport or shopping centre suffix.
-3. Screenshot the entrance and nearby intersection. Save the phone number as text so you can dial it without opening a map.
+| Place | What to match before saving |
+|---|---|
+| Hotel | Ask the hotel for its Chinese branch name and street address. Match the district and house number. |
+| Railway station | Compare the characters on the ticket. 北京南 (Beijing South) and 北京西 (Beijing West) are different stations. |
+| Pickup | Save the nearest entrance, street corner and level. A pin alone won’t tell a driver which floor you’re on. |
 
-## Is an English map available?
+## Can I get directions in English?
 
-Amap Global offers an English map. Keep the Chinese place name as well so a driver can identify the destination.
+Yes. Amap Global offers an English map. Follow [the English setup instructions](https://english.shanghai.gov.cn/en-Individuals-MobileandInternet-Popularapps/20260826/7fbc0bbb51b341fcbb65c83986a6e32a.html), then try a route from your arrival station to the hotel. Take screenshots of the last turn and entrance. Switch to airplane mode and make sure you can open them.
 
-For a rail connection, compare the station name on the ticket character by character. Beijing South (北京南) and Beijing West (北京西) lead to different departures. Give the driver the station on your ticket, even if another one is nearer.
+## What if the map pin and the driver disagree?
 
-## Will changing my SIM fix the route?
+If you order through [[wiki/entities/didi.md|DiDi]], send the number on the nearest pickup sign before moving. Compare the pickup level with the driver. Use the [[wiki/concepts/uber-in-china.md|airport pickup steps]] to check the car before boarding.
 
-International roaming or a travel eSIM may change access to Google. Neither verifies the hotel entrance or guarantees live directions.
-
-Before departure, test the [[wiki/entities/amap.md|Amap setup]] and open your screenshots in airplane mode. If you are [[wiki/concepts/uber-in-china.md|ordering a ride]], confirm the pickup level as well as the pin.
+[[wiki/concepts/internet-connectivity.md|International roaming]] or an [[wiki/concepts/vpn-or-esim.md|overseas-routed travel eSIM]] may let you open Google Maps, but neither guarantees live directions or verifies the entrance. If the connection drops, show your saved address and entrance screenshot.

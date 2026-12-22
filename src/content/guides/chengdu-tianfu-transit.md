@@ -9,6 +9,8 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
   - 'https://www.csrc.gov.cn/sichuan/c104894/c7619301/content.shtml'
   - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
+  - 'https://www.cac.gov.cn/2018-01/24/c_1122308356.htm'
+  - 'https://tjxzf.gov.cn/xwzx/bmxx/13248491.html'
 related:
   - wiki/concepts/china-transit-area-check.md
   - wiki/concepts/china-arrival-card.md
@@ -21,65 +23,67 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can I visit Jiuzhaigou on 240-hour transit from TFU?
-    a: Chengdu Tianfu (TFU) is a 240-hour visa-free transit port. Leshan is inside the permitted area. Jiuzhaigou in Aba Prefecture is outside it.
+    a: 'No. Jiuzhaigou lies in Aba Prefecture, outside the Sichuan area allowed for this transit. Leshan is an option within it.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml'
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Is all of Sichuan included?
-    a: 'The 11 permitted cities are Chengdu, Zigong, Luzhou, Deyang, Suining, Neijiang, Leshan, Yibin, Ya’an, Meishan and Ziyang.'
+    a: 'Only 11 cities in Sichuan are listed. Check the whole journey, including the counties crossed on a tour from Chengdu.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Can I return to Bangkok and connect onwards there?
-    a: 'Bangkok → Chengdu → Singapore passes the route test. Bangkok → Chengdu → Bangkok fails, even if a later flight takes you home elsewhere.'
+    a: Returning directly to Bangkok after arriving from Bangkok fails the test. A later connection doesn’t change those two stops.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: How do I count the 240 hours after landing?
-    a: 'For entry on 3 April, counting starts on 4 April at 00:00. Adding 240 hours reaches 14 April at 00:00, China time. Leave before the actual permit deadline.'
+    a: Start at midnight after entry. For a 3 April arrival the 240 hours start on 4 April and reach midnight at the start of 14 April. Follow the permit deadline.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741542/c1751080/content.html'
     fact_number: 4
     checked_at: "2026-12-22"
   - q: Which metro line serves Chengdu Tianfu?
-    a: 'TFU means Tianfu. For the metro from Tianfu, look for Line 18. Shuangliu is a different airport. Check the airport printed on your next ticket before choosing a route.'
+    a: Take Line 18 from Tianfu and check your train’s stops. Century City connects to Line 1.
     sources:
       - 'https://www.csrc.gov.cn/sichuan/c104894/c7619301/content.shtml'
-      - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
+      - 'https://tjxzf.gov.cn/xwzx/bmxx/13248491.html'
     fact_number: 5
     checked_at: "2026-12-22"
 ---
 
 # Chengdu Tianfu (TFU) 240-Hour Transit Guide
 
-Chengdu Tianfu (TFU) is a 240-hour visa-free transit port. Leshan is inside the permitted area. Jiuzhaigou in Aba Prefecture is outside it.
+Chengdu Tianfu (TFU) accepts [240-hour visa-free transit applications](/tools/visa-checker/). **Leshan is in the [[wiki/concepts/china-transit-area-check.md|permitted area]]. Jiuzhaigou is outside it.** Check your route before paying for a day trip from Chengdu.
 
-## Where in Sichuan can I go?
+## Which parts of Sichuan can I visit?
 
-The 11 permitted cities are Chengdu, Zigong, Luzhou, Deyang, Suining, Neijiang, Leshan, Yibin, Ya’an, Meishan and Ziyang.
+The [official table of 57 countries, 65 ports and permitted areas (Chinese)](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html) lists 11 Sichuan cities. They are Chengdu, Zigong, Luzhou, Deyang, Suining, Neijiang, Leshan, Yibin, Ya’an, Meishan and Ziyang. Jiuzhaigou is in [Aba Prefecture](https://www.abazhou.gov.cn/abazhou/c102028/abgk.shtml), which isn’t listed.
 
-Check the route as well as the endpoint. Ask a tour operator for the actual county and overnight stop on a mountain excursion. A trip sold as “from Chengdu” can leave the authorised area. Cross-province trips must stay in permitted areas too.
+Ask the operator which counties you pass through and where you spend the night. A trip sold as “from Chengdu” can leave the approved area. For a cross-province journey, check the [[wiki/concepts/china-transit-area-check.md|permitted areas]] along the way as well as your exit port.
 
-## Does a connection via Bangkok qualify?
+## What should I prepare before flying?
 
-Bangkok → Chengdu → Singapore passes the route test. Bangkok → Chengdu → Bangkok fails, even if a later flight takes you home elsewhere.
+Bangkok → Chengdu → Singapore passes the route test. Bangkok → Chengdu → Bangkok fails it even if you later fly home elsewhere. Check [[wiki/concepts/visa-types.md|other entry options]] for a return ticket.
 
-## What will border officers check at Tianfu?
+Bring your eligible ordinary passport with at least three months remaining, a ticket with a confirmed date and seat to a third country or region and documents to enter it. Read the [[wiki/concepts/china-arrival-card.md|arrival card guide]] and [fill in the online form](https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply). Save a copy of the onward booking and your Sichuan stops offline.
 
-1. Confirm your nationality is on the 57-country list. Bring your ordinary passport with at least three months remaining and proof you can enter your next destination.
-2. Ask border inspection for 240-hour temporary entry. Complete [[wiki/concepts/china-arrival-card.md|arrival details]] and present a confirmed onward ticket with date and seat to a third country or region. Show your planned stops in Sichuan.
-3. Wait for approval and check the permit. Keep a copy of the itinerary with you.
+## Where do I request temporary entry at TFU?
 
-For entry on 3 April, counting starts on 4 April at 00:00. Adding 240 hours reaches 14 April at 00:00, China time. Leave before the actual permit deadline.
+Head toward Arrivals and border inspection. Look for wording such as **24/240-Hour Visa-Free Transit** or **Temporary Entry Permit**. If the signs aren’t clear, show your itinerary and ask “我想办过境免签，去乐山可以吗？” before joining the transfer queue.
 
-## Which airport should I select for the return?
+Show your passport, onward booking and planned stops. Wait for [temporary entry approval (Chinese instructions)](https://www.nia.gov.cn/n741440/n741542/c1751080/content.html). If you enter on 3 April, counting starts at 00:00 on 4 April. The 240-hour boundary is 00:00 on 14 April, China time. Leave before the deadline actually granted.
 
-TFU means Tianfu. For the metro from Tianfu, look for Line 18. Shuangliu is a different airport. Check the airport printed on your next ticket before choosing a route.
+## Which way into Chengdu makes sense?
 
-Check the train’s stopping pattern and operating hours on arrival. Save 成都天府国际机场 in your [[wiki/concepts/google-maps-in-china.md|map app]] before going offline.
+Tianfu is [well outside central Chengdu](https://www.cac.gov.cn/2018-01/24/c_1122308356.htm). Use the [transport centre information screens](https://tjxzf.gov.cn/xwzx/bmxx/13248491.html) for current departures. For your return, save 成都天府国际机场 in [[wiki/entities/amap.md|Amap]]. Chengdu Shuangliu is a different airport.
 
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+| Option | Best for | Watch for |
+|---|---|---|
+| Metro Line 18 | Chengdu South Railway Station or a connection at Century City | Check the train’s stops. At [Century City](https://www.csrc.gov.cn/sichuan/c104894/c7619301/content.shtml), you can change to Line 1. |
+| Airport bus | A hotel near a listed bus stop | Match the stop to your hotel and check departures on the screen first. |
+| Taxi or [DiDi](/apps/didi/) | Heavy luggage, a late arrival or a transfer to Shuangliu | Use the correct pickup zone. For a second flight, allow for the road trip and another security check. |

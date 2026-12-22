@@ -10,6 +10,7 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
+  - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
 related:
   - wiki/concepts/china-arrival-card.md
   - wiki/concepts/visa-types.md
@@ -22,7 +23,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: 西班牙游客来华能免签吗？
-    a: 西班牙普通护照持有人赴中国内地旅游可免签停留不超过 30 天，政策有效至 2028 年 12 月 31 日，无需前往第三地。
+    a: 符合条件的西班牙普通护照游客可在中国内地免签停留最多 30 天，这项政策延至 2028 年底。
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -30,58 +31,52 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: 持西班牙 DNI 可以来中国吗？
-    a: 带上能覆盖全程的有效西班牙普通护照。只有西班牙身份证（DNI）不符合护照要求。临时或紧急证件也不适用这项免签。
+    a: 只带 DNI 不行。还需要一本在整个停留期间有效的普通护照。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: 伴侣有西班牙居留卡就能免签吗？
-    a: 西班牙居留卡不能让其他国籍的护照享受西班牙护照的免签待遇。请逐人核对，包括儿童。
+    a: 要看伴侣实际使用的护照。只有西班牙居留身份不能享受西班牙护照免签待遇。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: 回到西班牙另一座城市算过境吗？
-    a: 马德里 → 北京 → 巴塞罗那仍是返回西班牙。符合条件的旅游可用单方面免签，但不满足 240 小时过境免签前往第三国或地区的要求。
+    a: 马德里和巴塞罗那都在西班牙，不符合第三国或地区要求。符合条件的游客可走单方面免签。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
     checked_at: "2026-12-22"
   - q: 到了店里怎样用手机钱包付款？
-    a: 在店里可以询问商户收款码，也可以让收银员扫你的钱包付款码。确认前先核对金额。
+    a: 可以扫商家的收款码，也可以把自己的付款码给收银员扫。先看清要付多少钱。
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
     fact_number: 5
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-spain
-source_hash: 66b6712de90db11692eb7d52b5b45a07a193b986e5fb80e0a4e5acd116e7c6ba
+source_hash: 47070df542fcbbfa714ef199b544cf1e372054667bc4f602182494a907d505d8
 source_last_verified: "2026-12-22"
 ---
 
 # 西班牙护照来华免签与证件核对
 
-西班牙普通护照持有人赴中国内地旅游可免签停留不超过 30 天，政策有效至 2028 年 12 月 31 日，无需前往第三地。
+持西班牙普通护照赴中国内地旅游，可免签停留不超过 30 天，[政策有效至 2028 年 12 月 31 日](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm)。请给每位同行人做一次[护照资格查询](/zh/tools/visa-checker/)。单凭西班牙居留卡或身份证（DNI）不够。
 
-## 到马德里机场该出示哪本证件？
+## 到马德里机场，同行人各自该出示什么？
 
-带上能覆盖全程的有效西班牙普通护照。只有西班牙身份证（DNI）不符合护照要求。临时或紧急证件也不适用这项免签。
+带上能覆盖整个行程的普通护照。按[官方免签条件](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html)，临时、紧急证件不适用。伴侣若持其他国籍护照，不能凭西班牙居留卡套用西班牙护照待遇。孩子也要单独核对。
 
-西班牙居留卡不能让其他国籍的护照享受西班牙护照的免签待遇。请逐人核对，包括儿童。
+把每个人的返程单和酒店地址与护照放在一起。趁订单还打开着，看一下[[wiki/concepts/china-arrival-card.md|入境卡填写说明]]，再[在线填报入境信息](https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply)。
 
-## 改从巴塞罗那回家会影响判断吗？
+## 从巴塞罗那回家能算过境吗？
 
-马德里 → 北京 → 巴塞罗那仍是返回西班牙。符合条件的旅游可用单方面免签，但不满足 240 小时过境免签前往第三国或地区的要求。
+马德里 → 北京 → 巴塞罗那仍是回西班牙，不符合[240 小时过境免签](/zh/tools/visa-checker/)前往第三国或地区的要求。符合条件的旅游可用[[wiki/concepts/visa-types.md|单方面免签]]，从入境次日算第一天。若还安排了语言课程，交学费前要问清学习签证要求。
 
-入境次日是第一天。若行程包含语言课程，订票前先核实学习签证要求。把两人的酒店资料与[[wiki/concepts/china-arrival-card.md|入境卡信息]]一起保存。
+## 两人分开逛，怎么各自付款？
 
-## 两人同行如何避免只有一部手机能付款？
+两人分别在自己手机上设置[[wiki/concepts/mobile-payment.md|移动支付]]。确认各自能收到并完成银行验证，也各自带好[[wiki/concepts/apple-pay-in-china.md|实体卡]]。在店里可用[[wiki/entities/alipay.md|支付宝]]扫商户码，或出示自己的付款码让收银员扫，确认前先看金额。
 
-两人各自在自己的手机上设置钱包，分别测试能否独立完成银行验证。各自保管本人的实体备用卡。
-
-在店里可以询问商户收款码，也可以让收银员扫你的钱包付款码。确认前先核对金额。
-
-非接触式付款前，核对终端支持的[[wiki/concepts/apple-pay-in-china.md|银行卡组织]]。
-
-[按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。
+若扫码后显示个人转账，请店员换成商户收款码。显示处理中时，先[[wiki/concepts/payment-failures.md|核对第一笔交易]]再决定是否换另一部手机付款。

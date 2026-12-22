@@ -20,7 +20,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can I rely on WhatsApp to contact my driver on arrival?
-    a: WhatsApp is generally blocked on local mobile data and hotel Wi-Fi in mainland China. Arrange another way to reach your pickup driver before you fly.
+    a: Arrange a fallback with the driver. Airport Wi-Fi and local mobile data in mainland China generally cannot deliver WhatsApp messages.
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
@@ -28,7 +28,7 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Can the hotel network change WhatsApp access?
-    a: Your phone may have switched from international roaming to local Wi-Fi. A working connection to the hotel network does not guarantee WhatsApp access.
+    a: Yes. Automatic Wi-Fi connection can interrupt a working roaming chat. Try sending a text with Wi-Fi off and the intended data line selected.
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
@@ -36,13 +36,13 @@ faqs:
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Will any travel eSIM work for WhatsApp?
-    a: An eSIM alone does not guarantee WhatsApp. Some travel plans use international roaming. Check the exact plan before buying.
+    a: It depends on how the plan routes traffic. Ask the provider about overseas routing before choosing a travel eSIM for WhatsApp.
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: What can I use instead of WhatsApp for calls and texts?
-    a: Set up WeChat with your contacts before departure. Exchange a message and try a call while both sides can still troubleshoot together.
+    a: WeChat is a practical alternative if both of you have it. Test a call and a message together before the flight.
     sources:
       - 'https://apps.apple.com/us/app/wechat/id414478124'
     fact_number: 4
@@ -51,26 +51,18 @@ faqs:
 
 # Can I Use WhatsApp in China?
 
-WhatsApp is generally blocked on local mobile data and hotel Wi-Fi in mainland China. Arrange another way to reach your pickup driver before you fly.
+WhatsApp usually won’t send messages on a local SIM or on hotel and airport Wi-Fi in mainland China. If a message stalls as you walk into the hotel, **turn off Wi-Fi and try again on your roaming data** once you know what your plan costs.
 
-## Why did my messages stop at the hotel?
+## How can I stay reachable after landing?
 
-Your phone may have switched from international roaming to local Wi-Fi. A working connection to the hotel network does not guarantee WhatsApp access.
+Before departure, compare [[wiki/concepts/vpn-or-esim.md|VPN and travel eSIM options]]. Home-carrier international roaming and travel eSIMs that route data outside the mainland often let WhatsApp connect directly. An eSIM is only a way to install a plan. Ask whether your specific package uses overseas routing and includes calls or SMS. See [[wiki/concepts/internet-connectivity.md|mobile data and Wi-Fi]] for the handoff between networks.
 
-| Connection | Before relying on it |
-|---|---|
-| Local SIM or public Wi-Fi | Plan for calls and messages to fail. |
-| Home SIM with roaming | Check coverage, cost and app access with your carrier. |
-| Travel eSIM | Ask about that plan’s routing and whether it includes a phone number. |
+1. Add your pickup contact in [[wiki/entities/wechat.md|WeChat]] and try a short call. Ask someone at home to send you a test message there too.
+2. Agree on a meeting point you can find without a live map. Send the flight number, terminal and a photo of the agreed sign. Save the reply offline.
+3. Agree on a time to call if you cannot see each other. Check voice and SMS roaming charges first.
 
-An eSIM alone does not guarantee WhatsApp. Some travel plans use international roaming. Check the exact plan before buying.
+## Why did the chat work outside but stop in the lobby?
 
-## How can my family reach me on arrival?
+The phone may have joined the hotel Wi-Fi automatically. A strong Wi-Fi signal only tells you the phone is connected to that network. Open mobile settings, confirm the selected data line is the one you paid for, switch off Wi-Fi and send a short text before attempting a video call.
 
-Set up WeChat with your contacts before departure. Exchange a message and try a call while both sides can still troubleshoot together.
-
-1. Agree on a check-in time in China local time. Write it in both time zones.
-2. Send the driver your flight number and agree on a meeting point with a visible sign. Save a screenshot on both phones.
-3. If no message arrives, use the agreed call or SMS fallback. Verify voice and SMS roaming costs first.
-
-If a relative cannot install [[wiki/entities/wechat.md|WeChat]], give them your hotel’s phone number and the booking name. Recheck the [[wiki/concepts/internet-connectivity.md|connection options]] just before you travel.
+If the message still hasn’t gone through, switch to the channel you tested together. Give relatives who don’t use WeChat the hotel number and the name on the reservation before you leave.

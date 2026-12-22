@@ -10,6 +10,7 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
+  - 'https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply'
 related:
   - wiki/concepts/china-arrival-card.md
   - wiki/concepts/visa-types.md
@@ -22,7 +23,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can Spanish tourists visit China without a visa?
-    a: Spanish ordinary passports qualify for up to 30 days of visa-free tourism in mainland China through 31 December 2028. A third destination is unnecessary.
+    a: Spanish tourists with ordinary passports can stay up to 30 days in mainland China under the policy through 31 December 2028.
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -30,26 +31,26 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Can I travel to China with my Spanish DNI?
-    a: Bring a valid Spanish ordinary passport covering the trip. A DNI alone cannot meet the passport requirement. Temporary or emergency documents do not qualify under this waiver.
+    a: 'No. You need an ordinary passport valid for your stay, even if you also carry a DNI.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Does a Spanish residence card qualify my partner?
-    a: 'A Spanish residence card does not give another passport Spain’s waiver. Check each traveller separately, including children.'
+    a: Check the passport your partner will use. Spanish residency alone doesn’t confer the Spanish passport waiver.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Does returning to a different Spanish city count as transit?
-    a: Madrid → Beijing → Barcelona still returns to Spain. That works for qualifying unilateral tourism but fails the third-country or region requirement for 240-hour transit.
+    a: 'Madrid and Barcelona are both in Spain, so the trip fails the third-country or region test. Eligible tourists can still use the unilateral route.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
     checked_at: "2026-12-22"
   - q: How can I pay at a shop with a mobile wallet?
-    a: 'At a shop, ask for the merchant QR code or show the cashier your wallet’s payment code. Check the amount before confirming.'
+    a: Either scan the shop’s merchant code or let the cashier scan the one on your phone. Review the amount first.
     sources:
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
     fact_number: 5
@@ -83,26 +84,20 @@ policy_rules:
 
 # China Entry for Spanish Passport Holders
 
-Spanish ordinary passports qualify for up to 30 days of visa-free tourism in mainland China through 31 December 2028. A third destination is unnecessary.
+A Spanish ordinary passport qualifies for up to 30 days of visa-free tourism in mainland China [through 31 December 2028](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm). Use the [passport checker](/tools/visa-checker/) for each person. A Spanish residence card or DNI alone won’t qualify you.
 
-## Which document should I take to Madrid airport?
+## What should we show at Madrid airport?
 
-Bring a valid Spanish ordinary passport covering the trip. A DNI alone cannot meet the passport requirement. Temporary or emergency documents do not qualify under this waiver.
+Bring the ordinary passport that will remain valid throughout the visit. Under the [official waiver conditions](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html), temporary and emergency documents are excluded. A partner holding another nationality’s passport can’t use Spain’s exemption just by showing a Spanish residence card. Check children individually too.
 
-A Spanish residence card does not give another passport Spain’s waiver. Check each traveller separately, including children.
+Put each person’s return booking and the hotel address beside their passport. See the [[wiki/concepts/china-arrival-card.md|arrival card instructions]] and [submit arrival information online](https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply) while you have the bookings open.
 
-## What if my return is via Barcelona?
+## Does a Barcelona return count as transit?
 
-Madrid → Beijing → Barcelona still returns to Spain. That works for qualifying unilateral tourism but fails the third-country or region requirement for 240-hour transit.
+Madrid → Beijing → Barcelona still brings you back to Spain. It fails the [240-hour transit test](/tools/visa-checker/), which requires a third country or region, but is fine for an eligible tourist under the [[wiki/concepts/visa-types.md|unilateral waiver]]. Day one follows entry. If the trip includes a language course, ask about a study visa before paying tuition.
 
-Count day one from the day after entry. If the trip includes a language course, check study visa requirements before booking. Keep both travellers’ hotel details with the [[wiki/concepts/china-arrival-card.md|arrival card information]].
+## How do we pay if we split up?
 
-## How can two people avoid sharing one payment phone?
+Set up a [[wiki/concepts/mobile-payment.md|mobile wallet]] on each phone. Check that each traveller can approve a bank prompt independently and carries their own [[wiki/concepts/apple-pay-in-china.md|physical card]]. At a shop you can scan the merchant QR code in [[wiki/entities/alipay.md|Alipay]] or show your own payment code to the cashier. Check the amount on screen.
 
-Set up a wallet on each traveller’s own phone. Test that each person can approve a bank prompt independently. Each traveller should carry their own physical backup card.
-
-At a shop, ask for the merchant QR code or show the cashier your wallet’s payment code. Check the amount before confirming.
-
-Check the [[wiki/concepts/apple-pay-in-china.md|card network]] on the terminal before trying a contactless payment.
-
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+If a scan opens a personal transfer, ask for the shop’s merchant code instead. For a pending charge, [[wiki/concepts/payment-failures.md|check the first transaction]] before trying the other phone.

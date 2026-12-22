@@ -9,6 +9,7 @@ verified_against:
   - 'https://www.airalo.com/blog/best-esim-for-china'
   - 'https://support.google.com/accounts/answer/1187538?hl=en'
   - 'https://apps.apple.com/us/app/wechat/id414478124'
+  - 'https://myaccount.google.com/two-step-verification/backup-codes'
 related:
   - wiki/concepts/internet-connectivity.md
   - wiki/concepts/whatsapp-in-china.md
@@ -21,7 +22,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can I count on Gmail on hotel Wi-Fi in mainland China?
-    a: Expect Gmail and other Google services to be blocked on local mainland Chinese networks. Save your bookings outside your inbox before flying.
+    a: Download your bookings first. Local hotel networks in mainland China usually leave Gmail unreachable.
     sources:
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
@@ -29,19 +30,19 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Should I keep only a Google Drive link to my itinerary?
-    a: 'Save the actual ticket, hotel confirmation and insurance contact details on your device. A link to a file in Google Drive still depends on being able to open it.'
+    a: Keep a copy of the underlying file. Try opening it from the phone’s file manager in airplane mode before you leave.
     sources:
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Can a Google backup code help me sign in?
-    a: A Google backup code can replace the usual second verification step if you have set up two-step verification. It cannot restore network access to Gmail.
+    a: It can replace the second step of Google sign-in when two-step verification is on. You still need a working connection.
     sources:
       - 'https://support.google.com/accounts/answer/1187538?hl=en'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Will switching to roaming guarantee Gmail access?
-    a: International roaming or a travel eSIM may allow access where local Wi-Fi does not. Verify your specific plan and arrange an independent contact method.
+    a: Access varies by plan. Switch off local Wi-Fi and refresh the inbox over your intended roaming data connection.
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
@@ -51,24 +52,22 @@ faqs:
 
 # Can I Use Gmail and Google Services in China?
 
-Expect Gmail and other Google services to be blocked on local mainland Chinese networks. Save your bookings outside your inbox before flying.
+Gmail, Drive and other Google services are usually blocked on mainland Chinese hotel or airport Wi-Fi and local SIMs. **Save your tickets to your phone before you fly.** An email you can see today may have an attachment you can’t open at check-in.
 
-## Which files should I take out of my inbox?
+## What can I open without a connection?
 
-Save the actual ticket, hotel confirmation and insurance contact details on your device. A link to a file in Google Drive still depends on being able to open it.
+1. Save the actual ticket, hotel confirmation, insurance number and the hotel’s [[wiki/concepts/google-maps-in-china.md|Chinese address]] in your phone’s files. Download the file behind a shared Drive link too.
+2. Close Gmail and turn on airplane mode. Open each file from the file manager. Zoom in on the booking reference. If the phone asks you to sign in, you’re still relying on a connection.
+3. Open the airline’s own app and find your reservation. Use it to check for changes before leaving for the airport. A saved copy can become outdated.
 
-Close the mail app. Turn on airplane mode. Open each attachment from your phone’s file manager and enlarge the booking number. For a changing ticket, ask the carrier how to retrieve the latest version. A screenshot can go stale.
+## What if I lose access to my usual sign-in method?
 
-## What if Google asks for a second sign-in step?
+With two-step verification enabled, open [Google Account → Backup codes](https://myaccount.google.com/two-step-verification/backup-codes) while still at home. Sign in, generate a set and store it securely away from the phone. Follow [Google’s instructions](https://support.google.com/accounts/answer/1187538?hl=en) if your account looks different. For a managed account, ask your administrator which methods are allowed.
 
-A Google backup code can replace the usual second verification step if you have set up two-step verification. It cannot restore network access to Gmail.
+A backup code can stand in for the second verification step. It cannot get you online. Keep the codes private, including when an agent is helping you with a booking.
 
-Generate codes in your Google Account before you leave and store them securely apart from your phone. Do not send them to a driver or booking agent. Ask your administrator about approved options for a work account.
+## Why did the inbox stop refreshing at the airport?
 
-## Can I receive a last-minute schedule change?
+Your phone may have automatically joined local Wi-Fi. Home-carrier international roaming or a travel eSIM with overseas routing often restores access. Compare [[wiki/concepts/vpn-or-esim.md|VPN and eSIM options]] before buying and check [[wiki/concepts/internet-connectivity.md|mobile data costs and setup]].
 
-International roaming or a travel eSIM may allow access where local Wi-Fi does not. Verify your specific plan and arrange an independent contact method.
-
-Ask the hotel whether it can message you on WeChat. Check for changes in the airline’s own app before leaving for the airport. For directions, keep your [[wiki/concepts/google-maps-in-china.md|addresses and map backups]] with your tickets.
-
-Agree on a [[wiki/concepts/whatsapp-in-china.md|backup for WhatsApp]] if that is your usual family chat.
+Turn off Wi-Fi, select the roaming data line you intended to use, then refresh Gmail. If nothing arrives, retrieve the booking in the airline app or ask your hotel to send the update via [[wiki/entities/wechat.md|WeChat]].

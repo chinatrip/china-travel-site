@@ -9,6 +9,9 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
   - 'https://www.safetravel.govt.nz/destinations/china'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
+  - 'https://nz.china-embassy.gov.cn/eng/'
+  - 'https://www.safetravel.govt.nz/register'
+  - 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa/'
 related:
   - wiki/concepts/china-arrival-card.md
   - wiki/concepts/gmail-in-china.md
@@ -21,7 +24,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: 新西兰人来中国旅游能免签吗？
-    a: 新西兰普通护照持有人赴中国内地旅游，可免签停留不超过 30 天，政策有效至 2028 年 12 月 31 日。全家同行也要分别核对证件。
+    a: 可以。新西兰普通护照游客符合条件时可在中国内地免签停留 30 天，政策有效至 2028 年底。
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -29,51 +32,46 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: 持中国证件旅行一定能获得新西兰领事协助吗？
-    a: 中国不承认双重国籍。新西兰 SafeTravel 提醒，持中国证件旅行的双重国籍人士可能无法获得新西兰领事协助。
+    a: 不能保证。SafeTravel 提醒持中国证件出行的双重国籍人士可能受限，订票前先确认孩子应使用的证件。
     sources:
       - 'https://www.safetravel.govt.nz/destinations/china'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: 可以从奥克兰经悉尼转机吗？
-    a: 符合免签条件的新西兰游客可以从澳大利亚出发来华。澳大利亚过境要求须另查。中国内地免签停留从入境次日算第一天。
+    a: 经悉尼转机不影响符合条件的中国免签行程，澳大利亚的转机规定要单独核对。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
+      - 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa/'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: 这项免签能用于探亲吗？
-    a: 探亲访友也可适用。带上亲友地址，如有邀请函也一并携带。普通护照有效期须覆盖旅程。工作、学习和新闻采访不在此项免签范围内。
+    a: 可以用于符合条件的探亲。把亲友的住址存好，有邀请函就随身带上。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-new-zealand
-source_hash: 2ab514feda4f950fb198b18646676c98e4105759e7c706dbf7ef79f808831d16
+source_hash: 4df2f76f6f61a5706313bb30d70be209b861f4370decff483bb5014c41e0680a
 source_last_verified: "2026-12-22"
 ---
 
 # 新西兰护照来华免签与家庭行程准备
 
-新西兰普通护照持有人赴中国内地旅游，可免签停留不超过 30 天，政策有效至 2028 年 12 月 31 日。全家同行也要分别核对证件。
+持新西兰普通护照赴中国内地旅游或探亲访友，可免签停留不超过 30 天，[政策有效至 2028 年 12 月 31 日](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm)。全家出行，订票前先逐人使用[免签查询器](/zh/tools/visa-checker/)。
 
-## 孩子还有中国证件，该先确认什么？
+## 给孩子订票时，填哪本证件？
 
-中国不承认双重国籍。新西兰 SafeTravel 提醒，持中国证件旅行的双重国籍人士可能无法获得新西兰领事协助。
+孩子若还有中国证件，在机票上填写护照资料前，先向[中国驻新西兰使领馆](https://nz.china-embassy.gov.cn/eng/)确认应使用的证件。中国不承认双重国籍。[新西兰 SafeTravel 旅行建议](https://www.safetravel.govt.nz/destinations/china)提醒，持中国证件旅行的双重国籍人士可能无法获得新西兰领事协助。
 
-给航空公司填写护照资料前，先向中国使领馆确认孩子应使用的证件，答复与行程单一起保存。想收到旅行提醒时可在 SafeTravel 登记行程。
+把答复与订单放在一起。可在 [SafeTravel 登记行程](https://www.safetravel.govt.nz/register)接收旅行提醒。住亲友家时，请对方发来中文住址，如有邀请函也一并带上。
 
-## 在澳大利亚转机影响这项免签吗？
+## 奥克兰经悉尼转机还能免签吗？
 
-符合免签条件的新西兰游客可以从澳大利亚出发来华。澳大利亚过境要求须另查。中国内地免签停留从入境次日算第一天。
+可以。按[中国免签规定](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html)，符合条件的旅客可从澳大利亚出发来华。请另查[澳大利亚转机要求](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa/)。进入中国内地的次日算第一天，普通护照有效期须覆盖全程。工作、学习及新闻采访须另查[[wiki/concepts/visa-types.md|签证要求]]。
 
-探亲访友也可适用。带上亲友地址，如有邀请函也一并携带。普通护照有效期须覆盖旅程。工作、学习和新闻采访不在此项免签范围内。
+## 订单都在一位家长手机上，落地没网怎么办？
 
-## 同行家长各自要保存什么？
-
-两部手机都保存首晚住址、后续订单和联系电话。开飞行模式试着打开一次，避免到了机场才发现只有一位家长能查看预订邮件。
-
-离开奥克兰前先尝试把支持的卡绑到钱包里。另一位家长带好自己的备用卡，以防付款手机没电。参阅[[wiki/concepts/apple-pay-in-china.md|结账用卡指南]]。
-
-如果[[wiki/concepts/gmail-in-china.md|订单存在 Gmail 里]]，请把附件另存一份。
-
-[按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。
+1. 两部手机都存好首晚地址、亲友电话和后续订单。机票若在 [[wiki/concepts/gmail-in-china.md|Gmail]] 里，下载附件后开飞行模式试着打开。
+2. 离开奥克兰前，一人先在手机上设置[[wiki/concepts/mobile-payment.md|移动支付]]，另一人带好自己的[[wiki/concepts/apple-pay-in-china.md|备用银行卡]]。趁两台手机都在身边完成银行验证。
+3. 手机壳外另放一点[[wiki/concepts/foreign-exchange.md|人民币现金]]。落地后即使一部手机没电，另一位家长仍能给司机看地址、付车费。

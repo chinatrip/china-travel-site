@@ -23,7 +23,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: 荷兰游客来华三周需要签证吗？
-    a: 荷兰普通护照持有人赴中国内地旅游，可按单方面免签政策停留不超过 30 天，政策有效至 2028 年 12 月 31 日。
+    a: 无需另办旅游签证。荷兰普通护照符合条件时可免签 30 天，三周在期限内，政策延至 2028 年 12 月 31 日。
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -31,20 +31,20 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: 从阿姆斯特丹出发的每个人都能免签吗？
-    a: 从阿姆斯特丹出发不等于可以享受荷兰护照待遇。即使全家共用一份订单，也要逐一核对实际出示的普通护照。
+    a: 不会按出发机场统一判断。同行人即使共用一张订单，也要看各自入境时的护照。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: 这项免签对荷兰护照有效期有什么要求？
-    a: 普通护照的有效期须覆盖在华行程。30 天从入境次日起算。学习和就业需要另办手续。
+    a: 普通护照须在整个行程内有效，包括最后一天。
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: 可以只带一张荷兰借记卡吗？
-    a: 荷兰政府旅行建议提醒，并非每家中国银行都支持所有借记卡。请向发卡行核对欧洲以外的使用范围，另备一种付款方式。
+    a: 建议再准备一种付款方式。中国各银行受理范围不同，提前向发卡行问清欧洲以外的取现和消费权限。
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
@@ -52,31 +52,31 @@ faqs:
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/passport-netherlands
-source_hash: cb1fca80923c152d9dd873ce3d04bb2b34c530dc28aca58ae1119ed82be202df
+source_hash: 611578c2e5b63458f73215d79cf332571ca17f11cbf3061d60a26f8931b0c47a
 source_last_verified: "2026-12-22"
 ---
 
 # 荷兰护照来华免签、转机与借记卡准备
 
-荷兰普通护照持有人赴中国内地旅游，可按单方面免签政策停留不超过 30 天，政策有效至 2028 年 12 月 31 日。
+持荷兰普通护照赴中国内地旅游三周，在 30 天免签期限内，[政策已延至 2028 年 12 月 31 日](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm)。即使从史基浦机场一起出发、共用一张订单，也要逐人使用[免签查询器](/zh/tools/visa-checker/)。
 
-## 从史基浦机场起飞就适用荷兰护照政策吗？
+## 从巴黎转机，会改变入境方式吗？
 
-从阿姆斯特丹出发不等于可以享受荷兰护照待遇。即使全家共用一份订单，也要逐一核对实际出示的普通护照。
+[单方面免签](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html)看实际使用的普通护照，护照有效期要覆盖整个行程。同行人从阿姆斯特丹出发也不等于享受荷兰护照待遇。从入境次日开始计时。就业、学习另查[[wiki/concepts/visa-types.md|签证手续]]。
 
-| 路线示例 | 怎么判断 |
+| 路线 | 如何判断 |
 |---|---|
-| 阿姆斯特丹 → 上海 → 阿姆斯特丹 | 符合条件的旅游无需前往第三国。 |
-| 阿姆斯特丹 → 巴黎 → 上海 → 巴黎 | 内地段前后都是法国，不满足 240 小时过境路线要求。 |
+| 阿姆斯特丹 → 上海 → 阿姆斯特丹 | 符合免签条件的游客可以直接回家，无需加订第三国行程。 |
+| 阿姆斯特丹 → 巴黎 → 上海 → 巴黎 | 上海前后两站都是法国。即使之后转回阿姆斯特丹，也不符合[240 小时过境免签条件](/zh/tools/visa-checker/)。 |
 
-普通护照的有效期须覆盖在华行程。30 天从入境次日起算。学习和就业需要另办手续。
+## 落地能用荷兰借记卡取到现金吗？
 
-## 荷兰借记卡在第一台取款机就能取钱吗？
+[荷兰政府旅行建议](https://www.nederlandwereldwijd.nl/reisadvies/china)提醒，并非每家中国银行都接受所有借记卡。出发前打开银行应用，找欧洲以外的用卡地区设置，或直接打给发卡行。把取款和消费分开问清楚。
 
-荷兰政府旅行建议提醒，并非每家中国银行都支持所有借记卡。请向发卡行核对欧洲以外的使用范围，另备一种付款方式。
+1. 趁能完成银行验证，先把符合条件的卡绑到[[wiki/entities/alipay.md|支付宝]]或[[wiki/entities/wechat.md|微信支付]]，单独保存银行电话。
+2. 再备一种付款方式。提前了解[[wiki/concepts/foreign-exchange.md|取款与换汇渠道]]，手头留些人民币付第一程车费。
+3. 商户可以刷卡时，核对[[wiki/concepts/apple-pay-in-china.md|卡组织标识]]是否一致。交易卡住时，先按[[wiki/concepts/payment-failures.md|付款清单]]排查再试。
 
-离开平时使用的网络前，先尝试将支持的卡绑定到支付宝或微信支付，保存银行电话。若亲友等你落地后用[[wiki/concepts/whatsapp-in-china.md|WhatsApp 报平安]]，先约好备用联系方式。
+## 到了机场怎么报平安？
 
-使用手机碰一碰付款前，先核对[[wiki/concepts/apple-pay-in-china.md|商户支持的卡组织]]。
-
-[按护照和行程查询免签资格](/zh/tools/visa-checker/)。出发前请向中国使领馆和承运人复核最新要求，能否入境由口岸边检决定。
+家人等你用[[wiki/concepts/whatsapp-in-china.md|WhatsApp 报平安]]时，起飞前就约好联系不上时改打电话。两边手机都存好酒店号码，以免切到本地 Wi-Fi 后突然断联。

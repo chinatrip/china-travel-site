@@ -23,7 +23,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Do Dutch tourists need a China visa for three weeks?
-    a: Dutch ordinary passport holders can take a visa-free holiday in mainland China for up to 30 days under the unilateral policy through 31 December 2028.
+    a: 'No, a qualifying three-week holiday fits the 30-day allowance for Dutch ordinary passports through 31 December 2028.'
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -31,20 +31,20 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Is everyone departing from Amsterdam covered?
-    a: 'Departure from Amsterdam does not confer Dutch passport eligibility. Check the ordinary passport each person will present, even when everyone is on the same booking.'
+    a: 'No. Check the passport each person will show at the border, regardless of a shared Amsterdam booking.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: How long must my Dutch passport remain valid for this waiver?
-    a: The ordinary passport must remain valid for the stay. Count the 30 days from the day after entry. Study and employment need separate arrangements.
+    a: 'Make sure your ordinary passport covers the whole visit, including the final day.'
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
       - 'https://www.nia.gov.cn/n741440/n741577/c1731205/content.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Can I rely on a single Dutch debit card?
-    a: Dutch travel advice warns that not every Chinese bank accepts every debit card. Ask your bank about use outside Europe and take a second payment method.
+    a: Take a backup because a particular Chinese bank may not accept your debit card. Ask your issuer about both cash withdrawals and purchases outside Europe.
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
@@ -79,25 +79,25 @@ policy_rules:
 
 # China Visa Rules for Dutch Passports
 
-Dutch ordinary passport holders can take a visa-free holiday in mainland China for up to 30 days under the unilateral policy through 31 December 2028.
+Three weeks in mainland China fits the 30-day visa waiver for Dutch ordinary passport tourists, [extended through 31 December 2028](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm). Try the [visa checker](/tools/visa-checker/) for each traveller, even if you booked together at Schiphol.
 
-## Does Schiphol determine eligibility?
+## Does the connection through Paris matter?
 
-Departure from Amsterdam does not confer Dutch passport eligibility. Check the ordinary passport each person will present, even when everyone is on the same booking.
+For the [unilateral waiver](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html), it’s the ordinary passport that matters. It must remain valid for your visit. Departing Amsterdam does not give a travelling companion Dutch passport eligibility. Count from the day after entry. Employment and study need separate [[wiki/concepts/visa-types.md|visa arrangements]].
 
-| Route example | What to check |
+| Route | What to use |
 |---|---|
-| Amsterdam → Shanghai → Amsterdam | A qualifying holiday needs no onward country. |
-| Amsterdam → Paris → Shanghai → Paris | France is on both sides of the mainland leg. This fails the 240-hour routing test. |
+| Amsterdam → Shanghai → Amsterdam | A qualifying tourist can fly home without adding another country. |
+| Amsterdam → Paris → Shanghai → Paris | France is immediately before and after Shanghai. This fails the [240-hour transit test](/tools/visa-checker/), even if you continue to Amsterdam. |
 
-The ordinary passport must remain valid for the stay. Count the 30 days from the day after entry. Study and employment need separate arrangements.
+## Will my Dutch debit card get me cash?
 
-## Will my Dutch debit card work at the first ATM?
+[Dutch travel advice](https://www.nederlandwereldwijd.nl/reisadvies/china) warns that not every Chinese bank takes every debit card. Open your banking app before leaving. Look for the geographic setting for payments outside Europe, or call the issuer. Ask separately about ATM withdrawals and in-store purchases.
 
-Dutch travel advice warns that not every Chinese bank accepts every debit card. Ask your bank about use outside Europe and take a second payment method.
+1. Add an eligible card to [[wiki/entities/alipay.md|Alipay]] or [[wiki/entities/wechat.md|WeChat Pay]] while you can still approve the bank prompt. Save the bank’s phone number separately.
+2. Pack a second way to pay. Check [[wiki/concepts/foreign-exchange.md|ATM and exchange options]] and keep some RMB for the first ride.
+3. If a shop takes cards, compare the [[wiki/concepts/apple-pay-in-china.md|network logos]] with your card. If a payment stalls, use the [[wiki/concepts/payment-failures.md|payment checklist]] before retrying.
 
-Before you lose access to your usual network, set up a supported card in Alipay or Weixin Pay and save your bank’s phone number. Agree on a fallback with anyone expecting a [[wiki/concepts/whatsapp-in-china.md|WhatsApp update]] after landing.
+## How will someone know I landed?
 
-Check the [[wiki/concepts/apple-pay-in-china.md|card network accepted by the merchant]] before trying to tap your phone.
-
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+If someone at home is waiting for [[wiki/concepts/whatsapp-in-china.md|a WhatsApp message]], agree on a fallback call before you fly. Save the hotel number on both phones in case local Wi-Fi interrupts the conversation.

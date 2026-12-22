@@ -9,6 +9,9 @@ verified_against:
   - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
   - 'https://www.safetravel.govt.nz/destinations/china'
   - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
+  - 'https://nz.china-embassy.gov.cn/eng/'
+  - 'https://www.safetravel.govt.nz/register'
+  - 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa/'
 related:
   - wiki/concepts/china-arrival-card.md
   - wiki/concepts/gmail-in-china.md
@@ -21,7 +24,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: Can New Zealanders visit China without a tourist visa?
-    a: New Zealand ordinary passport holders may visit mainland China visa-free for tourism for up to 30 days through 31 December 2028. Check each family member’s documents separately.
+    a: Eligible New Zealand ordinary passport holders can holiday in mainland China for up to 30 days without a visa through 31 December 2028.
     sources:
       - 'https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html'
       - 'https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm'
@@ -29,19 +32,20 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Can I assume New Zealand consular help will be available on Chinese documents?
-    a: China does not recognise dual nationality. New Zealand’s SafeTravel warns that dual citizens travelling on Chinese documents may have limited access to New Zealand consular assistance.
+    a: No. SafeTravel warns of limits for dual citizens using Chinese documents. Ask the Chinese mission which document the child should use.
     sources:
       - 'https://www.safetravel.govt.nz/destinations/china'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Can I connect from Auckland via Sydney?
-    a: 'A qualifying New Zealand tourist may depart for China from Australia. Check Australian transit requirements separately. For the Chinese waiver, day one follows entry into mainland China.'
+    a: A Sydney connection is compatible with the Chinese waiver. Australian transit rules still apply to that stop.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
+      - 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa/'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Can I stay with relatives on this waiver?
-    a: 'A family visit can also qualify. Bring your host’s address and invitation if available. Ordinary passports must cover the trip. This waiver excludes work, study and journalism.'
+    a: A qualifying family visit is covered. Have your host’s address ready and bring an invitation if you have one.
     sources:
       - 'https://www.nia.gov.cn/n741440/n741577/c1829939/content.html'
     fact_number: 4
@@ -75,26 +79,20 @@ policy_rules:
 
 # China Entry for New Zealand Passports
 
-New Zealand ordinary passport holders may visit mainland China visa-free for tourism for up to 30 days through 31 December 2028. Check each family member’s documents separately.
+A New Zealand ordinary passport can cover a visa-free holiday or family visit to mainland China for up to 30 days, [through 31 December 2028](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm). Use the [visa checker](/tools/visa-checker/) for each person before booking a family trip.
 
-## What if my child also has Chinese documents?
+## Which document should I put on my child’s ticket?
 
-China does not recognise dual nationality. New Zealand’s SafeTravel warns that dual citizens travelling on Chinese documents may have limited access to New Zealand consular assistance.
+If your child also has Chinese documents, ask the [Chinese mission in New Zealand](https://nz.china-embassy.gov.cn/eng/) which document to use before entering passport details. China does not recognise dual nationality. [New Zealand’s SafeTravel advice](https://www.safetravel.govt.nz/destinations/china) warns that dual citizens travelling on Chinese documents may have limited access to New Zealand consular assistance.
 
-Ask the Chinese mission which document the child should use before entering passport details in the airline booking. Keep the response with the itinerary. Register travel plans with SafeTravel if you want its updates.
+Keep the reply with your booking. You can [register your trip with SafeTravel](https://www.safetravel.govt.nz/register) to receive updates. For a visit to relatives, ask for the host’s address in Chinese and take an invitation if available.
 
-## Does a stop in Australia change the waiver?
+## Does Auckland → Sydney → China still work?
 
-A qualifying New Zealand tourist may depart for China from Australia. Check Australian transit requirements separately. For the Chinese waiver, day one follows entry into mainland China.
+Yes. Eligible travellers may leave for China from Australia under the [Chinese waiver rules](https://www.nia.gov.cn/n741440/n741577/c1829939/content.html). Check [Australian transit requirements](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa/) separately. Day one is the day after you enter mainland China. Your ordinary passport must cover the trip. Work, study and reporting need separate [[wiki/concepts/visa-types.md|visa arrangements]].
 
-A family visit can also qualify. Bring your host’s address and invitation if available. Ordinary passports must cover the trip. This waiver excludes work, study and journalism.
+## What if the parent with all the bookings loses signal?
 
-## What should both adults have on their phones?
-
-Save the first night’s address, onward bookings and a contact number on both phones. Open them in airplane mode. If only one adult has access to the booking email, this catches the problem before departure.
-
-Set up an eligible card in a wallet before leaving Auckland. Keep a second card with the other adult in case the phone used for payment is flat. See [[wiki/concepts/apple-pay-in-china.md|using cards at checkout]].
-
-If your [[wiki/concepts/gmail-in-china.md|bookings are in Gmail]], save the attachments separately.
-
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+1. Put the first address, host’s number and onward bookings on both phones. If the tickets are in [[wiki/concepts/gmail-in-china.md|Gmail]], save the attachments and open them in airplane mode.
+2. Before leaving Auckland, set up [[wiki/concepts/mobile-payment.md|mobile payments]] on one phone and have the other adult bring their own [[wiki/concepts/apple-pay-in-china.md|backup card]]. Complete bank verification while you have access to both phones.
+3. Keep some [[wiki/concepts/foreign-exchange.md|RMB cash]] outside the phone case. If a phone dies on arrival, the other adult can still show the address and pay for the ride.

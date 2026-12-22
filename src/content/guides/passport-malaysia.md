@@ -20,28 +20,28 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: What are the China visa-free limits for Malaysians?
-    a: 'Malaysian tourists with ordinary passports valid for at least six months may enter mainland China visa-free for up to 30 days per visit, with a maximum of 90 days in any 180 days.'
+    a: 'Allow at least six months of validity on your Malaysian ordinary passport. A tourist visit is capped at 30 days, with 90 in any 180 days across visits.'
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 1
     checked_at: "2026-12-22"
   - q: Can I stay another 30 days after 82 counted days?
-    a: 'If 82 counted days stay in the window throughout your visit, only eight days remain. A new flight booking does not reset that total.'
+    a: Only eight days remain if all 82 earlier days still count throughout your stay. Recalculate for each proposed day.
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 2
     checked_at: "2026-12-22"
   - q: Do my earlier days on a visa count?
-    a: 'Days spent in China on a visa, residence permit or APEC Business Travel Card are excluded from this visa-free total.'
+    a: 'Time on a visa is excluded from the visa-free count, as are stays under a residence permit or APEC Business Travel Card.'
     sources:
       - 'https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm'
       - 'https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: Can I use Touch ’n Go eWallet in mainland China?
-    a: Touch ’n Go eWallet supports payments at participating mainland merchants. Confirm acceptance at the shop and check the ringgit amount before approving.
+    a: 'Yes, at participating merchants. Ask the cashier first and check the ringgit amount on screen.'
     sources:
       - 'https://www.touchngo.com.my/news/touch-n-go-ewallet-expands-its-cross-border-payment-capabilities-to-mainland-china'
       - 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html'
@@ -70,26 +70,20 @@ policy_rules:
 
 # China Visa-Free Entry for Malaysians
 
-Malaysian tourists with ordinary passports valid for at least six months may enter mainland China visa-free for up to 30 days per visit, with a maximum of 90 days in any 180 days.
+A Malaysian ordinary passport with at least six months’ validity can cover a visa-free holiday in mainland China. The [bilateral agreement](https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm) allows up to **30 days per visit and 90 days in any 180 days**. Run the [visa checker](/tools/visa-checker/), then count earlier visits before booking.
 
-This bilateral agreement took effect on 17 July 2025. For a Kuala Lumpur–Guangzhou return, no third destination is required. At check-in, use the bilateral rule even if you see a shorter transit allowance on a sign.
+## How many days can I book this time?
 
-## How many days do I have left?
+A Kuala Lumpur–Guangzhou return needs no third stop. The agreement took effect on 17 July 2025. For frequent visits, keep the entry and exit dates from your passport beside the booking screen. Follow the [official rolling-window calculation](https://s.nia.gov.cn/mps/mbzcjd/202506/t20250550_1009.html).
 
-List your visa-free stays in date order. Count each proposed day against the preceding 180-day window including that day. The single-visit clock starts at midnight after entry.
+1. Count the single visit from 00:00 on the day after entry.
+2. For each day you plan to stay, look back 180 days including that day. Exclude time spent on a visa, residence permit or APEC Business Travel Card.
+3. If all 82 earlier visa-free days still fall inside the window throughout this trip, you have eight days left. Booking another flight doesn’t reset the total.
 
-If 82 counted days stay in the window throughout your visit, only eight days remain. A new flight booking does not reset that total.
+If you need longer or plan to work, check the [[wiki/concepts/visa-types.md|visa guide]] before committing to dates. For a CAN arrival, send your driver the [[wiki/concepts/guangzhou-baiyun-transit.md|confirmed terminal]] rather than an old pickup screenshot.
 
-Days spent in China on a visa, residence permit or APEC Business Travel Card are excluded from this visa-free total.
+## Can I use the wallet I already have?
 
-For a longer stay or employment, check the appropriate visa before flying. Bring earlier entry and exit records if your dates are close to the limit.
+[Touch ’n Go eWallet supports participating mainland merchants](https://www.touchngo.com.my/news/touch-n-go-ewallet-expands-its-cross-border-payment-capabilities-to-mainland-china). Open the app before leaving Malaysia and make sure you can sign in. At checkout, ask if the shop accepts it and review the ringgit amount before authorising.
 
-## Can I pay with my Malaysian wallet?
-
-Touch ’n Go eWallet supports payments at participating mainland merchants. Confirm acceptance at the shop and check the ringgit amount before approving.
-
-Keep a second way to pay if the displayed QR code is unsupported. Save the hotel name in Chinese and review [[wiki/concepts/mobile-payment.md|merchant payments]] before landing.
-
-If you are landing at CAN, check the [[wiki/concepts/guangzhou-baiyun-transit.md|Guangzhou terminal advice]] before arranging pickup.
-
-[Check your passport and route](/tools/visa-checker/). Reconfirm requirements with a Chinese mission and your carrier before departure. Border officers decide admission.
+For a QR code it won’t read, try a supported card you’ve already linked in [[wiki/entities/alipay.md|Alipay]] or [[wiki/entities/wechat.md|WeChat Pay]]. Use the [[wiki/concepts/mobile-payment.md|merchant code guide]] to tell a shop payment from a personal transfer and keep [[wiki/concepts/foreign-exchange.md|RMB cash]] for the ride back.

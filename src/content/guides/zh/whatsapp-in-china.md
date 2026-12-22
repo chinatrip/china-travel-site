@@ -20,7 +20,7 @@ review:
   citation_check: "2026-12-22"
 faqs:
   - q: 落地时能靠 WhatsApp 联系接机人吗？
-    a: 在中国内地使用本地移动数据或酒店无线网络时，通常无法使用 WhatsApp。起飞前就和接机人约好备用联系方式。
+    a: 最好先和司机约好另一种联系方式。中国内地机场 Wi-Fi 和本地手机网络通常用不了 WhatsApp。
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
@@ -28,7 +28,7 @@ faqs:
     fact_number: 1
     checked_at: "2026-12-22"
   - q: 切换到酒店网络会影响 WhatsApp 吗？
-    a: 手机可能已从国际漫游切换到酒店的本地无线网络。能连上酒店网络，不代表能用 WhatsApp。
+    a: 会。自动接入酒店无线网络可能让原本正常的聊天中断。选好漫游线路，关掉 Wi-Fi 再发条文字试试。
     sources:
       - 'https://www.nederlandwereldwijd.nl/reisadvies/china'
       - 'https://cfp.shanghaitech.edu.cn/meetings/kagra2026/tips.html'
@@ -36,45 +36,37 @@ faqs:
     fact_number: 2
     checked_at: "2026-12-22"
   - q: 旅行 eSIM 都能用 WhatsApp 吗？
-    a: 使用 eSIM 本身不能保证 WhatsApp 可用。部分旅行套餐采用国际漫游，购买前要核实具体套餐。
+    a: 关键在套餐走哪条网络。要用 WhatsApp，购买前先问运营商流量是否经境外转接。
     sources:
       - 'https://www.airalo.com/blog/best-esim-for-china'
     fact_number: 3
     checked_at: "2026-12-22"
   - q: 不用 WhatsApp，通话和发消息可以用什么？
-    a: 出发前与联系人一起设置微信。先互发消息，再试着通话，趁双方都在时排查问题。
+    a: 可以约好改用微信。出发前双方先试发消息、试打电话，到了现场就知道用哪种方式找人。
     sources:
       - 'https://apps.apple.com/us/app/wechat/id414478124'
     fact_number: 4
     checked_at: "2026-12-22"
 lang: zh-CN
 source_en: guides/whatsapp-in-china
-source_hash: 3e91fb778ecd6c68f193dbed79192e53df5688fa72833e3015f898766dd56cdf
+source_hash: 1dddddd9bb0adc6538d4b4b8db9dcc8c0b68ec7487f3698c0be02b596c3d1e93
 source_last_verified: "2026-12-22"
 ---
 
 # 在中国内地能用 WhatsApp 吗？
 
-在中国内地使用本地移动数据或酒店无线网络时，通常无法使用 WhatsApp。起飞前就和接机人约好备用联系方式。
+在中国内地，用本地手机卡、酒店或机场 Wi-Fi，WhatsApp 通常发不出消息。刚进酒店就发不出去时，先确认漫游资费，然后**关闭 Wi-Fi，切回漫游移动数据重试**。
 
-## 为什么到了酒店消息突然发不出去了？
+## 落地后怎么让接机人找到我？
 
-手机可能已从国际漫游切换到酒店的本地无线网络。能连上酒店网络，不代表能用 WhatsApp。
+出发前先看[[wiki/concepts/vpn-or-esim.md|VPN 与旅行 eSIM 对比]]。使用本国运营商国际漫游，或流量经境外转接的旅行 eSIM，往往能直接连上 WhatsApp。eSIM 只是装载套餐的方式，购买时要问清流量是否经境外转接、是否包含通话或短信。不同网络怎样切换，可看[[wiki/concepts/internet-connectivity.md|移动数据与 Wi-Fi 指南]]。
 
-| 连接方式 | 使用前怎么准备 |
-|---|---|
-| 本地手机卡或公共无线网络 | 按无法通话和收发消息做准备。 |
-| 本国手机卡开通漫游 | 向运营商确认覆盖、费用和应用可用性。 |
-| 旅行 eSIM | 核实该套餐的网络路由和是否包含电话号码。 |
+1. 用[[wiki/entities/wechat.md|微信]]加上接机人，试着通一次话。也请家人用微信发条测试消息。
+2. 选一个不用实时地图也找得到的会合点。发给对方航班号、航站楼和约定标志的照片，离线保存对方的回复。
+3. 约好几点还没碰面就打电话。提前向运营商问清语音和短信漫游资费。
 
-使用 eSIM 本身不能保证 WhatsApp 可用。部分旅行套餐采用国际漫游，购买前要核实具体套餐。
+## 为什么在酒店门外还能聊，进大堂就断了？
 
-## 落地后家人怎么联系我？
+手机可能自动连上了酒店 Wi-Fi。信号满格只说明连上了这个网络。打开移动网络设置，确认上网用的是已买好套餐的那条线路，关闭 Wi-Fi，先发一条文字，送达后再试视频通话。
 
-出发前与联系人一起设置微信。先互发消息，再试着通话，趁双方都在时排查问题。
-
-1. 按中国当地时间约好报平安的时间，写清两地时差。
-2. 把航班号发给接机人，选有明显标志的会合点，双方都截图保存。
-3. 没收到消息时，按约定改打电话或发短信。提前查好语音和短信漫游费用。
-
-家人无法安装[[wiki/entities/wechat.md|微信]]时，把酒店电话和预订姓名留给对方。临行前再查一遍[[wiki/concepts/internet-connectivity.md|上网方案]]。
+消息还是发不出，就换成双方试过的备用方式。家人不用微信的话，出发前把酒店电话和预订姓名留给他们。
