@@ -3,6 +3,9 @@ title: China Entry Rules by Passport and Application Location
 date: 2026-11-17
 last_verified: 2026-11-17
 verified_against:
+  - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+  - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+  - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241224_11516392.htm
   - https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
   - https://sg.china-embassy.gov.cn/eng/lsfwx/va/zgqz/202609/t20260918_12025190.htm
   - https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm
@@ -32,17 +35,12 @@ description: >-
   applications.
 faqs:
   - q: Which sampled nationalities qualify for the unilateral waiver?
-    a: >-
-      The cited Chinese embassy FAQ lists Japan, Germany, France, the UK,
-      Australia, Canada and South Korea among eligible ordinary-passport
-      nationalities for visits up to 30 days for the specified business,
-      tourism, family/friends, exchange or transit purposes. Work, study and
-      journalism are outside this waiver. Scope: Named ordinary-passport
-      holders; mainland China; qualifying purposes. Recorded policy end:
-      2026-12-31.
+    a: Japan, Germany, France, the UK, Australia, Canada and South Korea are among the 49 countries covered through 2028-12-31 at 24:00 Beijing time. Ordinary passport holders may visit mainland China for up to 30 days for business, tourism, visits to family or friends, exchanges or transit. The waiver excludes work, study and journalism.
+    checked_at: 2026-12-22
     sources:
-      - >-
-        https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm
+      - https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html
+      - https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm
+      - https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241224_11516392.htm
     fact_number: 1
   - q: What passport validity applies to this waiver?
     a: >-
@@ -86,10 +84,10 @@ category: guide
 Country-specific rules for Japan, Singapore, United States, Germany, France, UK, Australia, Canada, South Korea and India must not be inferred from language or departure airport.
 
 ## Which sampled nationalities qualify for the unilateral waiver?
-The cited Chinese embassy FAQ lists Japan, Germany, France, the UK, Australia, Canada and South Korea among eligible ordinary-passport nationalities for visits up to 30 days for the specified business, tourism, family/friends, exchange or transit purposes. Work, study and journalism are outside this waiver.
+Japan, Germany, France, the UK, Australia, Canada and South Korea are among the 49 countries covered through 2028-12-31 at 24:00 Beijing time. Ordinary passport holders may visit mainland China for up to 30 days for business, tourism, visits to family or friends, exchanges or transit. The waiver excludes work, study and journalism. Recheck the rules for entry after that date.
 
-Scope: Named ordinary-passport holders; mainland China; qualifying purposes. Checked: 2026-11-17. Recorded policy end: 2026-12-31; do not assume continuation beyond this date.
-Sources: [中国驻瑞士大使馆](https://ch.china-embassy.gov.cn/ls_fw_s/sbqz/202608/t20260819_12006793.htm)
+Scope: Unilateral waiver for the seven examples above. Checked: 2026-12-22.
+Sources: [MFA extension notice](https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html) · [List of 49 countries](https://sa.china-embassy.gov.cn/eng/lsfw/202612/t20261201_12070884.htm) · [Embassy FAQ](https://us.china-embassy.gov.cn/eng/lsfw/zj/notice/202412/t20241224_11516392.htm)
 
 ## What passport validity applies to this waiver?
 For this unilateral waiver, the ordinary passport must cover the intended stay; non-ordinary temporary/emergency documents do not qualify under this rule. Do not substitute the different passport-validity rules for visa applications or 240-hour transit.

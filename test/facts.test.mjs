@@ -238,3 +238,29 @@ test('a historical reader question keeps its number and links to the visible gui
   assert.equal(detail.fact.verified_at, null);
   assert.throws(() => buildReaderGuidanceDetails(model, '', { [question]: 3 }), /Missing reader answer/);
 });
+
+test('country examples and the unilateral waiver use the same deadline in each language', () => {
+  const en = matter(readFileSync('src/content/guides/visa-types.md', 'utf8'));
+  const rules = en.data.policy_rules[5].filter(rule => rule.scheme === 'unilateral');
+  const dated = rules.filter(rule => rule.effective_until === '2028-12-31');
+  const codes = dated.flatMap(rule => rule.applies_to.passport_nationalities);
+  assert.equal(new Set(codes).size, 49);
+  for (const code of ['JP', 'DE', 'FR', 'GB', 'AU', 'CA', 'KR', 'RU']) assert.ok(codes.includes(code));
+  assert.deepEqual(rules.filter(rule => rule.end_status === 'no_fixed_end')
+    .flatMap(rule => rule.applies_to.passport_nationalities), ['BN']);
+
+  for (const [dir, collection, deadline] of [
+    ['', 'guides', /2028-12-31/],
+    ['zh/', 'guidesZh', /2028-12-31/],
+    ['es/', 'guidesEs', /31 de diciembre de 2028/],
+  ]) {
+    const id = 'china-entry-country-rules';
+    const { data, content } = matter(readFileSync(`src/content/guides/${dir}${id}.md`, 'utf8'));
+    const fact = buildFacts({ id, data }, collection).find(item => item.id.endsWith('.faq.1'));
+    assert.match(content, deadline);
+    assert.match(fact.claim, deadline);
+    assert.doesNotMatch(content + fact.claim, /2026-12-31|31 de diciembre de 2026/);
+    assert.equal(fact.verified_at, '2026-12-22');
+    assert.ok(fact.sources.includes(dated[0].sources[0]));
+  }
+});
