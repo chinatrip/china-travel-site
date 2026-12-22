@@ -59,8 +59,8 @@ via `llms.txt` and `AGENTS.md`. Builders live in `src/lib/facts.mjs` and
 
 GitHub Actions 用 `wrangler` 部署到 Cloudflare Worker（Cloudflare 原生 Git 集成已关闭，部署由 Actions 显式发起）：
 
-- **PR** → `ci.yml` 部署预览版（`wrangler versions upload`），预览 URL 贴在 PR 评论。
-- **合并到 main** → `deploy.yml` 部署生产（`wrangler deploy`）→ <https://chinaguide.ai>。
+- **PR** → `ci.yml` 部署预览版（`wrangler versions upload`），自动检查预览并更新同一条 PR 评论。人工终审后合并。
+- **合并到 main** → `deploy.yml` 部署生产（`wrangler deploy`），然后实测 <https://chinaguide.ai>。详见[验收报告](PIPELINE.md#如何读自动验收报告)。
 
 详见 [PIPELINE.md](./PIPELINE.md)。
 
