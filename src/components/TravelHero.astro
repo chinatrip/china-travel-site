@@ -1,0 +1,41 @@
+---
+import SiteIcon from './SiteIcon.astro';
+import { localeOf } from '../lib/i18n.mjs';
+const locale = localeOf(Astro.url.pathname);
+const zh = locale === 'zh-CN';
+const es = locale === 'es';
+const prefix = zh ? '/zh' : '';
+---
+<div class="hero">
+  <div class="land" aria-hidden="true"></div>
+  <div class="site-wrap mast">
+    <div class="lead">
+      <h1>
+        {es ? 'Viaja a China' : zh ? '来中国旅行，' : 'Travel China'}<br />
+        {!es && !zh && 'with '}<em>{es ? 'con confianza' : zh ? '更有把握' : 'confidence'}<span>{zh ? '。' : '.'}</span></em>
+      </h1>
+      <p>{es ? 'Consulta las guías de visados, pagos y transporte para preparar tu viaje con fuentes oficiales.' :
+        zh ? '从签证入境到手机支付，查阅附有官方来源的实用指南。' :
+        'From visas to mobile payments, get practical answers backed by official sources.'}</p>
+      {es ? (
+        <a class="all" href="/" hreflang="en">English version <SiteIcon name="arrow" /></a>
+      ) : (
+        <>
+          <form class="finder" role="search" action={prefix + '/search/'} method="get">
+            <SiteIcon name="search" size={22} />
+            <input name="q" type="search" aria-label={zh ? '搜索旅行指南' : 'Search travel guides'}
+              placeholder={zh ? '搜索旅行指南、应用和常见问题…' : 'Search guides, apps and more…'} required />
+            <button type="submit" aria-label={zh ? '搜索' : 'Search'}><SiteIcon name="arrow" size={24} /></button>
+          </form>
+          <div class="quick">
+            <span>{zh ? '快速直达' : 'Quick links'}</span>
+            <a href={prefix + '/guides/visa-types/'}>{zh ? '免签入境' : 'Visa-free entry'}</a>
+            <a href={prefix + '/guides/sim-card/'}>{zh ? 'eSIM 流量卡' : 'eSIMs'}</a>
+            <a href={prefix + '/apps/12306/'}>{zh ? '火车票' : 'Train tickets'}</a>
+          </div>
+        </>
+      )}
+    </div>
+  </div>
+  <div class="location"><SiteIcon name="pin" size={14} />{zh ? '广西 · 漓江' : es ? 'Río Li, Guangxi' : 'Li River, Guangxi'}</div>
+</div>

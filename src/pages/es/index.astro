@@ -1,4 +1,6 @@
 ---
+import TravelHero from '../../components/TravelHero.astro';
+import '../../styles/home.css';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 // Spanish section landing (i18n skeleton, #104). This is the real /es/ hub, not
@@ -20,38 +22,19 @@ const cornerstones = [
 ---
 
 <BaseLayout title={title} description={description} lang="es">
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-secondary to-blue-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-4">
-        Tu guía práctica para<br />
-        <span class="text-red-400">viajar a China</span>
-      </h1>
-      <p class="text-lg sm:text-xl text-blue-200 max-w-2xl mb-4">
-        Consulta guías sobre visados, pagos, aplicaciones y transporte para preparar tu viaje.
-        Verificado con fuentes oficiales.
-      </p>
-      <p class="text-sm text-blue-300">
-        Guías esenciales en español; estamos ampliando la cobertura.
-        <a href="/" class="underline hover:text-white">English version →</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- Cornerstone guides -->
-  <section class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-    <h2 class="text-2xl font-bold text-secondary mb-6">Empieza por aquí</h2>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-      {cornerstones.map((c) => (
-        <a
-          href={c.href}
-          class="block rounded-lg border border-gray-200 p-5 hover:border-primary hover:shadow-sm transition"
-        >
-          <span class="block font-semibold text-secondary">{c.label}</span>
-          <span class="block mt-1 text-sm text-gray-600">{c.note}</span>
-          <span class="mt-2 inline-block text-xs text-muted">Leer la guía →</span>
-        </a>
-      ))}
-    </div>
-  </section>
+  <div class="travel-home">
+    <TravelHero />
+    <section class="site-wrap home-section first">
+      <h2 class="mb-6">Empieza por aquí</h2>
+      <div class="grid gap-5 sm:grid-cols-2">
+        {cornerstones.map(c => (
+          <a href={c.href} class="flex flex-col rounded-2xl border border-stone-200 bg-white px-6 py-5 hover:shadow-sm">
+            <h3 class="text-lg font-semibold">{c.label}</h3>
+            <p class="my-2 text-sm text-muted">{c.note}</p>
+            <span class="mt-auto pt-1 text-sm font-medium text-primary">Leer la guía →</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
 </BaseLayout>

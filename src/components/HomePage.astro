@@ -1,220 +1,171 @@
 ---
-import TranslatedText from './TranslatedText.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import GuideCard from './GuideCard.astro';
+import TravelHero from './TravelHero.astro';
+import SiteIcon from './SiteIcon.astro';
+import AppMark from './AppMark.astro';
 import { localizedEntries } from '../lib/localized-entries';
 import { buildWebsiteSchema, buildOrganizationSchema } from '../lib/home-schema.mjs';
+import '../styles/home.css';
 
 const zh = Astro.url.pathname.startsWith('/zh/');
+const prefix = zh ? '/zh' : '';
 const guides = await localizedEntries('guides', zh);
 const apps = await localizedEntries('apps', zh);
-const totalGuides = guides.length + apps.length;
+const guidesById = new Map(guides.map(guide => [guide.id, guide]));
+const appsById = new Map(apps.map(app => [app.id, app]));
 
-// "Start here" — the three things foreign visitors ask about most, pulled to the
-// top of the page so they aren't lost in the guide collection. Payment leads
-// (the most universal pain point); each id must be an audited guide or it's
-// silently skipped. These are excluded from the topic groups below.
-const FEATURED_IDS = ['mobile-payment', 'visa-types', 'payment-failures'];
-const guidesById = new Map(guides.map((guide) => [guide.id, guide]));
-const featuredGuides = FEATURED_IDS
-  .map((id) => guidesById.get(id))
-  .filter((guide) => guide !== undefined);
+// Only the short navigation copy lives here. Publication status, destinations
+// and full article titles always come from the audited localized collections.
+const featured = [
+  { id: 'mobile-payment', title: zh ? '设置手机支付' : 'Set up payments',
+    note: zh ? '把银行卡绑定到支付宝或微信支付。' : 'Link a card to Alipay or WeChat Pay.' },
+  { id: 'visa-types', title: zh ? '查询签证要求' : 'Check visa rules',
+    note: zh ? '按护照和行程核对适用的入境规定。' : 'Find the entry rules for your passport.' },
+  { id: 'payment-failures', title: zh ? '付款失败？' : 'Card declined?',
+    note: zh ? '排查手机支付失败的原因，找到解决办法。' : 'Troubleshoot a failed mobile payment.' },
+].flatMap((item, art) => {
+  const guide = guidesById.get(item.id);
+  return guide ? [{ ...item, art, guide }] : [];
+});
+
+const essentials = [
+  ['alipay', 'Alipay', 'Payments', '支付宝', '日常支付'],
+  ['wechat', 'WeChat', 'Chat & pay', '微信', '聊天与支付'],
+  ['amap', 'Amap', 'Navigation', '高德地图', '地图导航'],
+  ['didi', 'DiDi', 'Ride hailing', '滴滴', '打车出行'],
+  ['12306', '12306', 'Train tickets', '铁路 12306', '火车票'],
+  ['trip-com', 'Trip.com', 'Hotels', 'Trip.com', '酒店预订'],
+].flatMap(([id, name, task, nameZh, taskZh]) => {
+  const app = appsById.get(id);
+  return app ? [{ app, name: zh ? nameZh : name, task: zh ? taskZh : task }] : [];
+});
 
 const MAX_GUIDES_PER_TOPIC = 10;
-const GUIDE_TOPICS = [
-  {
-    id: 'entry',
-    en: 'Visas & entry',
-    zh: '签证与入境',
-    guideIds: ['china-arrival-card', 'china-transit-area-check', 'tibet-permits'],
-  },
-  {
-    id: 'itineraries',
-    en: 'Cities & itineraries',
-    zh: '城市与路线',
-    guideIds: [
-      'city-guides',
-      'trip-planning',
-      'september-2025-four-city-travel-account',
-      'attraction-ticketing',
-    ],
-  },
-  {
-    id: 'transport-accommodation',
-    en: 'Transport & accommodation',
-    zh: '交通与住宿',
-    guideIds: [
-      'transportation',
-      'accommodation',
-      'residence-registration',
-      'china-accommodation-registration-online',
-    ],
-  },
-  {
-    id: 'payments-internet',
-    en: 'Payments & internet',
-    zh: '支付与上网',
-    guideIds: [
-      'sim-card',
-      'foreign-exchange',
-      'internet-connectivity',
-      'chinese-phone-number',
-      'vpn-or-esim',
-    ],
-  },
-  {
-    id: 'daily-life',
-    en: 'Daily life & emergencies',
-    zh: '在华生活与应急',
-    guideIds: [
-      'food-dining',
-      'emergency-safety',
-      'shopping-tax-refund',
-      'health-medical',
-      'language-barrier',
-      'cultural-etiquette',
-      'departure-customs',
-      'app-footprint',
-      'mini-programs',
-    ],
-  },
-];
-const guideTopics = GUIDE_TOPICS.map(({ guideIds, ...topic }) => ({
-  ...topic,
-  guides: guideIds
-    .filter((id) => !FEATURED_IDS.includes(id))
-    .map((id) => guidesById.get(id))
-    .filter((guide) => guide !== undefined)
-    .slice(0, MAX_GUIDES_PER_TOPIC),
-})).filter((topic) => topic.guides.length > 0);
+const topics = [
+  { id: 'entry', title: zh ? '签证与入境' : 'Visas & entry', links: [
+    ['china-arrival-card', 'Arrival cards & exemptions', '入境卡与免填情形'],
+    ['china-transit-area-check', '240-hour transit areas', '240 小时过境停留范围'],
+    ['tibet-permits', 'Tibet travel permits', '西藏旅行许可'],
+  ] },
+  { id: 'itineraries', title: zh ? '城市与路线' : 'Cities & itineraries', links: [
+    ['city-guides', 'City guides by season', '按季节选择城市'],
+    ['trip-planning', 'Planning your trip', '行程规划'],
+    ['september-2025-four-city-travel-account', 'Four cities in September', '九月四城游记'],
+    ['attraction-ticketing', 'Forbidden City tickets', '故宫门票预约'],
+  ] },
+  { id: 'transport-accommodation', title: zh ? '交通与住宿' : 'Transport & accommodation', links: [
+    ['transportation', 'Trains & local transport', '铁路与市内交通'],
+    ['accommodation', 'Hotels in China', '酒店住宿'],
+    ['residence-registration', 'Registering your stay', '住宿登记'],
+    ['china-accommodation-registration-online', 'Online registration', '网上办理住宿登记'],
+  ] },
+  { id: 'payments-internet', title: zh ? '支付与上网' : 'Payments & internet', links: [
+    ['sim-card', 'SIM cards & eSIMs', 'SIM 卡与 eSIM'],
+    ['foreign-exchange', 'Cash, ATMs & exchange', '现金、取款与换汇'],
+    ['internet-connectivity', 'Mobile data & Wi-Fi', '移动数据与无线网络'],
+    ['chinese-phone-number', 'Chinese phone numbers', '办理中国手机号'],
+    ['vpn-or-esim', 'VPN or eSIM?', '选择 VPN 还是 eSIM？'],
+  ] },
+  { id: 'daily-life', title: zh ? '在华生活与应急' : 'Daily life & emergencies', links: [
+    ['food-dining', 'Food & dining', '美食与用餐'],
+    ['emergency-safety', 'Emergency contacts', '紧急联系方式'],
+    ['shopping-tax-refund', 'Tourist tax refunds', '购物离境退税'],
+    ['health-medical', 'Healthcare', '医疗与健康'],
+    ['language-barrier', 'Language help', '语言沟通'],
+    ['cultural-etiquette', 'Local etiquette', '当地礼仪'],
+    ['departure-customs', 'Customs on departure', '离境与海关'],
+    ['app-footprint', 'Choosing travel apps', '挑选旅行应用'],
+    ['mini-programs', 'Using mini programs', '使用小程序'],
+  ] },
+].map(({ id, title, links }, art) => ({
+  id, title, art,
+  guides: links.flatMap(([slug, en, cn]) => {
+    const guide = guidesById.get(slug);
+    if (!guide || featured.some(item => item.id === slug)) return [];
+    return [{ guide, label: zh ? cn : en }];
+  }).slice(0, MAX_GUIDES_PER_TOPIC),
+})).filter(topic => topic.guides.length > 0);
 
-const prefix = zh ? '/zh' : '';
-const telegramUrl = 'https://t.me/china_travel_guide_bot';
 const description = zh
   ? '为来华境外旅客提供实用旅行指南，涵盖签证、移动支付、应用、交通、餐饮和安全。根据官方来源核验，2026 年更新。'
   : 'Practical travel guides for foreigners visiting China — visa, mobile payment, apps, transportation, food, and safety. Verified from official sources, updated 2026.';
-const websiteSchema = buildWebsiteSchema(description, zh ? "zh-CN" : "en");
+const websiteSchema = buildWebsiteSchema(description, zh ? 'zh-CN' : 'en');
 const organizationSchema = buildOrganizationSchema(new URL('/og-default.png', Astro.site).href);
 ---
 
-<BaseLayout title={zh ? "面向境外旅客的中国旅行指南" : "China Travel Guide for Foreigners"} description={description}>
-  <!-- Structured Data: brand entity + Sitelinks Searchbox (#7) -->
+<BaseLayout title={zh ? '面向境外旅客的中国旅行指南' : 'China Travel Guide for Foreigners'} description={description}>
   <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
-
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-secondary to-blue-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-4">
-        <TranslatedText zh="你的实用指南：">Your practical guide to</TranslatedText><br />
-        <span class="text-red-400"><TranslatedText zh="在中国旅行">traveling in China</TranslatedText></span>
-      </h1>
-      <p class="text-lg sm:text-xl text-blue-200 max-w-2xl mb-8">
-        <TranslatedText zh="按附有来源的指南，规划入境、支付、交通和住宿。">Plan your entry, payments, transport and accommodation with guides linked to their sources.</TranslatedText>
-      </p>
-
-      {Astro.url.pathname === '/' && (
-        <a
-          href={telegramUrl}
-          class="group relative mb-5 inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-white/40 bg-white/10 px-3 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/20 focus-visible:outline-white"
-        >
-          <img src="/telegram-logo.svg" width="16" height="16" alt="" class="size-4 shrink-0" />
-          Ask on Telegram <span aria-hidden="true">↗</span>
-          <span
-            aria-hidden="true"
-            class="invisible absolute top-full left-0 z-20 pt-2 group-hover:visible group-focus-visible:visible sm:top-0 sm:left-full sm:pt-0 sm:pl-2"
-          >
-            <span class="block rounded-lg bg-white p-1 shadow-lg">
-              <img
-                src="/chinaguide-telegram-qr.png"
-                width="336"
-                height="336"
-                alt=""
-                class="size-28 max-w-none"
-              />
-            </span>
-          </span>
+  <div class="travel-home">
+    <TravelHero />
+    <section class="site-wrap home-section first" id="start">
+      <div class="heading">
+        <h2>{zh ? '从这里开始' : 'Start here'}</h2>
+        <a class="all checklist" href={prefix + '/checklist/'}>
+          <SiteIcon name="list" /> {zh ? '行前清单' : 'Pre-trip checklist'} <SiteIcon name="arrow" />
         </a>
-      )}
-
-      <div class="flex flex-wrap gap-6 text-sm text-blue-200">
-        <div class="flex items-center gap-2">
-          <span class="w-2 h-2 bg-green-400 rounded-full"></span>
-          {totalGuides} <TranslatedText zh="篇已核验指南">verified guides</TranslatedText>
-        </div>
-        <div class="flex items-center gap-2">
-          <span class="w-2 h-2 bg-green-400 rounded-full"></span>
-          <TranslatedText zh="每篇指南都注明核验日期">Review dates on each guide</TranslatedText>
-        </div>
-        <div class="flex items-center gap-2">
-          <span class="w-2 h-2 bg-green-400 rounded-full"></span>
-          <TranslatedText zh="引用官方来源">Cited from official sources</TranslatedText>
-        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Start Here — most-asked essentials pulled to the top (payment leads) -->
-  {featuredGuides.length > 0 && (
-    <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-12">
-      <div class="mb-6">
-        <h2 class="text-2xl font-bold text-secondary"><TranslatedText zh="从这里开始">Start here</TranslatedText></h2>
-        <p class="text-sm text-muted mt-1"><TranslatedText zh="出发前请核对以下事项。">Check these details before you fly.</TranslatedText></p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        {featuredGuides.map((guide) => (
-          <GuideCard
-            title={guide.data.title}
-            href={guide.href}
-            description={guide.data.description}
-            lastVerified={guide.data.last_verified}
-          />
+      <div class="start">
+        {featured.map(({ guide, title, note, art }) => (
+          <a class={'feature f' + art} href={guide.href} title={guide.data.title}>
+            <div class="ftext">
+              <h3>{title}</h3>
+              <p>{note}</p>
+              <SiteIcon name="arrow" size={23} />
+            </div>
+            <span class="spot" aria-hidden="true"></span>
+          </a>
         ))}
       </div>
     </section>
-  )}
 
-  <!-- Guides Section -->
-  <section aria-labelledby="travel-guides-heading" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-    <div class="flex items-center justify-between gap-4 mb-6">
-      <h2 id="travel-guides-heading" class="text-2xl font-bold text-secondary"><TranslatedText zh="旅行指南">Travel Guides</TranslatedText></h2>
-      <a href={prefix + "/guides/"} class="text-sm text-primary font-medium hover:underline"><TranslatedText zh="查看全部指南 →">View all guides &rarr;</TranslatedText></a>
-    </div>
-    <div class="space-y-8">
-      {guideTopics.map((topic) => (
-        <section aria-labelledby={`guide-topic-${topic.id}`}>
-          <h3 id={`guide-topic-${topic.id}`} class="text-lg font-semibold text-secondary mb-3">{zh ? topic.zh : topic.en}</h3>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {topic.guides.map((guide) => (
-              <GuideCard
-                title={guide.data.title}
-                href={guide.href}
-                description={guide.data.description}
-                lastVerified={guide.data.last_verified}
-                headingLevel={4}
-              />
+    <section class="site-wrap home-section" id="apps">
+      <div class="heading">
+        <h2>{zh ? '必备应用' : 'Essential apps'}</h2>
+        <a class="all" href={prefix + '/apps/'}>
+          {zh ? `全部 ${apps.length} 款应用` : `All ${apps.length} apps`} <SiteIcon name="arrow" />
+        </a>
+      </div>
+      <div class="apps">
+        {essentials.map(({ app, name, task }) => (
+          <a class="app" href={app.href} title={app.data.title}>
+            <AppMark id={app.id} />
+            <span><b>{name}</b><span>{task}</span></span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="site-wrap home-section guides" id="guides" aria-labelledby="travel-guides-heading">
+      <div class="heading">
+        <h2 id="travel-guides-heading">{zh ? '旅行指南' : 'Travel guides'}</h2>
+        <a class="all" href={prefix + '/guides/'}>{zh ? '全部指南' : 'All guides'} <SiteIcon name="arrow" /></a>
+      </div>
+      {topics.map(topic => (
+        <section class="topic" aria-labelledby={'guide-topic-' + topic.id}>
+          <div class={'thumb t' + topic.art} aria-hidden="true"></div>
+          <h3 id={'guide-topic-' + topic.id}>
+            {topic.title}
+            <small>{zh ? `${topic.guides.length} 篇指南` : `${topic.guides.length} guides`}</small>
+          </h3>
+          <div class="articles">
+            {topic.guides.map(({ guide, label }) => (
+              <a href={guide.href} title={guide.data.title}>{label} <SiteIcon name="next" size={14} /></a>
             ))}
           </div>
         </section>
       ))}
-    </div>
-  </section>
+    </section>
 
-  <!-- Apps Section -->
-  <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-12">
-    <div class="flex items-center justify-between mb-6">
-      <h2 class="text-2xl font-bold text-secondary"><TranslatedText zh="必备应用">Essential Apps</TranslatedText></h2>
-      <a href={prefix + "/apps/"} class="text-sm text-primary font-medium hover:underline"><TranslatedText zh="查看全部 →">View all &rarr;</TranslatedText></a>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-      {apps.map((app) => (
-        <GuideCard
-          title={app.data.title}
-          href={app.href}
-          description={app.data.description}
-          lastVerified={app.data.last_verified}
-        />
-      ))}
-    </div>
-  </section>
+    <section class="site-wrap note">
+      <div class="checktext">
+        <SiteIcon name="check" size={28} />
+        <div>
+          <h2>{zh ? '我们如何核验指南' : 'How we check our guides'}</h2>
+          <p>{zh ? '每篇指南均注明参考来源和最近核验日期。' : 'Each guide includes its sources and the date it was last reviewed.'}</p>
+        </div>
+      </div>
+      <a class="all" href={prefix + '/editorial-policy/'}>{zh ? '编辑政策' : 'Our editorial policy'} <SiteIcon name="arrow" /></a>
+    </section>
+  </div>
 </BaseLayout>
